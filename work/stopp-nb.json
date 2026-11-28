@@ -1,7 +1,7 @@
 {
   "STOPP-A1": "Legemiddel forskrevet uten klinisk indikasjon.",
   "STOPP-A2": "Legemiddel brukt lenger enn anbefalt når anbefalt behandlingsvarighet er klart definert.",
-  "STOPP-A3": "To legemidler i samme klasse brukt fast daglig, for eksempel to NSAID, SSRI, slyngediuretika, ACE-hemmere, antikoagulantia, antipsykotika eller opioider. Gjelder ikke bare behovsbruk. Monoterapi bør optimaliseres før et nytt middel i samme klasse vurderes.",
+  "STOPP-A3": "To legemidler i samme klasse brukt fast daglig, for eksempel to NSAID, SSRI, slyngediuretika, ACE-hemmere, antikoagulantia, antipsykotika eller opioider. Gjelder ikke legemidler som bare brukes ved behov. Monoterapi bør optimaliseres før et nytt middel i samme klasse vurderes.",
   "STOPP-B1": "Digoksin ved hjertesvikt med normal systolisk ventrikkelfunksjon. Det er ikke klar dokumentasjon for nytte.",
   "STOPP-B2": "Verapamil eller diltiazem ved hjertesvikt i NYHA-klasse III eller IV. Kan forverre hjertesvikt med redusert ejeksjonsfraksjon.",
   "STOPP-B3": "Betablokker sammen med verapamil eller diltiazem. Kombinasjonen øker risikoen for hjerteblokk.",
@@ -126,7 +126,7 @@
   "STOPP-K11": "Sentralt virkende antihypertensivum hos pasient med gjentatte fall. Kan svekke oppmerksomhet og gi ortostatisk hypotensjon.",
   "STOPP-K12": "Antimuskarin mot overaktiv blære eller urgeinkontinens hos pasient med gjentatte fall. Kan svekke oppmerksomheten.",
   "STOPP-L1": "Sterkt opioid peroralt eller gjennom huden som førstevalg mot milde smerter, uten at paracetamol eller NSAID er forsøkt først. Originalkriteriet nevner blant annet morfin, oksykodon, fentanyl, buprenorfin, metadon og tramadol.",
-  "STOPP-L2": "Fast daglig opioidbruk uten samtidig avføringsmiddel. Gjelder ikke bare behovsbruk. Risiko for alvorlig forstoppelse.",
+  "STOPP-L2": "Fast daglig opioidbruk uten samtidig avføringsmiddel. Gjelder ikke legemidler som bare brukes ved behov. Risiko for alvorlig forstoppelse.",
   "STOPP-L3": "Langtidsvirkende opioid uten korttidsvirkende opioid mot gjennombrudd av moderate eller sterke smerter. Risiko for vedvarende sterke smerter.",
   "STOPP-L4": "Lidokainplaster mot kroniske artrosesmerter. Dokumentasjon for effekt mangler.",
   "STOPP-L5": "Gabapentinoid, som gabapentin eller pregabalin, mot ikke-nevropatiske smerter. Dokumentasjon for effekt mangler.",

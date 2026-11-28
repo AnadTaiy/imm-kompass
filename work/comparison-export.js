@@ -3,7 +3,7 @@ function comparisonExportData(){
  const sources=comparisonSources();
  const cell=(o,m)=>[o.dose.trim()?(IMMDose.parse(o.dose,m.doseUnit||IMMDose.inferUnit(m.form)).code||o.dose):'Ikke registrert',initiativeLabel(o.initiative),o.comment].filter(Boolean).join('\n');
  return {date:new Intl.DateTimeFormat('nb-NO',{day:'2-digit',month:'2-digit',year:'numeric',timeZone:'Europe/Oslo'}).format(new Date()),patientNumber:String(state.profile?.patientNumber||''),headers:['Legemiddel',...sources.map(s=>[sourceLabel(s),s.date].filter(Boolean).join('\n')),reporterLabel()],rows:state.meds.map(m=>[
-  [m.name,'Doseenhet: '+(m.doseUnit||IMMDose.inferUnit(m.form)),m.indication?'Indikasjon: '+m.indication:'',m.status&&m.status!=='Uendret'?'Status: '+m.status:'',m.schedule?'Bruksmønster: '+m.schedule:''].filter(Boolean).join('\n'),
+  [m.name,m.indication?'Indikasjon: '+m.indication:'',m.schedule?'Bruksmønster: '+m.schedule:''].filter(Boolean).join('\n'),
   ...sources.map(s=>cell(observation(m.observations?.[s.id]),m)),cell(actualUse(m),m)
  ])};
 }
@@ -27,8 +27,8 @@ function comparisonDocx(data){
   if(n)body+='<w:p><w:r><w:br w:type="page"/></w:r></w:p>';
   if(s.title)body+=p(s.title,'Heading1');
   const available=10506,first=2800,rest=Math.floor((available-first)/(s.headers.length-1)),widths=s.headers.map((_,i)=>i?rest:first);
-  body+='<w:tbl><w:tblPr><w:tblW w:w="'+widths.reduce((a,b)=>a+b,0)+'" w:type="dxa"/><w:tblLayout w:type="fixed"/><w:tblBorders>'+['top','left','bottom','right','insideH','insideV'].map(x=>'<w:'+x+' w:val="single" w:sz="4" w:color="D9D9D9"/>').join('')+'</w:tblBorders><w:tblCellMar><w:top w:w="110" w:type="dxa"/><w:left w:w="110" w:type="dxa"/><w:bottom w:w="110" w:type="dxa"/><w:right w:w="110" w:type="dxa"/></w:tblCellMar></w:tblPr><w:tblGrid>'+widths.map(w=>'<w:gridCol w:w="'+w+'"/>').join('')+'</w:tblGrid>';
-  for(const [ri,row] of [s.headers,...s.rows].entries())body+='<w:tr><w:trPr>'+(ri===0?'<w:tblHeader/>':'')+'</w:trPr>'+row.map((text,i)=>'<w:tc><w:tcPr><w:tcW w:w="'+widths[i]+'" w:type="dxa"/><w:vAlign w:val="center"/>'+(!ri?'<w:shd w:fill="E5EDF3"/>':ri%2===0?'<w:shd w:fill="F5F7F8"/>':'')+'</w:tcPr>'+p(text,'',!ri||!i)+'</w:tc>').join('')+'</w:tr>';
+  body+='<w:tbl><w:tblPr><w:tblW w:w="'+widths.reduce((a,b)=>a+b,0)+'" w:type="dxa"/><w:tblLayout w:type="fixed"/><w:tblBorders>'+['top','left','bottom','right','insideH','insideV'].map(x=>'<w:'+x+' w:val="single" w:sz="4" w:color="000000"/>').join('')+'</w:tblBorders><w:tblCellMar><w:top w:w="110" w:type="dxa"/><w:left w:w="110" w:type="dxa"/><w:bottom w:w="110" w:type="dxa"/><w:right w:w="110" w:type="dxa"/></w:tblCellMar></w:tblPr><w:tblGrid>'+widths.map(w=>'<w:gridCol w:w="'+w+'"/>').join('')+'</w:tblGrid>';
+  for(const [ri,row] of [s.headers,...s.rows].entries())body+='<w:tr><w:trPr>'+(ri===0?'<w:tblHeader/>':'')+'</w:trPr>'+row.map((text,i)=>'<w:tc><w:tcPr><w:tcW w:w="'+widths[i]+'" w:type="dxa"/><w:vAlign w:val="center"/>'+(!ri?'<w:shd w:fill="FFFFFF"/>':ri%2===0?'<w:shd w:fill="FFFFFF"/>':'')+'</w:tcPr>'+p(text,'',!ri||!i)+'</w:tc>').join('')+'</w:tr>';
   body+='</w:tbl>'+p('');
  }
  const documentXml='<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:body>'+body+'<w:sectPr><w:pgSz w:w="11906" w:h="16838" w:orient="portrait"/><w:pgMar w:top="700" w:right="700" w:bottom="700" w:left="700" w:header="300" w:footer="300" w:gutter="0"/></w:sectPr></w:body></w:document>';
@@ -37,7 +37,7 @@ function comparisonDocx(data){
   '_rels/.rels':'<?xml version="1.0"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>',
   'word/_rels/document.xml.rels':'<?xml version="1.0"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/></Relationships>',
   'word/document.xml':documentXml,
-  'word/styles.xml':'<?xml version="1.0"?><w:styles xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:docDefaults><w:rPrDefault><w:rPr><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/><w:sz w:val="20"/><w:color w:val="111111"/><w:lang w:val="nb-NO"/></w:rPr></w:rPrDefault></w:docDefaults><w:style w:type="paragraph" w:default="1" w:styleId="Normal"><w:name w:val="Normal"/></w:style><w:style w:type="paragraph" w:styleId="Title"><w:name w:val="Title"/><w:rPr><w:b/><w:sz w:val="32"/><w:color w:val="000000"/></w:rPr></w:style><w:style w:type="paragraph" w:styleId="Heading1"><w:name w:val="heading 1"/><w:pPr><w:keepNext/></w:pPr><w:rPr><w:b/><w:sz w:val="24"/></w:rPr></w:style></w:styles>'
+  'word/styles.xml':'<?xml version="1.0"?><w:styles xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:docDefaults><w:rPrDefault><w:rPr><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/><w:sz w:val="20"/><w:color w:val="000000"/><w:lang w:val="nb-NO"/></w:rPr></w:rPrDefault></w:docDefaults><w:style w:type="paragraph" w:default="1" w:styleId="Normal"><w:name w:val="Normal"/></w:style><w:style w:type="paragraph" w:styleId="Title"><w:name w:val="Title"/><w:rPr><w:b/><w:sz w:val="32"/><w:color w:val="000000"/></w:rPr></w:style><w:style w:type="paragraph" w:styleId="Heading1"><w:name w:val="heading 1"/><w:pPr><w:keepNext/></w:pPr><w:rPr><w:b/><w:sz w:val="24"/></w:rPr></w:style></w:styles>'
  });
 }
 function comparisonZip(files){

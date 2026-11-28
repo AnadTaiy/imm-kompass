@@ -38,8 +38,8 @@ async function comparisonPdf(data,library,fontkit,fontBytes){
   const headerHeight=Math.max(...headers.map(a=>a.length))*line+2*pad;
   if(headerHeight>150)throw new Error('Et kildenavn er for langt for PDF-tabellen. Kort ned kildenavnet eller bruk Word.');
   const drawRow=(cells,height,header=false,shade=false)=>{let x=margin;for(let i=0;i<cells.length;i++){
-   page.drawRectangle({x,y:y-height,width:widths[i],height,color:header?rgb(.90,.93,.95):shade?rgb(.97,.98,.98):rgb(1,1,1),borderColor:rgb(.78,.81,.83),borderWidth:.5});
-   cells[i].forEach((text,n)=>page.drawText(text,{x:x+pad,y:y-pad-size-n*line,font,size,color:rgb(.07,.07,.07)}));x+=widths[i];
+   page.drawRectangle({x,y:y-height,width:widths[i],height,color:rgb(1,1,1),borderColor:rgb(0,0,0),borderWidth:.5});
+   cells[i].forEach((text,n)=>page.drawText(text,{x:x+pad,y:y-pad-size-n*line,font,size,color:rgb(0,0,0)}));x+=widths[i];
   }y-=height;};
   const newPage=()=>{page=doc.addPage([pageW,pageH]);y=pageH-margin;
    for(const text of ['Dato: '+data.date,'Pasientnummer: '+(data.patientNumber||'Ikke registrert')]){for(const row of wrap(text,width,11)){page.drawText(row,{x:margin,y:y-11,font,size:11});y-=16;}}

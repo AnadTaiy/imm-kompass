@@ -16,6 +16,26 @@ for(const [text,code] of [['1 tablett daglig','1x1'],['2 tabletter morgen og kve
 check('never mg to tablets',String.raw`!IMMDose.parse('10 mg daglig','tablett').recognized && IMMDose.parse('10 mg daglig','mg').code==='10x1'`);
 check('complex prose retained',String.raw`IMMDose.parse('1–2 tabletter ved smerter, maks 4 per døgn','tablett').text==='1–2 tabletter ved smerter, maks 4 per døgn'`);
 check('weekly unknown day retained',String.raw`!IMMDose.parse('1u feil','tablett').recognized`);
+check('two weekdays use dose per day and canonical order',`(()=>{const p=IMMDose.parse('2u tors, man','tablett');return p.code==='2u man, tors'&&p.days.join(',')==='man,tors'&&p.amount===2&&p.text==='2 tabletter hver mandag og torsdag';})()`);
+check('weekly prose supports multiple days',`IMMDose.parse('1 tablett ukentlig på mandag og torsdag','tablett').code==='1u man, tors'`);
+check('English multiple days does not say once weekly',`IMMDose.english('1u man, tors','tablett').text==='1 tablet on Monday and Thursday each week'`);
+for(const raw of ['1u man, feil','1u man, man','1u man 2u tors','1u man,'])check('ambiguous weekly text is retained '+raw,`!IMMDose.parse(${JSON.stringify(raw)},'tablett').recognized`);
+check('weekday toggles and amount edit preserve selection',`(()=>{
+ const oldRefresh=refreshDoseInput,oldCapture=captureDraft;refreshDoseInput=()=>{};captureDraft=()=>{};
+ try{const amount={value:'1'},block={querySelector:()=>amount},form={elements:{doseUnit:{value:'tablett'}}},input={value:'1u',closest:s=>s==='form'?form:block};
+ applyWeekday(input,'man');applyWeekday(input,'tors');if(input.value!=='1u man, tors')return false;
+ amount.value='2';applyWeekdays(input,IMMDose.parse(input.value).days);if(input.value!=='2u man, tors')return false;
+ applyWeekday(input,'man');if(input.value!=='2u tors')return false;applyWeekday(input,'tors');return input.value==='2u';
+ }finally{refreshDoseInput=oldRefresh;captureDraft=oldCapture;}
+})()`);
+check('weekly amount input preserves days and rejects incomplete or invalid amounts',`(()=>{
+ const oldRefresh=refreshDoseInput,oldCapture=captureDraft;refreshDoseInput=()=>{};captureDraft=()=>{};
+ try{const amount={value:'2',dataset:{target:'dose_baseline'},setCustomValidity(v){this.error=v;}},block={querySelector:()=>amount},form={elements:{doseUnit:{value:'tablett'}}},input={value:'1u man, tors',closest:s=>s==='form'?form:block};form.elements.dose_baseline=input;amount.closest=()=>form;
+ updateWeeklyAmount(amount);if(input.value!=='2u man, tors'||amount.error)return false;
+ for(const raw of ['','0','-2','2,','abc']){amount.value=raw;updateWeeklyAmount(amount);if(!amount.error||input.value!=='2u man, tors')return false;}
+ amount.value='2,50';updateWeeklyAmount(amount);return input.value==='2,5u man, tors'&&amount.value==='2,50'&&!amount.error;
+ }finally{refreshDoseInput=oldRefresh;captureDraft=oldCapture;}
+})()`);
 for(const [code,text] of [
  ['1x1','1 tablet once daily'],['1+0','1 tablet in the morning'],['0+1','1 tablet in the evening'],
  ['0+1+0+0','1 tablet in the late morning'],['0+0+1+0','1 tablet in the afternoon'],

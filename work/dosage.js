@@ -26,10 +26,16 @@
    if(tail in times){s=tail==='kveld'?'0+'+n:tail==='formiddag'?'0+'+n+'+0+0':tail==='ettermiddag'?'0+0+'+n+'+0':tail==='morgen og kveld'?n+'+'+n:n+times[tail];}
    else if(/^(\d+) ganger daglig$/.test(tail))s=n+'x'+tail.match(/^\d+/)[0];
    else if(/^inntil (\d+) ganger daglig$/.test(tail))s=n+'→ x '+tail.match(/\d+/)[0];
-   else if(/^(ukentlig|hver uke)( på [a-zæøå]+)?$/.test(tail))s=n+'u'+(tail.includes(' på ')?' '+tail.split(' på ')[1]:'');
+   else if(/^(ukentlig|hver uke)( på [a-zæøå, ]+)?$/.test(tail))s=n+'u'+(tail.includes(' på ')?' '+tail.split(' på ')[1]:'');
   }
-  let m=new RegExp('^('+numeric+')\\s*(?:u|ukentlig|hver uke)(?:\\s+(?:på\\s+)?([a-zæøå]+))?$').exec(s);
-  if(m){const n=number(m[1]),day=m[2]?DAYS.find(d=>d.includes(m[2])):null;if(n<=0||m[2]&&!day)return {code:original,text:original,recognized:false};return done(fmt(n)+'u'+(day?' '+day[0]:''),quantity(n)+' ukentlig'+(day?' på '+day[1]:' (ukedag ikke angitt)'),{weekly:true,day:day?.[0]||'',amount:n});}
+  let m=new RegExp('^('+numeric+')\\s*(?:u|ukentlig|hver uke)(?:\\s+(?:på\\s+)?([a-zæøå, ]+))?$').exec(s);
+  if(m){
+   const n=number(m[1]),tokens=m[2]?m[2].trim().split(/\s*,\s*|\s+og\s+|\s+/):[],found=tokens.map(t=>DAYS.find(d=>d.includes(t)));
+   if(n<=0||found.some(d=>!d)||new Set(found).size!==found.length)return {code:original,text:original,recognized:false};
+   const chosen=DAYS.filter(d=>found.includes(d)),days=chosen.map(d=>d[0]);
+   const dayText=chosen.map(d=>d[1]).join(', ').replace(/, ([^,]+)$/,' og $1');
+   return done(fmt(n)+'u'+(days.length?' '+days.join(', '):''),days.length>1?quantity(n)+' hver '+dayText:quantity(n)+' ukentlig'+(days.length?' på '+dayText:' (ukedag ikke angitt)'),{weekly:true,days,day:days.length===1?days[0]:'',amount:n});
+  }
   m=new RegExp('^('+numeric+')\\s*(?:(→|->)\\s*)?x\\s*([1-9]\\d*)$').exec(s);
   if(m){const n=number(m[1]),times=Number(m[3]);if(n>0&&times<=24)return done(fmt(n)+(m[2]?'→ x ':'x')+times,quantity(n)+(m[2]?' inntil '+times+' ganger daglig':times===1?' daglig':' '+times+' ganger daglig'));}
   if(s.includes('+')){const parts=s.split('+').map(x=>x.trim());if([2,3,4].includes(parts.length)&&parts.every(x=>new RegExp('^'+numeric+'$').test(x))){const values=parts.map(number),labels={2:['morgen','kveld'],3:['morgen','middag','kveld'],4:['morgen','formiddag','ettermiddag','kveld']}[parts.length];if(values.some(n=>n>0))return done(values.map(fmt).join('+'),values.map((n,i)=>n?quantity(n)+' '+labels[i]:'').filter(Boolean).join(', '));}}
@@ -45,7 +51,7 @@
   if(parsed.recognized){
    const literals={uregelmessig:'Irregular use – specify dose and actual use',vb:'As needed – specify dose and actual use',eo:'As prescribed / according to medication chart','e.a':'As agreed',bil:'Bilaterally','h øye':'Right eye','v øye':'Left eye','0':'Temporarily withheld',S:'Discontinued'};
    if(parsed.code in literals)return done(literals[parsed.code]);
-   if(parsed.weekly)return done(quantity(parsed.amount)+' once weekly'+(parsed.day?' on '+EN_DAYS[DAYS.findIndex(d=>d[0]===parsed.day)]:' (weekday not specified)'));
+   if(parsed.weekly){const days=parsed.days.map(code=>EN_DAYS[DAYS.findIndex(d=>d[0]===code)]);return done(quantity(parsed.amount)+(days.length>1?' on '+days.join(', ').replace(/, ([^,]+)$/,' and $1')+' each week':' once weekly'+(days.length?' on '+days[0]:' (weekday not specified)')));}
    const m=/^(\d+(?:,\d+)?)(→ x |x)(\d+)$/.exec(parsed.code);
    if(m){const n=number(m[1]),times=Number(m[3]);return done(quantity(n)+(m[2]==='→ x '?' up to '+times+' times daily':times===1?' once daily':' '+times+' times daily'));}
    if(parsed.code.includes('+')){
