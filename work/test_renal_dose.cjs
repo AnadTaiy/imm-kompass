@@ -39,6 +39,14 @@ check('reload retains laboratory mode and source context',`state.profile.egfrMod
 check('import retains valid optional weight method',`state.profile.cgWeightType='ousAdjusted';cleanImported({format:'IMM-Kompass',version:3,state}).profile.cgWeightType==='ousAdjusted'`);
 check('dose worksheet and sample date are absent in rendered calculator',`const html=renderRenal();!html.includes('Regn ut dose fra kilden')&&!html.includes('profile.labDate')&&html.includes('Legemiddel og dosekilder')`);
 check('sample date absent in reconciliation',`!renderLms().includes('profile.labDate')`);
+// Fictional round-number cases: CrCl needs neither height nor cystatin C.
+check('four-input CrCl uses actual weight without height or cystatin',`state.profile={...profileBlank(),age:'50',sex:'male',weight:'80',creatinine:'88.4',stability:'stable',cgWeightType:'actual'};IMMCalc.evaluate(state.profile).values.cg===100&&renalResults().includes('100,0')`);
+check('CrCl result is distinct from optional eGFR results',`!renalResults().includes('data-result="cr"')&&!renalOtherResults().includes('data-result="cg"')&&renalOtherResults().includes('data-result="cr"')`);
+check('four-input female coefficient and comma decimal',`state.profile.sex='female';state.profile.creatinine='88,4';IMMCalc.evaluate(state.profile).values.cg===85`);
+check('simple view preserves unknown stability',`state.profile.stability='';IMMCalc.evaluate(state.profile).values.cg===null&&renalResults().includes('Avklar om nyrefunksjonen er stabil')`);
+check('weight is still an explicit choice',`state.profile.stability='stable';state.profile.cgWeightType='';IMMCalc.evaluate(state.profile).values.cg===null&&renalResults().includes('Beregn CrCl med faktisk vekt')`);
+check('opening calculator never changes saved alternative weight',`state.profile.cgWeightType='ideal';state.profile.cgWeight='60';const before=JSON.stringify(state.profile);renderRenal();JSON.stringify(state.profile)===before&&IMMCalc.evaluate(state.profile).values.cg===63.75`);
+check('missing creatinine explains missing CrCl',`state.profile.creatinine='';IMMCalc.evaluate(state.profile).values.cg===null&&renalResults().includes('Oppgi kreatinin')`);
 check('invalid context retains source access but no numeric basis',`state.profile.dialysis=true;state.profile.doseMetric='cg';renalDoseBasis().includes('Verdien kan ikke beregnes')&&renalDrugLinks().includes('UpToDate')`);
 check('no private sample data in source URL',`state.profile.doseDrug='Test';state.profile.doseAtc='J05AB01';!drugSourceUrl(renalDoseDrug(),'nyre').includes('50')`);
 check('selected FEST medicine supplies its exact SPC link',`const med=DATA.catalog.meds.find(m=>m.spc&&m.atc==='J05AB01');state.profile.doseCatalogId=med.id;state.profile.doseAtc=med.atc;renalDrugLinks().includes(esc(med.spc))&&renalDrugLinks().includes(RENAL_GUIDES.ous)`);
