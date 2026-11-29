@@ -28,7 +28,9 @@ function comparisonDocx(data){
   if(s.title)body+=p(s.title,'Heading1');
   const available=10506,first=2800,rest=Math.floor((available-first)/(s.headers.length-1)),widths=s.headers.map((_,i)=>i?rest:first);
   body+='<w:tbl><w:tblPr><w:tblW w:w="'+widths.reduce((a,b)=>a+b,0)+'" w:type="dxa"/><w:tblLayout w:type="fixed"/><w:tblBorders>'+['top','left','bottom','right','insideH','insideV'].map(x=>'<w:'+x+' w:val="single" w:sz="4" w:color="000000"/>').join('')+'</w:tblBorders><w:tblCellMar><w:top w:w="110" w:type="dxa"/><w:left w:w="110" w:type="dxa"/><w:bottom w:w="110" w:type="dxa"/><w:right w:w="110" w:type="dxa"/></w:tblCellMar></w:tblPr><w:tblGrid>'+widths.map(w=>'<w:gridCol w:w="'+w+'"/>').join('')+'</w:tblGrid>';
-  for(const [ri,row] of [s.headers,...s.rows].entries())body+='<w:tr><w:trPr>'+(ri===0?'<w:tblHeader/>':'')+'</w:trPr>'+row.map((text,i)=>'<w:tc><w:tcPr><w:tcW w:w="'+widths[i]+'" w:type="dxa"/><w:vAlign w:val="center"/>'+(!ri?'<w:shd w:fill="FFFFFF"/>':ri%2===0?'<w:shd w:fill="FFFFFF"/>':'')+'</w:tcPr>'+p(text,'',!ri||!i)+'</w:tc>').join('')+'</w:tr>';
+  // Move a complete medicine row to the next page instead of separating its name,
+  // indication and schedule. Word may still split a row taller than a whole page.
+  for(const [ri,row] of [s.headers,...s.rows].entries())body+='<w:tr><w:trPr><w:cantSplit/>'+(ri===0?'<w:tblHeader/>':'')+'</w:trPr>'+row.map((text,i)=>'<w:tc><w:tcPr><w:tcW w:w="'+widths[i]+'" w:type="dxa"/><w:vAlign w:val="center"/>'+(!ri?'<w:shd w:fill="FFFFFF"/>':ri%2===0?'<w:shd w:fill="FFFFFF"/>':'')+'</w:tcPr>'+p(text,'',!ri||!i)+'</w:tc>').join('')+'</w:tr>';
   body+='</w:tbl>'+p('');
  }
  const documentXml='<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:body>'+body+'<w:sectPr><w:pgSz w:w="11906" w:h="16838" w:orient="portrait"/><w:pgMar w:top="700" w:right="700" w:bottom="700" w:left="700" w:header="300" w:footer="300" w:gutter="0"/></w:sectPr></w:body></w:document>';

@@ -22,6 +22,12 @@ const xml=entries.get('word/document.xml');check('Word XML escapes and preserves
 check('portrait A4, repeat header, flexible rows',xml.includes('w:orient="portrait"')&&xml.includes('w:tblHeader')&&!xml.includes('w:trHeight'));
 check('Word uses only black and white',![...xml.matchAll(/w:(?:fill|color)="([0-9A-F]{6})"/g),...entries.get('word/styles.xml').matchAll(/w:color w:val="([0-9A-F]{6})"/g)].some(m=>!['000000','FFFFFF'].includes(m[1])));
 check('paragraph breaks preserved',xml.includes('<w:br/>'));
+const paginationData={date:'28.11.2026',patientNumber:'FIKTIV TEST',headers:['Legemiddel','EPJ · Utgangsliste','Pårørende / faktisk bruk'],rows:Array.from({length:30},(_,i)=>['Testpreparat '+(i+1)+' 5 mg\nIndikasjon: Fiktiv test\nBruksmønster: Fast','1x1\nKommentar til kilde '+(i+1),'1x1'])};
+ctx.paginationData=paginationData;const paginated=Buffer.from(run('comparisonDocx(paginationData)')).toString('utf8'),rowProperties=[...paginated.matchAll(/<w:tr><w:trPr>(.*?)<\/w:trPr>/g)].map(m=>m[1]);
+check('all medicine rows stay together at automatic page breaks',rowProperties.length===31&&rowProperties.every(p=>p.includes('<w:cantSplit/>')));
+check('only column headings repeat, no forced row page breaks',rowProperties.filter(p=>p.includes('<w:tblHeader/>')).length===1&&!paginated.includes('w:type="page"')&&!paginated.includes('w:trHeight'));
+check('pagination preserves every medicine and its details',paginationData.rows.every(row=>row.every(cell=>cell.split('\n').every(line=>paginated.includes(line)))));
 if(process.argv[2]){fs.writeFileSync(process.argv[2],zip);console.log('Fixture saved: '+process.argv[2]);}
+if(process.argv[3]){fs.writeFileSync(process.argv[3],run('comparisonDocx(paginationData)'));console.log('Pagination fixture saved: '+process.argv[3]);}
 console.log('PASS: '+checks+' comparison and DOCX export checks.');
 
