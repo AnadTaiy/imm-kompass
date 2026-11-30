@@ -126,7 +126,13 @@ def replace_app_data(app,data):
  if len(matches)!=1:raise ValueError('Application data block ambiguous')
  m=matches[0];payload=json.dumps(data,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
  return (text[:m.start(1)]+payload+text[m.end(1):]).encode('utf-8')
+def stage_app_files(work,stage):
+ # The PDF regression test embeds this font. Source-only staging loses it.
+ for p in Path(work).iterdir():
+  if p.is_file() and (p.suffix in ['.js','.cjs','.json','.py','.html'] or p.name=='export-font.ttf'):shutil.copy2(p,Path(stage)/p.name)
+
 def run_checks(work):
+ subprocess.run([python_executable(),str(work/'test_sync_staging.py')],check=True,timeout=90,**process_options())
  node=node_executable()
  export_check=subprocess.run([node,str(work/'test_comparison_export.cjs')],capture_output=True,encoding='utf-8',timeout=90,**process_options())
  if export_check.returncode:
@@ -212,8 +218,7 @@ def _sync_once(work,app,status):
    write_json(work/'sync-status.json',status);return status
   status.update(phase='validating');write_json(work/'sync-status.json',status)
   write_json(cat/'download_sources.json',sources);write_json(cat/'refresh-meta.json',{'downloaded':now()[:10],'diagnosisYear':year})
-  for p in work.iterdir():
-   if p.is_file() and p.suffix in ['.js','.cjs','.json','.py','.html']:shutil.copy2(p,stage/p.name)
+  stage_app_files(work,stage)
   shutil.copy2(work/'catalog/build_catalog.py',cat/'build_catalog.py')
   subprocess.run([python_executable(),str(cat/'build_catalog.py')],check=True,capture_output=True,timeout=180,env={**os.environ,'IMM_CATALOG_DIR':str(cat)},**process_options())
   new=read_json(cat/'catalog.json');validate_catalog(new,old)
