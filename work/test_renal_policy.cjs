@@ -46,3 +46,5 @@ check('real calculator feeds CrCl, never eGFR',()=>{
  return cg>36&&cg<38&&assess('B01AF02',p,cg)===null&&assess('N02BF02',p,cg).reason.startsWith('CrCl 36.8');
 });
 console.log(`PASS: ${checks} renal display, missing-data, scope and method-boundary checks (full registry screened).`);
+
+require('./test_renal_elimination.cjs');

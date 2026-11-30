@@ -8,6 +8,7 @@
   "workflow.js",
   "lms-v3.js",
   "renal-policy.js",
+  "renal-elimination.js",
   "clinical-ui.js",
   "renal-dose-ui.js",
   "help.js",
