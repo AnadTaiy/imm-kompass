@@ -1,5 +1,13 @@
 # Indication suggestions: provenance and boundaries
 
+## Platelet inhibitors and FEST labels — reviewed 2026-11-30
+
+Albyl-E and Acetylsalisylsyre Actavis 75 mg have FEST use labels including “FOREBYGGER BLODPROPP”. Prevention is not itself an anticoagulant classification. The UI now explicitly identifies B01AC products as platelet inhibitors; B01AA/B01AB/B01AE/B01AF are identified as anticoagulants. The classification only explains an existing product use label and never supplies a diagnosis or treatment indication. Analgesic ASA (N02BA), thrombolytics (B01AD) and other antithrombotics (B01AX) do not inherit this classification.
+
+Sources: [WHO ATC B01AC](https://atcddd.fhi.no/atc_ddd_index/?code=B01AC), [B01A hierarchy](https://atcddd.fhi.no/atc_ddd_index/?code=B01A), [Albyl-E Norwegian SmPC](https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07905.pdf). The UI links to the relevant WHO class and selected product's SmPC 4.1.
+
+A shared registration defect affected all FEST use-label choices: selecting one copied FEST code system 7488 and its label ID into diagnosis fields. New selections now retain the use text but set diagnosis fields only for an explicitly selected ICD-10/ICPC-2 result. Existing saved entries are preserved; no retrospective clinical recoding is attempted. Whole-catalog tests check this boundary, and representative platelet inhibitors, oral anticoagulants, heparin, analgesic ASA and thrombolytics cover positive and negative classification cases.
+
 Reviewed 2026-11-04 following an edema/amlodipine report.
 
 ## Defect and correction

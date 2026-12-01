@@ -1,0 +1,15 @@
+{
+  "checked": "2026-11-30",
+  "source": "https://fat.kote.helsedirektoratet.no/api/code-systems/",
+  "icdCategories": 1593,
+  "icpcTerms": 17681,
+  "sha256": "4569cc9c4ddcb7dbc18f216cbd507829ea92d478bf818641ccfc91671dff821a",
+  "files": [
+    "diagnosis-icd-categories.json",
+    "diagnosis-icpc-terms-1.json",
+    "diagnosis-icpc-terms-2.json",
+    "diagnosis-icpc-terms-3.json",
+    "diagnosis-icpc-terms-4.json",
+    "diagnosis-icpc-terms-5.json"
+  ]
+}

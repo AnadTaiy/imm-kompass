@@ -1,3 +1,12 @@
+// WHO ATC B01 distinguishes platelet inhibitors, anticoagulants and thrombolytics.
+// Class labels explain an existing FEST use; they never create a diagnosis/indication.
+function antithromboticClass(product){
+ const atc=String(product?.atc||'').toUpperCase();
+ if(/^B01AC/.test(atc))return {label:'Platehemmer',description:'Hemmer blodplatene. Dette er ikke antikoagulasjonsbehandling.',code:'B01AC'};
+ if(/^(B01AA|B01AB|B01AE|B01AF)/.test(atc))return {label:'Antikoagulant',description:'Virker på koagulasjonssystemet; skilles fra platehemmende behandling.',code:atc.slice(0,5)};
+ return null;
+}
+function festUseText(product,label){const text=label.charAt(0)+label.slice(1).toLocaleLowerCase('nb'),group=antithromboticClass(product);return group&&/blodpropp|blodfortynn/i.test(label)?group.label+' · '+text:text;}
 /* Reviewed registration suggestions, 2026-11-14. Not an ATC-to-diagnosis inference.
  * Exact product-family, form and ATC must match. The cited SPC explicitly covers
  * each listed family/form; strengths in one shared SPC share section 4.1.
@@ -58,10 +67,10 @@ function sharedFestIndicationOptions(product){
   }
  }
  const group=equivalentIndicationIndex.get(key);if(!group)return [];
- return group.codes.map(code=>{const label=DATA.catalog.uses[code];return {text:label.charAt(0)+label.slice(1).toLocaleLowerCase('nb'),system:'FEST 7488',code,origin:'shared-fest',source:product.spc,donors:group.donors,hint:'FEST-etikett fra tilsvarende preparat med samme styrke/form, virkestoff og preparatomtale · kontroller behandlingsårsaken'};});
+ return group.codes.map(code=>{const label=DATA.catalog.uses[code];return {text:festUseText(product,label),system:'FEST 7488',code,origin:'shared-fest',source:product.spc,donors:group.donors,hint:'FEST-etikett fra tilsvarende preparat med samme styrke/form, virkestoff og preparatomtale · kontroller behandlingsårsaken'};});
 }
 function defaultIndicationOptions(product){
  const evidence=evidenceIndicationOptions(product);if(evidence.length)return evidence;
- const own=(product?.uses||[]).filter(c=>therapeuticUseLabel(DATA.catalog.uses[c])).map(code=>{const label=DATA.catalog.uses[code];return {text:label.charAt(0)+label.slice(1).toLocaleLowerCase('nb'),system:'FEST 7488',code,origin:'product',hint:'Bruksområdeetikett fra FEST · kontroller behandlingsårsak og preparatomtale'};});
+ const own=(product?.uses||[]).filter(c=>therapeuticUseLabel(DATA.catalog.uses[c])).map(code=>{const label=DATA.catalog.uses[code];return {text:festUseText(product,label),system:'FEST 7488',code,origin:'product',hint:'FEST-bruksområde, ikke diagnosekode · kontroller faktisk behandlingsårsak og preparatomtale'};});
  return own.length?own:sharedFestIndicationOptions(product);
 }

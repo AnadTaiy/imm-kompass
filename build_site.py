@@ -66,9 +66,9 @@ def main():
   if cached['meta']['festExtracted']>=seed['meta']['festExtracted'] and cached['meta']['diagnosisYear']>=seed['meta']['diagnosisYear']:cache_copy(ROOT/'.state',W)
  # Upgrade locally cached reference parsing even when network data are unchanged.
  old_catalog=read_json(W/'catalog/catalog.json')
- if old_catalog['meta'].get('parserVersion',0)<3:
+ if old_catalog['meta'].get('parserVersion',0)<4 or old_catalog['meta'].get('diagnosisReference',{}).get('sha256')!=read_json(W/'diagnosis-reference.json')['sha256']:
   subprocess.run([sys.executable,str(W/'catalog/build_catalog.py')],check=True,timeout=180,**process_options())
-  upgraded=read_json(W/'catalog/catalog.json');upgraded['meta']={**old_catalog['meta'],'parserVersion':3};write_json(W/'catalog/catalog.json',upgraded)
+  upgraded=read_json(W/'catalog/catalog.json');upgraded['meta']={**old_catalog['meta'],'parserVersion':4,'diagnosisReference':upgraded['meta']['diagnosisReference']};write_json(W/'catalog/catalog.json',upgraded)
  page=OUT/'index.html';page.write_text(monolith(build_data()),encoding='utf-8')
  if args.sync:
   try:

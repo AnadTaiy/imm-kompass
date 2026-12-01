@@ -1,8 +1,10 @@
 """Build a dated, traceable local reference snapshot. No patient data or dosing rules."""
-import json,re,zipfile,hashlib,collections,os,datetime
+import json,re,zipfile,hashlib,collections,os,datetime,sys
 import xml.etree.ElementTree as E
 from pathlib import Path
 P=Path(os.environ.get('IMM_CATALOG_DIR',Path(__file__).parent))
+sys.path.insert(0,str(P.parent))
+from diagnosis_catalog import extend_diagnoses
 def save(name,data): (P/name).write_text(json.dumps(data,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
 def xlsx(name):
  z=zipfile.ZipFile(P/name); ns={'s':'http://schemas.openxmlformats.org/spreadsheetml/2006/main'}
@@ -71,11 +73,12 @@ for row in xlsx('icd.xlsx'):
  c=row['A'];c=c[:3]+'.'+c[3:] if len(c)>3 and '.' not in c else c
  diagnoses.append(['ICD-10',c,row['B']])
 for row in xlsx('icpc.xlsx'):diagnoses.append(['ICPC-2',row['A'],row['B']])
+diagnoses,diagnosis_reference=extend_diagnoses(diagnoses,P.parent)
 sources=json.loads((P/'download_sources.json').read_text())
 publication=re.search(r'(\d{4})(\d{2})(\d{2})',z.namelist()[0])
 publication='-'.join(publication.groups()) if publication else root.findtext('HentetDato','')[:10]
 provenance=json.loads((P/'refresh-meta.json').read_text()) if (P/'refresh-meta.json').exists() else {'downloaded':'2026-10-21','diagnosisYear':2026}
-data={'meta':{'parserVersion':3,'downloaded':provenance['downloaded'],'festPublication':publication,'festExtracted':root.findtext('HentetDato'),'diagnosisYear':provenance['diagnosisYear'],
+data={'meta':{'parserVersion':4,'downloaded':provenance['downloaded'],'festPublication':publication,'festExtracted':root.findtext('HentetDato'),'diagnosisYear':provenance['diagnosisYear'],'diagnosisReference':diagnosis_reference,
  'sources':sources,'coverage':'Alle aktive humane merkevareoppføringer i FEST Rekvirent 2.5.1. ATC omfatter humane koder som brukes i FEST og deres overordnede nivåer, ikke hele WHOs internasjonale register. Godkjente preparater som ikke er markedsført kan mangle.',
  'hashes':{f:hashlib.sha256((P/f).read_bytes()).hexdigest() for f in ['fest.zip','icd.xlsx','icpc.xlsx']}},
  'meds':meds,'atc':atc,'uses':label_codes,'diagnoses':diagnoses}
