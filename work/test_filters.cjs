@@ -159,6 +159,11 @@ run("favorites=new Set(['r197','r218','r027'])");
 for(const topic of ['astma','kols','palliasjon','seponering','af'])check('favorites and clinical boosts cannot override publisher order: '+topic,orderedPublishers(query('',{topic})));
 console.log('PASS: '+count+' filter/source checks including strict publisher order, AF route and negative clinical contexts.');
 
+check('main Eliquis search reaches the verified Metodebok chapter',query('Eliquis')[0]==='af-metodebok-bergen');
+check('substance spellings reach the same Metodebok chapter',query('apiksaban').includes('af-metodebok-bergen')&&query('apixaban').includes('af-metodebok-bergen'));
+check('Eliquis plus AF search retains strict order',query('Eliquis atrieflimmer',{}, {atc:'B01AF02',diagnosisSystem:'ICD-10',diagnosisCode:'I48'})[0]==='af-metodebok-bergen');
+check('unrelated medicine and condition do not gain AF source',!query('metformin').includes('af-metodebok-bergen')&&!query('Eliquis kols').includes('af-metodebok-bergen'));
+
 // The actual delegated menu click must retain a user's source question.
 run("filters={q:'artrose',tags:['alder'],access:'paid',interactionDatabases:true};sourceContext={scope:'all',atc:'M01AE01'};var savedFilters=JSON.stringify(filters),savedContext=JSON.stringify(sourceContext);route=to=>{page=to;};");
 run("clickHandlers.find(fn=>fn.toString().includes('await workflowAction'))({target:{closest:()=>({dataset:{action:'route',page:'library'}})}})").then(()=>{

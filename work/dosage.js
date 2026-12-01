@@ -1,7 +1,7 @@
 /* LMS D47439 v2.02: exact, conservative notation conversion. No dose inference. */
 (function(root){
  const DAYS=[['man','mandag'],['tir','tirsdag'],['ons','onsdag'],['tors','torsdag'],['fre','fredag'],['lør','lørdag'],['søn','søndag']];
- const PRESETS=[['1x1','Én daglig'],['1+0','Morgen'],['0+1','Kveld'],['0+1+0+0','Formiddag'],['0+0+1+0','Ettermiddag'],['1+1','Morgen og kveld'],['2+2','To morgen og kveld'],['1x3','Tre ganger daglig'],['1+1+2','Morgen, middag og to kveld'],['1→ x 3','Inntil tre ganger daglig'],['1u','Ukentlig – velg dag'],['vb','Ved behov'],['uregelmessig','Uregelmessig bruk'],['eo','Etter liste / ordinasjon'],['e.a','Etter avtale'],['bil','Bilateralt'],['h øye','Høyre øye'],['v øye','Venstre øye'],['0','Pauset'],['S','Seponert']];
+ const PRESETS=[['1x1','Én daglig'],['1+0','Morgen'],['0+1','Kveld'],['0+1+0+0','Formiddag'],['0+0+1+0','Ettermiddag'],['1+1','Morgen og kveld'],['2+2','To morgen og kveld'],['1x3','Tre ganger daglig'],['1+1+2','Morgen, middag og to kveld'],['1+1+1+1','Morgen, formiddag, ettermiddag og kveld'],['1→ x 3','Inntil tre ganger daglig'],['1u','Ukentlig – velg dag'],['vb','Ved behov'],['uregelmessig','Uregelmessig bruk'],['eo','Etter liste / ordinasjon'],['e.a','Etter avtale'],['bil','Bilateralt'],['h øye','Høyre øye'],['v øye','Venstre øye'],['0','Pauset'],['S','Seponert']];
  const INITIATIVES=[['not-doctor','Ikke initiert av lege'],['patient','Initiert av pasient']];
  const UNITS={tablett:['tablett','tabletter'],kapsel:['kapsel','kapsler'],dråpe:['dråpe','dråper'],dose:['dose','doser'],puff:['puff','puff'],plaster:['plaster','plastre'],mg:['mg','mg'],'µg':['µg','µg'],ml:['ml','ml'],IE:['IE','IE'],enhet:['enhet','enheter']};
  const numeric='(?:\\d+(?:[,.]\\d+)?|[½¼¾])';
