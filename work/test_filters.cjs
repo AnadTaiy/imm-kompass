@@ -24,7 +24,7 @@ check('related explicitly extends results',related.length>direct.length&&direct.
 check('general explicitly includes subscriptions',general.includes('r019')&&general.includes('r008'));
 check('general Norwegian portal only appears when requested',general.includes('r029')&&!direct.includes('r029'));
 const doseIds=query('',{tags:['nyre']},{priority:'dose'});context.doseIds=doseIds;
-check('guidelines precede other sources; publisher order applies within each tier',run(`const ranks=doseIds.map(id=>(()=>{const r=DATA.resources.find(r=>r.id===id);return sourceClinicalPriority(r)*10+sourcePriority(r)})());ranks.every((r,i)=>!i||r>=ranks[i-1])`));
+check('publisher order cannot be overridden by clinical tiers',run(`const ranks=doseIds.map(id=>(()=>{const r=DATA.resources.find(r=>r.id===id);return sourcePriority(r)})());ranks.every((r,i)=>!i||r>=ranks[i-1])`));
 const all=query('',{tags:['nyre','vekt'],mode:'all'}),any=query('',{tags:['nyre','vekt'],mode:'any'});
 check('all/any combination',all.includes('r020')&&all.length<any.length&&all.every(id=>any.includes(id)));
 check('topic+patient facet intersection',query('',{topic:'infeksjon',tags:['nyre']}).includes('r020')&&!query('',{topic:'infeksjon',tags:['nyre']}).includes('r055'));
@@ -92,14 +92,14 @@ console.log('PASS: 6 renal source and sync-error presentation checks.');
 
 check('parent diagnosis I48 reaches actual AF resources',query('',{},{diagnosisSystem:'ICD-10',diagnosisCode:'I48'}).some(id=>['r041','r151'].includes(id)));
 check('invalid partial diagnoses still rejected',query('',{},{diagnosisSystem:'ICD-10',diagnosisCode:'I4'}).length===0&&query('',{},{diagnosisSystem:'ICD-10',diagnosisCode:'J45.999'}).length===0);
-check('source code case and punctuation normalized',query('',{},{diagnosisSystem:'ICD-10',diagnosisCode:'j450'})[0]==='r197');
-check('GINA first for coded asthma',query('',{},{diagnosisSystem:'ICD-10',diagnosisCode:'J45.0'})[0]==='r197');
-check('GINA first for ICPC and bilingual text',query('',{},{diagnosisSystem:'ICPC-2',diagnosisCode:'R96'})[0]==='r197'&&query('asthma')[0]==='r197');
-check('GOLD first for COPD; no asthma guideline',query('',{},{diagnosisSystem:'ICD-10',diagnosisCode:'J44.9'})[0]==='r218'&&!query('',{},{diagnosisSystem:'ICD-10',diagnosisCode:'J44.9'}).includes('r197'));
-check('GOLD first for ICPC and text',query('',{},{diagnosisSystem:'ICPC-2',diagnosisCode:'R95'})[0]==='r218'&&query('kols')[0]==='r218');
-check('practical tapering source first from medicine shortcut',query('',{tags:['seponering']},{atc:'N05BA01'})[0]==='r228');
+check('source code case and punctuation normalized',query('',{},{diagnosisSystem:'ICD-10',diagnosisCode:'j450'}).includes('r197'));
+check('GINA retained for coded asthma after preferred publishers',query('',{},{diagnosisSystem:'ICD-10',diagnosisCode:'J45.0'}).includes('r197'));
+check('GINA retained for ICPC and bilingual text',query('',{},{diagnosisSystem:'ICPC-2',diagnosisCode:'R96'}).includes('r197')&&query('asthma').includes('r197'));
+check('national guideline first for COPD; no asthma guideline',query('',{},{diagnosisSystem:'ICD-10',diagnosisCode:'J44.9'})[0]==='r200'&&!query('',{},{diagnosisSystem:'ICD-10',diagnosisCode:'J44.9'}).includes('r197'));
+check('national COPD guideline first for ICPC and text; GOLD retained',query('',{},{diagnosisSystem:'ICPC-2',diagnosisCode:'R95'})[0]==='r200'&&query('kols')[0]==='r200'&&query('kols').includes('r218'));
+check('practical tapering source retained from medicine shortcut',query('',{tags:['seponering']},{atc:'N05BA01'}).includes('r228'));
 check('palliative terms produce relevant guideline sources',query('',{},{indication:'palliativ behandling'}).includes('palliative-goals')&&query('',{topic:'palliasjon'}).includes('palliative-handbook'));
-check('palliative main guideline and both kit sources are first',JSON.stringify(query('',{topic:'palliasjon'}).slice(0,3))===JSON.stringify(['palliative-last-days','palliative-kit-north','palliative-kit-bergen']));
+check('palliative main guideline first and kit sources retained',query('',{topic:'palliasjon'})[0]==='palliative-last-days'&&['palliative-kit-north','palliative-kit-bergen'].every(id=>query('',{topic:'palliasjon'}).includes(id)));
 check('unrelated filters continue to narrow preferred sources',!query('asthma',{purpose:'Interaksjonssøk'}).includes('r197'));
 check('diagnosis suggestions offer actual codes and abbreviations',run(`diagnosisSearch('astma').some(x=>x.d[1]==='J45.0')&&diagnosisSearch('AF').some(x=>x.d[1]==='I48.0')&&sourceDiagnosisField().includes('Diagnoseforslag til fagkilder')`));
 check('control point view no longer offers a JSON download',!fs.readFileSync(__dirname+'/clinical-ui.js','utf8').includes('risk-export')&&!fs.readFileSync(__dirname+'/workflow.js','utf8').includes('risk-export'));
@@ -131,7 +131,7 @@ check('patient context is refreshed between searches',run(`(()=>{
  state=blank();filters={q:'',tags:[],mode:'any'};sourceContext={};
  state.diagnosisList=[{system:'ICD-10',code:'J45.0',text:'Astma'}];const asthma=filteredResources().map(r=>r.id);
  state.diagnosisList=[{system:'ICD-10',code:'J44',text:'KOLS'}];const copd=filteredResources().map(r=>r.id);
- return asthma[0]==='r197'&&copd[0]==='r218'&&!copd.includes('r197');
+ return asthma.includes('r197')&&copd[0]==='r200'&&!copd.includes('r197');
 })()`));
 check('source matching work grows linearly per render',run(`(()=>{
  const old=sourceMatch;let calls=0;sourceMatch=(...args)=>{calls++;return old(...args);};
@@ -139,6 +139,25 @@ check('source matching work grows linearly per render',run(`(()=>{
  finally{sourceMatch=old;}
 })()`));
 console.log('PASS: typing coalescing, stale search exclusion, fresh patient context and linear source matching.');
+
+
+// Strict publisher order is a user requirement, including formerly boosted topics.
+const orderedPublishers=ids=>{const ranks=ids.map(id=>run('sourcePriority(DATA.resources.find(r=>r.id==='+JSON.stringify(id)+'))'));return ranks.every((rank,i)=>!i||rank>=ranks[i-1]);};
+for(const ctx of [{atc:'B01AF02',diagnosisSystem:'ICD-10',diagnosisCode:'I48'},{atc:'B01AF02',diagnosisSystem:'ICPC-2',diagnosisCode:'K78'},{atc:'B01AF02',indication:'Atrieflimmer'}]){
+ const ids=query('',{},ctx);
+ check('Eliquis + AF opens the requested current Metodebok chapter first',ids[0]==='af-metodebok-bergen'&&ids[1]==='apixaban-handbook'&&orderedPublishers(ids));
+ check('stroke-specific national guideline not implied by AF or apixaban',!ids.includes('stroke-antithrombotic-hdir')&&!ids.includes('r155'));
+ check('older NSTH PDF is visibly dated and ranked below current AF sources',ids.indexOf('r027')>ids.indexOf('r151')&&run("resourceRow(DATA.resources.find(r=>r.id==='r027')).includes('Eldre 2020-utgave')"));
+}
+check('apixaban alone does not infer AF',!query('',{},{atc:'B01AF02'}).includes('af-metodebok-bergen'));
+check('other anticoagulants cannot borrow apixaban monograph',!query('',{},{atc:'B01AA03',diagnosisSystem:'ICD-10',diagnosisCode:'I48'}).includes('apixaban-handbook'));
+check('recorded stroke reaches national secondary prevention guidance',query('',{},{diagnosisSystem:'ICD-10',diagnosisCode:'I63.9'}).includes('stroke-antithrombotic-hdir'));
+check('AF Metodebok source exposes population, date and actual dose caveat',run("(()=>{const html=resourceRow(DATA.resources.find(r=>r.id==='af-metodebok-bergen'));return html.includes('Gjelder sykehjem')&&html.includes('02.02.2026')&&html.includes('preparatomtale');})()"));
+check('publisher uses real destination and rejects look-alike hosts',run("sourcePriority({url:'https://example.org',directUrl:'https://metodebok.no/emne/test'})===1&&sourcePriority({url:'https://falskmetodebok.no'})===3&&sourcePriority({url:'https://finnkode.helsedirektoratet.no'})===3"));
+for(const topic of Object.keys(DATA.searchTopics))check('strict priority across all topics: '+topic,orderedPublishers(query('',{topic})));
+run("favorites=new Set(['r197','r218','r027'])");
+for(const topic of ['astma','kols','palliasjon','seponering','af'])check('favorites and clinical boosts cannot override publisher order: '+topic,orderedPublishers(query('',{topic})));
+console.log('PASS: '+count+' filter/source checks including strict publisher order, AF route and negative clinical contexts.');
 
 // The actual delegated menu click must retain a user's source question.
 run("filters={q:'artrose',tags:['alder'],access:'paid',interactionDatabases:true};sourceContext={scope:'all',atc:'M01AE01'};var savedFilters=JSON.stringify(filters),savedContext=JSON.stringify(sourceContext);route=to=>{page=to;};");

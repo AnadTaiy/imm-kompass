@@ -2423,7 +2423,7 @@
       "evidence": [
         "https://files.magicapp.org/guideline/b91add9d-87c2-498c-8237-241d8d08b4e2/published_guideline_4246-2_0.pdf"
       ],
-      "checked": "2026-10-19",
+      "checked": "2026-12-01",
       "pediatric": false,
       "id": "r027",
       "sources": [
@@ -2468,11 +2468,12 @@
         ],
         "reviewed": "2026-10-23"
       },
-      "summary": "Retningslinje / fagstoff om antikoagulasjon og trombose.",
+      "summary": "Eldre 2020-utgave om antitrombotisk behandling. Ikke løpende oppdatert; bruk nyere AF-kilder og gjeldende preparatomtale ved atrieflimmer og dosevalg.",
       "currentHttp": 200,
       "currentTechnical": "ok",
       "diagnosisTerms": [],
-      "region": "Norway"
+      "region": "Norway",
+      "olderVersion": true
     },
     {
       "ids": [
@@ -10142,7 +10143,7 @@
       "tags": [],
       "access": "Åpen",
       "pediatric": false,
-      "checked": "2026-10-20",
+      "checked": "2026-12-01",
       "id": "r152",
       "sources": [
         {
@@ -10182,11 +10183,12 @@
         ],
         "reviewed": "2026-10-23"
       },
-      "summary": "Retningslinje / fagstoff om antikoagulasjon og trombose.",
+      "summary": "Eldre 2020-utgave om antitrombotisk behandling. Ikke løpende oppdatert; bruk nyere AF-kilder og gjeldende preparatomtale ved atrieflimmer og dosevalg.",
       "currentHttp": 200,
       "currentTechnical": "ok",
       "diagnosisTerms": [],
-      "region": "Norway"
+      "region": "Norway",
+      "olderVersion": true
     },
     {
       "ids": [
@@ -20105,6 +20107,143 @@
       "referenceWork": true,
       "referenceOrder": 27,
       "scope": "book"
+    },
+    {
+      "id": "af-metodebok-bergen",
+      "title": "Atrieflimmer – Sykehjemsmedisin (Bergen), Metodebok",
+      "url": "https://metodebok.no/emne/rjQkgruH/atrieflimmer/sykehjemsmedisin-(bergen)",
+      "category": "Hjerte og kar",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "content",
+      "evidence": [
+        "https://metodebok.no/emne/rjQkgruH/atrieflimmer/sykehjemsmedisin-(bergen)"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "atrieflimmer",
+        "atrial fibrillation",
+        "af"
+      ],
+      "summary": "Gjelder sykehjem. Faglig oppdatert 02.02.2026. Atrieflimmer, frekvenskontroll og antikoagulasjon. Dosetabellene avviker delvis fra preparatomtalen; kontroller dosevalg i gjeldende preparatomtale for valgt legemiddel.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "I48"
+        ],
+        "icpc": [
+          "K78"
+        ],
+        "general": false,
+        "label": "Atrieflimmer – Sykehjemsmedisin (Bergen), Metodebok",
+        "basis": "Kontrollert emnekobling til kildens innhold; ikke en automatisk behandlingsanbefaling."
+      },
+      "taxonomy": {
+        "primary": [
+          "af",
+          "hjerte",
+          "trombose"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      }
+    },
+    {
+      "id": "apixaban-handbook",
+      "title": "Apiksaban (Eliquis) – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/apiksaban",
+      "category": "Hjerte og kar",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "content",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/apiksaban"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": false,
+      "diagnosisTerms": [],
+      "summary": "Legemiddelomtale om apiksaban: indikasjoner, dosering, forsiktighetsregler og oppfølging. Sist endret 23.05.2025. Kontroller også gjeldende preparatomtale.",
+      "codes": {
+        "atc": [
+          "B01AF02"
+        ],
+        "icd": [],
+        "icpc": [],
+        "general": false,
+        "label": "Apiksaban (Eliquis) – Legemiddelhåndboka",
+        "basis": "Kontrollert emnekobling til kildens innhold; ikke en automatisk behandlingsanbefaling."
+      },
+      "taxonomy": {
+        "primary": [
+          "af",
+          "trombose",
+          "dosering"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      }
+    },
+    {
+      "id": "stroke-antithrombotic-hdir",
+      "title": "Antitrombotisk behandling etter hjerneinfarkt/TIA – Helsedirektoratet",
+      "url": "https://www.helsedirektoratet.no/retningslinjer/hjerneslag/sekundaerforebygging-undersokelse-og-behandling-ved-hjerneslag/antitrombotisk-behandling",
+      "category": "Hjerte og kar",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "content",
+      "evidence": [
+        "https://www.helsedirektoratet.no/retningslinjer/hjerneslag/sekundaerforebygging-undersokelse-og-behandling-ved-hjerneslag/antitrombotisk-behandling"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "hjerneinfarkt",
+        "tia",
+        "iskemisk hjerneslag"
+      ],
+      "summary": "Nasjonal slagretningslinje: sekundærforebygging etter hjerneinfarkt/TIA, inkludert antikoagulasjon ved samtidig atrieflimmer. Gjelder ikke atrieflimmer alene.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "I63",
+          "I69.3",
+          "G45"
+        ],
+        "icpc": [
+          "K90",
+          "K89"
+        ],
+        "general": false,
+        "label": "Antitrombotisk behandling etter hjerneinfarkt/TIA – Helsedirektoratet",
+        "basis": "Kontrollert emnekobling til kildens innhold; ikke en automatisk behandlingsanbefaling."
+      },
+      "taxonomy": {
+        "primary": [
+          "slag",
+          "trombose"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      }
     }
   ],
   "audit": [
