@@ -4,6 +4,29 @@ let count=0;const check=(label,value)=>{assert.equal(value,true,label);count++;}
 const med=(atc,extra={})=>({id:atc,name:'Synthetic '+atc,atc,form:'Tablett',status:'Uendret',actualDose:'1x1',schedule:'Fast',...extra});
 const dx=code=>({system:'ICD-10',code,text:'Synthetic'});
 const hits=(meds,p={},d=[])=>M.findings(meds,{age:'50',...p},d,idx),has=(ms,id,p={},d=[])=>hits(ms,p,d).some(f=>f.rule===id);
+const newChecks=[['B01AA03','mc-warfarin-monitor'],['C01AA05','mc-digoxin-monitor'],['A10AE04','mc-insulin-use','Injeksjonsvæske, oppløsning'],['C10AA05','mc-statin-monitor'],['H03AA01','mc-levothyroxine-use'],['H03BB01','mc-carbimazole-safety'],['N05AH02','mc-clozapine-safety']];
+for(const [atc,id,form='Tablett'] of newChecks){
+ check('document safety prompt matches '+id,has([med(atc,{form})],id));
+ for(const extra of [{status:'Seponert'},{status:'Pausert'},{actualDose:'0'},{actualDose:'S'},{schedule:'Bruker ikke'},{form:''},{form:'Ukjent'},{form:'Øyedråper'},{form:'Krem'}])check('safety prompt excludes '+id+' '+JSON.stringify(extra),!has([med(atc,{form,...extra})],id));
+ for(const age of ['',17,121])check('explicit adult required '+id+' '+age,!has([med(atc,{form})],id,{age}));
+ const product=catalog.meds.find(p=>p.atc===atc&&p.form===form)||catalog.meds.find(p=>p.atc===atc&&/tablett|injeksjon/i.test(p.form));assert.ok(product,id+' has real FEST fixture');
+ check('real FEST product matches '+id,has([med(atc,{...product,catalogId:product.id})],id));
+ check('wrong catalog identity cannot borrow '+id,!has([med('C08CA01',{catalogId:product.id,form})],id));
+}
+for(const atc of ['B01AC06','B01AF02','B01AE07'])check('INR prompt excludes platelet/DOAC '+atc,!has([med(atc)],'mc-warfarin-monitor'));
+check('insulin excludes GLP1 alone',!has([med('A10BJ06',{form:'Injeksjonsvæske'})],'mc-insulin-use'));
+check('statin prompt excludes ezetimibe monotherapy',!has([med('C10AX09')],'mc-statin-monitor'));
+check('clozapine prompt excludes olanzapine',!has([med('N05AH03')],'mc-clozapine-safety'));
+check('carbimazole-specific SPC not generalized to PTU',!has([med('H03BA02')],'mc-carbimazole-safety'));
+check('levothyroxine prompt excludes liothyronine',!has([med('H03AA02')],'mc-levothyroxine-use'));
+check('injected levothyroxine does not receive oral timing advice',!has([med('H03AA01',{form:'Injeksjonsvæske'})],'mc-levothyroxine-use'));
+check('non-oral tablet does not receive oral timing advice',!has([med('H03AA01',{form:'Vaginaltablett'})],'mc-levothyroxine-use'));
+for(const [prefix,id] of [['C10AA','mc-statin-monitor'],['A10A','mc-insulin-use']]){
+ const product=catalog.meds.find(p=>p.ingredientIds?.length>1&&(prefix==='A10A'||!p.atc.startsWith(prefix))&&S.codes({...p,catalogId:p.id},idx).some(c=>c.startsWith(prefix)));assert.ok(product,id+' combination fixture');
+ check('verified FEST combination matches '+id,has([{...product,catalogId:product.id,id:'combination',status:'Uendret',actualDose:'1x1',schedule:'Fast'}],id));
+}
+check('no routine INR target or automatic CK threshold',!M.rules.find(r=>r.id==='mc-warfarin-monitor').advice.includes('2–3')&&M.rules.find(r=>r.id==='mc-statin-monitor').advice.includes('ikke en rutineprøve'));
+check('clozapine distinguishes current ANC advice and dose re-titration',M.rules.find(r=>r.id==='mc-clozapine-safety').refs.includes('mcClozapineAnc')&&M.rules.find(r=>r.id==='mc-clozapine-safety').advice.includes('mer enn to dager'));
 check('metformin B12 review',has([med('A10BA02')],'mc-metformin-b12'));
 for(const age of ['',17,'NaN',-1,121])check('no implicit adult '+age,hits([med('A10BA02')],{age}).length===0);
 for(const extra of [{status:'Pausert'},{status:'Seponert'},{actualDose:'0'},{actualDose:'S'},{schedule:'Bruker ikke'}])check('inactive excluded '+JSON.stringify(extra),hits([med('A10BA02',extra)]).length===0);

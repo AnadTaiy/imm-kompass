@@ -190,6 +190,7 @@ check('renal STOPP disabled for unstable function',`state.profile.stability='uns
 check('START sources do not activate deprescribing filter',`queryParams.set('older','START');olderSourceTags().join(',')==='alder'`);
 // Shortcut integration: Shift+L is primary; Alt+L remains available.
 check('shortcut is discoverable on add buttons',`[renderLms(),renderDischarge()].every(html=>html.includes('aria-keyshortcuts="Shift+L Alt+L"')&&html.includes('Legg til legemiddel · Shift + L')&&!html.includes('Alt + L'))`);
+check('Mac shortcut discoverable on both buttons and in Help',`(()=>{let body='';const old=modal;try{modal=(t,b)=>body=b;showHelp();return [renderLms(),renderDischarge(),body].every(html=>html.includes('⇧L')&&html.includes('⌥L')&&html.includes('Option + L'));}finally{modal=old;}})()`);
 let shortcutCalls=0,prevented=0,modalOpen=false;context.document.querySelector=selector=>selector==='#modal'?{open:modalOpen}:null;context.shortcutOpened=()=>{shortcutCalls++;};run(`medModal=shortcutOpened;page='workspace'`);
 const shortcutEvent=(extra={})=>({altKey:false,ctrlKey:false,metaKey:false,shiftKey:true,key:'L',code:'KeyL',target:{closest:()=>null},preventDefault(){prevented++;},...extra});
 for(const modifier of [{shiftKey:true,altKey:false},{shiftKey:false,altKey:true}]){
