@@ -753,6 +753,35 @@
         "væsketap",
         "uttørring"
       ]
+    },
+    "endokrin": {
+      "label": "Endokrine sykdommer",
+      "terms": [
+        "endokrin",
+        "endokrine sykdommer",
+        "endocrine disorders",
+        "stoffskifte"
+      ]
+    },
+    "hematologi": {
+      "label": "Hematologi og anemi",
+      "terms": [
+        "hematologi",
+        "hematology",
+        "haematology",
+        "anemi",
+        "anaemia",
+        "anemia"
+      ]
+    },
+    "elektrolytt": {
+      "label": "Elektrolyttforstyrrelser",
+      "terms": [
+        "elektrolytt",
+        "elektrolytter",
+        "elektrolyttforstyrrelser",
+        "electrolyte disorders"
+      ]
     }
   },
   "searchPhrases": {
@@ -802,7 +831,10 @@
     "sick day rules": "dehydrering",
     "sick day guidance": "dehydrering",
     "volume depletion": "dehydrering",
-    "genetisk test": "farmakogenetikk"
+    "genetisk test": "farmakogenetikk",
+    "endokrine sykdommer": "endokrin",
+    "endocrine disorders": "endokrin",
+    "electrolyte disorders": "elektrolytt"
   },
   "resources": [
     {
@@ -12592,6 +12624,10 @@
         "dementia",
         "delirium",
         "delir"
+      ],
+      "searchTerms": [
+        "delirium",
+        "akutt forvirring"
       ]
     },
     {
@@ -17709,7 +17745,11 @@
           "Retningslinje / fagstoff"
         ],
         "reviewed": "2026-10-26"
-      }
+      },
+      "searchTerms": [
+        "artrose",
+        "osteoarthritis"
+      ]
     },
     {
       "id": "oa-nice",
@@ -18148,7 +18188,11 @@
           "Retningslinje / fagstoff"
         ],
         "reviewed": "2026-11-04"
-      }
+      },
+      "searchTerms": [
+        "diabetes ved akutt sykdom",
+        "steroidutløst hyperglykemi"
+      ]
     },
     {
       "id": "sadman-nnf",
@@ -18565,7 +18609,11 @@
           "Retningslinje / fagstoff"
         ],
         "reviewed": "2026-11-14"
-      }
+      },
+      "searchTerms": [
+        "palliasjon",
+        "palliativ behandling"
+      ]
     },
     {
       "id": "palliative-kit-bergen",
@@ -19759,7 +19807,11 @@
           "Retningslinje / fagstoff"
         ],
         "reviewed": "2026-11-16"
-      }
+      },
+      "searchTerms": [
+        "diabetes type 2",
+        "type 2 diabetes"
+      ]
     },
     {
       "id": "course-inhalers",
@@ -19882,7 +19934,11 @@
         ],
         "reviewed": "2026-11-16"
       },
-      "diagnosisOnly": true
+      "diagnosisOnly": true,
+      "searchTerms": [
+        "revmatoid artritt",
+        "rheumatoid arthritis"
+      ]
     },
     {
       "id": "course-relis-sonde",
@@ -20249,6 +20305,5743 @@
         ],
         "reviewed": "2026-12-01"
       }
+    },
+    {
+      "id": "folder-325de3d04c97",
+      "title": "Endokarditt - Helsedirektoratet",
+      "url": "https://www.helsedirektoratet.no/retningslinjer/antibiotika-i-sykehus/endokarditt",
+      "category": "Infeksjon og antibiotika",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.helsedirektoratet.no/retningslinjer/antibiotika-i-sykehus/endokarditt"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "endokarditt",
+        "infective endocarditis"
+      ],
+      "summary": "Emneoppslag om endokarditt. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "I33"
+        ],
+        "icpc": [],
+        "general": false,
+        "label": "Endokarditt - Helsedirektoratet",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "infeksjon"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "endokarditt",
+        "infective endocarditis"
+      ]
+    },
+    {
+      "id": "folder-0d490984e384",
+      "title": "Hud- og bløtdelsinfeksjoner - Helsedirektoratet",
+      "url": "https://www.helsedirektoratet.no/retningslinjer/antibiotika-i-primaerhelsetjenesten/hud-og-blotdelsinfeksjoner",
+      "category": "Infeksjon og antibiotika",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.helsedirektoratet.no/retningslinjer/antibiotika-i-primaerhelsetjenesten/hud-og-blotdelsinfeksjoner"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "Hud- og bløtdelsinfeksjon",
+        "erysipelas",
+        "cellulitt",
+        "impetigo"
+      ],
+      "summary": "Emneoppslag om Hud- og bløtdelsinfeksjon. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "L01",
+          "L02",
+          "L03",
+          "A46"
+        ],
+        "icpc": [
+          "S76"
+        ],
+        "general": false,
+        "label": "Hud- og bløtdelsinfeksjoner - Helsedirektoratet",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "infeksjon"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "Hud- og bløtdelsinfeksjon",
+        "erysipelas",
+        "cellulitt",
+        "impetigo"
+      ]
+    },
+    {
+      "id": "folder-95e9f7e87efe",
+      "title": "Sepsis - Helsedirektoratet",
+      "url": "https://www.helsedirektoratet.no/retningslinjer/antibiotika-i-sykehus/sepsis",
+      "category": "Infeksjon og antibiotika",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.helsedirektoratet.no/retningslinjer/antibiotika-i-sykehus/sepsis"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "sepsis",
+        "blodforgiftning"
+      ],
+      "summary": "Emneoppslag om sepsis. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "A40",
+          "A41"
+        ],
+        "icpc": [],
+        "general": false,
+        "label": "Sepsis - Helsedirektoratet",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "infeksjon"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "sepsis",
+        "blodforgiftning"
+      ]
+    },
+    {
+      "id": "folder-3612ecd1c548",
+      "title": "Urinveisinfeksjoner - Helsedirektoratet",
+      "url": "https://www.helsedirektoratet.no/retningslinjer/antibiotika-i-primaerhelsetjenesten/urinveisinfeksjoner",
+      "category": "Infeksjon og antibiotika",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.helsedirektoratet.no/retningslinjer/antibiotika-i-primaerhelsetjenesten/urinveisinfeksjoner"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "urinveisinfeksjon",
+        "cystitt",
+        "pyelonefritt"
+      ],
+      "summary": "Emneoppslag om urinveisinfeksjon. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "N10",
+          "N39.0",
+          "N30.0",
+          "N30.8",
+          "N30.9"
+        ],
+        "icpc": [
+          "U70",
+          "U71"
+        ],
+        "general": false,
+        "label": "Urinveisinfeksjoner - Helsedirektoratet",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "infeksjon"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "urinveisinfeksjon",
+        "cystitt",
+        "pyelonefritt"
+      ]
+    },
+    {
+      "id": "folder-06817da8a791",
+      "title": "Infeksjoner i nedre luftveier - Helsedirektoratet",
+      "url": "https://www.helsedirektoratet.no/retningslinjer/antibiotika-i-primaerhelsetjenesten/infeksjoner-i-nedre-luftveier",
+      "category": "Infeksjon og antibiotika",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.helsedirektoratet.no/retningslinjer/antibiotika-i-primaerhelsetjenesten/infeksjoner-i-nedre-luftveier"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "luftveisinfeksjon",
+        "pneumoni",
+        "bronkitt"
+      ],
+      "summary": "Emneoppslag om luftveisinfeksjon. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "J18",
+          "J20",
+          "J22"
+        ],
+        "icpc": [
+          "R78",
+          "R81"
+        ],
+        "general": false,
+        "label": "Infeksjoner i nedre luftveier - Helsedirektoratet",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "infeksjon"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "luftveisinfeksjon",
+        "pneumoni",
+        "bronkitt"
+      ]
+    },
+    {
+      "id": "folder-f00ba95a0eae",
+      "title": "Infeksjoner i øvre luftveier - Helsedirektoratet",
+      "url": "https://www.helsedirektoratet.no/retningslinjer/antibiotika-i-primaerhelsetjenesten/infeksjoner-i-ovre-luftveier",
+      "category": "Infeksjon og antibiotika",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.helsedirektoratet.no/retningslinjer/antibiotika-i-primaerhelsetjenesten/infeksjoner-i-ovre-luftveier"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "sinusitt",
+        "tonsillitt",
+        "øvre luftveisinfeksjon"
+      ],
+      "summary": "Emneoppslag om sinusitt. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "J01",
+          "J02",
+          "J03"
+        ],
+        "icpc": [
+          "R74",
+          "R75",
+          "R76"
+        ],
+        "general": false,
+        "label": "Infeksjoner i øvre luftveier - Helsedirektoratet",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "infeksjon"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "sinusitt",
+        "tonsillitt",
+        "øvre luftveisinfeksjon"
+      ]
+    },
+    {
+      "id": "folder-55a143974bb8",
+      "title": "Obstruktiv lungesykdom – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/extended/nedre-luftveissykdommer/obstruktiv-lungesykdom",
+      "category": "Astma",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/extended/nedre-luftveissykdommer/obstruktiv-lungesykdom"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "astma",
+        "asthma"
+      ],
+      "summary": "Emneoppslag om astma. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "J45",
+          "J46"
+        ],
+        "icpc": [
+          "R96"
+        ],
+        "general": false,
+        "label": "Obstruktiv lungesykdom – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "astma"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "astma",
+        "asthma"
+      ]
+    },
+    {
+      "id": "folder-7840842229db",
+      "title": "Oppfølging av kols i stabil fase - Helsedirektoratet",
+      "url": "https://www.helsedirektoratet.no/retningslinjer/kols/oppfolging-av-kols-i-stabil-fase",
+      "category": "Kols",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.helsedirektoratet.no/retningslinjer/kols/oppfolging-av-kols-i-stabil-fase"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "kols",
+        "copd"
+      ],
+      "summary": "Emneoppslag om kols. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "J44"
+        ],
+        "icpc": [
+          "R95"
+        ],
+        "general": false,
+        "label": "Oppfølging av kols i stabil fase - Helsedirektoratet",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "kols"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "kols",
+        "copd"
+      ]
+    },
+    {
+      "id": "folder-8f239e834b77",
+      "title": "Insulinbehandling og behandlingsmål ved diabetes type 1 - Helsedirektoratet",
+      "url": "https://www.helsedirektoratet.no/retningslinjer/diabetes/behandling-med-blodsukkersenkende-legemidler-ved-diabetes/insulinbehandling-og-behandlingsmal-ved-diabetes-type-1",
+      "category": "Diabetes",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.helsedirektoratet.no/retningslinjer/diabetes/behandling-med-blodsukkersenkende-legemidler-ved-diabetes/insulinbehandling-og-behandlingsmal-ved-diabetes-type-1"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "diabetes type 1",
+        "type 1 diabetes"
+      ],
+      "summary": "Emneoppslag om diabetes type 1. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "E10"
+        ],
+        "icpc": [
+          "T89"
+        ],
+        "general": false,
+        "label": "Insulinbehandling og behandlingsmål ved diabetes type 1 - Helsedirektoratet",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "diabetes"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "diabetes type 1",
+        "type 1 diabetes"
+      ]
+    },
+    {
+      "id": "folder-a68ab142306c",
+      "title": "Diabetisk fot og nevropati - Helsedirektoratet",
+      "url": "https://www.helsedirektoratet.no/retningslinjer/diabetes/diabetisk-fot-og-nevropati",
+      "category": "Diabetes",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.helsedirektoratet.no/retningslinjer/diabetes/diabetisk-fot-og-nevropati"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "diabetisk nevropati",
+        "diabetisk fot"
+      ],
+      "summary": "Emneoppslag om diabetisk nevropati. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "E10.4",
+          "E11.4",
+          "E10.5",
+          "E11.5"
+        ],
+        "icpc": [],
+        "general": false,
+        "label": "Diabetisk fot og nevropati - Helsedirektoratet",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "diabetes"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "diabetisk nevropati",
+        "diabetisk fot"
+      ]
+    },
+    {
+      "id": "folder-e6dab51eb985",
+      "title": "Hypotyreose – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/endokrine-sykdommer/tyreoideasykdommer/hypotyreose",
+      "category": "Endokrine sykdommer",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/endokrine-sykdommer/tyreoideasykdommer/hypotyreose"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "hypotyreose",
+        "lavt stoffskifte",
+        "hypothyroidism"
+      ],
+      "summary": "Emneoppslag om hypotyreose. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "E03"
+        ],
+        "icpc": [
+          "T86"
+        ],
+        "general": false,
+        "label": "Hypotyreose – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "endokrin"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "hypotyreose",
+        "lavt stoffskifte",
+        "hypothyroidism"
+      ]
+    },
+    {
+      "id": "folder-297745035a90",
+      "title": "Hypertyreose – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/endokrine-sykdommer/tyreoideasykdommer/hypertyreose",
+      "category": "Endokrine sykdommer",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/endokrine-sykdommer/tyreoideasykdommer/hypertyreose"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "hypertyreose",
+        "høyt stoffskifte",
+        "hyperthyroidism"
+      ],
+      "summary": "Emneoppslag om hypertyreose. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "E05"
+        ],
+        "icpc": [
+          "T85"
+        ],
+        "general": false,
+        "label": "Hypertyreose – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "endokrin"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "hypertyreose",
+        "høyt stoffskifte",
+        "hyperthyroidism"
+      ]
+    },
+    {
+      "id": "folder-00d0b4e4d9be",
+      "title": "Kronisk binyrebarksvikt – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/endokrine-sykdommer/binyrebarksykdommer/binyrebarksvikt/kronisk-binyrebarksvikt",
+      "category": "Endokrine sykdommer",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/endokrine-sykdommer/binyrebarksykdommer/binyrebarksvikt/kronisk-binyrebarksvikt"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "binyrebarksvikt",
+        "Addison",
+        "adrenal insufficiency"
+      ],
+      "summary": "Emneoppslag om binyrebarksvikt. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "E27.1",
+          "E27.3",
+          "E27.4"
+        ],
+        "icpc": [],
+        "general": false,
+        "label": "Kronisk binyrebarksvikt – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "endokrin"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "binyrebarksvikt",
+        "Addison",
+        "adrenal insufficiency"
+      ]
+    },
+    {
+      "id": "folder-814bd8bd9710",
+      "title": "Jernmangelanemi – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/extended/blodsykdommer/anemier/jernmangelanemi",
+      "category": "Hematologi og anemi",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/extended/blodsykdommer/anemier/jernmangelanemi"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "jernmangelanemi",
+        "iron deficiency anaemia"
+      ],
+      "summary": "Emneoppslag om jernmangelanemi. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "D50"
+        ],
+        "icpc": [
+          "B80"
+        ],
+        "general": false,
+        "label": "Jernmangelanemi – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "hematologi"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "jernmangelanemi",
+        "iron deficiency anaemia"
+      ]
+    },
+    {
+      "id": "folder-83c8a95ab465",
+      "title": "Vitamin B12-mangel – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/extended/blodsykdommer/anemier/megaloblastisk-anemi/vitamin-b12-mangel",
+      "category": "Hematologi og anemi",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/extended/blodsykdommer/anemier/megaloblastisk-anemi/vitamin-b12-mangel"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "vitamin B12-mangel",
+        "B12 deficiency"
+      ],
+      "summary": "Emneoppslag om vitamin B12-mangel. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "D51"
+        ],
+        "icpc": [],
+        "general": false,
+        "label": "Vitamin B12-mangel – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "hematologi"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "vitamin B12-mangel",
+        "B12 deficiency"
+      ]
+    },
+    {
+      "id": "folder-cff18070af87",
+      "title": "Folatmangel – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/extended/blodsykdommer/anemier/megaloblastisk-anemi/folatmangel",
+      "category": "Hematologi og anemi",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/extended/blodsykdommer/anemier/megaloblastisk-anemi/folatmangel"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "folatmangel",
+        "folate deficiency"
+      ],
+      "summary": "Emneoppslag om folatmangel. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "D52"
+        ],
+        "icpc": [],
+        "general": false,
+        "label": "Folatmangel – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "hematologi"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "folatmangel",
+        "folate deficiency"
+      ]
+    },
+    {
+      "id": "folder-206a9fe19cc9",
+      "title": "Trombocytopeni – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/extended/blodsykdommer/blodningstilstander/trombocytopeni",
+      "category": "Hematologi og anemi",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/extended/blodsykdommer/blodningstilstander/trombocytopeni"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "trombocytopeni",
+        "thrombocytopenia"
+      ],
+      "summary": "Emneoppslag om trombocytopeni. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "D69.3",
+          "D69.4",
+          "D69.5",
+          "D69.6"
+        ],
+        "icpc": [],
+        "general": false,
+        "label": "Trombocytopeni – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "hematologi"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "trombocytopeni",
+        "thrombocytopenia"
+      ]
+    },
+    {
+      "id": "folder-2e5f762d6212",
+      "title": "Hemofili A (faktor VIII mangel) og B (faktor IX mangel) – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/extended/blodsykdommer/koagulasjonsdefekter/hemofili-a-faktor-viii-mangel-og-b-faktor-ix-mangel",
+      "category": "Hematologi og anemi",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/extended/blodsykdommer/koagulasjonsdefekter/hemofili-a-faktor-viii-mangel-og-b-faktor-ix-mangel"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "hemofili",
+        "haemophilia"
+      ],
+      "summary": "Emneoppslag om hemofili. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "D66",
+          "D67"
+        ],
+        "icpc": [],
+        "general": false,
+        "label": "Hemofili A (faktor VIII mangel) og B (faktor IX mangel) – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "hematologi"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "hemofili",
+        "haemophilia"
+      ]
+    },
+    {
+      "id": "folder-202462a33088",
+      "title": "Von Willebrand sykdom – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/extended/blodsykdommer/koagulasjonsdefekter/von-willebrand-sykdom",
+      "category": "Hematologi og anemi",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/extended/blodsykdommer/koagulasjonsdefekter/von-willebrand-sykdom"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "von Willebrands sykdom"
+      ],
+      "summary": "Emneoppslag om von Willebrands sykdom. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "D68.0"
+        ],
+        "icpc": [],
+        "general": false,
+        "label": "Von Willebrand sykdom – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "hematologi"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "von Willebrands sykdom"
+      ]
+    },
+    {
+      "id": "folder-497b677d7794",
+      "title": "Hypertensjon – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/hjerte-og-karsykdommer/hypertensjon",
+      "category": "Blodtrykk",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/hjerte-og-karsykdommer/hypertensjon"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "hypertensjon",
+        "hypertension"
+      ],
+      "summary": "Emneoppslag om hypertensjon. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "I10",
+          "I11",
+          "I12",
+          "I13",
+          "I15"
+        ],
+        "icpc": [
+          "K86",
+          "K87"
+        ],
+        "general": false,
+        "label": "Hypertensjon – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "hypertensjon"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "hypertensjon",
+        "hypertension"
+      ]
+    },
+    {
+      "id": "folder-49109004a0d2",
+      "title": "Kronisk hjertesvikt – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/hjerte-og-karsykdommer/hjertesvikt/kronisk-hjertesvikt",
+      "category": "Hjertesvikt",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/hjerte-og-karsykdommer/hjertesvikt/kronisk-hjertesvikt"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "hjertesvikt",
+        "heart failure"
+      ],
+      "summary": "Emneoppslag om hjertesvikt. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "I50",
+          "I11.0",
+          "I13.0",
+          "I13.2"
+        ],
+        "icpc": [
+          "K77"
+        ],
+        "general": false,
+        "label": "Kronisk hjertesvikt – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "hjertesvikt"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "hjertesvikt",
+        "heart failure"
+      ]
+    },
+    {
+      "id": "folder-ade8f9bea978",
+      "title": "Stabil, kronisk koronarsykdom (stabil angina pectoris) – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/extended/hjerte-og-karsykdommer/koronarsykdom/stabil-kronisk-koronarsykdom-stabil-angina-pectoris",
+      "category": "Koronarsykdom",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/extended/hjerte-og-karsykdommer/koronarsykdom/stabil-kronisk-koronarsykdom-stabil-angina-pectoris"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "koronarsykdom",
+        "angina",
+        "coronary artery disease"
+      ],
+      "summary": "Emneoppslag om koronarsykdom. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "I20.1",
+          "I20.8",
+          "I20.9",
+          "I25"
+        ],
+        "icpc": [
+          "K74",
+          "K76"
+        ],
+        "general": false,
+        "label": "Stabil, kronisk koronarsykdom (stabil angina pectoris) – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "koronar"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "koronarsykdom",
+        "angina",
+        "coronary artery disease"
+      ]
+    },
+    {
+      "id": "folder-14f3c1c58232",
+      "title": "Akutt koronarsykdom (ustabil angina, hjerteinfarkt uten ST-elevasjon, hjerteinfarkt med ST-elevasjon) – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/extended/hjerte-og-karsykdommer/koronarsykdom/akutt-koronarsykdom-ustabil-angina-hjerteinfarkt-uten-st-elevasjon-hjerteinfarkt-med-st-elevasjon",
+      "category": "Koronarsykdom",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/extended/hjerte-og-karsykdommer/koronarsykdom/akutt-koronarsykdom-ustabil-angina-hjerteinfarkt-uten-st-elevasjon-hjerteinfarkt-med-st-elevasjon"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "hjerteinfarkt",
+        "akutt koronarsyndrom",
+        "myocardial infarction"
+      ],
+      "summary": "Emneoppslag om hjerteinfarkt. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "I20.0",
+          "I21",
+          "I22"
+        ],
+        "icpc": [
+          "K75"
+        ],
+        "general": false,
+        "label": "Akutt koronarsykdom (ustabil angina, hjerteinfarkt uten ST-elevasjon, hjerteinfarkt med ST-elevasjon) – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "koronar"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "hjerteinfarkt",
+        "akutt koronarsyndrom",
+        "myocardial infarction"
+      ]
+    },
+    {
+      "id": "folder-d1058e803284",
+      "title": "Transitorisk iskemisk anfall (TIA) - Helsedirektoratet",
+      "url": "https://www.helsedirektoratet.no/retningslinjer/hjerneslag/akuttfasen-undersokelse-og-behandling-ved-hjerneslag/transitorisk-iskemisk-anfall-tia",
+      "category": "Hjerneslag",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.helsedirektoratet.no/retningslinjer/hjerneslag/akuttfasen-undersokelse-og-behandling-ved-hjerneslag/transitorisk-iskemisk-anfall-tia"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "TIA",
+        "transitorisk iskemisk anfall"
+      ],
+      "summary": "Emneoppslag om TIA. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "G45"
+        ],
+        "icpc": [
+          "K89"
+        ],
+        "general": false,
+        "label": "Transitorisk iskemisk anfall (TIA) - Helsedirektoratet",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "slag"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "TIA",
+        "transitorisk iskemisk anfall"
+      ]
+    },
+    {
+      "id": "folder-e05de2a4ed59",
+      "title": "Reperfusjonsbehandling ved akutt hjerneinfarkt - Helsedirektoratet",
+      "url": "https://www.helsedirektoratet.no/retningslinjer/hjerneslag/akuttfasen-undersokelse-og-behandling-ved-hjerneslag/reperfusjonsbehandling-ved-akutt-hjerneinfarkt",
+      "category": "Hjerneslag",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.helsedirektoratet.no/retningslinjer/hjerneslag/akuttfasen-undersokelse-og-behandling-ved-hjerneslag/reperfusjonsbehandling-ved-akutt-hjerneinfarkt"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "hjerneinfarkt",
+        "iskemisk hjerneslag",
+        "ischaemic stroke"
+      ],
+      "summary": "Akutt sykehusbehandling ved iskemisk hjerneslag. Ikke et råd om langtidsbehandling eller egenbehandling.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "I63"
+        ],
+        "icpc": [],
+        "general": false,
+        "label": "Reperfusjonsbehandling ved akutt hjerneinfarkt - Helsedirektoratet",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "slag"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "hjerneinfarkt",
+        "iskemisk hjerneslag",
+        "ischaemic stroke"
+      ]
+    },
+    {
+      "id": "folder-a13bb19109ac",
+      "title": "Hyperlipidemi – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/hjerte-og-karsykdommer/hyperlipidemi",
+      "category": "Lipider",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/hjerte-og-karsykdommer/hyperlipidemi"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "dyslipidemi",
+        "hyperlipidemi",
+        "hyperkolesterolemi"
+      ],
+      "summary": "Emneoppslag om dyslipidemi. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "E78"
+        ],
+        "icpc": [
+          "T93"
+        ],
+        "general": false,
+        "label": "Hyperlipidemi – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "lipid"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "dyslipidemi",
+        "hyperlipidemi",
+        "hyperkolesterolemi"
+      ]
+    },
+    {
+      "id": "folder-9329350e5045",
+      "title": "Gastroøsofageal reflukssykdom – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/mage-og-tarmsykdommer/ovre-gastrointestinaltraktussykdommer/gastroosofageal-reflukssykdom",
+      "category": "Refluks og syrehemming",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/mage-og-tarmsykdommer/ovre-gastrointestinaltraktussykdommer/gastroosofageal-reflukssykdom"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "gastroøsofageal refluks",
+        "GERD"
+      ],
+      "summary": "Emneoppslag om gastroøsofageal refluks. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "K21"
+        ],
+        "icpc": [],
+        "general": false,
+        "label": "Gastroøsofageal reflukssykdom – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "refluks"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "gastroøsofageal refluks",
+        "GERD"
+      ]
+    },
+    {
+      "id": "folder-3717fbc19b97",
+      "title": "Funksjonell dyspepsi – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/mage-og-tarmsykdommer/ovre-gastrointestinaltraktussykdommer/funksjonell-dyspepsi",
+      "category": "Mage og tarm",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/mage-og-tarmsykdommer/ovre-gastrointestinaltraktussykdommer/funksjonell-dyspepsi"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "dyspepsi",
+        "dyspepsia"
+      ],
+      "summary": "Emneoppslag om dyspepsi. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "K30"
+        ],
+        "icpc": [
+          "D07"
+        ],
+        "general": false,
+        "label": "Funksjonell dyspepsi – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "mage"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "dyspepsi",
+        "dyspepsia"
+      ]
+    },
+    {
+      "id": "folder-4187e8584179",
+      "title": "Ulcussykdom – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/mage-og-tarmsykdommer/ovre-gastrointestinaltraktussykdommer/ulcussykdom",
+      "category": "Mage og tarm",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/mage-og-tarmsykdommer/ovre-gastrointestinaltraktussykdommer/ulcussykdom"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "ulcus",
+        "magesår",
+        "peptic ulcer"
+      ],
+      "summary": "Emneoppslag om ulcus. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "K25",
+          "K26",
+          "K27",
+          "K28"
+        ],
+        "icpc": [
+          "D85",
+          "D86"
+        ],
+        "general": false,
+        "label": "Ulcussykdom – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "mage"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "ulcus",
+        "magesår",
+        "peptic ulcer"
+      ]
+    },
+    {
+      "id": "folder-15bca1200f11",
+      "title": "Irritabel tarm-syndrom – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/mage-og-tarmsykdommer/funksjonelle-tarmlidelser/irritabel-tarm-syndrom",
+      "category": "Mage og tarm",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/mage-og-tarmsykdommer/funksjonelle-tarmlidelser/irritabel-tarm-syndrom"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "irritabel tarm",
+        "IBS"
+      ],
+      "summary": "Emneoppslag om irritabel tarm. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "K58"
+        ],
+        "icpc": [
+          "D93"
+        ],
+        "general": false,
+        "label": "Irritabel tarm-syndrom – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "mage"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "irritabel tarm",
+        "IBS"
+      ]
+    },
+    {
+      "id": "folder-c640432e086d",
+      "title": "Ulcerøs kolitt – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/mage-og-tarmsykdommer/inflammatorisk-tarmsykdom/ulceros-kolitt",
+      "category": "Mage og tarm",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/mage-og-tarmsykdommer/inflammatorisk-tarmsykdom/ulceros-kolitt"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "ulcerøs kolitt",
+        "ulcerative colitis"
+      ],
+      "summary": "Emneoppslag om ulcerøs kolitt. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "K51"
+        ],
+        "icpc": [],
+        "general": false,
+        "label": "Ulcerøs kolitt – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "mage"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "ulcerøs kolitt",
+        "ulcerative colitis"
+      ]
+    },
+    {
+      "id": "folder-a9b3f4bb8abf",
+      "title": "Crohns sykdom – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/mage-og-tarmsykdommer/inflammatorisk-tarmsykdom/crohns-sykdom",
+      "category": "Mage og tarm",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/mage-og-tarmsykdommer/inflammatorisk-tarmsykdom/crohns-sykdom"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "Crohns sykdom",
+        "Crohn disease"
+      ],
+      "summary": "Emneoppslag om Crohns sykdom. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "K50"
+        ],
+        "icpc": [],
+        "general": false,
+        "label": "Crohns sykdom – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "mage"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "Crohns sykdom",
+        "Crohn disease"
+      ]
+    },
+    {
+      "id": "folder-67c86bed7e98",
+      "title": "Cøliaki – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/mage-og-tarmsykdommer/malabsorpsjon-ved-tynntarmssykdom/coliaki",
+      "category": "Mage og tarm",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/mage-og-tarmsykdommer/malabsorpsjon-ved-tynntarmssykdom/coliaki"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "cøliaki",
+        "coeliac disease"
+      ],
+      "summary": "Emneoppslag om cøliaki. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "K90.0"
+        ],
+        "icpc": [],
+        "general": false,
+        "label": "Cøliaki – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "mage"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "cøliaki",
+        "coeliac disease"
+      ]
+    },
+    {
+      "id": "folder-c9619167e112",
+      "title": "Akutt pankreatitt – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/mage-og-tarmsykdommer/pankreassykdommer/akutt-pankreatitt",
+      "category": "Mage og tarm",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/mage-og-tarmsykdommer/pankreassykdommer/akutt-pankreatitt"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "akutt pankreatitt",
+        "acute pancreatitis"
+      ],
+      "summary": "Emneoppslag om akutt pankreatitt. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "K85"
+        ],
+        "icpc": [],
+        "general": false,
+        "label": "Akutt pankreatitt – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "mage"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "akutt pankreatitt",
+        "acute pancreatitis"
+      ]
+    },
+    {
+      "id": "folder-77418460a5cb",
+      "title": "Epilepsi – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/nevrologiske-sykdommer/epilepsi-feberkramper/epilepsi",
+      "category": "Epilepsi",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/nevrologiske-sykdommer/epilepsi-feberkramper/epilepsi"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "epilepsi",
+        "epilepsy"
+      ],
+      "summary": "Emneoppslag om epilepsi. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "G40"
+        ],
+        "icpc": [
+          "N88"
+        ],
+        "general": false,
+        "label": "Epilepsi – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "epilepsi"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "epilepsi",
+        "epilepsy"
+      ]
+    },
+    {
+      "id": "folder-466c3e74de99",
+      "title": "Parkinsons sykdom (paralysis agitans) og parkinsonisme – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/nevrologiske-sykdommer/basalgangliesykdommer/parkinsons-sykdom-paralysis-agitans-og-parkinsonisme",
+      "category": "Parkinson",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/nevrologiske-sykdommer/basalgangliesykdommer/parkinsons-sykdom-paralysis-agitans-og-parkinsonisme"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "Parkinsons sykdom",
+        "parkinsonisme"
+      ],
+      "summary": "Emneoppslag om Parkinsons sykdom. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "G20",
+          "G21"
+        ],
+        "icpc": [
+          "N87"
+        ],
+        "general": false,
+        "label": "Parkinsons sykdom (paralysis agitans) og parkinsonisme – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "parkinson"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "Parkinsons sykdom",
+        "parkinsonisme"
+      ]
+    },
+    {
+      "id": "folder-ff79e4bad8f7",
+      "title": "Legemidler mot symptomer ved demens - Helsedirektoratet",
+      "url": "https://www.helsedirektoratet.no/retningslinjer/demens/legemidler-mot-symptomer-ved-demens",
+      "category": "Demens og delirium",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.helsedirektoratet.no/retningslinjer/demens/legemidler-mot-symptomer-ved-demens"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "demens",
+        "Alzheimer",
+        "dementia"
+      ],
+      "summary": "Emneoppslag om demens. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "F00",
+          "F01",
+          "F02",
+          "F03",
+          "G30"
+        ],
+        "icpc": [
+          "P70"
+        ],
+        "general": false,
+        "label": "Legemidler mot symptomer ved demens - Helsedirektoratet",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "demens"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "demens",
+        "Alzheimer",
+        "dementia"
+      ]
+    },
+    {
+      "id": "folder-7cea5ef658d6",
+      "title": "Multippel sklerose – Sykdomsmodulerende legemiddelbehandling - Helsedirektoratet",
+      "url": "https://www.helsedirektoratet.no/retningslinjer/multippel-sklerose/sykdomsmodulerende-legemiddelbehandling",
+      "category": "Multippel sklerose",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.helsedirektoratet.no/retningslinjer/multippel-sklerose/sykdomsmodulerende-legemiddelbehandling"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "multippel sklerose",
+        "multiple sclerosis"
+      ],
+      "summary": "Emneoppslag om multippel sklerose. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "G35"
+        ],
+        "icpc": [
+          "N86"
+        ],
+        "general": false,
+        "label": "Multippel sklerose – Sykdomsmodulerende legemiddelbehandling - Helsedirektoratet",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "ms"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "multippel sklerose",
+        "multiple sclerosis"
+      ]
+    },
+    {
+      "id": "folder-ad646e004ec4",
+      "title": "Essensiell tremor – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/nevrologiske-sykdommer/andre-former-for-tremor-og-motoriske-forstyrrelser/essensiell-tremor",
+      "category": "Nevrologi",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/nevrologiske-sykdommer/andre-former-for-tremor-og-motoriske-forstyrrelser/essensiell-tremor"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "essensiell tremor",
+        "essential tremor"
+      ],
+      "summary": "Emneoppslag om essensiell tremor. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "G25.0"
+        ],
+        "icpc": [],
+        "general": false,
+        "label": "Essensiell tremor – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "nevrologi"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "essensiell tremor",
+        "essential tremor"
+      ]
+    },
+    {
+      "id": "folder-549fce2c948a",
+      "title": "Restless legs syndrome (Willis-Ekboms sykdom) – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/feber-kvalme-svimmelhet-m-m/restless-legs-syndrome-willis-ekboms-sykdom",
+      "category": "Nevrologi",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/feber-kvalme-svimmelhet-m-m/restless-legs-syndrome-willis-ekboms-sykdom"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "restless legs",
+        "urolige bein",
+        "RLS"
+      ],
+      "summary": "Emneoppslag om restless legs. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [],
+        "icpc": [],
+        "general": false,
+        "label": "Restless legs syndrome (Willis-Ekboms sykdom) – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "nevrologi"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "restless legs",
+        "urolige bein",
+        "RLS"
+      ]
+    },
+    {
+      "id": "folder-2aea2be10e09",
+      "title": "Myasthenia gravis – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/extended/nevrologiske-sykdommer/myasteni/myasthenia-gravis",
+      "category": "Myasthenia gravis",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/extended/nevrologiske-sykdommer/myasteni/myasthenia-gravis"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "myasthenia gravis"
+      ],
+      "summary": "Emneoppslag om myasthenia gravis. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "G70.0"
+        ],
+        "icpc": [],
+        "general": false,
+        "label": "Myasthenia gravis – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "myasteni"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "myasthenia gravis"
+      ]
+    },
+    {
+      "id": "folder-1082a6560cd7",
+      "title": "ALS (amyotrofisk lateral sklerose) - Helsedirektoratet",
+      "url": "https://www.helsedirektoratet.no/faglige-rad/als",
+      "category": "Nevrologi",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.helsedirektoratet.no/faglige-rad/als"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "amyotrofisk lateralsklerose",
+        "ALS"
+      ],
+      "summary": "Emneoppslag om amyotrofisk lateralsklerose. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [],
+        "icpc": [],
+        "general": false,
+        "label": "ALS (amyotrofisk lateral sklerose) - Helsedirektoratet",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "nevrologi"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "amyotrofisk lateralsklerose",
+        "ALS"
+      ]
+    },
+    {
+      "id": "folder-26ba697f712a",
+      "title": "Akutt nyreskade – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/nyre-og-urinveissykdommer/nyresykdommer/akutt-nyreskade-nefrittisk-syndrom-og-nefrotisk-syndrom/akutt-nyreskade",
+      "category": "Nyrefunksjon",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/nyre-og-urinveissykdommer/nyresykdommer/akutt-nyreskade-nefrittisk-syndrom-og-nefrotisk-syndrom/akutt-nyreskade"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "akutt nyreskade",
+        "AKI",
+        "acute kidney injury"
+      ],
+      "summary": "Emneoppslag om akutt nyreskade. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "N17"
+        ],
+        "icpc": [],
+        "general": false,
+        "label": "Akutt nyreskade – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "nyre"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "akutt nyreskade",
+        "AKI",
+        "acute kidney injury"
+      ]
+    },
+    {
+      "id": "folder-72210a53998e",
+      "title": "Kronisk nyresykdom – Legemiddelhåndboka",
+      "url": "https://beta.legemiddelhandboka.no/nyre-og-urinveissykdommer/nyresykdommer/kronisk-nyresykdom",
+      "category": "Nyrefunksjon",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://beta.legemiddelhandboka.no/nyre-og-urinveissykdommer/nyresykdommer/kronisk-nyresykdom"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "kronisk nyresykdom",
+        "CKD",
+        "chronic kidney disease"
+      ],
+      "summary": "Emneoppslag om kronisk nyresykdom. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "N18"
+        ],
+        "icpc": [],
+        "general": false,
+        "label": "Kronisk nyresykdom – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "nyre"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "kronisk nyresykdom",
+        "CKD",
+        "chronic kidney disease"
+      ]
+    },
+    {
+      "id": "folder-5ac53334b55a",
+      "title": "Hyperkalemi – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/ernaering-vaeskesubstitusjon-og-elektrolyttforstyrrelser/behandling-av-elektrolyttforstyrrelser/hyperkalemi",
+      "category": "Elektrolyttforstyrrelser",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/ernaering-vaeskesubstitusjon-og-elektrolyttforstyrrelser/behandling-av-elektrolyttforstyrrelser/hyperkalemi"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "hyperkalemi",
+        "hyperkalaemia"
+      ],
+      "summary": "Emneoppslag om hyperkalemi. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "E87.5"
+        ],
+        "icpc": [],
+        "general": false,
+        "label": "Hyperkalemi – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "elektrolytt"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "hyperkalemi",
+        "hyperkalaemia"
+      ]
+    },
+    {
+      "id": "folder-9dd3260e0200",
+      "title": "Hypokalemi – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/ernaering-vaeskesubstitusjon-og-elektrolyttforstyrrelser/behandling-av-elektrolyttforstyrrelser/hypokalemi",
+      "category": "Elektrolyttforstyrrelser",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/ernaering-vaeskesubstitusjon-og-elektrolyttforstyrrelser/behandling-av-elektrolyttforstyrrelser/hypokalemi"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "hypokalemi",
+        "hypokalaemia"
+      ],
+      "summary": "Emneoppslag om hypokalemi. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "E87.6"
+        ],
+        "icpc": [],
+        "general": false,
+        "label": "Hypokalemi – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "elektrolytt"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "hypokalemi",
+        "hypokalaemia"
+      ]
+    },
+    {
+      "id": "folder-d262882e8949",
+      "title": "Hyponatremi – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/ernaering-vaeskesubstitusjon-og-elektrolyttforstyrrelser/behandling-av-elektrolyttforstyrrelser/hyponatremi",
+      "category": "Elektrolyttforstyrrelser",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/ernaering-vaeskesubstitusjon-og-elektrolyttforstyrrelser/behandling-av-elektrolyttforstyrrelser/hyponatremi"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "hyponatremi",
+        "hyponatraemia"
+      ],
+      "summary": "Emneoppslag om hyponatremi. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "E87.1"
+        ],
+        "icpc": [],
+        "general": false,
+        "label": "Hyponatremi – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "elektrolytt"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "hyponatremi",
+        "hyponatraemia"
+      ]
+    },
+    {
+      "id": "folder-5187f7a0b42e",
+      "title": "Hypernatremi – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/ernaering-vaeskesubstitusjon-og-elektrolyttforstyrrelser/behandling-av-elektrolyttforstyrrelser/hypernatremi",
+      "category": "Elektrolyttforstyrrelser",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/ernaering-vaeskesubstitusjon-og-elektrolyttforstyrrelser/behandling-av-elektrolyttforstyrrelser/hypernatremi"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "hypernatremi",
+        "hypernatraemia"
+      ],
+      "summary": "Emneoppslag om hypernatremi. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "E87.0"
+        ],
+        "icpc": [],
+        "general": false,
+        "label": "Hypernatremi – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "elektrolytt"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "hypernatremi",
+        "hypernatraemia"
+      ]
+    },
+    {
+      "id": "folder-53b8cb0e6085",
+      "title": "Hypokalsemi – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/ernaering-vaeskesubstitusjon-og-elektrolyttforstyrrelser/behandling-av-elektrolyttforstyrrelser/hypokalsemi-terapi",
+      "category": "Elektrolyttforstyrrelser",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/ernaering-vaeskesubstitusjon-og-elektrolyttforstyrrelser/behandling-av-elektrolyttforstyrrelser/hypokalsemi-terapi"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "hypokalsemi",
+        "hypocalcaemia"
+      ],
+      "summary": "Emneoppslag om hypokalsemi. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [],
+        "icpc": [],
+        "general": false,
+        "label": "Hypokalsemi – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "elektrolytt"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "hypokalsemi",
+        "hypocalcaemia"
+      ]
+    },
+    {
+      "id": "folder-9233a45023ce",
+      "title": "Hyperkalsemi – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/ernaering-vaeskesubstitusjon-og-elektrolyttforstyrrelser/behandling-av-elektrolyttforstyrrelser/hyperkalsemi",
+      "category": "Elektrolyttforstyrrelser",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/ernaering-vaeskesubstitusjon-og-elektrolyttforstyrrelser/behandling-av-elektrolyttforstyrrelser/hyperkalsemi"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "hyperkalsemi",
+        "hypercalcaemia"
+      ],
+      "summary": "Emneoppslag om hyperkalsemi. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [],
+        "icpc": [],
+        "general": false,
+        "label": "Hyperkalsemi – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "elektrolytt"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "hyperkalsemi",
+        "hypercalcaemia"
+      ]
+    },
+    {
+      "id": "folder-e28fa2cbc724",
+      "title": "Hypomagnesemi – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/ernaering-vaeskesubstitusjon-og-elektrolyttforstyrrelser/behandling-av-elektrolyttforstyrrelser/hypomagnesemi",
+      "category": "Elektrolyttforstyrrelser",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/ernaering-vaeskesubstitusjon-og-elektrolyttforstyrrelser/behandling-av-elektrolyttforstyrrelser/hypomagnesemi"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "hypomagnesemi",
+        "hypomagnesaemia"
+      ],
+      "summary": "Emneoppslag om hypomagnesemi. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [],
+        "icpc": [],
+        "general": false,
+        "label": "Hypomagnesemi – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "elektrolytt"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "hypomagnesemi",
+        "hypomagnesaemia"
+      ]
+    },
+    {
+      "id": "folder-ea502268c5f6",
+      "title": "Noen midler til bruk ved nyresykdommer – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/extended/noen-midler-til-bruk-ved-nyresykdommer",
+      "category": "Nyrefunksjon",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/extended/noen-midler-til-bruk-ved-nyresykdommer"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": false,
+      "diagnosisTerms": [],
+      "summary": "Oversikt over fosfatbindere, kaliumbindere og midler ved uremisk kløe. Ikke en fullstendig CKD-MBD-retningslinje. Velg relevant legemiddelgruppe og kontroller preparatomtalen.",
+      "codes": {
+        "atc": [],
+        "icd": [],
+        "icpc": [],
+        "general": false,
+        "label": "Noen midler til bruk ved nyresykdommer – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "nyre"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "fosfatbindere",
+        "kaliumbindere",
+        "uremisk kløe"
+      ]
+    },
+    {
+      "id": "folder-ea7cc14f33fe",
+      "title": "Depresjoner – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/psykiske-lidelser/depresjoner",
+      "category": "Depresjon og antidepressiva",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/psykiske-lidelser/depresjoner"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "depresjon",
+        "depression"
+      ],
+      "summary": "Emneoppslag om depresjon. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "F32",
+          "F33"
+        ],
+        "icpc": [
+          "P76"
+        ],
+        "general": false,
+        "label": "Depresjoner – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "depresjon"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "depresjon",
+        "depression"
+      ]
+    },
+    {
+      "id": "folder-da506be4a80d",
+      "title": "Angstlidelser – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/psykiske-lidelser/angst/angstlidelser",
+      "category": "Psykiatri og psykofarmaka",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/psykiske-lidelser/angst/angstlidelser"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "angst",
+        "angstlidelse",
+        "anxiety"
+      ],
+      "summary": "Emneoppslag om angst. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "F40",
+          "F41"
+        ],
+        "icpc": [
+          "P74"
+        ],
+        "general": false,
+        "label": "Angstlidelser – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "psykiatri"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "angst",
+        "angstlidelse",
+        "anxiety"
+      ]
+    },
+    {
+      "id": "folder-c7de4adac878",
+      "title": "Psykoselidelser – Behandling med legemidler - Helsedirektoratet",
+      "url": "https://www.helsedirektoratet.no/retningslinjer/psykoselidelser-behandling/behandling-med-legemidler",
+      "category": "Psykose og antipsykotika",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.helsedirektoratet.no/retningslinjer/psykoselidelser-behandling/behandling-med-legemidler"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "psykose",
+        "schizofreni",
+        "psychosis"
+      ],
+      "summary": "Emneoppslag om psykose. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "F20",
+          "F21",
+          "F22",
+          "F23",
+          "F25",
+          "F28",
+          "F29"
+        ],
+        "icpc": [
+          "P72"
+        ],
+        "general": false,
+        "label": "Psykoselidelser – Behandling med legemidler - Helsedirektoratet",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "psykose"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "psykose",
+        "schizofreni",
+        "psychosis"
+      ]
+    },
+    {
+      "id": "folder-0bb1e26ae662",
+      "title": "Insomni – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/psykiske-lidelser/sovnvansker/insomni",
+      "category": "Psykiatri og psykofarmaka",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/psykiske-lidelser/sovnvansker/insomni"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "insomni",
+        "søvnvansker",
+        "insomnia"
+      ],
+      "summary": "Emneoppslag om insomni. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "F51.0",
+          "G47.0"
+        ],
+        "icpc": [],
+        "general": false,
+        "label": "Insomni – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "psykiatri"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "insomni",
+        "søvnvansker",
+        "insomnia"
+      ]
+    },
+    {
+      "id": "folder-1f291ade555d",
+      "title": "Avrusning fra alkohol - Helsedirektoratet",
+      "url": "https://www.helsedirektoratet.no/retningslinjer/avrusning-fra-rusmidler-og-vanedannende-legemidler/avrusning-fra-alkohol",
+      "category": "Rus og avhengighet",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.helsedirektoratet.no/retningslinjer/avrusning-fra-rusmidler-og-vanedannende-legemidler/avrusning-fra-alkohol"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "alkoholabstinens",
+        "alcohol withdrawal"
+      ],
+      "summary": "Emneoppslag om alkoholabstinens. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "F10.3",
+          "F10.4"
+        ],
+        "icpc": [],
+        "general": false,
+        "label": "Avrusning fra alkohol - Helsedirektoratet",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "rus"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "alkoholabstinens",
+        "alcohol withdrawal"
+      ]
+    },
+    {
+      "id": "folder-356c88ff63be",
+      "title": "Co-analgetika – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/extended/smerter/hovedgrupper-av-analgetika/co-analgetika",
+      "category": "Smerte og opioider",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/extended/smerter/hovedgrupper-av-analgetika/co-analgetika"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "nevropatisk smerte",
+        "coanalgetika"
+      ],
+      "summary": "Emneoppslag om nevropatisk smerte. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [],
+        "icpc": [],
+        "general": false,
+        "label": "Co-analgetika – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "smerte"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "nevropatisk smerte",
+        "coanalgetika"
+      ]
+    },
+    {
+      "id": "folder-691e76f57b69",
+      "title": "Fibromyalgi - Langvarige smerter - Helsenorge",
+      "url": "https://www.helsenorge.no/sykdom/muskel-og-skjelett/fibromyalgi",
+      "category": "Revmatologi",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.helsenorge.no/sykdom/muskel-og-skjelett/fibromyalgi"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "fibromyalgi",
+        "fibromyalgia"
+      ],
+      "summary": "Pasientinformasjon om fibromyalgi. Ikke en doseringsveileder.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "M79.7"
+        ],
+        "icpc": [],
+        "general": false,
+        "label": "Fibromyalgi - Langvarige smerter - Helsenorge",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "revmatologi"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "fibromyalgi",
+        "fibromyalgia"
+      ]
+    },
+    {
+      "id": "folder-62472dee0e6e",
+      "title": "Psoriasisartritt – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/muskel-og-skjelettsykdommer/betennelsesaktige-revmatiske-sykdommer/spondylartrittsykdommer-sp-a/psoriasisartritt",
+      "category": "Revmatologi",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/muskel-og-skjelettsykdommer/betennelsesaktige-revmatiske-sykdommer/spondylartrittsykdommer-sp-a/psoriasisartritt"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "psoriasisartritt",
+        "psoriatic arthritis"
+      ],
+      "summary": "Emneoppslag om psoriasisartritt. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "M07.0",
+          "M07.1",
+          "M07.2",
+          "M07.3",
+          "L40.5"
+        ],
+        "icpc": [],
+        "general": false,
+        "label": "Psoriasisartritt – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "revmatologi"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "psoriasisartritt",
+        "psoriatic arthritis"
+      ]
+    },
+    {
+      "id": "folder-ff2861b8432f",
+      "title": "Ankyloserende spondyloartritt (AS, Bekhterevs sykdom) – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/muskel-og-skjelettsykdommer/betennelsesaktige-revmatiske-sykdommer/spondylartrittsykdommer-sp-a/ankyloserende-spondyloartritt-as-bekhterevs-sykdom",
+      "category": "Revmatologi",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/muskel-og-skjelettsykdommer/betennelsesaktige-revmatiske-sykdommer/spondylartrittsykdommer-sp-a/ankyloserende-spondyloartritt-as-bekhterevs-sykdom"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "ankyloserende spondylitt",
+        "Bekhterev"
+      ],
+      "summary": "Emneoppslag om ankyloserende spondylitt. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "M45"
+        ],
+        "icpc": [],
+        "general": false,
+        "label": "Ankyloserende spondyloartritt (AS, Bekhterevs sykdom) – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "revmatologi"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "ankyloserende spondylitt",
+        "Bekhterev"
+      ]
+    },
+    {
+      "id": "folder-f6ae2c0396b7",
+      "title": "Polymyalgia rheumatica (PMR) – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/extended/muskel-og-skjelettsykdommer/betennelsesaktige-revmatiske-sykdommer/polymyalgia-rheumatica-pmr",
+      "category": "Revmatologi",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/extended/muskel-og-skjelettsykdommer/betennelsesaktige-revmatiske-sykdommer/polymyalgia-rheumatica-pmr"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "polymyalgia rheumatica",
+        "PMR"
+      ],
+      "summary": "Emneoppslag om polymyalgia rheumatica. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "M35.3"
+        ],
+        "icpc": [],
+        "general": false,
+        "label": "Polymyalgia rheumatica (PMR) – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "revmatologi"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "polymyalgia rheumatica",
+        "PMR"
+      ]
+    },
+    {
+      "id": "folder-e0e224c24182",
+      "title": "Krystallartritter – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/extended/muskel-og-skjelettsykdommer/betennelsesaktige-revmatiske-sykdommer/krystallartritter",
+      "category": "Revmatologi",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/extended/muskel-og-skjelettsykdommer/betennelsesaktige-revmatiske-sykdommer/krystallartritter"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "urinsyregikt",
+        "gout",
+        "krystallartritt"
+      ],
+      "summary": "Emneoppslag om urinsyregikt. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "M10",
+          "M11"
+        ],
+        "icpc": [
+          "T92"
+        ],
+        "general": false,
+        "label": "Krystallartritter – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "revmatologi"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "urinsyregikt",
+        "gout",
+        "krystallartritt"
+      ]
+    },
+    {
+      "id": "folder-19931ef3de55",
+      "title": "Systemisk lupus erythematosus (SLE) – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/muskel-og-skjelettsykdommer/betennelsesaktige-revmatiske-sykdommer/systemiske-bindevevssykdommer/systemisk-lupus-erythematosus-sle",
+      "category": "Revmatologi",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/muskel-og-skjelettsykdommer/betennelsesaktige-revmatiske-sykdommer/systemiske-bindevevssykdommer/systemisk-lupus-erythematosus-sle"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "SLE",
+        "systemisk lupus erythematosus"
+      ],
+      "summary": "Emneoppslag om SLE. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "M32"
+        ],
+        "icpc": [],
+        "general": false,
+        "label": "Systemisk lupus erythematosus (SLE) – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "revmatologi"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "SLE",
+        "systemisk lupus erythematosus"
+      ]
+    },
+    {
+      "id": "folder-4a335083fb07",
+      "title": "Primært Sjögrens syndrom – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/muskel-og-skjelettsykdommer/betennelsesaktige-revmatiske-sykdommer/systemiske-bindevevssykdommer/primaert-sjoegrens-syndrom",
+      "category": "Revmatologi",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/muskel-og-skjelettsykdommer/betennelsesaktige-revmatiske-sykdommer/systemiske-bindevevssykdommer/primaert-sjoegrens-syndrom"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "Sjøgrens syndrom",
+        "Sjögren"
+      ],
+      "summary": "Emneoppslag om Sjøgrens syndrom. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "M35.0"
+        ],
+        "icpc": [],
+        "general": false,
+        "label": "Primært Sjögrens syndrom – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "revmatologi"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "Sjøgrens syndrom",
+        "Sjögren"
+      ]
+    },
+    {
+      "id": "folder-91ae1247169c",
+      "title": "Andre systemiske bindevevssykdommer – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/muskel-og-skjelettsykdommer/betennelsesaktige-revmatiske-sykdommer/systemiske-bindevevssykdommer/andre-systemiske-bindevevssykdommer",
+      "category": "Revmatologi",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/muskel-og-skjelettsykdommer/betennelsesaktige-revmatiske-sykdommer/systemiske-bindevevssykdommer/andre-systemiske-bindevevssykdommer"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "systemisk sklerose",
+        "myositt",
+        "blandet bindevevssykdom"
+      ],
+      "summary": "Emneoppslag om systemisk sklerose. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "M33",
+          "M34",
+          "M35.1"
+        ],
+        "icpc": [],
+        "general": false,
+        "label": "Andre systemiske bindevevssykdommer – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "revmatologi"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "systemisk sklerose",
+        "myositt",
+        "blandet bindevevssykdom"
+      ]
+    },
+    {
+      "id": "folder-0f644b7b81ba",
+      "title": "Migrene – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/nevrologiske-sykdommer/hodepine-og-ansiktssmerter/migrene",
+      "category": "Nevrologi",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/nevrologiske-sykdommer/hodepine-og-ansiktssmerter/migrene"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "migrene",
+        "migraine"
+      ],
+      "summary": "Emneoppslag om migrene. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "G43"
+        ],
+        "icpc": [
+          "N89"
+        ],
+        "general": false,
+        "label": "Migrene – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "nevrologi"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "migrene",
+        "migraine"
+      ]
+    },
+    {
+      "id": "folder-94a000d4a29e",
+      "title": "Klasehodepine («Cluster headache», Hortons hodepine) – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/extended/nevrologiske-sykdommer/hodepine-og-ansiktssmerter/klasehodepine-cluster-headache-hortons-hodepine",
+      "category": "Nevrologi",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/extended/nevrologiske-sykdommer/hodepine-og-ansiktssmerter/klasehodepine-cluster-headache-hortons-hodepine"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "klasehodepine",
+        "cluster headache"
+      ],
+      "summary": "Emneoppslag om klasehodepine. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "G44.0"
+        ],
+        "icpc": [],
+        "general": false,
+        "label": "Klasehodepine («Cluster headache», Hortons hodepine) – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "nevrologi"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "klasehodepine",
+        "cluster headache"
+      ]
+    },
+    {
+      "id": "folder-949bfd8e2dbb",
+      "title": "Trigeminusnevralgi – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/extended/nevrologiske-sykdommer/hodepine-og-ansiktssmerter/trigeminusnevralgi",
+      "category": "Nevrologi",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/extended/nevrologiske-sykdommer/hodepine-og-ansiktssmerter/trigeminusnevralgi"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "trigeminusnevralgi",
+        "trigeminal neuralgia"
+      ],
+      "summary": "Emneoppslag om trigeminusnevralgi. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "G50.0"
+        ],
+        "icpc": [],
+        "general": false,
+        "label": "Trigeminusnevralgi – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "nevrologi"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "trigeminusnevralgi",
+        "trigeminal neuralgia"
+      ]
+    },
+    {
+      "id": "folder-6b6c35a515fc",
+      "title": "Smerter – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/extended/smerter",
+      "category": "Smerte og opioider",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/extended/smerter"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "smerter",
+        "pain"
+      ],
+      "summary": "Emneoppslag om smerter. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "R52"
+        ],
+        "icpc": [],
+        "general": false,
+        "label": "Smerter – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "smerte"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "smerter",
+        "pain"
+      ]
+    },
+    {
+      "id": "folder-9db965b28c59",
+      "title": "Dyp venetrombose (DVT) – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/blodsykdommer/tromboemboliske-tilstander/venos-trombose/dyp-venetrombose-dvt",
+      "category": "Antikoagulasjon og trombose",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/blodsykdommer/tromboemboliske-tilstander/venos-trombose/dyp-venetrombose-dvt"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "dyp venetrombose",
+        "DVT"
+      ],
+      "summary": "Emneoppslag om dyp venetrombose. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "I80.1",
+          "I80.2"
+        ],
+        "icpc": [],
+        "general": false,
+        "label": "Dyp venetrombose (DVT) – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "trombose"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "dyp venetrombose",
+        "DVT"
+      ]
+    },
+    {
+      "id": "folder-8484fcd0e652",
+      "title": "Lungeembolisme (LE) – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/blodsykdommer/tromboemboliske-tilstander/venos-trombose/lungeembolisme-le",
+      "category": "Antikoagulasjon og trombose",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/blodsykdommer/tromboemboliske-tilstander/venos-trombose/lungeembolisme-le"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "lungeemboli",
+        "pulmonary embolism"
+      ],
+      "summary": "Emneoppslag om lungeemboli. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "I26"
+        ],
+        "icpc": [
+          "K93"
+        ],
+        "general": false,
+        "label": "Lungeembolisme (LE) – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "trombose"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "lungeemboli",
+        "pulmonary embolism"
+      ]
+    },
+    {
+      "id": "folder-a6acb7e15f5c",
+      "title": "Prostatahyperplasi (PHH) – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/nyre-og-urinveissykdommer/blaerefunksjonsforstyrrelser/prostatahyperplasi",
+      "category": "Urologi",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/nyre-og-urinveissykdommer/blaerefunksjonsforstyrrelser/prostatahyperplasi"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "prostatahyperplasi",
+        "BPH"
+      ],
+      "summary": "Emneoppslag om prostatahyperplasi. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "N40"
+        ],
+        "icpc": [
+          "Y85"
+        ],
+        "general": false,
+        "label": "Prostatahyperplasi (PHH) – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "urologi"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "prostatahyperplasi",
+        "BPH"
+      ]
+    },
+    {
+      "id": "folder-33e3fa89ee66",
+      "title": "Imperiøs vannlating og urgeinkontinens – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/extended/nyre-og-urinveissykdommer/blaerefunksjonsforstyrrelser/imperios-vannlating-og-urgeinkontinens",
+      "category": "Urologi",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/extended/nyre-og-urinveissykdommer/blaerefunksjonsforstyrrelser/imperios-vannlating-og-urgeinkontinens"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "urgeinkontinens",
+        "overaktiv blære"
+      ],
+      "summary": "Emneoppslag om urgeinkontinens. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [],
+        "icpc": [],
+        "general": false,
+        "label": "Imperiøs vannlating og urgeinkontinens – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "urologi"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "urgeinkontinens",
+        "overaktiv blære"
+      ]
+    },
+    {
+      "id": "folder-882831a42f40",
+      "title": "Stressinkontinens – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/nyre-og-urinveissykdommer/blaerefunksjonsforstyrrelser/stressinkontinens",
+      "category": "Urologi",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/nyre-og-urinveissykdommer/blaerefunksjonsforstyrrelser/stressinkontinens"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "stressinkontinens"
+      ],
+      "summary": "Emneoppslag om stressinkontinens. Bruk kildens avgrensning, pasientgruppe og behandlingssituasjon ved videre vurdering.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "N39.3"
+        ],
+        "icpc": [],
+        "general": false,
+        "label": "Stressinkontinens – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "urologi"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "stressinkontinens"
+      ]
+    },
+    {
+      "id": "folder-5270898c4a24",
+      "title": "Beinskjørhet (osteoporose) - Helsenorge",
+      "url": "https://www.helsenorge.no/sykdom/muskel-og-skjelett/benskjorhet-osteoporose",
+      "category": "Osteoporose",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.helsenorge.no/sykdom/muskel-og-skjelett/benskjorhet-osteoporose"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "osteoporose",
+        "osteoporosis"
+      ],
+      "summary": "Pasientinformasjon om osteoporose. Ikke en doseringsveileder.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "M80",
+          "M81"
+        ],
+        "icpc": [
+          "L95"
+        ],
+        "general": false,
+        "label": "Beinskjørhet (osteoporose) - Helsenorge",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "osteoporose"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "osteoporose",
+        "osteoporosis"
+      ]
+    },
+    {
+      "id": "folder-c6ab7c42195c",
+      "title": "Tabell: Insulinpreparater – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/insulinpreparater",
+      "category": "Diabetes",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/insulinpreparater"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": false,
+      "diagnosisTerms": [],
+      "summary": "Legemiddel-/gruppeomtale: insulin. Kontroller indikasjon, legemiddelform og gjeldende preparatomtale.",
+      "codes": {
+        "atc": [
+          "A10A"
+        ],
+        "icd": [],
+        "icpc": [],
+        "general": false,
+        "label": "Tabell: Insulinpreparater – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "diabetes"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "insulin"
+      ]
+    },
+    {
+      "id": "folder-c869172bbf93",
+      "title": "Metformin – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/virkestoff/metformin",
+      "category": "Diabetes",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/virkestoff/metformin"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": false,
+      "diagnosisTerms": [],
+      "summary": "Legemiddel-/gruppeomtale: metformin, Glucophage. Kontroller indikasjon, legemiddelform og gjeldende preparatomtale.",
+      "codes": {
+        "atc": [
+          "A10BA02"
+        ],
+        "icd": [],
+        "icpc": [],
+        "general": false,
+        "label": "Metformin – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "diabetes"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "metformin",
+        "Glucophage"
+      ]
+    },
+    {
+      "id": "folder-5968f2f7ce39",
+      "title": "SGLT2-hemmere (glifloziner) – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/sglt-2-hemmere-glifloziner",
+      "category": "Diabetes",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/sglt-2-hemmere-glifloziner"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": false,
+      "diagnosisTerms": [],
+      "summary": "Legemiddel-/gruppeomtale: SGLT2, gliflozin. Kontroller indikasjon, legemiddelform og gjeldende preparatomtale.",
+      "codes": {
+        "atc": [
+          "A10BK"
+        ],
+        "icd": [],
+        "icpc": [],
+        "general": false,
+        "label": "SGLT2-hemmere (glifloziner) – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "diabetes"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "SGLT2",
+        "gliflozin"
+      ]
+    },
+    {
+      "id": "folder-d0818b4499fb",
+      "title": "Gliptiner (DPP-4-hemmere) – Legemiddelhåndboka",
+      "url": "https://beta.legemiddelhandboka.no/extended/virkestoff/gliptiner-dpp-4-hemmere",
+      "category": "Diabetes",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://beta.legemiddelhandboka.no/extended/virkestoff/gliptiner-dpp-4-hemmere"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": false,
+      "diagnosisTerms": [],
+      "summary": "Legemiddel-/gruppeomtale: DPP-4, gliptin. Kontroller indikasjon, legemiddelform og gjeldende preparatomtale.",
+      "codes": {
+        "atc": [
+          "A10BH"
+        ],
+        "icd": [],
+        "icpc": [],
+        "general": false,
+        "label": "Gliptiner (DPP-4-hemmere) – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "diabetes"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "DPP-4",
+        "gliptin"
+      ]
+    },
+    {
+      "id": "folder-ceca30b1f0cb",
+      "title": "Sulfonylureaderivater – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/extended/sulfonylureaderivater",
+      "category": "Diabetes",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/extended/sulfonylureaderivater"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": false,
+      "diagnosisTerms": [],
+      "summary": "Legemiddel-/gruppeomtale: sulfonylurea. Kontroller indikasjon, legemiddelform og gjeldende preparatomtale.",
+      "codes": {
+        "atc": [
+          "A10BB"
+        ],
+        "icd": [],
+        "icpc": [],
+        "general": false,
+        "label": "Sulfonylureaderivater – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "diabetes"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "sulfonylurea"
+      ]
+    },
+    {
+      "id": "folder-a73c6656fa38",
+      "title": "Tioamidtyreostatika – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/extended/tioamidtyreostatika",
+      "category": "Endokrine sykdommer",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/extended/tioamidtyreostatika"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": false,
+      "diagnosisTerms": [],
+      "summary": "Legemiddel-/gruppeomtale: tyreostatika, karbimazol. Kontroller indikasjon, legemiddelform og gjeldende preparatomtale.",
+      "codes": {
+        "atc": [
+          "H03BA",
+          "H03BB"
+        ],
+        "icd": [],
+        "icpc": [],
+        "general": false,
+        "label": "Tioamidtyreostatika – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "endokrin"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "tyreostatika",
+        "karbimazol",
+        "propyltiouracil"
+      ]
+    },
+    {
+      "id": "folder-693228f83d2b",
+      "title": "Angiotensinkonverterende enzymhemmere – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/extended/virkestoff/angiotensinkonverterende-enzymhemmere",
+      "category": "Blodtrykk",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/extended/virkestoff/angiotensinkonverterende-enzymhemmere"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": false,
+      "diagnosisTerms": [],
+      "summary": "Legemiddel-/gruppeomtale: ACE-hemmer. Kontroller indikasjon, legemiddelform og gjeldende preparatomtale.",
+      "codes": {
+        "atc": [
+          "C09AA"
+        ],
+        "icd": [],
+        "icpc": [],
+        "general": false,
+        "label": "Angiotensinkonverterende enzymhemmere – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "hypertensjon"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "ACE-hemmer"
+      ]
+    },
+    {
+      "id": "folder-9c2f732622a8",
+      "title": "Angiotensin II-reseptorantagonister – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/extended/virkestoff/angiotensin-ii-reseptorantagonister",
+      "category": "Blodtrykk",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/extended/virkestoff/angiotensin-ii-reseptorantagonister"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": false,
+      "diagnosisTerms": [],
+      "summary": "Legemiddel-/gruppeomtale: angiotensinreseptorblokker, ARB. Kontroller indikasjon, legemiddelform og gjeldende preparatomtale.",
+      "codes": {
+        "atc": [
+          "C09CA"
+        ],
+        "icd": [],
+        "icpc": [],
+        "general": false,
+        "label": "Angiotensin II-reseptorantagonister – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "hypertensjon"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "angiotensinreseptorblokker",
+        "ARB"
+      ]
+    },
+    {
+      "id": "folder-b42fd2fabc29",
+      "title": "Amlodipin – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/extended/virkestoff/amlodipin",
+      "category": "Blodtrykk",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/extended/virkestoff/amlodipin"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": false,
+      "diagnosisTerms": [],
+      "summary": "Legemiddel-/gruppeomtale: amlodipin, Norvasc. Kontroller indikasjon, legemiddelform og gjeldende preparatomtale.",
+      "codes": {
+        "atc": [
+          "C08CA01"
+        ],
+        "icd": [],
+        "icpc": [],
+        "general": false,
+        "label": "Amlodipin – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "hypertensjon"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "amlodipin",
+        "Norvasc"
+      ]
+    },
+    {
+      "id": "folder-07b0a804d2f9",
+      "title": "Furosemid – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/furosemid",
+      "category": "Hjertesvikt",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/furosemid"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": false,
+      "diagnosisTerms": [],
+      "summary": "Legemiddel-/gruppeomtale: furosemid, Furix. Kontroller indikasjon, legemiddelform og gjeldende preparatomtale.",
+      "codes": {
+        "atc": [
+          "C03CA01"
+        ],
+        "icd": [],
+        "icpc": [],
+        "general": false,
+        "label": "Furosemid – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "hjertesvikt"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "furosemid",
+        "Furix"
+      ]
+    },
+    {
+      "id": "folder-6be2789cd332",
+      "title": "Bumetanid – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/bumetanid",
+      "category": "Hjertesvikt",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/bumetanid"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": false,
+      "diagnosisTerms": [],
+      "summary": "Legemiddel-/gruppeomtale: bumetanid, Burinex. Kontroller indikasjon, legemiddelform og gjeldende preparatomtale.",
+      "codes": {
+        "atc": [
+          "C03CA02"
+        ],
+        "icd": [],
+        "icpc": [],
+        "general": false,
+        "label": "Bumetanid – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "hjertesvikt"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "bumetanid",
+        "Burinex"
+      ]
+    },
+    {
+      "id": "folder-00604878ab7e",
+      "title": "Spironolakton – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/spironolakton",
+      "category": "Hjertesvikt",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/spironolakton"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": false,
+      "diagnosisTerms": [],
+      "summary": "Legemiddel-/gruppeomtale: spironolakton, Spirix. Kontroller indikasjon, legemiddelform og gjeldende preparatomtale.",
+      "codes": {
+        "atc": [
+          "C03DA01"
+        ],
+        "icd": [],
+        "icpc": [],
+        "general": false,
+        "label": "Spironolakton – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "hjertesvikt"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "spironolakton",
+        "Spirix"
+      ]
+    },
+    {
+      "id": "folder-43d585f4e071",
+      "title": "Eplerenon – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/eplerenon",
+      "category": "Hjertesvikt",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/eplerenon"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": false,
+      "diagnosisTerms": [],
+      "summary": "Legemiddel-/gruppeomtale: eplerenon, Inspra. Kontroller indikasjon, legemiddelform og gjeldende preparatomtale.",
+      "codes": {
+        "atc": [
+          "C03DA04"
+        ],
+        "icd": [],
+        "icpc": [],
+        "general": false,
+        "label": "Eplerenon – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "hjertesvikt"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "eplerenon",
+        "Inspra"
+      ]
+    },
+    {
+      "id": "folder-8335b6d9ba5c",
+      "title": "Finerenon – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/finerenon",
+      "category": "Nyrefunksjon",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/finerenon"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": false,
+      "diagnosisTerms": [],
+      "summary": "Legemiddel-/gruppeomtale: finerenon, Kerendia. Kontroller indikasjon, legemiddelform og gjeldende preparatomtale.",
+      "codes": {
+        "atc": [
+          "C03DA05"
+        ],
+        "icd": [],
+        "icpc": [],
+        "general": false,
+        "label": "Finerenon – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "nyre"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "finerenon",
+        "Kerendia"
+      ]
+    },
+    {
+      "id": "folder-832b1db6326e",
+      "title": "Sakubitril-valsartan – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/sakubitril-valsartan",
+      "category": "Hjertesvikt",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/sakubitril-valsartan"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": false,
+      "diagnosisTerms": [],
+      "summary": "Legemiddel-/gruppeomtale: sakubitril valsartan, Entresto. Kontroller indikasjon, legemiddelform og gjeldende preparatomtale.",
+      "codes": {
+        "atc": [
+          "C09DX04"
+        ],
+        "icd": [],
+        "icpc": [],
+        "general": false,
+        "label": "Sakubitril-valsartan – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "hjertesvikt"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "sakubitril valsartan",
+        "Entresto"
+      ]
+    },
+    {
+      "id": "folder-c01fd8f1f368",
+      "title": "Metoprolol – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/metoprolol",
+      "category": "Hjerte og kar",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/metoprolol"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": false,
+      "diagnosisTerms": [],
+      "summary": "Legemiddel-/gruppeomtale: metoprolol, Selo-Zok. Kontroller indikasjon, legemiddelform og gjeldende preparatomtale.",
+      "codes": {
+        "atc": [
+          "C07AB02"
+        ],
+        "icd": [],
+        "icpc": [],
+        "general": false,
+        "label": "Metoprolol – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "hjerte"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "metoprolol",
+        "Selo-Zok"
+      ]
+    },
+    {
+      "id": "folder-323b7f68cdb9",
+      "title": "Bisoprolol – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/bisoprolol",
+      "category": "Hjerte og kar",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/bisoprolol"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": false,
+      "diagnosisTerms": [],
+      "summary": "Legemiddel-/gruppeomtale: bisoprolol, Emconcor. Kontroller indikasjon, legemiddelform og gjeldende preparatomtale.",
+      "codes": {
+        "atc": [
+          "C07AB07"
+        ],
+        "icd": [],
+        "icpc": [],
+        "general": false,
+        "label": "Bisoprolol – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "hjerte"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "bisoprolol",
+        "Emconcor"
+      ]
+    },
+    {
+      "id": "folder-c742c0682505",
+      "title": "Digoksin – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/digoksin",
+      "category": "Hjerte og kar",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/digoksin"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": false,
+      "diagnosisTerms": [],
+      "summary": "Legemiddel-/gruppeomtale: digoksin, digoxin. Kontroller indikasjon, legemiddelform og gjeldende preparatomtale.",
+      "codes": {
+        "atc": [
+          "C01AA05"
+        ],
+        "icd": [],
+        "icpc": [],
+        "general": false,
+        "label": "Digoksin – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "hjerte"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "digoksin",
+        "digoxin"
+      ]
+    },
+    {
+      "id": "folder-ec0e7ed2135c",
+      "title": "Flekainid – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/flekainid",
+      "category": "Atrieflimmer",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/flekainid"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": false,
+      "diagnosisTerms": [],
+      "summary": "Legemiddel-/gruppeomtale: flekainid, Tambocor. Kontroller indikasjon, legemiddelform og gjeldende preparatomtale.",
+      "codes": {
+        "atc": [
+          "C01BC04"
+        ],
+        "icd": [],
+        "icpc": [],
+        "general": false,
+        "label": "Flekainid – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "af"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "flekainid",
+        "Tambocor"
+      ]
+    },
+    {
+      "id": "folder-a1d92000d14d",
+      "title": "Amiodaron – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/amiodaron",
+      "category": "Atrieflimmer",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/amiodaron"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": false,
+      "diagnosisTerms": [],
+      "summary": "Legemiddel-/gruppeomtale: amiodaron, Cordarone. Kontroller indikasjon, legemiddelform og gjeldende preparatomtale.",
+      "codes": {
+        "atc": [
+          "C01BD01"
+        ],
+        "icd": [],
+        "icpc": [],
+        "general": false,
+        "label": "Amiodaron – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "af"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "amiodaron",
+        "Cordarone"
+      ]
+    },
+    {
+      "id": "folder-7ec9050f2e36",
+      "title": "Dronedaron – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/dronedaron",
+      "category": "Atrieflimmer",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/dronedaron"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": false,
+      "diagnosisTerms": [],
+      "summary": "Legemiddel-/gruppeomtale: dronedaron, Multaq. Kontroller indikasjon, legemiddelform og gjeldende preparatomtale.",
+      "codes": {
+        "atc": [
+          "C01BD07"
+        ],
+        "icd": [],
+        "icpc": [],
+        "general": false,
+        "label": "Dronedaron – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "af"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "dronedaron",
+        "Multaq"
+      ]
+    },
+    {
+      "id": "folder-66d86b64f7b6",
+      "title": "Sotalol – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/sotalol",
+      "category": "Atrieflimmer",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/sotalol"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": false,
+      "diagnosisTerms": [],
+      "summary": "Legemiddel-/gruppeomtale: sotalol. Kontroller indikasjon, legemiddelform og gjeldende preparatomtale.",
+      "codes": {
+        "atc": [
+          "C07AA07"
+        ],
+        "icd": [],
+        "icpc": [],
+        "general": false,
+        "label": "Sotalol – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "af"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "sotalol"
+      ]
+    },
+    {
+      "id": "folder-e66982994daa",
+      "title": "Rivaroksaban – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/rivaroksaban",
+      "category": "Antikoagulasjon og trombose",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/rivaroksaban"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": false,
+      "diagnosisTerms": [],
+      "summary": "Legemiddel-/gruppeomtale: rivaroksaban, Xarelto. Kontroller indikasjon, legemiddelform og gjeldende preparatomtale.",
+      "codes": {
+        "atc": [
+          "B01AF01"
+        ],
+        "icd": [],
+        "icpc": [],
+        "general": false,
+        "label": "Rivaroksaban – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "trombose"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "rivaroksaban",
+        "Xarelto"
+      ]
+    },
+    {
+      "id": "folder-f2f382a5599a",
+      "title": "Edoksaban – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/edoksaban",
+      "category": "Antikoagulasjon og trombose",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/edoksaban"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": false,
+      "diagnosisTerms": [],
+      "summary": "Legemiddel-/gruppeomtale: edoksaban, Lixiana. Kontroller indikasjon, legemiddelform og gjeldende preparatomtale.",
+      "codes": {
+        "atc": [
+          "B01AF03"
+        ],
+        "icd": [],
+        "icpc": [],
+        "general": false,
+        "label": "Edoksaban – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "trombose"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "edoksaban",
+        "Lixiana"
+      ]
+    },
+    {
+      "id": "folder-77bca31c4a17",
+      "title": "Dabigatran – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/dabigatran",
+      "category": "Antikoagulasjon og trombose",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/dabigatran"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": false,
+      "diagnosisTerms": [],
+      "summary": "Legemiddel-/gruppeomtale: dabigatran, Pradaxa. Kontroller indikasjon, legemiddelform og gjeldende preparatomtale.",
+      "codes": {
+        "atc": [
+          "B01AE07"
+        ],
+        "icd": [],
+        "icpc": [],
+        "general": false,
+        "label": "Dabigatran – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "trombose"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "dabigatran",
+        "Pradaxa"
+      ]
+    },
+    {
+      "id": "folder-3b9fe73cdf78",
+      "title": "Warfarin – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/warfarin",
+      "category": "Antikoagulasjon og trombose",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/warfarin"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": false,
+      "diagnosisTerms": [],
+      "summary": "Legemiddel-/gruppeomtale: warfarin, Marevan. Kontroller indikasjon, legemiddelform og gjeldende preparatomtale.",
+      "codes": {
+        "atc": [
+          "B01AA03"
+        ],
+        "icd": [],
+        "icpc": [],
+        "general": false,
+        "label": "Warfarin – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "trombose"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "warfarin",
+        "Marevan"
+      ]
+    },
+    {
+      "id": "folder-56430c18a063",
+      "title": "Acetylsalisylsyre – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/virkestoff/acetylsalisylsyre",
+      "category": "Hjerte og kar",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/virkestoff/acetylsalisylsyre"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": false,
+      "diagnosisTerms": [],
+      "summary": "Legemiddel-/gruppeomtale: acetylsalisylsyre, ASA. Kontroller indikasjon, legemiddelform og gjeldende preparatomtale.",
+      "codes": {
+        "atc": [
+          "B01AC06"
+        ],
+        "icd": [],
+        "icpc": [],
+        "general": false,
+        "label": "Acetylsalisylsyre – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "hjerte"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "acetylsalisylsyre",
+        "ASA",
+        "Albyl-E",
+        "platehemmer"
+      ]
+    },
+    {
+      "id": "folder-243cfa8c6f3a",
+      "title": "Klopidogrel – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/extended/virkestoff/klopidogrel",
+      "category": "Hjerte og kar",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/extended/virkestoff/klopidogrel"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": false,
+      "diagnosisTerms": [],
+      "summary": "Legemiddel-/gruppeomtale: klopidogrel, Plavix. Kontroller indikasjon, legemiddelform og gjeldende preparatomtale.",
+      "codes": {
+        "atc": [
+          "B01AC04"
+        ],
+        "icd": [],
+        "icpc": [],
+        "general": false,
+        "label": "Klopidogrel – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "hjerte"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "klopidogrel",
+        "Plavix",
+        "platehemmer"
+      ]
+    },
+    {
+      "id": "folder-17855b260e3d",
+      "title": "Tikagrelor – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/extended/virkestoff/tikagrelor",
+      "category": "Hjerte og kar",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/extended/virkestoff/tikagrelor"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": false,
+      "diagnosisTerms": [],
+      "summary": "Legemiddel-/gruppeomtale: tikagrelor, Brilique. Kontroller indikasjon, legemiddelform og gjeldende preparatomtale.",
+      "codes": {
+        "atc": [
+          "B01AC24"
+        ],
+        "icd": [],
+        "icpc": [],
+        "general": false,
+        "label": "Tikagrelor – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "hjerte"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "tikagrelor",
+        "Brilique",
+        "platehemmer"
+      ]
+    },
+    {
+      "id": "folder-361723a4c0d8",
+      "title": "Prasugrel – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/extended/prasugrel",
+      "category": "Hjerte og kar",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/extended/prasugrel"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": false,
+      "diagnosisTerms": [],
+      "summary": "Legemiddel-/gruppeomtale: prasugrel, Efient. Kontroller indikasjon, legemiddelform og gjeldende preparatomtale.",
+      "codes": {
+        "atc": [
+          "B01AC22"
+        ],
+        "icd": [],
+        "icpc": [],
+        "general": false,
+        "label": "Prasugrel – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "hjerte"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "prasugrel",
+        "Efient",
+        "platehemmer"
+      ]
+    },
+    {
+      "id": "folder-835c4085296f",
+      "title": "Statiner – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/virkestoff/statiner",
+      "category": "Lipider",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/virkestoff/statiner"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": false,
+      "diagnosisTerms": [],
+      "summary": "Legemiddel-/gruppeomtale: statiner, statin. Kontroller indikasjon, legemiddelform og gjeldende preparatomtale.",
+      "codes": {
+        "atc": [
+          "C10AA"
+        ],
+        "icd": [],
+        "icpc": [],
+        "general": false,
+        "label": "Statiner – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "lipid"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "statiner",
+        "statin"
+      ]
+    },
+    {
+      "id": "folder-b1814566c586",
+      "title": "Ezetimib – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/ezetimib",
+      "category": "Lipider",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/ezetimib"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": false,
+      "diagnosisTerms": [],
+      "summary": "Legemiddel-/gruppeomtale: ezetimib, Ezetrol. Kontroller indikasjon, legemiddelform og gjeldende preparatomtale.",
+      "codes": {
+        "atc": [
+          "C10AX09"
+        ],
+        "icd": [],
+        "icpc": [],
+        "general": false,
+        "label": "Ezetimib – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "lipid"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "ezetimib",
+        "Ezetrol"
+      ]
+    },
+    {
+      "id": "folder-4ba409a5ea59",
+      "title": "PCSK9-hemmere – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/extended/virkestoff/pcsk-9-hemmere",
+      "category": "Lipider",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/extended/virkestoff/pcsk-9-hemmere"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": false,
+      "diagnosisTerms": [],
+      "summary": "Legemiddel-/gruppeomtale: alirokumab, evolokumab. Kontroller indikasjon, legemiddelform og gjeldende preparatomtale.",
+      "codes": {
+        "atc": [
+          "C10AX13",
+          "C10AX14"
+        ],
+        "icd": [],
+        "icpc": [],
+        "general": false,
+        "label": "PCSK9-hemmere – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "lipid"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "alirokumab",
+        "evolokumab",
+        "PCSK9"
+      ]
+    },
+    {
+      "id": "folder-c1ca5d12904a",
+      "title": "Bempedoinsyre – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/extended/virkestoff/bempedoinsyre",
+      "category": "Lipider",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/extended/virkestoff/bempedoinsyre"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": false,
+      "diagnosisTerms": [],
+      "summary": "Legemiddel-/gruppeomtale: bempedoinsyre, Nilemdo. Kontroller indikasjon, legemiddelform og gjeldende preparatomtale.",
+      "codes": {
+        "atc": [
+          "C10AX15"
+        ],
+        "icd": [],
+        "icpc": [],
+        "general": false,
+        "label": "Bempedoinsyre – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "lipid"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "bempedoinsyre",
+        "Nilemdo"
+      ]
+    },
+    {
+      "id": "folder-c7cde6ca71d8",
+      "title": "Protonpumpehemmere – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/protonpumpehemmere",
+      "category": "Refluks og syrehemming",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/protonpumpehemmere"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": false,
+      "diagnosisTerms": [],
+      "summary": "Legemiddel-/gruppeomtale: protonpumpehemmer, PPI. Kontroller indikasjon, legemiddelform og gjeldende preparatomtale.",
+      "codes": {
+        "atc": [
+          "A02BC"
+        ],
+        "icd": [],
+        "icpc": [],
+        "general": false,
+        "label": "Protonpumpehemmere – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "refluks"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "protonpumpehemmer",
+        "PPI"
+      ]
+    },
+    {
+      "id": "folder-cf40db41df6e",
+      "title": "Gentamicin – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/extended/virkestoff/gentamicin",
+      "category": "Infeksjon og antibiotika",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/extended/virkestoff/gentamicin"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": false,
+      "diagnosisTerms": [],
+      "summary": "Legemiddel-/gruppeomtale: gentamicin. Kontroller indikasjon, legemiddelform og gjeldende preparatomtale.",
+      "codes": {
+        "atc": [
+          "J01GB03"
+        ],
+        "icd": [],
+        "icpc": [],
+        "general": false,
+        "label": "Gentamicin – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "infeksjon"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "gentamicin"
+      ]
+    },
+    {
+      "id": "folder-3cdf15708189",
+      "title": "Vankomycin – Legemiddelhåndboka",
+      "url": "https://beta.legemiddelhandboka.no/extended/virkestoff/vankomycin",
+      "category": "Infeksjon og antibiotika",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://beta.legemiddelhandboka.no/extended/virkestoff/vankomycin"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": false,
+      "diagnosisTerms": [],
+      "summary": "Vankomycin: peroral og intravenøs bruk har ulike indikasjoner og eksponering. Kontroller administrasjonsvei, preparatomtale og aktuell TDM-prosedyre.",
+      "codes": {
+        "atc": [
+          "J01XA01",
+          "A07AA09"
+        ],
+        "icd": [],
+        "icpc": [],
+        "general": false,
+        "label": "Vankomycin – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "infeksjon"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "vankomycin",
+        "vancomycin"
+      ]
+    },
+    {
+      "id": "folder-4cc5387134d1",
+      "title": "Aminoglykosider – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/extended/aminoglykosider",
+      "category": "Infeksjon og antibiotika",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/extended/aminoglykosider"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": false,
+      "diagnosisTerms": [],
+      "summary": "Legemiddel-/gruppeomtale: aminoglykosider. Kontroller indikasjon, legemiddelform og gjeldende preparatomtale.",
+      "codes": {
+        "atc": [
+          "J01G"
+        ],
+        "icd": [],
+        "icpc": [],
+        "general": false,
+        "label": "Aminoglykosider – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "infeksjon"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "aminoglykosider"
+      ]
+    },
+    {
+      "id": "folder-38d7c9f2959f",
+      "title": "Erytropoietin og derivater – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/extended/virkestoff/erytropoietin-og-derivater",
+      "category": "Hematologi og anemi",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/extended/virkestoff/erytropoietin-og-derivater"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": false,
+      "diagnosisTerms": [],
+      "summary": "Legemiddel-/gruppeomtale: erytropoietin, ESA. Kontroller indikasjon, legemiddelform og gjeldende preparatomtale.",
+      "codes": {
+        "atc": [
+          "B03XA01",
+          "B03XA02",
+          "B03XA03"
+        ],
+        "icd": [],
+        "icpc": [],
+        "general": false,
+        "label": "Erytropoietin og derivater – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "hematologi"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "erytropoietin",
+        "ESA"
+      ]
+    },
+    {
+      "id": "folder-b7bb0af32014",
+      "title": "Litium – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/litium",
+      "category": "Psykiatri og psykofarmaka",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/litium"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": false,
+      "diagnosisTerms": [],
+      "summary": "Legemiddel-/gruppeomtale: litium, lithium. Kontroller indikasjon, legemiddelform og gjeldende preparatomtale.",
+      "codes": {
+        "atc": [
+          "N05AN01"
+        ],
+        "icd": [],
+        "icpc": [],
+        "general": false,
+        "label": "Litium – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "psykiatri"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "litium",
+        "lithium",
+        "Lithionit"
+      ]
+    },
+    {
+      "id": "folder-c431e9b892f1",
+      "title": "Bisfosfonater – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/extended/bisfosfonater",
+      "category": "Osteoporose",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/extended/bisfosfonater"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": false,
+      "diagnosisTerms": [],
+      "summary": "Legemiddel-/gruppeomtale: bisfosfonater. Kontroller indikasjon, legemiddelform og gjeldende preparatomtale.",
+      "codes": {
+        "atc": [
+          "M05BA",
+          "M05BB"
+        ],
+        "icd": [],
+        "icpc": [],
+        "general": false,
+        "label": "Bisfosfonater – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "osteoporose"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "bisfosfonater"
+      ]
+    },
+    {
+      "id": "folder-8f4d4a7ecd84",
+      "title": "Vitamin B1 (Tiamin) – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/extended/virkestoff/vitamin-b1-tiamin",
+      "category": "Rus og avhengighet",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/extended/virkestoff/vitamin-b1-tiamin"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": false,
+      "diagnosisTerms": [],
+      "summary": "Legemiddel-/gruppeomtale: tiamin, vitamin B1. Kontroller indikasjon, legemiddelform og gjeldende preparatomtale.",
+      "codes": {
+        "atc": [
+          "A11DA01"
+        ],
+        "icd": [],
+        "icpc": [],
+        "general": false,
+        "label": "Vitamin B1 (Tiamin) – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "rus"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "tiamin",
+        "vitamin B1"
+      ]
+    },
+    {
+      "id": "folder-d9ab2851ce5a",
+      "title": "KDIGO 2017 – CKD-MBD (full retningslinje)",
+      "url": "https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2017-CKD-MBD-Guideline.pdf",
+      "category": "Nyrefunksjon",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2017-CKD-MBD-Guideline.pdf"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "CKD-MBD",
+        "renal osteodystrofi",
+        "renal beinsykdom"
+      ],
+      "summary": "Internasjonal retningslinje fra 2017 om mineral- og beinsykdom ved kronisk nyresykdom, inkludert dialyse og transplantasjon. Behandlingssituasjon og utvikling over tid må vurderes. Dette er ikke en 2026-utgave.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "N25.0"
+        ],
+        "icpc": [],
+        "general": false,
+        "label": "KDIGO 2017 – CKD-MBD (full retningslinje)",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "nyre"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "CKD-MBD",
+        "renal osteodystrofi",
+        "renal beinsykdom"
+      ]
+    },
+    {
+      "id": "folder-1b343b95fdbf",
+      "title": "Alvesco – norsk preparatomtale",
+      "url": "https://produktinformasjon.legemiddelsok.no/preparatomtaler/04-2871.pdf",
+      "category": "Astma",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://produktinformasjon.legemiddelsok.no/preparatomtaler/04-2871.pdf"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": false,
+      "diagnosisTerms": [],
+      "summary": "Preparatomtale for Alvesco inhalasjonsaerosol 80/160 mikrogram. Kontroller alder, styrke og inhalasjonsteknikk. Ikke en veileder for akutt anfallsbehandling.",
+      "codes": {
+        "atc": [
+          "R03BA08"
+        ],
+        "icd": [],
+        "icpc": [],
+        "general": false,
+        "label": "Alvesco – norsk preparatomtale",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "astma"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "Alvesco",
+        "ciklesonid",
+        "ciclesonide"
+      ]
+    },
+    {
+      "id": "folder-faacdc452bb3",
+      "title": "Cymbalta – norsk produktinformasjon / SPC",
+      "url": "https://www.ema.europa.eu/no/documents/product-information/cymbalta-epar-product-information_no.pdf",
+      "category": "Depresjon og antidepressiva",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.ema.europa.eu/no/documents/product-information/cymbalta-epar-product-information_no.pdf"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": false,
+      "diagnosisTerms": [],
+      "summary": "Norsk produktinformasjon for Cymbalta 30/60 mg enterokapsler. Indikasjon, alder, nyre-/leverfunksjon og faktisk produkt må avklares. Ikke en Orifarm-spesifikk pakningsomtale.",
+      "codes": {
+        "atc": [
+          "N06AX21"
+        ],
+        "icd": [],
+        "icpc": [],
+        "general": false,
+        "label": "Cymbalta – norsk produktinformasjon / SPC",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "depresjon"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "Cymbalta",
+        "duloksetin",
+        "duloxetine"
+      ]
+    },
+    {
+      "id": "folder-9e0cce8cbf4a",
+      "title": "Valproat hos menn – DMP, august 2026",
+      "url": "https://www.dmp.no/nyheter/nytt-om-legemidler-nr.-9-2026",
+      "category": "Epilepsi",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.dmp.no/nyheter/nytt-om-legemidler-nr.-9-2026"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": false,
+      "diagnosisTerms": [],
+      "summary": "DMP Nytt om legemidler nr. 9/2026, side 2: oppdatert vurdering av fars valproatbruk før unnfangelse. Årsakssammenheng er usikker; forholdsreglene består. Ikke et råd om å avslutte behandlingen på egen hånd.",
+      "codes": {
+        "atc": [
+          "N03AG01"
+        ],
+        "icd": [],
+        "icpc": [],
+        "general": false,
+        "label": "Valproat hos menn – DMP, august 2026",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "epilepsi"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "valproat",
+        "valproinsyre",
+        "Orfiril",
+        "Depakote"
+      ]
+    },
+    {
+      "id": "folder-65dff6d68aaf",
+      "title": "Insomni hos voksne – nasjonal anbefaling 2025",
+      "url": "https://www.helse-bergen.no/495906/contentassets/674a1099e333472393226a8da81daeb4/sovn-1-2025_nasjonal-anbefaling-for-utredning-og-behandling-av-insomni-hos-voksne.pdf",
+      "category": "Psykiatri og psykofarmaka",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.helse-bergen.no/495906/contentassets/674a1099e333472393226a8da81daeb4/sovn-1-2025_nasjonal-anbefaling-for-utredning-og-behandling-av-insomni-hos-voksne.pdf"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "insomni",
+        "insomnia",
+        "søvnvansker"
+      ],
+      "summary": "Nasjonal anbefaling for utredning og behandling av kronisk insomni hos voksne (18 år og eldre), publisert i SØVN 1/2025. Ikke en pediatrisk veileder.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "F51.0",
+          "G47.0"
+        ],
+        "icpc": [],
+        "general": false,
+        "label": "Insomni hos voksne – nasjonal anbefaling 2025",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "psykiatri"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "insomni",
+        "insomnia",
+        "søvnvansker"
+      ]
+    },
+    {
+      "id": "folder-7d0685b8538d",
+      "title": "Obstipasjon – Legemiddelhåndboka",
+      "url": "https://www.legemiddelhandboka.no/obstipasjon",
+      "category": "Mage og tarm",
+      "access": "Åpen",
+      "pediatric": false,
+      "checked": "2026-12-01",
+      "verification": "topic",
+      "evidence": [
+        "https://www.legemiddelhandboka.no/obstipasjon"
+      ],
+      "scope": "chapter",
+      "diagnosisOnly": true,
+      "diagnosisTerms": [
+        "obstipasjon",
+        "forstoppelse",
+        "constipation"
+      ],
+      "summary": "Utredning og behandling av obstipasjon. Avklar årsak og klinisk situasjon; et legemiddel alene dokumenterer ikke diagnosen.",
+      "codes": {
+        "atc": [],
+        "icd": [
+          "K59.0"
+        ],
+        "icpc": [],
+        "general": false,
+        "label": "Obstipasjon – Legemiddelhåndboka",
+        "basis": "Kuraterte emnekoblinger fra fagheftenes kilder. Ingen diagnose eller indikasjon utledes automatisk fra et legemiddel."
+      },
+      "taxonomy": {
+        "primary": [
+          "mage"
+        ],
+        "related": [],
+        "general": false,
+        "purpose": "Retningslinje / fagstoff",
+        "purposes": [
+          "Retningslinje / fagstoff"
+        ],
+        "reviewed": "2026-12-01"
+      },
+      "searchTerms": [
+        "obstipasjon",
+        "forstoppelse",
+        "constipation"
+      ]
     }
   ],
   "audit": [

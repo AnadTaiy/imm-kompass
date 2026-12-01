@@ -33,7 +33,7 @@ check('initiative options available for each source',`doseInput('KJ','dose_kj','
 check('new herb links use only trusted declared HTTPS sources',`DATA.natural.entries.every(e=>e.sources.every(s=>s.url.startsWith('https://')))&&DATA.natural.entries.length===46`);
 function results(diagnoses=[],ctx={},extra={}){context.testDiagnoses=diagnoses;context.testCtx=ctx;context.testExtra=extra;return run(`state=blank();state.diagnosisList=testDiagnoses;sourceContext=testCtx;filters={q:'',cat:'',tags:[],mode:'any',fav:false,pediatric:false,access:'',...testExtra};filteredResources().map(r=>r.id)`);}
 const oa={system:'ICD-10',code:'M17.9',text:'Gonartrose'},af={system:'ICD-10',code:'I48.0',text:'Atrieflimmer'},dm={system:'ICPC-2',code:'T90',text:'Diabetes type 2'};
-let rs=results([oa]);assert.ok(rs.indexOf('oa-hdir')<rs.indexOf('oa-nrf')&&rs.indexOf('oa-nrf')<rs.indexOf('oa-nlh'));count++;
+let rs=results([oa]);assert.ok(rs.indexOf('oa-nrf')<rs.indexOf('oa-hdir')&&rs.indexOf('oa-hdir')<rs.indexOf('oa-nlh'));count++;
 assert.ok(rs.includes('mb001')&&!rs.includes('r196')&&!rs.includes('r197'),'OA is not RA or asthma');count++;
 for(const code of ['M15','M16.1','M17.9','M18.0','M19.9']){assert.ok(results([{system:'ICD-10',code,text:code}]).includes('oa-nrf'),code);count++;}
 for(const code of ['L89','L90','L91']){assert.ok(results([{system:'ICPC-2',code,text:code}]).includes('oa-nrf'),code);count++;}

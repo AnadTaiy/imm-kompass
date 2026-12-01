@@ -99,7 +99,7 @@ check('national guideline first for COPD; no asthma guideline',query('',{},{diag
 check('national COPD guideline first for ICPC and text; GOLD retained',query('',{},{diagnosisSystem:'ICPC-2',diagnosisCode:'R95'})[0]==='r200'&&query('kols')[0]==='r200'&&query('kols').includes('r218'));
 check('practical tapering source retained from medicine shortcut',query('',{tags:['seponering']},{atc:'N05BA01'}).includes('r228'));
 check('palliative terms produce relevant guideline sources',query('',{},{indication:'palliativ behandling'}).includes('palliative-goals')&&query('',{topic:'palliasjon'}).includes('palliative-handbook'));
-check('palliative main guideline first and kit sources retained',query('',{topic:'palliasjon'})[0]==='palliative-last-days'&&['palliative-kit-north','palliative-kit-bergen'].every(id=>query('',{topic:'palliasjon'}).includes(id)));
+check('Metodebok first for palliation; national guideline and kit sources retained',['mb041','palliative-kit-north'].includes(query('',{topic:'palliasjon'})[0])&&['palliative-last-days','palliative-kit-north','palliative-kit-bergen'].every(id=>query('',{topic:'palliasjon'}).includes(id)));
 check('unrelated filters continue to narrow preferred sources',!query('asthma',{purpose:'Interaksjonssøk'}).includes('r197'));
 check('diagnosis suggestions offer actual codes and abbreviations',run(`diagnosisSearch('astma').some(x=>x.d[1]==='J45.0')&&diagnosisSearch('AF').some(x=>x.d[1]==='I48.0')&&sourceDiagnosisField().includes('Diagnoseforslag til fagkilder')`));
 check('control point view no longer offers a JSON download',!fs.readFileSync(__dirname+'/clinical-ui.js','utf8').includes('risk-export')&&!fs.readFileSync(__dirname+'/workflow.js','utf8').includes('risk-export'));
@@ -153,7 +153,7 @@ check('apixaban alone does not infer AF',!query('',{},{atc:'B01AF02'}).includes(
 check('other anticoagulants cannot borrow apixaban monograph',!query('',{},{atc:'B01AA03',diagnosisSystem:'ICD-10',diagnosisCode:'I48'}).includes('apixaban-handbook'));
 check('recorded stroke reaches national secondary prevention guidance',query('',{},{diagnosisSystem:'ICD-10',diagnosisCode:'I63.9'}).includes('stroke-antithrombotic-hdir'));
 check('AF Metodebok source exposes population, date and actual dose caveat',run("(()=>{const html=resourceRow(DATA.resources.find(r=>r.id==='af-metodebok-bergen'));return html.includes('Gjelder sykehjem')&&html.includes('02.02.2026')&&html.includes('preparatomtale');})()"));
-check('publisher uses real destination and rejects look-alike hosts',run("sourcePriority({url:'https://example.org',directUrl:'https://metodebok.no/emne/test'})===1&&sourcePriority({url:'https://falskmetodebok.no'})===3&&sourcePriority({url:'https://finnkode.helsedirektoratet.no'})===3"));
+check('publisher uses real destination and rejects look-alike hosts',run("sourcePriority({url:'https://example.org',directUrl:'https://metodebok.no/emne/test'})===0&&sourcePriority({url:'https://falskmetodebok.no'})===3&&sourcePriority({url:'https://finnkode.helsedirektoratet.no'})===3"));
 for(const topic of Object.keys(DATA.searchTopics))check('strict priority across all topics: '+topic,orderedPublishers(query('',{topic})));
 run("favorites=new Set(['r197','r218','r027'])");
 for(const topic of ['astma','kols','palliasjon','seponering','af'])check('favorites and clinical boosts cannot override publisher order: '+topic,orderedPublishers(query('',{topic})));
@@ -163,6 +163,29 @@ check('main Eliquis search reaches the verified Metodebok chapter',query('Eliqui
 check('substance spellings reach the same Metodebok chapter',query('apiksaban').includes('af-metodebok-bergen')&&query('apixaban').includes('af-metodebok-bergen'));
 check('Eliquis plus AF search retains strict order',query('Eliquis atrieflimmer',{}, {atc:'B01AF02',diagnosisSystem:'ICD-10',diagnosisCode:'I48'})[0]==='af-metodebok-bergen');
 check('unrelated medicine and condition do not gain AF source',!query('metformin').includes('af-metodebok-bergen')&&!query('Eliquis kols').includes('af-metodebok-bergen'));
+
+// Curated document links: precise code matches and no inferred diagnoses.
+run('state=blank();favorites=new Set();');
+const folderId=part=>{const r=DATA.resources.find(r=>r.id.startsWith('folder-')&&r.url.includes(part));assert.ok(r,'curated source exists: '+part);return r.id;};
+const dxSources=code=>query('',{},{diagnosisSystem:'ICD-10',diagnosisCode:code});
+const drugSources=atc=>query('',{},{atc});
+check('publisher order is explicitly Metodebok, national, handbook, other',run("['https://metodebok.no/emne/x','https://www.helsedirektoratet.no/retningslinjer/x','https://www.legemiddelhandboka.no/x','https://www.ema.europa.eu/x'].map(url=>sourcePriority({url})).join(',')==='0,1,2,3'"));
+check('hypothyroidism source follows its diagnosis, not hyperthyroidism',dxSources('E03.9').includes(folderId('/hypotyreose'))&&!dxSources('E05.9').includes(folderId('/hypotyreose')));
+check('sepsis and endocarditis sources stay distinct',dxSources('A41.9').includes(folderId('/antibiotika-i-sykehus/sepsis'))&&!dxSources('A41.9').includes(folderId('/antibiotika-i-sykehus/endokarditt')));
+check('unspecified endocarditis does not establish infective endocarditis',!dxSources('I38').includes(folderId('/antibiotika-i-sykehus/endokarditt')));
+check('CKD-MBD source matches renal osteodystrophy but not ordinary osteoporosis',dxSources('N25.0').includes(folderId('KDIGO-2017-CKD-MBD'))&&!dxSources('M81.9').includes(folderId('KDIGO-2017-CKD-MBD')));
+check('chronic kidney disease alone does not establish CKD-MBD',!dxSources('N18.3').includes(folderId('KDIGO-2017-CKD-MBD')));
+check('renal drug chapter is not presented as a CKD-MBD guideline',!dxSources('N25.0').includes(folderId('/noen-midler-til-bruk-ved-nyresykdommer')));
+check('erythropoietin monograph matches darbepoetin but not roxadustat',drugSources('B03XA02').includes(folderId('/erytropoietin-og-derivater'))&&!drugSources('B03XA05').includes(folderId('/erytropoietin-og-derivater')));
+check('ciclesonide SPC matches its substance, not salbutamol',drugSources('R03BA08').includes(folderId('/04-2871.pdf'))&&!drugSources('R03AC02').includes(folderId('/04-2871.pdf')));
+check('duloxetine SPC matches duloxetine, not sertraline',drugSources('N06AX21').includes(folderId('/cymbalta-epar-'))&&!drugSources('N06AB06').includes(folderId('/cymbalta-epar-')));
+check('depression alone does not imply Cymbalta treatment',!dxSources('F32.9').includes(folderId('/cymbalta-epar-')));
+check('valproate safety source matches substance, not all antiepileptics',drugSources('N03AG01').includes(folderId('/nytt-om-legemidler-nr.-9-2026'))&&!drugSources('N03AX14').includes(folderId('/nytt-om-legemidler-nr.-9-2026')));
+check('insomnia recommendation matches insomnia, not sleep apnoea',dxSources('G47.0').includes(folderId('/sovn-1-2025_'))&&!dxSources('G47.3').includes(folderId('/sovn-1-2025_')));
+check('constipation chapter follows constipation, not diarrhoea',dxSources('K59.0').includes(folderId('/obstipasjon'))&&!dxSources('R19.7').includes(folderId('/obstipasjon')));
+check('brand searches expose exact new SPC links',query('Alvesco').includes(folderId('/04-2871.pdf'))&&query('Cymbalta').includes(folderId('/cymbalta-epar-')));
+check('broad calcium disorder does not decide hypo versus hypercalcaemia',!dxSources('E83.5').includes(folderId('/hypokalsemi-terapi'))&&!dxSources('E83.5').includes(folderId('/hyperkalsemi')));
+console.log('PASS: curated document links with positive and negative code, substance and text contexts.');
 
 // The actual delegated menu click must retain a user's source question.
 run("filters={q:'artrose',tags:['alder'],access:'paid',interactionDatabases:true};sourceContext={scope:'all',atc:'M01AE01'};var savedFilters=JSON.stringify(filters),savedContext=JSON.stringify(sourceContext);route=to=>{page=to;};");

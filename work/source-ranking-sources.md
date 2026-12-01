@@ -1,6 +1,6 @@
 # Fagkilder: prioritet og AF-kontroll
 
-Kontrollert 01.12.2026. Brukeren krever fast rekkefølge blant treff som allerede passer søk, filtre og klinisk kontekst: **Helsedirektoratet → Metodebok → Legemiddelhåndboka → øvrige**. Favoritter, kliniske temafordeler, GINA/GOLD og oppslagsverksrekkefølge kan ikke overstyre denne rekkefølgen. GINA/GOLD beholdes som relevante kilder. Faktisk lenkemål brukes ved leverandørklassifisering; FinnKode er ikke en behandlingsretningslinje.
+Kontrollert 01.12.2026. Brukeren krever fast rekkefølge blant treff som allerede passer søk, filtre og klinisk kontekst: **Metodebok → Helsedirektoratet → Legemiddelhåndboka → øvrige**. Favoritter, kliniske temafordeler, GINA/GOLD og oppslagsverksrekkefølge kan ikke overstyre denne rekkefølgen. GINA/GOLD beholdes som relevante kilder. Faktisk lenkemål brukes ved leverandørklassifisering; FinnKode er ikke en behandlingsretningslinje.
 
 ## Reprodusert feil
 
@@ -19,3 +19,13 @@ Eliquis (B01AF02) + ICD-10 I48 / ICPC-2 K78 / tekst «Atrieflimmer» ga NSTH-PDF
 Alle 343 opprinnelige kildeposter ble kontrollert for rangering og eksplisitte versjonsforbehold. Teknisk nettlenkekontroll omfattet 319 unike HTTPS-lenker: 303 ga 2xx, 16 var uavklart (403/412, omdirigering, sertifikat-/DNS-feil eller intranett). Ingen svarte 404/410. Et HTTP-svar bekrefter ikke faglig aktualitet. Uavklarte lenker ble ikke automatisk slettet eller merket faglig godkjent. Tre kontrollerte kildeposter er lagt til, totalt 346. Dette er ikke en full faglig revalidering av alt innhold i biblioteket.
 
 Regresjoner i `test_filters.cjs`, `test_natural_sources.cjs` og `test_privacy_sources.cjs` kontrollerer fast leverandørrekkefølge på tvers av alle temaer, AF med ICD/ICPC/tekst, negative legemiddel-/diagnosekoblinger, eldre versjonsmerking, GINA/GOLD, palliasjon, seponering, favoritter, filtre og oppslagsverksvisning. Nettleserkontroll bruker bare fiktive data.
+
+## Fagheftenes kilder, 01.12.2026
+
+124 nye kildeposter og søkeord til seks eksisterende poster gir totalt 470. Kildene dekker emneoppslag og legemiddel-/gruppeomtaler fra de 73 fagheftene, samt kontrollerte erstatninger for utilgjengelige adresser. Endokrinologi, hematologi og elektrolyttforstyrrelser har egne søketemaer. Dette er kontroll av lenkemål, emne og koblinger, ikke en full klinisk revalidering av alle 941 PDF-sider. Ingen nye dosegrenser eller legemiddelkontrollregler følger av denne utvidelsen.
+
+Diagnosekapitler bruker avgrensede ICD-/ICPC-koder og krever diagnosekontekst ved automatisk treff. Legemiddelomtaler bruker ATC og etablerer ikke indikasjon eller diagnose. Brede restkategorier er utelatt der de ikke kan skille tilstandene, for eksempel hypo-/hyperkalsemi og renal anemi. Erytropoietinomtalen omfatter B03XA01/02/03, ikke hele B03XA-gruppen. CKD-MBD-retningslinjen er KDIGO 2017; 2026 i filadressen er ikke ny retningslinjeversjon. Nyremiddeloversikten i Legemiddelhåndboka er ikke merket som en CKD-MBD-retningslinje. Preparatspesifikke SPC-lenker angir produkt og form; de er ikke automatiske doseringsråd.
+
+Teknisk gjennomgang av 844 unike adresser i heftene ga først 25 svar med 404. Ny vanlig GET uten Range-header bekreftet 15 av disse som fungerende. De øvrige ti fikk tilgjengelige alternativer (HTTP 200), med forbehold der alternativet er en nettoversikt fremfor samme PDF. De øvrige tilgangsfeilene (403/406) er uavklarte, ikke dokumentert «ikke funnet». Den lokale lenkerapporten oppgir PDF-fil, fysisk sidetall, gammel/ny URL og avgrensning; private dokumenter og utdrag publiseres ikke.
+
+Brukerens siste prioritering er Metodebok først. De nye regresjonene kontrollerer blant annet positive og negative diagnose-/stoffkoblinger, hovedfeltsøk på Alvesco/Cymbalta, insomni mot søvnapné og at en bred kode ikke fastslår en mer spesifikk tilstand. Full gjennomgang av sikkerhetsnotater og nye legemiddelkontrollpunkter gjenstår separat.
