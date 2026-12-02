@@ -5,6 +5,7 @@ const med=(atc,extra={})=>({id:atc,name:'Synthetic '+atc,atc,form:'Tablett',stat
 const dx=code=>({system:'ICD-10',code,text:'Synthetic'});
 const hits=(meds,p={},d=[])=>M.findings(meds,{age:'50',...p},d,idx),has=(ms,id,p={},d=[])=>hits(ms,p,d).some(f=>f.rule===id);
 const newChecks=[['B01AA03','mc-warfarin-monitor'],['C01AA05','mc-digoxin-monitor'],['A10AE04','mc-insulin-use','Injeksjonsvæske, oppløsning'],['C10AA05','mc-statin-monitor'],['H03AA01','mc-levothyroxine-use'],['H03BB01','mc-carbimazole-safety'],['N05AH02','mc-clozapine-safety']];
+newChecks.push(['H02AA02','mc-fludrocortisone-monitor'],['C01BC04','mc-flecainide-monitor'],['C01BD07','mc-dronedarone-monitor'],['C07AA07','mc-sotalol-monitor'],['C07AB02','mc-beta-pulse'],['C07AB07','mc-beta-pulse'],['C08DA01','mc-ccb-conduction'],['C08DB01','mc-ccb-conduction']);
 for(const [atc,id,form='Tablett'] of newChecks){
  check('document safety prompt matches '+id,has([med(atc,{form})],id));
  for(const extra of [{status:'Seponert'},{status:'Pausert'},{actualDose:'0'},{actualDose:'S'},{schedule:'Bruker ikke'},{form:''},{form:'Ukjent'},{form:'Øyedråper'},{form:'Krem'}])check('safety prompt excludes '+id+' '+JSON.stringify(extra),!has([med(atc,{form,...extra})],id));
@@ -21,6 +22,22 @@ check('carbimazole-specific SPC not generalized to PTU',!has([med('H03BA02')],'m
 check('levothyroxine prompt excludes liothyronine',!has([med('H03AA02')],'mc-levothyroxine-use'));
 check('injected levothyroxine does not receive oral timing advice',!has([med('H03AA01',{form:'Injeksjonsvæske'})],'mc-levothyroxine-use'));
 check('non-oral tablet does not receive oral timing advice',!has([med('H03AA01',{form:'Vaginaltablett'})],'mc-levothyroxine-use'));
+for(const atc of ['H02AB09','H02AB10']){
+ for(const code of ['E27.1','E27.2','E27.3','E27.4','E89.6'])check('adrenal plan requires defined insufficiency '+atc+code,has([med(atc)],'mc-adrenal-plan',{},[dx(code)]));
+ for(const code of ['','E27','E27.0','E27.5','E27.8','E27.9','E23.0','E27.10'])check('no adrenal inference from broad/wrong code '+atc+code,!has([med(atc)],'mc-adrenal-plan',{},[dx(code)]));
+ for(const extra of [{form:''},{form:'Krem'},{form:'Injeksjonsvæske'},{status:'Pausert'},{actualDose:'0'}])check('adrenal plan excludes unsuitable use '+atc+JSON.stringify(extra),!has([med(atc,extra)],'mc-adrenal-plan',{},[dx('E27.1')]));
+ check('adrenal plan excludes unknown age '+atc,!has([med(atc)],'mc-adrenal-plan',{age:''},[dx('E27.1')]));
+ check('diagnosis text alone cannot establish adrenal insufficiency '+atc,!has([med(atc)],'mc-adrenal-plan',{},[{system:'ICPC-2',code:'T99',text:'Addison'}]));
+}
+check('prednisolone does not borrow narrow adrenal substitution prompt',!has([med('H02AB06')],'mc-adrenal-plan',{},[dx('E27.1')]));
+check('fludrocortisone monitoring without assumed Addison',has([med('H02AA02')],'mc-fludrocortisone-monitor'));
+for(const extra of [{form:''},{form:'Krem'},{status:'Seponert'},{actualDose:'0'}])check('fludrocortisone excludes unsuitable use '+JSON.stringify(extra),!has([med('H02AA02',extra)],'mc-fludrocortisone-monitor'));
+check('hydrocortisone is not fludrocortisone',!has([med('H02AB09')],'mc-fludrocortisone-monitor'));
+check('amlodipine is not an AV-node blocker prompt',!has([med('C08CA01')],'mc-ccb-conduction'));
+check('amiodarone does not inherit dronedarone contraindications',!has([med('C01BD01')],'mc-dronedarone-monitor'));
+check('propranolol does not inherit sotalol QT-specific prompt',!has([med('C07AA05')],'mc-sotalol-monitor'));
+check('lidocaine does not inherit flecainide oral prompt',!has([med('C01BB01')],'mc-flecainide-monitor'));
+check('ophthalmic timolol does not borrow metoprolol/bisoprolol prompt',!has([med('S01ED01',{form:'Øyedråper'})],'mc-beta-pulse'));
 for(const [prefix,id] of [['C10AA','mc-statin-monitor'],['A10A','mc-insulin-use']]){
  const product=catalog.meds.find(p=>p.ingredientIds?.length>1&&(prefix==='A10A'||!p.atc.startsWith(prefix))&&S.codes({...p,catalogId:p.id},idx).some(c=>c.startsWith(prefix)));assert.ok(product,id+' combination fixture');
  check('verified FEST combination matches '+id,has([{...product,catalogId:product.id,id:'combination',status:'Uendret',actualDose:'1x1',schedule:'Fast'}],id));

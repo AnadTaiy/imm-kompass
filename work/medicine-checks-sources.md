@@ -67,3 +67,27 @@ Fullstendige kildeadresser finnes i `sources` og vises fra kontrollknappen og i 
 De sju nye reglene krever eksplisitt voksen alder, aktiv listeføring og kjent passende legemiddelform. Seks gjelder tablett/kapsel; insulin krever injeksjons-/infusjonsform. Ukjent form gir ikke varsel. Stoffidentitet bygger på ATC og eksisterende sikre FEST-koblinger. Å åpne et generelt kildeoppslag med bare ATC er ikke en ny klinisk vurdering av pasienten.
 
 Testene dekker hvert nytt kontrollpunkt med faktisk FEST-preparat og negative kontroller: barn/ukjent alder, pausert/seponert/ikke brukt, ukjent/lokal form, feil katalog-ID, andre stoffer i naboklassen og eksisterende personvern-/UI-kontroller. Full dokumentgjennomgang og ytterligere kontrollpunkter gjenstår.
+
+### Endokrinologi: utvidet kontroll, 02.12.2026
+
+Behandlingsheftet (16 sider) og farmakologiheftet (12 sider) er nå lest i sin helhet som tekst. Dette er ikke en full revalidering av alle heftets doser eller akuttprotokoller.
+
+- `mc-adrenal-plan`: hydrokortison/kortisonacetat (H02AB09/H02AB10), voksen, aktiv bruk, tablett/kapsel og eksplisitt ICD-10 E27.1–E27.4 eller E89.6. Kilde: [Metodebok, Diakonhjemmet 10.03.2025](https://metodebok.no/index.php?action=topic&item=NvWp2S8Q), deretter [Legemiddelhåndboka](https://www.legemiddelhandboka.no/extended/endokrine-sykdommer/binyrebarksykdommer/binyrebarksvikt/kronisk-binyrebarksvikt), begge lest 02.12.2026. Gjelder sykdomsplan, steroidkort og nødmedisin, ikke automatisk stressdose. Behandlingsheftet s. 9–13/15 og farmakologi s. 9–12. E23.0, E27, E27.8/9, ICPC-restkoder og fritekst er for uspesifikke. Andre steroidpreparater, injeksjoner og ukjent form er utenfor denne regelen.
+- `mc-fludrocortisone-monitor`: H02AA02, voksen og aktiv tablett/kapsel. [Florinef i Felleskatalogen](https://www.felleskatalogen.no/medisin/florinef-viatris-559161), basert på SPC 02.09.2026, lest 02.12.2026. Blodtrykk, vekt/væske og elektrolytter; ingen diagnose utledes. Heftenes behandlingsdel s. 10/15 og farmakologi s. 10. Det valgte preparatets SPC vises i tillegg via eksisterende kildepanel.
+- Levotyroksin-kontrollen nevner avklaring/behandling av binyrebarksvikt før oppstart, kontrollert mot Levaxin SPC pkt. 4.3–4.4. Ikke en påstand om at pasienten har kortisolmangel.
+
+Helsedirektoratets treff om henvisningsprioritet og barn er ikke brukt som behandlingskilder for denne voksenkontrollen. Metodebok prioriteres der kapitlets målgruppe er relevant. Akuttbehandlingsdoser, graviditetsvalg, laboratoriegrenser, PTU-spesifikke råd og radiojod/kirurgi er ikke automatisert. Relevante fagkilder finnes i kildeoversikten; fravær av et kontrollpunkt betyr ikke at disse forholdene er undersøkt.
+
+### Frekvens- og rytmemidler, 02.12.2026
+
+Atrieflimmer: behandlingsheftet (17 sider) og farmakologiheftet (13 sider) lest som full tekst. Sikkerhet/monitorering i behandling s. 7–8/11–12 og farmakologi s. 5–10 er sammenholdt med gjeldende norske virkestoffomtaler. Fem avgrensede kontrollpunkter, alle voksen + aktiv tablett/kapsel:
+
+| Regel / ATC | Verifisering og avgrensning |
+|---|---|
+| `mc-flecainide-monitor` / C01BC04 | [LHB flekainid](https://www.legemiddelhandboka.no/extended/virkestoff/flekainid), revidert 10.04.2025: EKG/QRS, hjertefunksjon, nyre/lever, proarytmi. AF-/flutterspesifikke hensyn er betinget tekst; indikasjon utledes ikke. Ingen automatisk AV-knuteblokker eller QRS-grense. |
+| `mc-dronedarone-monitor` / C01BD07 | [LHB dronedaron](https://www.legemiddelhandboka.no/extended/dronedaron), endret 24.06.2026: hjerte-/lever-/nyrekontroll, rytme og kontraindikasjoner. Ikke blandet med amiodaron. Ingen automatisk seponering eller prøvedato beregnes. |
+| `mc-sotalol-monitor` / C07AA07 | [LHB sotalol](https://www.legemiddelhandboka.no/extended/sotalol), endret 26.06.2026, og [Sotalol Viatris](https://www.felleskatalogen.no/medisin/sotalol-viatris-viatris-564085): QT, nyre, puls og elektrolytter. Egen regel; ikke utvidet til andre betablokkere. Eksisterende renal-/kaliumvarsler beholdes. |
+| `mc-beta-pulse` / C07AB02, C07AB07 | [Metoprolol](https://www.legemiddelhandboka.no/extended/virkestoff/metoprolol) og [bisoprolol](https://www.legemiddelhandboka.no/extended/virkestoff/bisoprolol), revidert 02.12.2025: puls, toleranse, EKG etter behov, formulering og planlagt seponering. Kun disse to virkestoffene, også sikker FEST-kombinasjonskobling. Ikke øyedråper eller andre betablokkere. |
+| `mc-ccb-conduction` / C08DA01, C08DB01 | [Verapamil](https://www.legemiddelhandboka.no/extended/virkestoff/verapamil) og [diltiazem](https://www.legemiddelhandboka.no/extended/virkestoff/diltiazem), endret 26.02.2026: ledning, hjertefunksjon, kombinasjoner og toleranse. Amlodipin/dihydropyridiner utelates. |
+
+Alle kildene lest 02.12.2026. Norsk virkestoffkilde prioriteres for kontrollpunkter som også gjelder andre indikasjoner enn AF; diagnosekapitler blandes ikke inn uten indikasjon. Eksisterende antikoagulasjons-, warfarin-, digoksin- og amiodaronkontroller supplerer dette. Dosevalg, akuttkonvertering, prosedyregrenser og manglende behandling automatiseres ikke fra disse heftene.
