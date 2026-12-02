@@ -127,3 +127,21 @@ Kildene lest 02.12.2026. Notatene viser til LHB sakubitril/valsartan (sist endre
 
 Diuretika, karvedilol og øvrige stoffspesifikke hypertensjonsråd gjenstår å vurdere. Full tekstlesing innebærer ikke at alle dosetabeller, EF-definisjoner eller akuttprotokoller er revalidert. Originaldokumenter og referansedata er urørt.
 560 målrettede kontroller, 95 LRP-kontroller, 88 SADMAN-kontroller og fullt bygg bestod. Isolert Edge lokalt: tre faktiske FEST-preparater med fiktiv bruk, kildeåpning/URL, alder/pausert behandling, uendret gjennomgang, 1440 px og mørk 390 px uten appfeil/overflyt. Eksisterende RAAS-kort vises i tillegg for ARNI via bekreftet valsartan-komponent; dette er bevart.
+
+### Platehemmere: avgrenset dokumentgjennomgang, 02.12.2026
+
+Full tekst lest i koronarsykdom (behandling 15 / farmakologi 12 sider), hjerteinfarkt (10/8) og TIA/hjerneslag (12/9). Nye kontroller krever voksen, aktiv bruk og kjent oral tablett-/kapselform. ATC/produktkoblingen betyr ikke at en indikasjon er fastslått.
+
+| Kontroll | Verifisert kilde og avgrensning |
+|---|---|
+| ASA, B01AC06 | [LHB acetylsalisylsyre](https://www.legemiddelhandboka.no/extended/virkestoff/acetylsalisylsyre), endret 24.09.2026: blødning, GI-/allergihistorie, kombinasjoner og inngrepsplan. Egen preparat-ATC må være B01AC eller C10BX i tillegg til bekreftet ASA-komponent. Smertestillende ASA/kodein (N02AJ07) får ikke dette platehemmerpunktet selv om FEST-komponenten også kobler til B01AC06. Ingen slutning om manglende kardiovaskulær indikasjon; andre indikasjoner finnes. |
+| Klopidogrel, B01AC04 | [LHB klopidogrel](https://www.legemiddelhandboka.no/extended/virkestoff/klopidogrel), 30.08.2024, så [Plavix](https://www.felleskatalogen.no/medisin/plavix-sanofi-562883): blødning, etterlevelse, CYP2C19 og interaksjoner. LHB angir fem dager før elektiv kirurgi, FK syv; appen gir ingen generell pausefrist. Ingen automatisk gentest. |
+| Prasugrel, B01AC22 | [Efient](https://www.felleskatalogen.no/medisin/efient-substipharm-548248): tidligere slag/TIA, alder/vekt, lever og blødningsrisiko. Kjent kontraindikasjon formidles som noe som må avklares, ikke som et påvist pasientfunn. |
+| Tikagrelor, B01AC24 | [Brilique](https://www.felleskatalogen.no/medisin/brilique-astrazeneca-569541): blødning, dyspné/bradyarytmi, nyre/urinsyre, lever og CYP3A4. Nye symptomer tilskrives ikke automatisk legemidlet. Ingen felles styrke eller ASA-plan utledes. |
+| Dipyridamol, B01AC07 | [LHB dipyridamol](https://www.legemiddelhandboka.no/extended/dipyridamol), 30.08.2024: toleranse, blodtrykk, formulering og faktisk kombinasjon. Bekreftet Diprasorin får ASA- og dipyridamolpunkt; ukjent B01AC30 uten komponentdata får ingen av dem. Ingen automatisk tillegg av ASA. |
+
+Kildene lest 02.12.2026. LHB prasugrel/tikagrelor angir samtidig antikoagulasjon under kontraindikasjoner, mens de aktuelle FK-preparatomtalene omtaler dette under økt blødningsrisiko/forsiktighet. Derfor brukes preparatopplysningene i disse to punktene. Diagnoseavgrensede retningslinjer tilordnes ikke legemidlet alene; den strenge leverandørrekkefølgen blant relevante kilder beholdes.
+
+Ingen universell DAPT-varighet, automatisk pause/seponering eller dosevalg. Akutt reperfusjon og prosedyrer er ikke automatisert. Eksisterende DOAK-/INR- og interaksjonskontroller er bevart. Nitratkontroller og øvrige uimplementerte notater gjenstår.
+
+709 målrettede legemiddelkontroller, 95 LRP- og 88 SADMAN-kontroller samt fullt bygg bestod. Isolert Edge lokalt: fem faktiske FEST-preparater, kildepanel/URL, alder/pausert bruk, ASA-smertestillende negative og Diprasorin med begge kontrollpunkter, uendret gjennomgang, 1440 px og mørk 390 px uten appfeil eller overflyt. Første nettlesertest antok to separate Diprasorin-lenker; eksisterende samlet lenke med to kildekort ble deretter korrekt kontrollert. Notatsteder: koronarsykdom farmakologi s. 5/9/11, hjerteinfarkt farmakologi s. 2/7 og TIA/iskemisk slag farmakologi s. 3/7/8.

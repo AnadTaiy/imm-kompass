@@ -8,6 +8,7 @@ const newChecks=[['B01AA03','mc-warfarin-monitor'],['C01AA05','mc-digoxin-monito
 newChecks.push(['H02AA02','mc-fludrocortisone-monitor'],['C01BC04','mc-flecainide-monitor'],['C01BD07','mc-dronedarone-monitor'],['C07AA07','mc-sotalol-monitor'],['C07AB02','mc-beta-pulse'],['C07AB07','mc-beta-pulse'],['C08DA01','mc-ccb-conduction'],['C08DB01','mc-ccb-conduction']);
 newChecks.push(['A10BB12','mc-su-hypoglycemia'],['A10BJ06','mc-semaglutide-injection','Injeksjonsvæske, oppløsning'],['A10BX16','mc-tirzepatide-use','Injeksjonsvæske, oppløsning'],['A10BG03','mc-pioglitazone-monitor'],['C03DA05','mc-finerenone-monitor']);
 newChecks.push(['C09DX04','mc-arni-monitor'],['C03DA04','mc-eplerenone-monitor'],['C01EB17','mc-ivabradine-monitor']);
+newChecks.push(['B01AC06','mc-asa-platelet'],['B01AC04','mc-clopidogrel-review'],['B01AC22','mc-prasugrel-review'],['B01AC24','mc-ticagrelor-review'],['B01AC07','mc-dipyridamole-review']);
 for(const [atc,id,form='Tablett'] of newChecks){
  check('document safety prompt matches '+id,has([med(atc,{form})],id));
  for(const extra of [{status:'Seponert'},{status:'Pausert'},{actualDose:'0'},{actualDose:'S'},{schedule:'Bruker ikke'},{form:''},{form:'Ukjent'},{form:'Øyedråper'},{form:'Krem'}])check('safety prompt excludes '+id+' '+JSON.stringify(extra),!has([med(atc,{form,...extra})],id));
@@ -85,6 +86,28 @@ for(const [atc,id] of [['C09DX04','mc-arni-monitor'],['C03DA04','mc-eplerenone-m
 }
 const hfMeds=[med('C09DX04'),med('C03DA04'),med('C01EB17')],hfBefore=JSON.stringify(hfMeds);
 hits(hfMeds);check('HF controls leave medicines and dosing unchanged',JSON.stringify(hfMeds)===hfBefore);
+
+const plateletChecks=newChecks.filter(([atc])=>atc.startsWith('B01AC'));
+for(const [atc,id] of plateletChecks){
+ for(const other of ['B01AF02','B01AA03','N02BA01','C08CA01',...plateletChecks.map(x=>x[0]).filter(x=>x!==atc)])check('platelet specificity '+id+other,!has([med(other)],id));
+ for(const form of ['Injeksjonsvæske','Vaginaltablett','Rektalkapsel'])check('platelet oral form '+id+form,!has([med(atc,{form})],id));
+ check('platelet adult boundary '+id,has([med(atc)],id,{age:18}));
+ check('diagnosis without medicine does not imply platelet treatment '+id,!has([med('C08CA01')],id,{},[dx('I25.9'),dx('I63.9')]));
+}
+for(const name of ['Dolviran','Kodimagnyl']){
+ const p=catalog.meds.find(x=>x.name.startsWith(name)&&x.atc==='N02AJ07');assert.ok(p,name+' real analgesic combination');
+ const m=med(p.atc,{...p,catalogId:p.id});
+ check('ASA constituent found in analgesic fixture '+name,S.codes(m,idx).includes('B01AC06'));
+ check('analgesic ASA combination excluded from platelet review '+name,!has([m],'mc-asa-platelet'));
+}
+const diprasorin=catalog.meds.find(p=>p.name.startsWith('Diprasorin')&&p.atc==='B01AC30');assert.ok(diprasorin);
+const dipCombo=med(diprasorin.atc,{...diprasorin,catalogId:diprasorin.id});
+for(const id of ['mc-asa-platelet','mc-dipyridamole-review']){
+ check('verified ASA/dipyridamole combination '+id,has([dipCombo],id));
+ check('unknown combination does not imply ingredients '+id,!has([{...dipCombo,catalogId:''}],id));
+}
+const plateletMeds=plateletChecks.map(([atc])=>med(atc)),plateletBefore=JSON.stringify(plateletMeds);
+hits(plateletMeds);check('platelet checks leave medicines and dose unchanged',JSON.stringify(plateletMeds)===plateletBefore);
 
 check('metformin B12 review',has([med('A10BA02')],'mc-metformin-b12'));
 for(const age of ['',17,'NaN',-1,121])check('no implicit adult '+age,hits([med('A10BA02')],{age}).length===0);
