@@ -6,6 +6,7 @@ const dx=code=>({system:'ICD-10',code,text:'Synthetic'});
 const hits=(meds,p={},d=[])=>M.findings(meds,{age:'50',...p},d,idx),has=(ms,id,p={},d=[])=>hits(ms,p,d).some(f=>f.rule===id);
 const newChecks=[['B01AA03','mc-warfarin-monitor'],['C01AA05','mc-digoxin-monitor'],['A10AE04','mc-insulin-use','Injeksjonsvæske, oppløsning'],['C10AA05','mc-statin-monitor'],['H03AA01','mc-levothyroxine-use'],['H03BB01','mc-carbimazole-safety'],['N05AH02','mc-clozapine-safety']];
 newChecks.push(['H02AA02','mc-fludrocortisone-monitor'],['C01BC04','mc-flecainide-monitor'],['C01BD07','mc-dronedarone-monitor'],['C07AA07','mc-sotalol-monitor'],['C07AB02','mc-beta-pulse'],['C07AB07','mc-beta-pulse'],['C08DA01','mc-ccb-conduction'],['C08DB01','mc-ccb-conduction']);
+newChecks.push(['A10BB12','mc-su-hypoglycemia'],['A10BJ06','mc-semaglutide-injection','Injeksjonsvæske, oppløsning'],['A10BX16','mc-tirzepatide-use','Injeksjonsvæske, oppløsning'],['A10BG03','mc-pioglitazone-monitor'],['C03DA05','mc-finerenone-monitor']);
 for(const [atc,id,form='Tablett'] of newChecks){
  check('document safety prompt matches '+id,has([med(atc,{form})],id));
  for(const extra of [{status:'Seponert'},{status:'Pausert'},{actualDose:'0'},{actualDose:'S'},{schedule:'Bruker ikke'},{form:''},{form:'Ukjent'},{form:'Øyedråper'},{form:'Krem'}])check('safety prompt excludes '+id+' '+JSON.stringify(extra),!has([med(atc,{form,...extra})],id));
@@ -44,6 +45,33 @@ for(const [prefix,id] of [['C10AA','mc-statin-monitor'],['A10A','mc-insulin-use'
 }
 check('no routine INR target or automatic CK threshold',!M.rules.find(r=>r.id==='mc-warfarin-monitor').advice.includes('2–3')&&M.rules.find(r=>r.id==='mc-statin-monitor').advice.includes('ikke en rutineprøve'));
 check('clozapine distinguishes current ANC advice and dose re-titration',M.rules.find(r=>r.id==='mc-clozapine-safety').refs.includes('mcClozapineAnc')&&M.rules.find(r=>r.id==='mc-clozapine-safety').advice.includes('mer enn to dager'));
+
+const rybelsus=catalog.meds.find(p=>/^Rybelsus /i.test(p.name)&&p.atc==='A10BJ06'&&/tablett/i.test(p.form));assert.ok(rybelsus);
+const ryb=med('A10BJ06',{...rybelsus,catalogId:rybelsus.id});
+check('verified Rybelsus matches administration prompt',has([ryb],'mc-rybelsus-use'));
+check('Rybelsus does not receive injection advice',!has([ryb],'mc-semaglutide-injection'));
+for(const extra of [{catalogId:''},{catalogId:'missing'},{atc:'A10BA02'},{status:'Seponert'},{status:'Pausert'},{actualDose:'0'},{actualDose:'S'},{schedule:'Bruker ikke'}])check('Rybelsus product and actual use required '+JSON.stringify(extra),!has([{...ryb,...extra}],'mc-rybelsus-use'));
+for(const age of ['',17,121])check('Rybelsus requires adult '+age,!has([ryb],'mc-rybelsus-use',{age}));
+check('typed Rybelsus name alone cannot borrow product-specific advice',!has([med('A10BJ06',{name:'Rybelsus tab 4 mg'})],'mc-rybelsus-use'));
+const fakeWegovy={...rybelsus,id:'fiction-oral-wegovy',name:'Wegovy tablett',form:'Tablett'},fakeIdx=S.index([...catalog.meds,fakeWegovy]);
+check('other oral semaglutide never inherits Rybelsus formulation advice',!M.findings([med('A10BJ06',{...fakeWegovy,catalogId:fakeWegovy.id})],{age:50},[],fakeIdx).some(f=>f.rule==='mc-rybelsus-use'));
+check('Rybelsus wrong catalog form excluded',!M.findings([ryb],{age:50},[],S.index([{...rybelsus,form:'Injeksjonsvæske'}])).some(f=>f.rule==='mc-rybelsus-use'));
+for(const atc of ['A10BA02','A10BH01','A10BH05','A10BK01','A10BX02'])check('non-SU does not get SU-specific hypoglycemia prompt '+atc,!has([med(atc)],'mc-su-hypoglycemia'));
+for(const atc of ['A10BJ02','A10BJ05','A10BX16','A10AE04'])check('semaglutide-specific advice not borrowed '+atc,!has([med(atc,{form:'Injeksjonsvæske'})],'mc-semaglutide-injection'));
+check('tirzepatide advice excludes semaglutide',!has([med('A10BJ06',{form:'Injeksjonsvæske'})],'mc-tirzepatide-use'));
+check('pioglitazone advice excludes metformin',!has([med('A10BA02')],'mc-pioglitazone-monitor'));
+for(const atc of ['C03DA01','C03DA04','C03CA01'])check('finerenone-specific advice not borrowed '+atc,!has([med(atc)],'mc-finerenone-monitor'));
+for(const [atc,id] of [['A10BG03','mc-pioglitazone-monitor']]){
+ const combo=catalog.meds.find(p=>p.ingredientIds?.length>1&&S.codes({...p,catalogId:p.id},idx).includes(atc));assert.ok(combo,id+' FEST combination exists');
+ check('verified diabetic combination expands ingredient '+id,has([med(combo.atc,{...combo,catalogId:combo.id})],id));
+}
+const glimepiride=catalog.meds.find(p=>p.atc==='A10BB12'&&p.ingredientIds?.length===1),metformin=catalog.meds.find(p=>p.atc==='A10BA02'&&p.ingredientIds?.length===1);
+const suCombo={id:'fiction-su-combo',name:'Fiktiv kombinasjon',atc:'A10BD02',form:'Tablett',ingredientIds:[...glimepiride.ingredientIds,...metformin.ingredientIds]},suIdx=S.index([...catalog.meds,suCombo]);
+check('synthetic catalog-verified SU combination expands ingredients',M.findings([med('A10BD02',{catalogId:suCombo.id})],{age:50},[],suIdx).some(f=>f.rule==='mc-su-hypoglycemia'));
+check('unknown combination does not imply SU from broad ATC',!has([med('A10BD02')],'mc-su-hypoglycemia'));
+for(const [atc,id,form] of [['A10BB12','mc-su-hypoglycemia','Injeksjonsvæske'],['A10BG03','mc-pioglitazone-monitor','Injeksjonsvæske'],['C03DA05','mc-finerenone-monitor','Injeksjonsvæske'],['A10BJ06','mc-semaglutide-injection','Tablett'],['A10BX16','mc-tirzepatide-use','Tablett']])check('oral and injectable advice separated '+id,!has([med(atc,{form})],id));
+check('Norwegian metformin B12 source replaces foreign-first link',M.sources.mcMetformin[1]==='https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-05204.pdf');
+
 check('metformin B12 review',has([med('A10BA02')],'mc-metformin-b12'));
 for(const age of ['',17,'NaN',-1,121])check('no implicit adult '+age,hits([med('A10BA02')],{age}).length===0);
 for(const extra of [{status:'Pausert'},{status:'Seponert'},{actualDose:'0'},{actualDose:'S'},{schedule:'Bruker ikke'}])check('inactive excluded '+JSON.stringify(extra),hits([med('A10BA02',extra)]).length===0);
