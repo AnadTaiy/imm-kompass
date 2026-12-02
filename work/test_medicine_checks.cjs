@@ -7,6 +7,7 @@ const hits=(meds,p={},d=[])=>M.findings(meds,{age:'50',...p},d,idx),has=(ms,id,p
 const newChecks=[['B01AA03','mc-warfarin-monitor'],['C01AA05','mc-digoxin-monitor'],['A10AE04','mc-insulin-use','Injeksjonsvæske, oppløsning'],['C10AA05','mc-statin-monitor'],['H03AA01','mc-levothyroxine-use'],['H03BB01','mc-carbimazole-safety'],['N05AH02','mc-clozapine-safety']];
 newChecks.push(['H02AA02','mc-fludrocortisone-monitor'],['C01BC04','mc-flecainide-monitor'],['C01BD07','mc-dronedarone-monitor'],['C07AA07','mc-sotalol-monitor'],['C07AB02','mc-beta-pulse'],['C07AB07','mc-beta-pulse'],['C08DA01','mc-ccb-conduction'],['C08DB01','mc-ccb-conduction']);
 newChecks.push(['A10BB12','mc-su-hypoglycemia'],['A10BJ06','mc-semaglutide-injection','Injeksjonsvæske, oppløsning'],['A10BX16','mc-tirzepatide-use','Injeksjonsvæske, oppløsning'],['A10BG03','mc-pioglitazone-monitor'],['C03DA05','mc-finerenone-monitor']);
+newChecks.push(['C09DX04','mc-arni-monitor'],['C03DA04','mc-eplerenone-monitor'],['C01EB17','mc-ivabradine-monitor']);
 for(const [atc,id,form='Tablett'] of newChecks){
  check('document safety prompt matches '+id,has([med(atc,{form})],id));
  for(const extra of [{status:'Seponert'},{status:'Pausert'},{actualDose:'0'},{actualDose:'S'},{schedule:'Bruker ikke'},{form:''},{form:'Ukjent'},{form:'Øyedråper'},{form:'Krem'}])check('safety prompt excludes '+id+' '+JSON.stringify(extra),!has([med(atc,{form,...extra})],id));
@@ -71,6 +72,19 @@ check('synthetic catalog-verified SU combination expands ingredients',M.findings
 check('unknown combination does not imply SU from broad ATC',!has([med('A10BD02')],'mc-su-hypoglycemia'));
 for(const [atc,id,form] of [['A10BB12','mc-su-hypoglycemia','Injeksjonsvæske'],['A10BG03','mc-pioglitazone-monitor','Injeksjonsvæske'],['C03DA05','mc-finerenone-monitor','Injeksjonsvæske'],['A10BJ06','mc-semaglutide-injection','Tablett'],['A10BX16','mc-tirzepatide-use','Tablett']])check('oral and injectable advice separated '+id,!has([med(atc,{form})],id));
 check('Norwegian metformin B12 source replaces foreign-first link',M.sources.mcMetformin[1]==='https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-05204.pdf');
+
+for(const [id,others] of [
+ ['mc-arni-monitor',['C09CA03','C09AA02','C09DA03','C09DB01']],
+ ['mc-eplerenone-monitor',['C03DA01','C03DA05','C03CA01','C03DB01']],
+ ['mc-ivabradine-monitor',['C07AB02','C01AA05','C08DA01','C08CA01']]
+])for(const atc of others)check('HF control excludes neighbouring drug '+id+atc,!has([med(atc)],id));
+for(const [atc,id] of [['C09DX04','mc-arni-monitor'],['C03DA04','mc-eplerenone-monitor'],['C01EB17','mc-ivabradine-monitor']]){
+ for(const form of ['Injeksjonsvæske','Vaginaltablett'])check('HF control excludes wrong route '+id+form,!has([med(atc,{form})],id));
+ check('known adult boundary '+id,has([med(atc)],id,{age:18}));
+ check('diagnosis without matching drug cannot trigger '+id,!has([med('C08CA01')],id,{},[dx('I50.9'),dx('I48.9')]));
+}
+const hfMeds=[med('C09DX04'),med('C03DA04'),med('C01EB17')],hfBefore=JSON.stringify(hfMeds);
+hits(hfMeds);check('HF controls leave medicines and dosing unchanged',JSON.stringify(hfMeds)===hfBefore);
 
 check('metformin B12 review',has([med('A10BA02')],'mc-metformin-b12'));
 for(const age of ['',17,'NaN',-1,121])check('no implicit adult '+age,hits([med('A10BA02')],{age}).length===0);

@@ -112,3 +112,18 @@ Eksisterende SADMAN dekker individuell sykdomsplan for metformin/SGLT2/sulfonylu
 Kildeavvik registrert for brukerens lokale rapport: type 2-behandlingsheftet s. 5/12 angir metformin kontraindisert ved GFR ≤30. Glucophage SPC pkt. 4.2/4.3 angir <30 (inkluderer 30 i 30–44-tabellen). Felleskatalogens tabell og kontraindikasjonsavsnitt er innbyrdes ulike på dette punktet. Ingen ny dosegrense er lagt inn i appen, og original-PDF er urørt.
 
 490 målrettede legemiddelkontroller, 95 LRP- og 88 SADMAN-kontroller bestod: positive og negative treff, alder, bruk, former, bekreftet/ubekreftet Rybelsus, annet oralt semaglutid og kombinasjoner. SU-kombinasjon testes med uttrykkelig fiktivt kataloggrunnlag siden gjeldende FEST-uttrekk ikke har en slik kombinasjon; pioglitazon/metformin testes med faktisk FEST-preparat.
+
+### Hjertesvikt/hypertensjon: avgrenset sikkerhetsutvalg, 02.12.2026
+
+Full tekst lest i hypertensjon behandling/farmakologi (19/6 sider) og hjertesvikt behandling/farmakologi (17/11 sider). Eksisterende RAAS-, spironolakton-, digoksin-, puls-, SADMAN- og Triple whammy-kontroller er beholdt. Tre tillegg krever voksen alder, aktiv bruk og kjent oral tablett-/kapselform:
+
+| Kontroll | Notatsted | Verifisert kilde og avgrensning |
+|---|---|---|
+| `mc-arni-monitor`, C09DX04 | Hjertesvikt farmakologi s. 5; behandling s. 9/15 | [Entresto](https://www.felleskatalogen.no/medisin/entresto-novartis-612705), kontraindikasjoner/forsiktighet: 36 timers intervall til/fra ACE-hemmer, ingen separat ARB, angioødem, BT/K/nyre og BNP/NT-proBNP. Gjelder ikke valsartan alene eller andre ARB-kombinasjoner. Ingen automatisk kontroll av siste dosetid eller behandlingsendring. |
+| `mc-eplerenone-monitor`, C03DA04 | Hjertesvikt farmakologi s. 6; behandling s. 10/15 | [Eplerenon Accord norsk SPC](https://produktinformasjon.legemiddelsok.no/preparatomtaler/15-10919.pdf), pkt. 4.2–4.5: K/nyre, kontrolltidspunkter, CYP3A4 og øvrige relevante kombinasjoner. Spironolakton/finerenon får ikke dette preparatspesifikke rådet. |
+| `mc-ivabradine-monitor`, C01EB17 | Hjertesvikt farmakologi s. 8; behandling s. 12 | [Ivabradine Accord norsk SPC](https://www.ema.europa.eu/no/documents/product-information/ivabradine-accord-epar-product-information_no.pdf), pkt. 4.2–4.5: puls, sinusrytme, AF, syn, mat og interaksjoner. Legemidlet fastslår ikke hjertesvikt/AF; ingen automatisk oppstart, dosering eller seponering. |
+
+Kildene lest 02.12.2026. Notatene viser til LHB sakubitril/valsartan (sist endret 2017), ivabradin (2018) og eplerenon (2026). Ved kontroll finnes vesentlige avvik: ivabradinomtalen oppgir ≥70/min ved hjertesvikt, mens SPC oppgir ≥75/min; LHBs felles MRA-kontraindikasjonstekst (>6 mmol/l) kan ikke brukes som eplerenons oppstartsgrense (>5,0 i SPC). Disse generelle omtalene brukes derfor ikke som dosekilder i de nye kontrollpunktene. Ingen slike numeriske behandlingsgrenser er lagt inn. Norske preparatopplysninger brukes; diagnoseavgrensede Metodebok-/Helsedirektoratkapitler tilordnes ikke ved ukjent indikasjon. Dette endrer ikke den strenge leverandørrekkefølgen blant relevante, anvendelige kilder.
+
+Diuretika, karvedilol og øvrige stoffspesifikke hypertensjonsråd gjenstår å vurdere. Full tekstlesing innebærer ikke at alle dosetabeller, EF-definisjoner eller akuttprotokoller er revalidert. Originaldokumenter og referansedata er urørt.
+560 målrettede kontroller, 95 LRP-kontroller, 88 SADMAN-kontroller og fullt bygg bestod. Isolert Edge lokalt: tre faktiske FEST-preparater med fiktiv bruk, kildeåpning/URL, alder/pausert behandling, uendret gjennomgang, 1440 px og mørk 390 px uten appfeil/overflyt. Eksisterende RAAS-kort vises i tillegg for ARNI via bekreftet valsartan-komponent; dette er bevart.
