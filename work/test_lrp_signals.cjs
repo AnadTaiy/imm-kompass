@@ -6,6 +6,12 @@ const med=(atc,id=atc,extra={})=>{const p=product(atc);assert.ok(p,atc);return {
 const dx=(code,system='ICD-10')=>({code,system,text:'Test'});
 const findings=(meds,p={},diagnoses=[])=>S.findings(meds,{age:'78',...p},diagnoses,idx);
 const has=(items,id)=>items.some(x=>x.rule===id);
+for(const form of ['Øyedråper, oppløsning','Øyesalve','Øye-/øredråper','Ophthalmic solution','Dråper, øye'])check('true eye form remains local '+form,S.route({form})==='eye');
+for(const form of ['Injeksjonsvæske, oppløsning i ferdigfylt sprøyte','Injeksjonsvæske, oppløsning i ferdigfylt penn','Injeksjonsvæske, suspensjon i ferdigfylt sprøyte'])check('prefilled syringe is not ophthalmic '+form,S.route({form})==='systemic');
+const prefilled=catalog.meds.find(p=>p.atc==='C10AX16'&&/sprøyte/i.test(p.form));assert.ok(prefilled);
+check('actual inclisiran syringe is systemic',S.route(prefilled)==='systemic');
+const injectedHeparin=catalog.meds.find(p=>p.atc==='B01AB04'&&/sprøyte/i.test(p.form));assert.ok(injectedHeparin);
+check('actual dalteparin syringe is systemic',S.route(injectedHeparin)==='systemic');
 const amlo=med('C08CA01','a'),amlo2=med('C08CA01','b'),combo=med('C09DX01','c');
 check('same active ingredient',has(findings([amlo,amlo2]),'duplicate'));
 check('combination overlap',has(findings([amlo,combo]),'duplicate'));

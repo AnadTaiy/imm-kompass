@@ -11,6 +11,7 @@ newChecks.push(['C09DX04','mc-arni-monitor'],['C03DA04','mc-eplerenone-monitor']
 newChecks.push(['B01AC06','mc-asa-platelet'],['B01AC04','mc-clopidogrel-review'],['B01AC22','mc-prasugrel-review'],['B01AC24','mc-ticagrelor-review'],['B01AC07','mc-dipyridamole-review']);
 newChecks.push(['C01DA14','mc-ismn-use'],['C01DA02','mc-gtn-use','Sublingvalspray'],['C01DA02','mc-gtn-use','Sublingvaltablett']);
 newChecks.push(['C03CA01','mc-loop-monitor'],['C03CA02','mc-loop-monitor'],['C03AA03','mc-hctz-monitor'],['C07AG02','mc-carvedilol-monitor']);
+newChecks.push(['C10AX09','mc-ezetimibe-review'],['C10AX15','mc-bempedoic-review'],['C10AX13','mc-pcsk9-antibody-use','Injeksjonsvæske, oppløsning i ferdigfylt penn'],['C10AX14','mc-pcsk9-antibody-use','Injeksjonsvæske, oppløsning i ferdigfylt penn'],['C10AX16','mc-inclisiran-use','Injeksjonsvæske, oppløsning i ferdigfylt sprøyte'],['C10AB05','mc-fenofibrate-review','Kapsel, hard'],['C10AC04','mc-colesevelam-review']);
 for(const [atc,id,form='Tablett'] of newChecks){
  check('document safety prompt matches '+id,has([med(atc,{form})],id));
  for(const extra of [{status:'Seponert'},{status:'Pausert'},{actualDose:'0'},{actualDose:'S'},{schedule:'Bruker ikke'},{form:''},{form:'Ukjent'},{form:'Øyedråper'},{form:'Krem'}])check('safety prompt excludes '+id+' '+JSON.stringify(extra),!has([med(atc,{form,...extra})],id));
@@ -140,6 +141,28 @@ for(const prefix of ['C09DA','C03EA']){
 }
 check('fluid control does not replace triple warning',has([med('C09AA05'),med('M01AE01'),med('C03CA01')],'mc-loop-monitor')&&has([med('C09AA05'),med('M01AE01'),med('C03CA01')],'mc-triple-renal'));
 
+const lipidChecks=newChecks.filter(([atc])=>['C10AX09','C10AX15','C10AX13','C10AX14','C10AX16','C10AB05','C10AC04'].includes(atc));
+for(const [atc,id,form='Tablett'] of lipidChecks){
+ for(const other of ['C10AA05','C10AX06','C10AB04','C10AC01',...lipidChecks.filter(c=>c[1]!==id).map(c=>c[0])])check('lipid-specific advice not borrowed '+id+other,!has([med(other,{form})],id));
+ for(const wrong of ['Infusjonsvæske','Injeksjons-/infusjonsvæske','Mikstur','Vaginaltablett','Rektalkapsel',...(id==='mc-pcsk9-antibody-use'||id==='mc-inclisiran-use'?['Tablett','Pulver til injeksjonsvæske']:['Injeksjonsvæske'])])check('lipid form exclusion '+id+wrong,!has([med(atc,{form:wrong})],id));
+}
+const ezCombo=catalog.meds.find(p=>p.atc==='C10BA02'&&p.ingredientIds?.length>1&&S.codes({...p,catalogId:p.id},idx).includes('C10AX09'));assert.ok(ezCombo);
+const ezMed=med(ezCombo.atc,{...ezCombo,catalogId:ezCombo.id});
+check('verified ezetimibe/statin combination keeps both controls',has([ezMed],'mc-ezetimibe-review')&&has([ezMed],'mc-statin-monitor'));
+check('unknown combination cannot infer ezetimibe',!has([med('C10BA02')],'mc-ezetimibe-review'));
+check('unknown bempedoic combination cannot infer ingredients',!has([med('C10BA10')],'mc-bempedoic-review'));
+for(const [brand,id,other] of [['Omacor','mc-omacor-review','mc-vazkepa-review'],['Vazkepa','mc-vazkepa-review','mc-omacor-review']]){
+ const p=catalog.meds.find(p=>p.name.startsWith(brand+' ')&&p.atc==='C10AX06');assert.ok(p);const m=med(p.atc,{...p,catalogId:p.id});
+ check('verified omega product matches '+brand,has([m],id));check('shared ATC cannot borrow other omega advice '+brand,!has([m],other));
+ for(const extra of [{catalogId:''},{catalogId:'unknown'},{atc:'C10AX09'},{status:'Pausert'},{status:'Seponert'},{actualDose:'0'},{actualDose:'S'},{schedule:'Bruker ikke'}])check('omega identity/use exclusion '+brand+JSON.stringify(extra),!has([{...m,...extra}],id));
+ for(const age of ['',17,121])check('omega adult required '+brand+age,!has([m],id,{age}));
+ check('typed omega brand is not product identity '+brand,!has([med(p.atc,{name:p.name,form:p.form})],id));
+ for(const form of ['', 'Ukjent','Infusjonsvæske','Mikstur','Vaginalkapsel'])check('omega form exclusion '+brand+form,!M.findings([m],{age:50},[],S.index([{...p,form}])).some(f=>f.rule===id));
+ const fake={...p,id:'fiction-supplement',name:'Fiskeolje kapsel'};
+ check('same ATC supplement does not borrow omega prescription advice '+brand,!M.findings([med(fake.atc,{...fake,catalogId:fake.id})],{age:50},[],S.index([fake])).some(f=>f.rule===id));
+}
+check('inclisiran source context rejects infusion',!M.matchesSource(M.rules.find(r=>r.id==='mc-inclisiran-use'),med('C10AX16',{form:'Infusjonsvæske'}),idx));
+check('bempedoic breastfeeding conflict points to current SPC',M.rules.find(r=>r.id==='mc-bempedoic-review').refs.includes('mcNilemdo')&&!M.rules.find(r=>r.id==='mc-bempedoic-review').advice.includes('kontraindisert ved amming'));
 check('metformin B12 review',has([med('A10BA02')],'mc-metformin-b12'));
 for(const age of ['',17,'NaN',-1,121])check('no implicit adult '+age,hits([med('A10BA02')],{age}).length===0);
 for(const extra of [{status:'Pausert'},{status:'Seponert'},{actualDose:'0'},{actualDose:'S'},{schedule:'Bruker ikke'}])check('inactive excluded '+JSON.stringify(extra),hits([med('A10BA02',extra)]).length===0);

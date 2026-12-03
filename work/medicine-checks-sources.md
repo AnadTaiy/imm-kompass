@@ -177,3 +177,26 @@ Lest 03.12.2026:
 Kilderekkefølge Metodebok → Helsedirektoratet → LHB → øvrige gjelder innen relevant kontekst. Generelle virkestoff-/gruppeomtaler brukes her fordi kontrollene også må fungere uten kjent diagnose; et diagnoseavgrenset kapittel skal ikke antyde indikasjon. Valgt preparats SPC er fortsatt tilgjengelig i appen.
 
 Validering: 891 målrettede kontroller, 95 LRP, 88 SADMAN og fullt bygg bestod. Isolert Edge lokalt: faktiske FEST-tabletter for Furix, Burinex, Esidrex og Carvedilol, kildepanel/URL, ukjent alder og pauset bruk, negative nabopreparater/former, uendret gjennomgang, lys 1440 px og mørk 390 px uten appfeil/overflyt. Første nettleserforsøk manglet lokal testserver; etter oppstart bestod flyten. Ingen referansedata eller lagringsskjema endret.
+
+## Dyslipidemi: åtte avgrensede kontroller, 03.12.2026
+
+Utgangspunkt: `Hjerte-kar og slag/7- Dyslipidemi/oppsummering_dyslipidemi_farmakologi.pdf`, PDF-sider 4–8, og det tilhørende behandlingsheftet (begge tidligere lest som full tekst). Kildene nedenfor er kontrollert 03.12.2026. Fullstendige URL-er står i `sources` i koden, i kildepanelet og i Hjelp. Dette er generelle legemiddelkontroller, ikke nye akkumuleringsvarsler eller behandlingsindikasjoner.
+
+| Kontroll | Notatsted | Kilder / avgrensning |
+|---|---|---|
+| Ezetimib | Farmakologi s. 4/7 | LHB ezetimib + Ezetrol FK: muskel/lever, ciklosporin, warfarin, fibrater. FEST-bekreftet statinkombinasjon støttes; ukjent kombinasjon tolkes ikke. Ingen generell tidsavstand som feilaktig omfatter kolesevelam. |
+| Bempedoinsyre | s. 4/7/8 | LHB + norsk Nilemdo-SPC, pkt. 4.4–4.6: urinsyre, lever, statin/fibrat. LHB omtaler senebivirkninger; ingen automatisk senerupturdiagnose eller stoppregel. |
+| Evolokumab/alirokumab | s. 5 | LHB PCSK9 + Repatha/Praluent FK: faktisk injeksjon, opplæring, preparatets penn og respons. Ingen felles dose-/intervallregel. |
+| Inklisiran | s. 5 | LHB inklisiran + Leqvio FK: helsepersonelladministrering, gitt dose/neste time, nyre/lever og samordning med hemodialyse. Ingen automatisk flytting av dialyse eller injeksjon. |
+| Fenofibrat | s. 6/7 | LHB fenofibrat + Thylip FK: nyre/lever, muskel, galle/pankreas, INR og ciklosporin. Generisk kontroll viser uttrykkelig at Thylip er preparatspesifikt; dose-/matvilkår overføres ikke til andre formuleringer. |
+| Omacor | s. 6 | LHB omega-3 + Omacor FK: AF-risiko, blødning, lever og behandlingsmål. Krever FEST-bekreftet Omacor; rådene overføres ikke til Vazkepa eller tilskudd. |
+| Vazkepa | s. 6 | LHB omega-3 + Vazkepa FK: AF/flutter, blødning, lever og faktisk bruk. Krever FEST-bekreftet Vazkepa til tross for felles C10AX06 med Omacor. |
+| Kolesevelam | s. 6 | LHB kolesevelam + Cholestagel FK: tarm/svelging, TG og kombinasjonsspesifikke absorpsjonsinteraksjoner. Ingen felles firetimersregel for alle andre medisiner. |
+
+Alle krever kjent voksen alder og aktiv bruk. De to injeksjonskontrollene godtar kun kjent `Injeksjonsvæske` (eventuelt videre formbeskrivelse), ikke infusjon, blandet injeksjon/infusjon, ukjent form eller tablett. Øvrige krever oral tablett/kapsel. Eksisterende formregler er bevart. Ingen dataformat-, referansedata- eller nyreklassifiseringsendring.
+
+**Kildeavvik:** LHB bempedoinsyre (26.02.2026) kaller amming kontraindisert. Den norske Nilemdo-SPC-en som ble hentet 03.12.2026 åpner i pkt. 4.6 for individuell nytte-/risikovurdering. Avviket merkes synlig ved kilden og i rådet; nyere SPC brukes for dette spørsmålet. Senebivirkninger omtales i LHB og fagheftet, men var ikke funnet i den hentede norske SPC-teksten; ingen frekvens eller automatisk stoppregel overføres. Dette er kildeavvik, ikke bevis på at senebivirkninger er utelukket.
+
+LHBs generelle resinråd om ezetimib må ikke overføres ukritisk til kolesevelam: Cholestagel FK åpner for samtidig bruk med ezetimib/statin. Derfor ingen automatisk tidsregel. Kildeprioritet er bevart blant relevante kilder; diagnosekapitler brukes ikke til å anta pasientens indikasjon. Nye tester dekker aktive/inaktive, alder, former, nabostoffer, kombinasjoner og de to preparatene med delt ATC. Endelig bygg-/nettleser-/publiseringsstatus føres i lokal CURRENT_STATE og lokal delrapport.
+
+**Formfeil rettet:** Felles `lrp-signals.js` søkte tidligere etter `øy` hvor som helst i formen og klassifiserte derfor «ferdigfylt sprøyte» som øyepreparat. Øyegjenkjenningen krever nå ordstart. Ekte øye-/øredråper og øyesalve beholdes som lokale former; faktiske inklisiran- og dalteparinsprøyter er regresjonstestet. Dette retter gjenkjenning, uten nye kliniske terskler.

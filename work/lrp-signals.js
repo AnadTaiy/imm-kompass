@@ -31,7 +31,7 @@
  const number=v=>/^\d+(?:[.,]\d+)?$/.test(String(v??'').trim())?Number(String(v).trim().replace(',','.')):null;
  const adult=p=>{const v=String(p.age??'').trim(),n=number(v);return !v||(n!==null&&n>=18&&n<=120);};
  const active=m=>!['pausert','seponert'].includes(norm(m.status))&&norm(m.schedule)!=='bruker ikke'&&!['0','s','bruker ikke','seponert','pausert'].includes(norm(m.actualDose));
- const route=m=>/øy|oye|ophthalm/i.test(m.form||'')?'eye':/nese|nasal/i.test(m.form||'')?'nose':/inhal/i.test(m.form||'')?'inhaled':/øre|ore|otic/i.test(m.form||'')?'ear':/krem|salve|gel|kutan|sjampo|plaster|transderm/i.test(m.form||'')?'skin':'systemic';
+ const route=m=>/(?:^|[^a-zæøå])(?:øy|oye|ophthalm)/i.test(m.form||'')?'eye':/nese|nasal/i.test(m.form||'')?'nose':/inhal/i.test(m.form||'')?'inhaled':/øre|ore|otic/i.test(m.form||'')?'ear':/krem|salve|gel|kutan|sjampo|plaster|transderm/i.test(m.form||'')?'skin':'systemic';
  const nsaid=atc=>/^(M01A[ABCEGH]\d{2}|M01AX01)$/.test(atc);
  function index(products){const byId=new Map(products.map(p=>[p.id,p])),single=new Map();for(const p of products)if(p.ingredientIds?.length===1&&/^[A-Z]\d{2}[A-Z]{2}\d{2}$/.test(p.atc||'')){const id=p.ingredientIds[0];if(!single.has(id))single.set(id,new Set());single.get(id).add(p.atc);}return {byId,single};}
  function product(m,idx){const p=idx.byId.get(m.catalogId);return p&&p.atc===m.atc?p:null;}
