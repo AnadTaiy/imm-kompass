@@ -9,6 +9,7 @@ newChecks.push(['H02AA02','mc-fludrocortisone-monitor'],['C01BC04','mc-flecainid
 newChecks.push(['A10BB12','mc-su-hypoglycemia'],['A10BJ06','mc-semaglutide-injection','Injeksjonsvæske, oppløsning'],['A10BX16','mc-tirzepatide-use','Injeksjonsvæske, oppløsning'],['A10BG03','mc-pioglitazone-monitor'],['C03DA05','mc-finerenone-monitor']);
 newChecks.push(['C09DX04','mc-arni-monitor'],['C03DA04','mc-eplerenone-monitor'],['C01EB17','mc-ivabradine-monitor']);
 newChecks.push(['B01AC06','mc-asa-platelet'],['B01AC04','mc-clopidogrel-review'],['B01AC22','mc-prasugrel-review'],['B01AC24','mc-ticagrelor-review'],['B01AC07','mc-dipyridamole-review']);
+newChecks.push(['C01DA14','mc-ismn-use'],['C01DA02','mc-gtn-use','Sublingvalspray'],['C01DA02','mc-gtn-use','Sublingvaltablett']);
 for(const [atc,id,form='Tablett'] of newChecks){
  check('document safety prompt matches '+id,has([med(atc,{form})],id));
  for(const extra of [{status:'Seponert'},{status:'Pausert'},{actualDose:'0'},{actualDose:'S'},{schedule:'Bruker ikke'},{form:''},{form:'Ukjent'},{form:'Øyedråper'},{form:'Krem'}])check('safety prompt excludes '+id+' '+JSON.stringify(extra),!has([med(atc,{form,...extra})],id));
@@ -108,6 +109,18 @@ for(const id of ['mc-asa-platelet','mc-dipyridamole-review']){
 }
 const plateletMeds=plateletChecks.map(([atc])=>med(atc)),plateletBefore=JSON.stringify(plateletMeds);
 hits(plateletMeds);check('platelet checks leave medicines and dose unchanged',JSON.stringify(plateletMeds)===plateletBefore);
+
+for(const form of ['','Ukjent','Tablett','Depottablett','Depotplaster','Rektalsalve','Infusjonsvæske','Konsentrat til infusjonsvæske, oppløsning','Inhalasjonsspray','Nesespray'])check('GTN does not borrow sublingual advice '+form,!has([med('C01DA02',{form})],'mc-gtn-use'));
+for(const p of catalog.meds.filter(p=>p.atc==='C01DA02')){
+ const m=med(p.atc,{...p,catalogId:p.id}),expected=['Sublingvalspray','Sublingvaltablett'].includes(p.form);
+ check('all actual FEST GTN forms '+p.name,has([m],'mc-gtn-use')===expected);
+}
+for(const atc of ['C01DA02','C01DA08','C01DX16','C08CA01'])check('ISMN specific '+atc,!has([med(atc)],'mc-ismn-use'));
+for(const atc of ['C01DA14','C01DA08','C01DX16','G04BE03'])check('GTN specific '+atc,!has([med(atc,{form:'Sublingvaltablett'})],'mc-gtn-use'));
+check('GTN as-needed use included',has([med('C01DA02',{form:'Sublingvalspray',schedule:'Ved behov',actualDose:'1 vb'})],'mc-gtn-use'));
+check('GTN not using excluded',!has([med('C01DA02',{form:'Sublingvalspray',schedule:'Bruker ikke'})],'mc-gtn-use'));
+check('GTN unknown form cannot borrow from name',!has([med('C01DA02',{form:'',name:'Nitrolingual spray'})],'mc-gtn-use'));
+check('sublingual tablet matches narrow form',has([med('C01DA02',{form:'Resoriblett'})],'mc-gtn-use'));
 
 check('metformin B12 review',has([med('A10BA02')],'mc-metformin-b12'));
 for(const age of ['',17,'NaN',-1,121])check('no implicit adult '+age,hits([med('A10BA02')],{age}).length===0);
