@@ -200,3 +200,14 @@ Alle krever kjent voksen alder og aktiv bruk. De to injeksjonskontrollene godtar
 LHBs generelle resinråd om ezetimib må ikke overføres ukritisk til kolesevelam: Cholestagel FK åpner for samtidig bruk med ezetimib/statin. Derfor ingen automatisk tidsregel. Kildeprioritet er bevart blant relevante kilder; diagnosekapitler brukes ikke til å anta pasientens indikasjon. Nye tester dekker aktive/inaktive, alder, former, nabostoffer, kombinasjoner og de to preparatene med delt ATC. Endelig bygg-/nettleser-/publiseringsstatus føres i lokal CURRENT_STATE og lokal delrapport.
 
 **Formfeil rettet:** Felles `lrp-signals.js` søkte tidligere etter `øy` hvor som helst i formen og klassifiserte derfor «ferdigfylt sprøyte» som øyepreparat. Øyegjenkjenningen krever nå ordstart. Ekte øye-/øredråper og øyesalve beholdes som lokale former; faktiske inklisiran- og dalteparinsprøyter er regresjonstestet. Dette retter gjenkjenning, uten nye kliniske terskler.
+
+## Kaliumbindere fra elektrolyttheftene, 03.12.2026
+
+Begge hefter i `Nyre/2- Elektrolyttforstyrrelser/` er lest som full tekst (behandling 13 sider, farmakologi 10 sider). Nye kontroller gjelder patiromer (V03AE09) og natriumzirkoniumsyklosilikat (V03AE10), med kjent `Pulver til mikstur, suspensjon`, voksen alder og aktiv bruk. Ikke brede V03AE-grupperegler: fosfatbindere, polystyrensulfonater, kaliumtilskudd og rektale/parenterale former arver ikke rådene. Ingen nye akuttgrenser, labreferanser eller behandlingsregimer.
+
+Notatsteder: `oppsummering_elektrolyttforstyrrelser_behandling.pdf` s. 7–8 og `oppsummering_elektrolyttforstyrrelser_farmakologi.pdf` s. 6/10. LHBs stoffomtaler og Veltassa/Lokelma FK (pkt. Dosering, Administrering, Forsiktighetsregler, Interaksjoner) er kontrollert 03.12.2026. Eksakte URL-er er i `sources`, i kildepanelet og Hjelp. Behandlingsheftets s. 8 skiller allerede mellom preparatene; ingen feilaktig felles tidsregel kopieres.
+
+- Patiromer: kalium, magnesium og kalsium; mage/tarm, blanding, oppfølging ved pause og preparatets tretimersregel med dokumenterte unntak. Ingen akutt monoterapi eller automatisk pause.
+- Natriumzirkoniumsyklosilikat: kalium, natriumbelastning/ødem/hjertesvikt, dialysespesifikk plan, blanding, pH-avhengig opptak og takrolimus. Totimersregelen gjelder relevante kombinasjoner, ikke alle orale midler.
+
+Begge virker i tarmen uten systemisk absorpsjon og får **ikke** nytt renalt akkumuleringssymbol. Dette er oppfølgingskontroller, også når registrert kalium er innen referanseområdet, uten påstand om aktuell hyperkalemi. Øvrige elektrolytthefteråd (KCl, Mg/fosfat, tolvaptan/desmopressin, akuttvæsker og kalsium/benmidler) er ikke implementert i denne utvidelsen. Full lesing betyr ikke full revalidering av samtlige numeriske grenser eller akuttprotokoller.

@@ -12,6 +12,7 @@ newChecks.push(['B01AC06','mc-asa-platelet'],['B01AC04','mc-clopidogrel-review']
 newChecks.push(['C01DA14','mc-ismn-use'],['C01DA02','mc-gtn-use','Sublingvalspray'],['C01DA02','mc-gtn-use','Sublingvaltablett']);
 newChecks.push(['C03CA01','mc-loop-monitor'],['C03CA02','mc-loop-monitor'],['C03AA03','mc-hctz-monitor'],['C07AG02','mc-carvedilol-monitor']);
 newChecks.push(['C10AX09','mc-ezetimibe-review'],['C10AX15','mc-bempedoic-review'],['C10AX13','mc-pcsk9-antibody-use','Injeksjonsvæske, oppløsning i ferdigfylt penn'],['C10AX14','mc-pcsk9-antibody-use','Injeksjonsvæske, oppløsning i ferdigfylt penn'],['C10AX16','mc-inclisiran-use','Injeksjonsvæske, oppløsning i ferdigfylt sprøyte'],['C10AB05','mc-fenofibrate-review','Kapsel, hard'],['C10AC04','mc-colesevelam-review']);
+newChecks.push(['V03AE09','mc-patiromer-review','Pulver til mikstur, suspensjon'],['V03AE10','mc-zirconium-review','Pulver til mikstur, suspensjon']);
 for(const [atc,id,form='Tablett'] of newChecks){
  check('document safety prompt matches '+id,has([med(atc,{form})],id));
  for(const extra of [{status:'Seponert'},{status:'Pausert'},{actualDose:'0'},{actualDose:'S'},{schedule:'Bruker ikke'},{form:''},{form:'Ukjent'},{form:'Øyedråper'},{form:'Krem'}])check('safety prompt excludes '+id+' '+JSON.stringify(extra),!has([med(atc,{form,...extra})],id));
@@ -163,6 +164,14 @@ for(const [brand,id,other] of [['Omacor','mc-omacor-review','mc-vazkepa-review']
 }
 check('inclisiran source context rejects infusion',!M.matchesSource(M.rules.find(r=>r.id==='mc-inclisiran-use'),med('C10AX16',{form:'Infusjonsvæske'}),idx));
 check('bempedoic breastfeeding conflict points to current SPC',M.rules.find(r=>r.id==='mc-bempedoic-review').refs.includes('mcNilemdo')&&!M.rules.find(r=>r.id==='mc-bempedoic-review').advice.includes('kontraindisert ved amming'));
+for(const [atc,id,other] of [['V03AE09','mc-patiromer-review','V03AE10'],['V03AE10','mc-zirconium-review','V03AE09']]){
+ for(const form of ['Tablett','Kapsel','Mikstur','Pulver','Pulver til infusjonsvæske','Pulver til mikstur/rektalvæske, suspensjon','Injeksjonsvæske'])check('binder excludes unverified form '+id+form,!has([med(atc,{form})],id));
+ for(const neighbour of [other,'V03AE01','V03AE02','A12BA01','C03DA01'])check('binder-specific advice not borrowed '+id+neighbour,!has([med(neighbour,{form:'Pulver til mikstur, suspensjon'})],id));
+ const p=catalog.meds.find(p=>p.atc===atc),m=med(atc,{...p,catalogId:p.id});
+ check('binder stays a control with potassium in range '+id,has([m],id,{potassium:'4.2'}));
+ check('binder source rejects rectal powder '+id,!M.matchesSource(M.rules.find(r=>r.id===id),med(atc,{form:'Pulver til rektalvæske'}),idx));
+ const saved=JSON.stringify(m);hits([m],{potassium:'6.1'});check('binder never mutates dose/use '+id,JSON.stringify(m)===saved);
+}
 check('metformin B12 review',has([med('A10BA02')],'mc-metformin-b12'));
 for(const age of ['',17,'NaN',-1,121])check('no implicit adult '+age,hits([med('A10BA02')],{age}).length===0);
 for(const extra of [{status:'Pausert'},{status:'Seponert'},{actualDose:'0'},{actualDose:'S'},{schedule:'Bruker ikke'}])check('inactive excluded '+JSON.stringify(extra),hits([med('A10BA02',extra)]).length===0);
