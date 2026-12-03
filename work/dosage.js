@@ -8,7 +8,7 @@
  function clean(s){return String(s??'').trim().toLocaleLowerCase('nb').replace(/\s+/g,' ');}
  function number(s){return ({'½':.5,'¼':.25,'¾':.75})[s]??Number(s.replace(',','.'));}
  function fmt(n){return String(n).replace('.',',');}
- function inferUnit(form){const s=clean(form);if(/tablett/.test(s))return 'tablett';if(/kaps/.test(s))return 'kapsel';if(/plaster/.test(s))return 'plaster';return 'enhet';}
+ function inferUnit(form){const s=clean(form);if(/øyedråper|øye- og øredråper/.test(s))return 'dråpe';if(/inhalasjon/.test(s))return 'dose';if(/injeksjon|infusjon/.test(s))return 'enhet';if(/tablett/.test(s))return 'tablett';if(/kaps/.test(s))return 'kapsel';if(/plaster/.test(s))return 'plaster';return 'enhet';}
  function parse(raw,unit='enhet'){
   const original=String(raw??'').trim();let s=clean(raw).replace(/×/g,'x');
   const words=UNITS[unit]||UNITS.enhet,quantity=n=>fmt(n)+' '+words[n===1?0:1];

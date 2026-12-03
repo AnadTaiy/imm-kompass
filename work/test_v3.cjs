@@ -7,6 +7,27 @@ const files=JSON.parse(fs.readFileSync(__dirname+'/app-files.json','utf8'));
 let app=files.map(n=>fs.readFileSync(__dirname+'/'+n,'utf8')).join('\n');app=app.slice(0,app.lastIndexOf("if(resourceOnly){page='library'"));vm.runInContext(app,context);context.IMMDose=context.window.IMMDose;
 let count=0;const check=(name,script)=>{assert.equal(vm.runInContext(script,context),true,name);count++;};
 const run=s=>vm.runInContext(s,context);
+
+for(const [form,unit] of [['Øyedråper, oppløsning','dråpe'],['Øyedråper, suspensjon 1 mg/ml','dråpe'],['Øye- og øredråper','dråpe'],['Inhalasjonsaerosol','dose'],['Inhalasjonspulver, harde kapsler','dose'],['Inhalasjonsvæske til nebulisator','dose'],['Injeksjonsvæske, oppløsning i ferdigfylt sprøyte','enhet'],['Pulver til infusjonsvæske','enhet'],['Tablett','tablett'],['Kapsel, hard','kapsel'],['Øyesalve','enhet'],['Øyegel','enhet'],['','enhet']])check('form-specific shorthand unit '+form,`IMMDose.inferUnit(${JSON.stringify(form)})===${JSON.stringify(unit)}`);
+check('eye drop code uses drops morning and evening',`IMMDose.parse('1+1',IMMDose.inferUnit('Øyedråper')).text==='1 dråpe morgen, 1 dråpe kveld'`);
+check('inhalation and injection plural',`IMMDose.parse('2+2','dose').text==='2 doser morgen, 2 doser kveld'&&IMMDose.parse('2+2','enhet').text==='2 enheter morgen, 2 enheter kveld'`);
+check('explicit saved unit is preserved',`doseText('1+1',{form:'Injeksjonsvæske',doseUnit:'ml'})==='1 ml morgen, 1 ml kveld'`);
+check('copy buttons include all sources and actual reporter',`(()=>{const html=doseSourceGrid([{name:'dose_baseline',label:'Utgangsliste',dose:'1+1'},{name:'dose_kj',label:'KJ',dose:''}],{dose:''},'dråpe');return (html.match(/data-dose-copy="next"/g)||[]).length===2&&(html.match(/data-dose-copy="all"/g)||[]).length===1&&html.includes('data-to="dose_actual"')&&html.includes('1 dråpe morgen, 1 dråpe kveld');})()`);
+check('copy all only on the baseline source',`!doseSourceGrid([{name:'dose_other',label:'Annen',dose:''}],{dose:''},'enhet').includes('data-dose-copy="all"')`);
+check('copy next/all updates entire draft without mutating saved medicine or reporter history',`(()=>{
+ const oldRefresh=refreshDoseInput,oldCapture=captureDraft,oldToast=toast;let captured=0,refreshed=0;refreshDoseInput=()=>refreshed++;captureDraft=()=>captured++;toast=()=>{};
+ try{
+ const saved=JSON.stringify(state),fields={},notes={},names=['dose_baseline','dose_kj','dose_actual'];
+ for(const name of names){notes[name]={textContent:''};for(const prefix of ['dose_','comment_','initiative_'])fields[name.replace(/^dose_/,prefix)]={name:name.replace(/^dose_/,prefix),value:'',matches:()=>true,closest:()=>({querySelector:()=>notes[name]})};}
+ const form={elements:fields,querySelectorAll:()=>names.map(n=>fields[n])},button={dataset:{from:'dose_baseline',to:'dose_kj',doseCopy:'next'},closest:()=>form};
+ fields.dose_baseline.value='2u man, tors';fields.comment_baseline.value='Fiktiv kommentar';fields.initiative_baseline.value='patient';fields.dose_actual.value='3x1';
+ copyDoseSource(button);if(fields.dose_kj.value!=='2u man, tors'||fields.comment_kj.value!=='Fiktiv kommentar'||fields.initiative_kj.value!=='patient'||fields.dose_actual.value!=='3x1'||captured!==1||refreshed!==1)return false;
+ button.dataset.doseCopy='all';fields.comment_baseline.value='';fields.initiative_baseline.value='';copyDoseSource(button);
+ if(fields.dose_actual.value!=='2u man, tors'||fields.comment_kj.value!==''||fields.initiative_kj.value!==''||notes.dose_kj.textContent!==''||captured!==2||refreshed!==3)return false;
+ fields.dose_baseline.value='';copyDoseSource(button);return fields.dose_kj.value==='2u man, tors'&&captured===2&&JSON.stringify(state)===saved;
+ }finally{refreshDoseInput=oldRefresh;captureDraft=oldCapture;toast=oldToast;}
+})()`);
+
 check('schema',String.raw`state.version===3 && SOURCE_TYPES.every(s=>s[0]!=='P') && state.lms.sourceList.length===2`);
 check('worksheet coverage',String.raw`INTERVIEW.length===15&&REVIEW_SUB[6].length===7&&REVIEW_SUB[7].length===9`);
 check('sex specific question',String.raw`state.profile.sex='female';!interviewChecks().includes('Potenslegemidler')`);
