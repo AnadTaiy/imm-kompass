@@ -156,3 +156,24 @@ Notatsteder: koronarsykdom farmakologi s. 4/9, hjerteinfarkt farmakologi s. 4. T
 Alle lest 02.12.2026. [Helsenorge, ustabil angina](https://www.helsenorge.no/sykdom/hjerte-og-kar/ustabil-angina-pectoris/), Helsedirektoratet 17.08.2026, støtter akutt vurdering ved nye/forverrede symptomer. Dette er betinget symptomveiledning, ingen diagnosetildeling. Ingen akutt doseringsalgoritme, generell ventetid ved brystsmerter eller automatisk nitratfri periode. LHB og SPC har ulike intervallangivelser; valgt preparatomtale/individuell plan må brukes. Riociguat-interaksjonen er uttrykkelig i Nitrolingual SPC. Eksisterende FEST-interaksjoner beholdes.
 
 786 målrettede legemiddelkontroller, 95 LRP- og 88 SADMAN-kontroller samt fullt bygg bestod. Isolert Edge lokalt: faktisk Nitrolingual, Nitroglycerin Orifarm og Imdur med fiktiv bruk; kildepanel/URL, ukjent alder/pausert behandling, negative infusjons-/plasterpreparater, uendret tilstand, 1440 px og mørk 390 px uten appfeil/overflyt.
+
+
+## Diuretika og karvedilol – 03.12.2026
+
+Tre nye kontrollpunkter bygger på sikkerhetsnotatene i hypertensjon farmakologi s. 2, hjertesvikt farmakologi s. 6–7, AKI behandling s. 5–6 / farmakologi s. 4 og CKD farmakologi s. 6. AKI- og CKD-heftene er lest som full tekst; dette er ikke full revalidering av alle dosetabeller eller akuttråd.
+
+- `mc-loop-monitor`: furosemid C03CA01 og bumetanid C03CA02. Væskestatus, respons, blodtrykk og elektrolytt-/nyreoppfølging. Ingen automatisk pause ved ødem eller dårlig nyretall, ingen automatisk K-tilførsel.
+- `mc-hctz-monitor`: hydroklortiazid C03AA03, inkludert katalogbekreftede kombinasjoner. Elektrolytter, urinsyre, glukose, sol-/UV-beskyttelse og mistenkelige hudforandringer. Indapamid, metolazon og øvrige diuretika arver ikke hydroklortiazidrådene.
+- `mc-carvedilol-monitor`: karvedilol C07AG02. Puls, ortostatisme, ledning/lunge og stabilitet ved hjertesvikt; ingen overføring til labetalol eller automatisk HF-diagnose.
+
+Alle tre krever kjent tablett-/kapselform, eksplisitt voksen alder og aktiv bruk. Injeksjon, mikstur, dråper og ukjent form er ikke kartlagt i disse kontrollpunktene. Eksisterende nyre-, SADMAN-, puls- og Triple whammy-regler beholdes. Ukjent kombinasjon uten FEST-bekreftelse tillegges ikke HCT.
+
+Lest 03.12.2026:
+
+1. [LHB slyngediuretika](https://www.legemiddelhandboka.no/extended/virkestoff/slyngediuretika), revidert 09.04.2025: dosering, bivirkninger, forsiktighet og kontroll. Ingen fast allopurinol-/kaliumterskel eller prøvefrist kopiert.
+2. [LHB tiazider](https://www.legemiddelhandboka.no/extended/virkestoff/tiazider), revidert 09.04.2025: bivirkninger og kontroll. [Esidrex norsk SPC](https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-03892.pdf), pkt. 4.2–4.5: elektrolytter, nyre, hud, akutt øye-/lungereaksjon. Preparatomtalens produktvilkår går foran en generell gruppetekst; appen angir ingen nyregrense eller automatisk pause.
+3. [LHB karvedilol](https://www.legemiddelhandboka.no/extended/virkestoff/karvedilol), revidert 02.12.2025: bivirkninger, forsiktighet og oppfølging. Ikke kopiert dose-/akuttprotokoll eller labetalols leverkontroll. En forsøkt Aurobindo-SPC lot seg ikke åpne med nettverktøyet og er ikke brukt som faglig belegg.
+
+Kilderekkefølge Metodebok → Helsedirektoratet → LHB → øvrige gjelder innen relevant kontekst. Generelle virkestoff-/gruppeomtaler brukes her fordi kontrollene også må fungere uten kjent diagnose; et diagnoseavgrenset kapittel skal ikke antyde indikasjon. Valgt preparats SPC er fortsatt tilgjengelig i appen.
+
+Validering: 891 målrettede kontroller, 95 LRP, 88 SADMAN og fullt bygg bestod. Isolert Edge lokalt: faktiske FEST-tabletter for Furix, Burinex, Esidrex og Carvedilol, kildepanel/URL, ukjent alder og pauset bruk, negative nabopreparater/former, uendret gjennomgang, lys 1440 px og mørk 390 px uten appfeil/overflyt. Første nettleserforsøk manglet lokal testserver; etter oppstart bestod flyten. Ingen referansedata eller lagringsskjema endret.

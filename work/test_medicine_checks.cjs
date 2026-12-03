@@ -10,6 +10,7 @@ newChecks.push(['A10BB12','mc-su-hypoglycemia'],['A10BJ06','mc-semaglutide-injec
 newChecks.push(['C09DX04','mc-arni-monitor'],['C03DA04','mc-eplerenone-monitor'],['C01EB17','mc-ivabradine-monitor']);
 newChecks.push(['B01AC06','mc-asa-platelet'],['B01AC04','mc-clopidogrel-review'],['B01AC22','mc-prasugrel-review'],['B01AC24','mc-ticagrelor-review'],['B01AC07','mc-dipyridamole-review']);
 newChecks.push(['C01DA14','mc-ismn-use'],['C01DA02','mc-gtn-use','Sublingvalspray'],['C01DA02','mc-gtn-use','Sublingvaltablett']);
+newChecks.push(['C03CA01','mc-loop-monitor'],['C03CA02','mc-loop-monitor'],['C03AA03','mc-hctz-monitor'],['C07AG02','mc-carvedilol-monitor']);
 for(const [atc,id,form='Tablett'] of newChecks){
  check('document safety prompt matches '+id,has([med(atc,{form})],id));
  for(const extra of [{status:'Seponert'},{status:'Pausert'},{actualDose:'0'},{actualDose:'S'},{schedule:'Bruker ikke'},{form:''},{form:'Ukjent'},{form:'Øyedråper'},{form:'Krem'}])check('safety prompt excludes '+id+' '+JSON.stringify(extra),!has([med(atc,{form,...extra})],id));
@@ -121,6 +122,23 @@ check('GTN as-needed use included',has([med('C01DA02',{form:'Sublingvalspray',sc
 check('GTN not using excluded',!has([med('C01DA02',{form:'Sublingvalspray',schedule:'Bruker ikke'})],'mc-gtn-use'));
 check('GTN unknown form cannot borrow from name',!has([med('C01DA02',{form:'',name:'Nitrolingual spray'})],'mc-gtn-use'));
 check('sublingual tablet matches narrow form',has([med('C01DA02',{form:'Resoriblett'})],'mc-gtn-use'));
+
+for(const [id,others] of [
+ ['mc-loop-monitor',['C03DA01','C03DA04','C03AA03','C03BA11','C03CA04']],
+ ['mc-hctz-monitor',['C03CA01','C03DA01','C03BA11','C03BA08','C03AA01']],
+ ['mc-carvedilol-monitor',['C07AG01','C07AB02','C07AA07','C08CA01']]
+])for(const atc of others)check('diuretic/carvedilol excludes neighbour '+id+atc,!has([med(atc)],id));
+for(const [atc,id] of [['C03CA01','mc-loop-monitor'],['C03CA02','mc-loop-monitor'],['C03AA03','mc-hctz-monitor'],['C07AG02','mc-carvedilol-monitor']]){
+ for(const form of ['Injeksjonsvæske','Mikstur, suspensjon','Dråper, oppløsning','Vaginaltablett','Rektaltablett'])check('known oral solid scope '+atc+form,!has([med(atc,{form})],id));
+ check('PRN diuretic remains a review '+atc,has([med(atc,{schedule:'Ved behov',actualDose:'1 vb'})],id));
+}
+for(const prefix of ['C09DA','C03EA']){
+ const p=catalog.meds.find(p=>p.atc.startsWith(prefix)&&p.ingredientIds?.length>1&&S.codes({...p,catalogId:p.id},idx).includes('C03AA03'));assert.ok(p,'verified HCT combination '+prefix);
+ check('HCT combination receives electrolyte control '+prefix,has([med(p.atc,{...p,catalogId:p.id})],'mc-hctz-monitor'));
+ check('unknown combination does not infer HCT '+prefix,!has([med(p.atc)],'mc-hctz-monitor'));
+ check('wrong combination identity cannot borrow HCT '+prefix,!has([med('C08CA01',{catalogId:p.id})],'mc-hctz-monitor'));
+}
+check('fluid control does not replace triple warning',has([med('C09AA05'),med('M01AE01'),med('C03CA01')],'mc-loop-monitor')&&has([med('C09AA05'),med('M01AE01'),med('C03CA01')],'mc-triple-renal'));
 
 check('metformin B12 review',has([med('A10BA02')],'mc-metformin-b12'));
 for(const age of ['',17,'NaN',-1,121])check('no implicit adult '+age,hits([med('A10BA02')],{age}).length===0);
