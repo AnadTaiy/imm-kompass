@@ -14,6 +14,32 @@ newChecks.push(['C03CA01','mc-loop-monitor'],['C03CA02','mc-loop-monitor'],['C03
 newChecks.push(['C10AX09','mc-ezetimibe-review'],['C10AX15','mc-bempedoic-review'],['C10AX13','mc-pcsk9-antibody-use','Injeksjonsvæske, oppløsning i ferdigfylt penn'],['C10AX14','mc-pcsk9-antibody-use','Injeksjonsvæske, oppløsning i ferdigfylt penn'],['C10AX16','mc-inclisiran-use','Injeksjonsvæske, oppløsning i ferdigfylt sprøyte'],['C10AB05','mc-fenofibrate-review','Kapsel, hard'],['C10AC04','mc-colesevelam-review']);
 newChecks.push(['V03AE09','mc-patiromer-review','Pulver til mikstur, suspensjon'],['V03AE10','mc-zirconium-review','Pulver til mikstur, suspensjon']);
 
+const anemiaProducts=[["Duroferon", "B03AA07", ["Depottablett"], "mc-duroferon-review"], ["Niferex", "B03AA01", ["Enterokapsel, hard"], "mc-niferex-review"], ["Ferinject", "B03AC", ["Injeksjons-/infusjonsvæske, dispersjon"], "mc-ferinject-review"], ["Monofer", "B03AC", ["Injeksjons-/infusjonsvæske, oppløsning"], "mc-monofer-review"], ["Venofer", "B03AC", ["Injeksjonsvæske/konsentrat til infusjonsvæske, oppløsning"], "mc-venofer-review"], ["Retacrit", "B03XA01", ["Injeksjonsvæske, oppløsning i ferdigfylt sprøyte"], "mc-retacrit-review"], ["Aranesp", "B03XA02", ["Injeksjonsvæske, oppløsning i ferdigfylt penn", "Injeksjonsvæske, oppløsning i ferdigfylt sprøyte"], "mc-aranesp-review"], ["Mircera", "B03XA03", ["Injeksjonsvæske, oppløsning i ferdigfylt sprøyte"], "mc-mircera-review"], ["Evrenzo", "B03XA05", ["Tablett, filmdrasjert"], "mc-evrenzo-review"]];
+
+for(const [brand,atc,forms,id] of anemiaProducts){
+ for(const form of forms){
+  const product=catalog.meds.find(p=>p.name.startsWith(brand+' ')&&p.atc===atc&&p.form===form);assert.ok(product,brand+' actual FEST '+form);
+  const item=med(atc,{...product,catalogId:product.id});check('anemia exact product '+brand+form,has([item],id));
+  check('anemia typed name insufficient '+brand,!has([med(atc,{name:product.name,form})],id));
+  for(const extra of [{status:'Pausert'},{status:'Seponert'},{actualDose:'0'},{actualDose:'S'},{schedule:'Bruker ikke'},{atc:'C08CA01'}])check('anemia inactive or mismatched identity '+brand+JSON.stringify(extra),!has([{...item,...extra}],id));
+  for(const age of ['',17,121])check('anemia adult required '+brand+age,!has([item],id,{age}));
+  for(const badForm of ['', 'Ukjent', 'Øyedråper', 'Krem', 'Vaginaltablett', 'Infusjonsvæske']){
+   const bad={...product,form:badForm},badIdx=S.index([bad]);
+   check('anemia excludes unverified or wrong catalog form '+brand+badForm,!M.findings([{...item,form:badForm}],{age:'50'},[],badIdx).some(f=>f.rule===id));
+  }
+  check('anemia no CKD diagnosis required for medicine review '+brand,has([item],id,{egfr:'90'},[]));
+  check('anemia exact adult boundary '+brand,has([item],id,{age:18}));
+  check('anemia keeps input unchanged '+brand,(()=>{const before=JSON.stringify(item);hits([item]);return before===JSON.stringify(item)})());
+ }
+ for(const other of catalog.meds.filter(p=>p.atc===atc&&(!p.name.startsWith(brand+' ')||!forms.includes(p.form))))check('anemia does not borrow same ATC preparation '+brand+' '+other.name,!has([med(atc,{...other,catalogId:other.id})],id));
+}
+const anemiaRule=id=>M.rules.find(r=>r.id==='mc-'+id+'-review');
+check('Niferex can be opened without chewing granules',anemiaRule('niferex').advice.includes('åpnes')&&anemiaRule('niferex').advice.includes('ikke tygges'));
+check('Ferinject phosphate trigger is conditional',anemiaRule('ferinject').detail.includes('Gjentatte høye doser')&&anemiaRule('ferinject').advice.includes('ved risikofaktorene'));
+check('Aranesp pen explicitly SC only',anemiaRule('aranesp').advice.includes('penn gis bare subkutant'));
+check('Evrenzo avoids daily schedule and preserves clinical decisions',anemiaRule('evrenzo').advice.includes('ikke på påfølgende dager')&&anemiaRule('evrenzo').advice.includes('Ingen automatisk behandlingsendring'));
+check('iron sources prioritize relevant laboratory Metodebok',anemiaProducts.slice(0,5).every(x=>M.rules.find(r=>r.id===x[3]).refs[0]==='mcFerritinLab'));
+
 const electrolyteProducts=[['Kaleorid','A12BA01','Depottablett','mc-kaleorid-review'],['Nycoplus Magnesium','A12CC30','Tyggetablett','mc-nycoplus-magnesium-review'],['Addex-Magnesium','B05XA05','Konsentrat til infusjonsvæske, oppløsning','mc-addex-magnesium-review'],['Samsca','C03XA01','Tablett','mc-samsca-review'],['Minirin','H01BA02','Lyofilisattablett','mc-minirin-melt-review']];
 for(const [brand,atc,form,id] of electrolyteProducts){
  const product=catalog.meds.find(p=>p.name.startsWith(brand+' ')&&p.atc===atc&&p.form===form);assert.ok(product,brand+' actual FEST');
@@ -271,4 +297,11 @@ run(`state=blank();state.profile.age='78';state.profile.endOfLife='no';state.med
 check('STOPP L2 excluded when Betulac registered',run(`criterionKnownChecks(olderCriteria.get('STOPP-L2'),state.meds[0]).some(c=>c.label==='Ingen laksantia registrert'&&c.pass===false)`));
 check('START identifies Betulac as existing treatment',run(`startPanel().includes('Registrert innen den brede legemiddelgruppen: Betulac')`));
 check('removing Betulac updates all three checks',run(`state.meds.pop();registeredLaxatives().length===0&&criterionKnownChecks(olderCriteria.get('STOPP-L2'),state.meds[0]).every(c=>c.pass===true)&&lrpSignalFindings().some(f=>f.rule==='mc-opioid-bowel')`));
+
+for(const [brand,atc,forms,id] of anemiaProducts){
+ const product=catalog.meds.find(p=>p.name.startsWith(brand+' ')&&p.atc===atc&&p.form===forms[0]);context.anemiaFixture=med(atc,{...product,catalogId:product.id});context.anemiaRuleId=id;
+ check('anemia actual URL opens correct source panel '+brand,run(`(()=>{const u=new URL(lrpSignalUrl(anemiaFixture,[{rule:anemiaRuleId,kind:'medicine',medIds:[anemiaFixture.id]}]));queryParams.set('lrpSignal',u.searchParams.get('lrpSignal'));sourceContext={catalogId:u.searchParams.get('catalog'),atc:u.searchParams.get('atc')};return lrpSignalSourcePanel().includes('lrp-signal-card')&&!lrpSignalSourcePanel().includes('passer ikke')&&[...u.searchParams.keys()].every(k=>['tool','scope','lrpSignal','catalog','atc'].includes(k));})()`));
+}
+check('typed B03AC does not export broad ATC as verified product',run(`!new URL(lrpSignalUrl({atc:'B03AC',catalogId:'unknown'},[])).searchParams.has('atc')`));
+check('wrong ATC cannot borrow verified IV-iron source',run(`queryParams.set('lrpSignal','mc-ferinject-review');sourceContext={catalogId:DATA.catalog.meds.find(p=>p.name.startsWith('Ferinject ')).id,atc:'B03XA05'};lrpSignalSourcePanel().includes('passer ikke')`));
 console.log('PASS: '+count+' medicine-specific matching, exclusion, combination, privacy and UI checks.');
