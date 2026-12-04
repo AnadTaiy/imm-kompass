@@ -114,3 +114,8 @@ check('kit recognises relevant injectable ingredients',`palliativeKitGroup({atc:
 check('generic palliation does not assert end-of-life anticipatory prescribing',`!palliativeReviewNotice().includes('<strong>Lindrende skrin:')&&(state.profile.endOfLife='yes',palliativeReviewNotice().includes('<strong>Lindrende skrin:'))`);
 check('kit cites all three requested sources and labels off-label use',`[PALLIATIVE_SOURCES.futureNeeds,PALLIATIVE_SOURCES.kit,PALLIATIVE_SOURCES.north].every(u=>palliativeKitGuide().includes(u))&&palliativeKitGuide().includes('utenfor godkjent indikasjon')`);
 console.log('PASS: palliative stable grouping, medicine removal/re-addition, route exclusions and source guide.');
+
+check('kit sources follow provider priority within the kit context',`(()=>{const h=palliativeKitGuide(),keys=['north','futureNeeds','pain','agitation','secretions','terminalMedicines','kit','haldol'];return keys.every((k,i)=>h.includes(PALLIATIVE_SOURCES[k])&&(!i||h.indexOf(PALLIATIVE_SOURCES[keys[i-1]])<h.indexOf(PALLIATIVE_SOURCES[k])));})()`);
+check('kit names formulation and disease safety without dosing instructions',`(()=>{const h=palliativeKitGuide();return h.includes('Parkinsons sykdom og demens med Lewy-legemer')&&h.includes('Haldol Depot er ikke et alternativ')&&h.includes('Subkutan bruk av Haldol er utenfor godkjent administrasjonsmåte')&&h.includes('aktive morfinmetabolitter')&&h.includes('sedasjon kan skjule')&&!/\\d+(?:[.,]\\d+)?\\s*mg/.test(h);})()`);
+check('palliative guide render leaves recorded treatment unchanged',`(()=>{const before=JSON.stringify(state);palliativeKitGuide();return JSON.stringify(state)===before;})()`);
+console.log('PASS: palliative safety guide, provider priority and unchanged treatment. Total checks: '+count);

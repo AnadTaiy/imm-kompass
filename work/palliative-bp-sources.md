@@ -20,7 +20,7 @@ Markering gjelder registrerte målinger hos voksne, ikke oppnåelse av et automa
 
 ## Kilderekkefølge
 
-Relevante retningslinjer før andre kildetyper, deretter etablert utgiverrekkefølge. Eksplisitte unntak: GINA først ved astma, GOLD først ved KOLS og Legemiddelhåndbokas praktiske nedtrappingsråd først ved seponering. Alle eksisterende relevans-, tilgangs- og temafiltre gjelder fortsatt. Rekkefølgen testes for ICD, ICPC, norsk og engelsk søk.
+Brukerens senere krav gjelder: Metodebok → Helsedirektoratet → Legemiddelhåndboka → øvrige, etter filtrering på relevant tema, målgruppe og kontekst. Eldre temafordeler overstyrer ikke denne rekkefølgen. Skrinets egne kildelenker er kontrollert og rettet 04.12.2026.
 
 
 ## Palliativ oversikt og lindrende skrin – kontroll 14.11.2026
@@ -37,3 +37,17 @@ Relevante retningslinjer før andre kildetyper, deretter etablert utgiverrekkef�
 `indication-evidence.js` har kontrollerte, korte oppsummeringer fra de oppgitte produktinformasjonene, lest 14.11.2026. Match krever preparatnavn, legemiddelform og ATC, ikke bare ATC. Felles preparatomtaler dekker styrkene som er oppført i dokumentets navn. EMA-siden for Prialt bekrefter intratekal indikasjon; norsk PDF ga 429 ved kontroll, derfor siteres EMA-siden.
 
 Dette dekker de identifiserte hullene for ordinære N02-preparater i katalogen, inkludert injeksjonsopioider. Det er ikke en komplett godkjent indikasjonsdatabase for alle FEST-preparater. Et forslag er et registreringshjelpemiddel, ikke en beslutning om egnet behandling. Pasientdiagnoser og bivirkninger brukes ikke til å produsere standardforslag. Detaljerte kontraindikasjoner, alder, dose og administrasjon må kontrolleres i produktinformasjonen.
+
+
+## Sikkerhetsråd i skrinoppslaget – 04.12.2026
+
+Eksisterende oppslag utvidet, uten nye varslingsutløsere, doser, diagnoseforslag eller endringer i lagret behandling. Det gjelder voksne i livets sluttfase, ikke enhver palliativ pasient. Eksisterende opioid/CNS- og obstipasjonskontroller beholdes; de dupliseres ikke.
+
+- Metodebok/Lindring i nord, lenken ovenfor: verifisert i isolert Edge, oppdatert 16.07.2026. Web-parseren fikk tilgangsfeil. Fire legemiddelvalg og voksen/sluttfase-avgrensning.
+- [Helsedirektoratet – smerte](https://www.helsedirektoratet.no/faglige-rad/lindrende-behandling-i-livets-sluttfase/legemiddelbehandling-av-smerte): nyreavhengig opphopning av aktive morfinmetabolitter, individuell titrering og administrasjonsvei.
+- [Helsedirektoratet – angst, uro og delirium](https://www.helsedirektoratet.no/faglige-rad/lindrende-behandling-i-livets-sluttfase/legemiddelbehandling-av-angst-uro-og-delirium): årsaksavklaring, sedasjon/observasjon og varsomhet hos eldre/skjøre.
+- [Helsedirektoratet – surkling](https://www.helsedirektoratet.no/faglige-rad/lindrende-behandling-i-livets-sluttfase/legemiddelbehandling-av-surkling-i-sentrale-luftveier): pasientplage, leie, effekt og antikolinerge bivirkninger.
+- [Legemiddelhåndboka – legemidler for lindring i livets sluttfase](https://www.legemiddelhandboka.no/legemidler-for-lindring-i-livets-sluttfase), 12.07.2026: voksenoversikt og ordinasjonsplan. Doser/konverteringsregimer er ikke kopiert inn.
+- [Felleskatalogen – Haldol/Haldol Depot](https://www.felleskatalogen.no/medisin/haldol-haldol-depot-essential-pharma-559751): Parkinson/Lewy, QT/elektrolytter, separat depotform. Godkjent injeksjonsvei er intramuskulær; subkutan palliativ bruk må skilles fra preparatomtalen.
+
+Helsedirektoratets kapitler har siste faglige endring 18.09.2018. De beholdes som gjeldende nasjonale råd, supplert med nyere LHB og preparatopplysninger. Kontrollene fastslår ikke at alle mulige kontraindikasjoner er avklart. Ingen automatisk dosekonvertering eller seponering.
