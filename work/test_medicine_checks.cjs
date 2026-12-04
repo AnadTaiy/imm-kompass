@@ -13,6 +13,25 @@ newChecks.push(['C01DA14','mc-ismn-use'],['C01DA02','mc-gtn-use','Sublingvalspra
 newChecks.push(['C03CA01','mc-loop-monitor'],['C03CA02','mc-loop-monitor'],['C03AA03','mc-hctz-monitor'],['C07AG02','mc-carvedilol-monitor']);
 newChecks.push(['C10AX09','mc-ezetimibe-review'],['C10AX15','mc-bempedoic-review'],['C10AX13','mc-pcsk9-antibody-use','Injeksjonsvæske, oppløsning i ferdigfylt penn'],['C10AX14','mc-pcsk9-antibody-use','Injeksjonsvæske, oppløsning i ferdigfylt penn'],['C10AX16','mc-inclisiran-use','Injeksjonsvæske, oppløsning i ferdigfylt sprøyte'],['C10AB05','mc-fenofibrate-review','Kapsel, hard'],['C10AC04','mc-colesevelam-review']);
 newChecks.push(['V03AE09','mc-patiromer-review','Pulver til mikstur, suspensjon'],['V03AE10','mc-zirconium-review','Pulver til mikstur, suspensjon']);
+
+const electrolyteProducts=[['Kaleorid','A12BA01','Depottablett','mc-kaleorid-review'],['Nycoplus Magnesium','A12CC30','Tyggetablett','mc-nycoplus-magnesium-review'],['Addex-Magnesium','B05XA05','Konsentrat til infusjonsvæske, oppløsning','mc-addex-magnesium-review'],['Samsca','C03XA01','Tablett','mc-samsca-review'],['Minirin','H01BA02','Lyofilisattablett','mc-minirin-melt-review']];
+for(const [brand,atc,form,id] of electrolyteProducts){
+ const product=catalog.meds.find(p=>p.name.startsWith(brand+' ')&&p.atc===atc&&p.form===form);assert.ok(product,brand+' actual FEST');
+ const item=med(atc,{...product,catalogId:product.id});check('electrolyte exact product '+brand,has([item],id));
+ check('electrolyte typed name is insufficient '+brand,!has([med(atc,{name:product.name,form})],id));
+ for(const extra of [{status:'Pausert'},{status:'Seponert'},{actualDose:'0'},{actualDose:'S'},{schedule:'Bruker ikke'},{atc:'C08CA01'}])check('electrolyte excludes inactive/conflicting identity '+brand+JSON.stringify(extra),!has([{...item,...extra}],id));
+ for(const age of ['',17,121])check('electrolyte adult required '+brand+age,!has([item],id,{age}));
+ check('verified catalog form remains authoritative '+brand,has([{...item,form:''}],id));
+ check('normal recorded kidney/Na/K does not imply no follow-up '+brand,has([item],id,{egfr:'90',sodium:'140',potassium:'4'}));
+ for(const other of catalog.meds.filter(p=>p.atc===atc&&(p.form!==form||!p.name.startsWith(brand+' '))))check('electrolyte excludes neighboring preparation '+id+' '+other.name,!has([med(atc,{...other,catalogId:other.id})],id));
+ const rule=M.rules.find(r=>r.id===id);check('exact form whitelist '+brand,rule.forms.length===1&&rule.forms[0]===form);
+}
+check('Minirin fluid advice is indication-specific',M.rules.find(r=>r.id==='mc-minirin-melt-review').advice.includes('Ved enurese eller nokturi')&&M.rules.find(r=>r.id==='mc-minirin-melt-review').advice.includes('ikke en generell væskeplan for diabetes insipidus'));
+check('Addex dilution distinguishes IV and IM',M.rules.find(r=>r.id==='mc-addex-magnesium-review').advice.includes('Ved intravenøs bruk')&&M.rules.find(r=>r.id==='mc-addex-magnesium-review').advice.includes('intramuskulær bruk'));
+check('oral magnesium retains SPC renal contraindication',M.rules.find(r=>r.id==='mc-nycoplus-magnesium-review').detail.includes('nyresvikt som kontraindikasjon'));
+check('Kaleorid uses product SPC water instruction',M.rules.find(r=>r.id==='mc-kaleorid-review').advice.includes('minst ett glass vann'));
+check('Mg sources prioritize relevant Metodebok laboratory interpretation',M.rules.filter(r=>['mc-nycoplus-magnesium-review','mc-addex-magnesium-review'].includes(r.id)).every(r=>r.refs[0]==='mcMgLab'));
+
 for(const [atc,id,form='Tablett'] of newChecks){
  check('document safety prompt matches '+id,has([med(atc,{form})],id));
  for(const extra of [{status:'Seponert'},{status:'Pausert'},{actualDose:'0'},{actualDose:'S'},{schedule:'Bruker ikke'},{form:''},{form:'Ukjent'},{form:'Øyedråper'},{form:'Krem'}])check('safety prompt excludes '+id+' '+JSON.stringify(extra),!has([med(atc,{form,...extra})],id));

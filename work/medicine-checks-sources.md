@@ -211,3 +211,21 @@ Notatsteder: `oppsummering_elektrolyttforstyrrelser_behandling.pdf` s. 7–8 og 
 - Natriumzirkoniumsyklosilikat: kalium, natriumbelastning/ødem/hjertesvikt, dialysespesifikk plan, blanding, pH-avhengig opptak og takrolimus. Totimersregelen gjelder relevante kombinasjoner, ikke alle orale midler.
 
 Begge virker i tarmen uten systemisk absorpsjon og får **ikke** nytt renalt akkumuleringssymbol. Dette er oppfølgingskontroller, også når registrert kalium er innen referanseområdet, uten påstand om aktuell hyperkalemi. Øvrige elektrolytthefteråd (KCl, Mg/fosfat, tolvaptan/desmopressin, akuttvæsker og kalsium/benmidler) er ikke implementert i denne utvidelsen. Full lesing betyr ikke full revalidering av samtlige numeriske grenser eller akuttprotokoller.
+
+## Elektrolytter, andre etappe – kontrollert 04.12.2026
+
+Notatgrunnlag: elektrolytter behandling s. 6/10 og farmakologi s. 5/6/8. Fulltekstlesing av 45/46 ble gjort tidligere; seks relevante sider lest på nytt. Fem nye preparatavgrensede kontrollpunkter krever voksen alder, aktiv bruk og FEST-bekreftet preparat samt eksakt form. Det er ikke fem nye fulltekstleste dokumenter. Ingen nye dosegrenser, renal klassifisering eller automatiske tiltak.
+
+| Kontroll | Form og kontrollert kilde |
+|---|---|
+| Kaleorid / A12BA01 | Depottablett. [LHB kalium](https://www.legemiddelhandboka.no/extended/virkestoff/kalium), revidert 09.04.2025; [norsk SPC](https://produktinformasjon.legemiddelsok.no/preparatomtaler/14-10326.pdf) pkt. 4.2–4.5. Kalium/nyre, interaksjoner, svelging og GI-sikkerhet. |
+| Nycoplus Magnesium / A12CC30 | Tyggetablett. [Metodebok/OUS magnesium](https://ab.metodebok.no/index.php?action=topic&item=nxzzdBfw), oppdatert 16.04.2024 (prøvetolkning, ikke doseprosedyre); [norsk SPC](https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07931.pdf), nyre-/hjertevilkår, toleranse og hjelpestoffer. Ikke alle magnesiumsalter/tilskudd. |
+| Addex-Magnesium / B05XA05 | Konsentrat til infusjonsvæske, oppløsning. Samme Metodebok-laboratoriekilde og [SPC](https://produktinformasjon.legemiddelsok.no/preparatomtaler/1998-05615.pdf) pkt. 4.2/4.4/4.9/6.2/6.6. IV må fortynnes; SPC omtaler separat IM uten fortynning. Ingen overføring til andre magnesiumpreparater, ferdige injeksjoner eller eklampsiregimer. |
+| Samsca / C03XA01 | Tablett. [LHB tolvaptan](https://www.legemiddelhandboka.no/extended/tolvaptan), endret 24.06.2026; [Samsca](https://www.felleskatalogen.no/medisin/samsca-otsuka-pharmaceutical-563714). Kontrollert SIADH-oppstartsplan, natrium, væske og lever/interaksjoner. Jinarc og andre merkenavn får ikke dette punktet, selv ved samme ATC. Ingen diagnose utledet fra preparatet. |
+| Minirin / H01BA02 | Bare lyofilisattablett. [Norsk SPC](https://produktinformasjon.legemiddelsok.no/preparatomtaler/04-2636.pdf), 19.08.2026, pkt. 4.2–4.5. Væskeråd er uttrykkelig betinget av enurese/nokturi; ingen generell væskerestriksjon eller pause ved diabetes insipidus. Nesespray, injeksjon, ordinær tablett, Nocdurna og andre produkter arver ikke rådene. |
+
+Kilderekkefølgen er Metodebok → Helsedirektoratet → LHB → øvrige innen relevant kontekst. Helsedirektoratets spiseforstyrrelsesregimer og refusjonssider brukes ikke som generelle dosekilder for alle pasienter. Metodebok-laboratoriesiden merkes som prøvetolkning. LHBs desmopressin-side kunne ikke åpnes stabilt og brukes ikke som ny lenke.
+
+**Kildeavvik til lokal rapport:** LHB kalium sier 1/2 glass vann og bredt «nyresvikt»; Kaleorid-SPC sier minst ett glass og skiller alvorlig nyresvikt fra individuelt tilpasset dose ved lett/moderat reduksjon. Bruk SPC for dette preparatet. Notatsted: elektrolytter behandling s. 6, som lenker til Kaleorid; dette er en forskjell mellom oppslagskilder, ikke dokumentasjon på at heftet har samme formulering. For Nycoplus er nyresvikt kontraindisert i SPC; dette må ikke mildnes til bare en generell forsiktighetsregel. Addex-SPC skiller IV/IM og skal ikke omtales som «all parenteral bruk må fortynnes».
+
+Gjenstår: parenteralt KCl/fosfat, andre Mg-former, Nocdurna/andre desmopressinformer, Jinarc og øvrige akutt-/spesialistregimer. Disse er ikke erklært faglig fullkontrollert. Referansedata og originale PDF-er er urørt.
