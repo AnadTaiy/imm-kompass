@@ -249,3 +249,25 @@ Prioritet innen relevant kontekst er Metodebok → Helsedirektoratet → LHB →
 **Begrensninger:** Heftene omtaler ulike Hb-mål i LHB/SPC og KDIGO; ingen numerisk Hb-/ferritin-/TSAT-grense er lagt inn. KDIGO-utdraget er punktkontrollert, ikke hele retningslinjen. Fullstendige oppstarts-/konverteringsregimer, pediatri, graviditetsbehandling og øvrige preparater er ikke erklært revalidert. Normal ferritin alene fastslår ikke fravær av jernmangel ved inflammasjon. Evrenzos intervallråd henviser til egen omtale, slik at unntak for enkelte fosfatbindere ikke blir en feilaktig klasseregel. Originale PDF-er er urørt og publiseres ikke.
 
 Nettleserkontrollen avdekket at lenker til IV-jern mistet B03AC fordi kilde-URL-en tidligere bare tillot full ATC. URL-en tillater nå B03AC kun når preparatet allerede er bekreftet mot katalogen. Ukjent produkt eller motstridende kode får ikke denne utvidelsen. Positiv lenke-til-panel-test for alle ni og negative identitetstilfeller er lagt til.
+
+## CKD-MBD: ni formavgrensede kontroller, 04.12.2026
+
+Behandlingsheftet (13 sider) og farmakologiheftet (10 sider) i `Nyre/4- CKD - Mineral eller beinsykdom/` er lest i fulltekst. Ni kontrollpunkter dekker syv preparater. Alle krever voksen alder, aktiv bruk, FEST-bekreftet merke og eksakt form. Kildene er kontrollert 04.12.2026; URL-er vises i kildepanelet og Hjelp. Ingen nye diagnoser, laboratoriegrenser, doseregimer eller nyreklassifiseringer beregnes.
+
+| Kontroll | Notatsted | Kilder / avgrensning |
+|---|---|---|
+| Renvela tablett og pulver, separate regler | Behandling s. 6–7/13; farmakologi s. 4/9 | Metodebok/OUS fosfat (prøvetolkning), LHB hyperfosfatemimidler, Renvela FK. Tablett hel; pulver blandes etter omtalen. Mat, tarmfunksjon, kontrollprøver og konkrete interaksjoner. Ikke Renagel eller ukjent sevelamerform. |
+| Fosrenol tyggetablett og pulver, separate regler | Samme binderavsnitt | Samme Metodebok/LHB, Fosrenol FK. Tablett tygges fullstendig; pulver i myk mat, ikke væske. GI-risiko og lever/kalsium. Ikke andre lantanpreparater uten egen kontroll. |
+| Velphoro tyggetablett | Behandling s. 7; farmakologi s. 4 | Samme Metodebok/LHB, Velphoro FK. Mat/tygging, jernakkumulering, mørk avføring som kan skjule blødning og interaksjoner. Ikke peroralt jern mot anemi. |
+| Cinacalcet Viatris tablett | Behandling s. 9–10; farmakologi s. 7/9 | LHB cinacalcet, egen FK, Parsabiv FK for overgang/kombinasjon. Hypokalsemi, QT, kontrollplan og indikasjon. Ingen påstand om at all bruk er sekundær HPT/dialyse. |
+| Parsabiv injeksjonsvæske | Samme sider | LHB etelkalsetid + Parsabiv FK. Hemodialyseplan, kalsium/PTH og overgang fra cinacalcet. Ingen automatisk flytting av dialyse/dose. |
+| Etalpha myke kapsler | Behandling s. 8–10; farmakologi s. 6/9 | LHB alfakalsidol + Etalpha FK. Kalsium/fosfat/PTH, mikrogram, kombinasjoner og svelging. Dråper/injeksjon og andre vitamin D-stoffer arver ikke kapselråd. |
+| Paricalcitol Alternova myke kapsler | Behandling s. 8–9; farmakologi s. 6 | Egen FK: kalsium/fosfat/PTH, CKD-/dialysespesifikk dosering og interaksjoner. Ingen overføring til injeksjonsform eller andre analoger. |
+
+Det nye formnavnet `oralPowder` godtar bare eksakt `Pulver` og brukes kun for FEST-bekreftet Fosrenol. Eksisterende mikstursuspensjon og injeksjonsgjenkjenning er uendret. Preparatspesifikke tidsråd om fosfatbindere overføres ikke til en felles tidsavstand for alle orale legemidler.
+
+**Presisering til PDF-rapporten:** Farmakologi s. 7 sier å unngå dobbel kalsimimetikabehandling «uten plan». Parsabiv FK/SPC sier at pasienter som får etelkalsetid ikke skal få cinacalcet samtidig. Overgang er en egen prosedyre: minst syv dager fra cinacalcet til Parsabiv med tilstrekkelig kalsium; motsatt retning har andre vilkår. Appen bruker den strengere preparatteksten. Behandlingsheftet s. 9–10 er også relevant notatsted.
+
+LHB cinacalcet sier at bruk under 18 år ikke er undersøkt, mens nyere Cinacalcet Viatris-omtale har avgrenset pediatrisk indikasjon. Kilden merkes derfor; appens nye kontroll er fortsatt bare for voksne. KDIGO-/SPC-/Helsedirektoratet-grenser og akuttregimer er ikke slått sammen. Diabetesretningslinjens CKD-kapittel brukes ikke som generell preparatkilde for alle indikasjoner. Metodebok-laboratoriekilden er første relevante kilde for bindernes fosfatoppfølging; øvrig rekkefølge er LHB før FK. Det ble ikke funnet en egnet generell Metodebok-/Helsedirektoratet-preparatveileder for de øvrige kontrollene i denne kontrollen.
+
+Gjenstår blant annet andre merkenavn/former, kalsiumtilskudd, kolekalsiferol/kalsitriol, Etalpha dråper/injeksjon, antiresorptiva og full revalidering av oppstarts-/titreringsregimer. Fravær av nytt kontrollpunkt er ikke en sikkerhetsattest.

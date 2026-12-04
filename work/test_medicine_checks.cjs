@@ -40,6 +40,27 @@ check('Aranesp pen explicitly SC only',anemiaRule('aranesp').advice.includes('pe
 check('Evrenzo avoids daily schedule and preserves clinical decisions',anemiaRule('evrenzo').advice.includes('ikke på påfølgende dager')&&anemiaRule('evrenzo').advice.includes('Ingen automatisk behandlingsendring'));
 check('iron sources prioritize relevant laboratory Metodebok',anemiaProducts.slice(0,5).every(x=>M.rules.find(r=>r.id===x[3]).refs[0]==='mcFerritinLab'));
 
+const ckdMbdProducts=[["Renvela", "V03AE02", ["Tablett, filmdrasjert"], "mc-renvela-tablet-review"], ["Renvela", "V03AE02", ["Pulver til mikstur, suspensjon"], "mc-renvela-powder-review"], ["Fosrenol", "V03AE03", ["Tyggetablett"], "mc-fosrenol-chew-review"], ["Fosrenol", "V03AE03", ["Pulver"], "mc-fosrenol-powder-review"], ["Velphoro", "V03AE05", ["Tyggetablett"], "mc-velphoro-review"], ["Cinacalcet Viatris", "H05BX01", ["Tablett, filmdrasjert"], "mc-cinacalcet-viatris-review"], ["Parsabiv", "H05BX04", ["Injeksjonsvæske, oppløsning"], "mc-parsabiv-review"], ["Etalpha", "A11CC03", ["Kapsel, myk"], "mc-etalpha-capsule-review"], ["Paricalcitol Alternova", "H05BX02", ["Kapsel, myk"], "mc-paricalcitol-capsule-review"]];
+for(const [brand,atc,forms,id] of ckdMbdProducts){
+ for(const form of forms){
+  const product=catalog.meds.find(p=>p.name.startsWith(brand+' ')&&p.atc===atc&&p.form===form);assert.ok(product,brand+' actual FEST '+form);
+  const item=med(atc,{...product,catalogId:product.id});check('ckdMbd exact product '+brand+form,has([item],id));
+  check('ckdMbd typed name insufficient '+brand,!has([med(atc,{name:product.name,form})],id));
+  for(const extra of [{status:'Pausert'},{status:'Seponert'},{actualDose:'0'},{actualDose:'S'},{schedule:'Bruker ikke'},{atc:'C08CA01'}])check('ckdMbd inactive or mismatched identity '+brand+JSON.stringify(extra),!has([{...item,...extra}],id));
+  for(const age of ['',17,121])check('ckdMbd adult required '+brand+age,!has([item],id,{age}));
+  for(const badForm of ['', 'Ukjent', 'Øyedråper', 'Krem', 'Vaginaltablett', 'Infusjonsvæske']){
+   const bad={...product,form:badForm},badIdx=S.index([bad]);
+   check('ckdMbd excludes unverified or wrong catalog form '+brand+badForm,!M.findings([{...item,form:badForm}],{age:'50'},[],badIdx).some(f=>f.rule===id));
+  }
+  check('ckdMbd no CKD diagnosis required for medicine review '+brand,has([item],id,{egfr:'90'},[]));
+  check('ckdMbd exact adult boundary '+brand,has([item],id,{age:18}));
+  check('ckdMbd keeps input unchanged '+brand,(()=>{const before=JSON.stringify(item);hits([item]);return before===JSON.stringify(item)})());
+ }
+ for(const other of catalog.meds.filter(p=>p.atc===atc&&(!p.name.startsWith(brand+' ')||!forms.includes(p.form))))check('ckdMbd does not borrow same ATC preparation '+brand+' '+other.name,!has([med(atc,{...other,catalogId:other.id})],id));
+}
+check('Fosrenol powder is not a suspension',M.rules.find(r=>r.id==='mc-fosrenol-powder-review').advice.includes('ikke løses i væske'));
+check('calcimimetic combination is not a permissive plan',M.rules.find(r=>r.id==='mc-parsabiv-review').advice.includes('Skal ikke gis samtidig med cinacalcet'));
+
 const electrolyteProducts=[['Kaleorid','A12BA01','Depottablett','mc-kaleorid-review'],['Nycoplus Magnesium','A12CC30','Tyggetablett','mc-nycoplus-magnesium-review'],['Addex-Magnesium','B05XA05','Konsentrat til infusjonsvæske, oppløsning','mc-addex-magnesium-review'],['Samsca','C03XA01','Tablett','mc-samsca-review'],['Minirin','H01BA02','Lyofilisattablett','mc-minirin-melt-review']];
 for(const [brand,atc,form,id] of electrolyteProducts){
  const product=catalog.meds.find(p=>p.name.startsWith(brand+' ')&&p.atc===atc&&p.form===form);assert.ok(product,brand+' actual FEST');
@@ -304,4 +325,8 @@ for(const [brand,atc,forms,id] of anemiaProducts){
 }
 check('typed B03AC does not export broad ATC as verified product',run(`!new URL(lrpSignalUrl({atc:'B03AC',catalogId:'unknown'},[])).searchParams.has('atc')`));
 check('wrong ATC cannot borrow verified IV-iron source',run(`queryParams.set('lrpSignal','mc-ferinject-review');sourceContext={catalogId:DATA.catalog.meds.find(p=>p.name.startsWith('Ferinject ')).id,atc:'B03XA05'};lrpSignalSourcePanel().includes('passer ikke')`));
+for(const [brand,atc,forms,id] of ckdMbdProducts){
+ const product=catalog.meds.find(p=>p.name.startsWith(brand+' ')&&p.atc===atc&&p.form===forms[0]);context.ckdMbdFixture=med(atc,{...product,catalogId:product.id});context.ckdMbdRuleId=id;
+ check('ckdMbd actual URL opens correct source panel '+brand,run(`(()=>{const u=new URL(lrpSignalUrl(ckdMbdFixture,[{rule:ckdMbdRuleId,kind:'medicine',medIds:[ckdMbdFixture.id]}]));queryParams.set('lrpSignal',u.searchParams.get('lrpSignal'));sourceContext={catalogId:u.searchParams.get('catalog'),atc:u.searchParams.get('atc')};return lrpSignalSourcePanel().includes('lrp-signal-card')&&!lrpSignalSourcePanel().includes('passer ikke')&&[...u.searchParams.keys()].every(k=>['tool','scope','lrpSignal','catalog','atc'].includes(k));})()`));
+}
 console.log('PASS: '+count+' medicine-specific matching, exclusion, combination, privacy and UI checks.');
