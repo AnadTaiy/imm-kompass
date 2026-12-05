@@ -61,6 +61,26 @@ for(const [brand,atc,forms,id] of ckdMbdProducts){
 check('Fosrenol powder is not a suspension',M.rules.find(r=>r.id==='mc-fosrenol-powder-review').advice.includes('ikke løses i væske'));
 check('calcimimetic combination is not a permissive plan',M.rules.find(r=>r.id==='mc-parsabiv-review').advice.includes('Skal ikke gis samtidig med cinacalcet'));
 
+const ssriProducts=[["Zoloft", "N06AB06", ["Tablett, filmdrasjert"], "mc-zoloft-tablet-review"], ["Cipralex", "N06AB10", ["Tablett, filmdrasjert"], "mc-cipralex-tablet-review"], ["Fluoxetin Sandoz", "N06AB03", ["Dispergerbar tablett"], "mc-fluoxetin-sandoz-review"], ["Seroxat", "N06AB05", ["Tablett, filmdrasjert"], "mc-seroxat-tablet-review"]];
+for(const [brand,atc,forms,id] of ssriProducts){
+ for(const form of forms){
+  const product=catalog.meds.find(p=>p.name.startsWith(brand+' ')&&p.atc===atc&&p.form===form);assert.ok(product,brand+' actual FEST '+form);
+  const item=med(atc,{...product,catalogId:product.id});check('ssri exact product '+brand+form,has([item],id));
+  check('ssri typed name insufficient '+brand,!has([med(atc,{name:product.name,form})],id));
+  for(const extra of [{status:'Pausert'},{status:'Seponert'},{actualDose:'0'},{actualDose:'S'},{schedule:'Bruker ikke'},{atc:'C08CA01'}])check('ssri inactive or mismatched identity '+brand+JSON.stringify(extra),!has([{...item,...extra}],id));
+  for(const age of ['',17,121])check('ssri adult required '+brand+age,!has([item],id,{age}));
+  for(const badForm of ['', 'Ukjent', 'Øyedråper', 'Krem', 'Vaginaltablett', 'Infusjonsvæske']){
+   const bad={...product,form:badForm},badIdx=S.index([bad]);
+   check('ssri excludes unverified or wrong catalog form '+brand+badForm,!M.findings([{...item,form:badForm}],{age:'50'},[],badIdx).some(f=>f.rule===id));
+  }
+  check('ssri does not infer depression or require renal disease '+brand,has([item],id,{egfr:'90'},[]));
+  check('ssri exact adult boundary '+brand,has([item],id,{age:18}));
+  check('ssri keeps input unchanged '+brand,(()=>{const before=JSON.stringify(item);hits([item]);return before===JSON.stringify(item)})());
+ }
+ for(const other of catalog.meds.filter(p=>p.atc===atc&&(!p.name.startsWith(brand+' ')||!forms.includes(p.form))))check('ssri does not borrow same ATC preparation '+brand+' '+other.name,!has([med(atc,{...other,catalogId:other.id})],id));
+}
+check('lithium Norwegian source before existing UK monitoring',M.rules.find(r=>r.id==='mc-lithium-monitor').refs.join(',')==='mcLithiumNorway,mcLithium');
+
 const electrolyteProducts=[['Kaleorid','A12BA01','Depottablett','mc-kaleorid-review'],['Nycoplus Magnesium','A12CC30','Tyggetablett','mc-nycoplus-magnesium-review'],['Addex-Magnesium','B05XA05','Konsentrat til infusjonsvæske, oppløsning','mc-addex-magnesium-review'],['Samsca','C03XA01','Tablett','mc-samsca-review'],['Minirin','H01BA02','Lyofilisattablett','mc-minirin-melt-review']];
 for(const [brand,atc,form,id] of electrolyteProducts){
  const product=catalog.meds.find(p=>p.name.startsWith(brand+' ')&&p.atc===atc&&p.form===form);assert.ok(product,brand+' actual FEST');
@@ -328,5 +348,9 @@ check('wrong ATC cannot borrow verified IV-iron source',run(`queryParams.set('lr
 for(const [brand,atc,forms,id] of ckdMbdProducts){
  const product=catalog.meds.find(p=>p.name.startsWith(brand+' ')&&p.atc===atc&&p.form===forms[0]);context.ckdMbdFixture=med(atc,{...product,catalogId:product.id});context.ckdMbdRuleId=id;
  check('ckdMbd actual URL opens correct source panel '+brand,run(`(()=>{const u=new URL(lrpSignalUrl(ckdMbdFixture,[{rule:ckdMbdRuleId,kind:'medicine',medIds:[ckdMbdFixture.id]}]));queryParams.set('lrpSignal',u.searchParams.get('lrpSignal'));sourceContext={catalogId:u.searchParams.get('catalog'),atc:u.searchParams.get('atc')};return lrpSignalSourcePanel().includes('lrp-signal-card')&&!lrpSignalSourcePanel().includes('passer ikke')&&[...u.searchParams.keys()].every(k=>['tool','scope','lrpSignal','catalog','atc'].includes(k));})()`));
+}
+for(const [brand,atc,forms,id] of ssriProducts){
+ const product=catalog.meds.find(p=>p.name.startsWith(brand+' ')&&p.atc===atc&&p.form===forms[0]);context.ssriFixture=med(atc,{...product,catalogId:product.id});context.ssriRuleId=id;
+ check('ssri actual URL opens correct source panel '+brand,run(`(()=>{const u=new URL(lrpSignalUrl(ssriFixture,[{rule:ssriRuleId,kind:'medicine',medIds:[ssriFixture.id]}]));queryParams.set('lrpSignal',u.searchParams.get('lrpSignal'));sourceContext={catalogId:u.searchParams.get('catalog'),atc:u.searchParams.get('atc')};return lrpSignalSourcePanel().includes('lrp-signal-card')&&!lrpSignalSourcePanel().includes('passer ikke')&&[...u.searchParams.keys()].every(k=>['tool','scope','lrpSignal','catalog','atc'].includes(k));})()`));
 }
 console.log('PASS: '+count+' medicine-specific matching, exclusion, combination, privacy and UI checks.');

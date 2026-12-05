@@ -271,3 +271,19 @@ Det nye formnavnet `oralPowder` godtar bare eksakt `Pulver` og brukes kun for FE
 LHB cinacalcet sier at bruk under 18 år ikke er undersøkt, mens nyere Cinacalcet Viatris-omtale har avgrenset pediatrisk indikasjon. Kilden merkes derfor; appens nye kontroll er fortsatt bare for voksne. KDIGO-/SPC-/Helsedirektoratet-grenser og akuttregimer er ikke slått sammen. Diabetesretningslinjens CKD-kapittel brukes ikke som generell preparatkilde for alle indikasjoner. Metodebok-laboratoriekilden er første relevante kilde for bindernes fosfatoppfølging; øvrig rekkefølge er LHB før FK. Det ble ikke funnet en egnet generell Metodebok-/Helsedirektoratet-preparatveileder for de øvrige kontrollene i denne kontrollen.
 
 Gjenstår blant annet andre merkenavn/former, kalsiumtilskudd, kolekalsiferol/kalsitriol, Etalpha dråper/injeksjon, antiresorptiva og full revalidering av oppstarts-/titreringsregimer. Fravær av nytt kontrollpunkt er ikke en sikkerhetsattest.
+
+## Fire SSRI-preparater og norsk litiumkilde, 05.12.2026
+
+Depresjonsheftene (12 + 11 sider) er lest i fulltekst. Fire nye kontroller krever voksen alder, aktiv bruk, bekreftet FEST-preparat og eksakt form. Ingen depresjonsdiagnose eller nyreklassifisering utledes. Form-/alders-/identitetskrav gjelder også lenkepanelet; ukjent er ikke nei. Eksisterende natrium-, interaksjons- og legemiddel–sykdomsregler er uendret.
+
+| Preparat / form | Notatsted | Kontroll og kilder |
+|---|---|---|
+| Zoloft filmdrasjert tablett | Behandling s. 4/7/11; farmakologi s. 3/7 | LHB sertralin og Zoloft FK: toleranse, tidlig oppfølging, natrium ved risiko, blødning/serotonerge kombinasjoner og nedtrappingsplan. Kapsel og miksturkonsentrat arver ikke tablettkontrollen. |
+| Cipralex filmdrasjert tablett | Samme SSRI-/risikosider | LHB escitalopram og Cipralex FK: QT-kontraindikasjoner, K/Mg/EKG etter risiko, natrium, toleranse og individuell oppfølging. Dråper er ikke dekket av den nye regelen. |
+| Fluoxetin Sandoz dispergerbar tablett | Behandling s. 4; farmakologi s. 3/10 | LHB fluoksetin og egen FK: langvarige interaksjoner, særskilt MAO-overgang, metoprolol ved hjertesvikt og formspesifikk administrering. Ikke alle fluoksetinpreparater. |
+| Seroxat filmdrasjert tablett | Behandling s. 4/6/11; farmakologi s. 3/10 | LHB paroksetin og Seroxat FK: CYP2D6/tamoksifen, toleranse, glemte doser og seponeringsplager. Ingen automatisk bytteplan. |
+| Eksisterende litiumkontroll | Behandling s. 8/10/11; farmakologi s. 8/10 | Norsk LHB litium er lagt før eksisterende NHS SPS. Selve regelen, kontrollrådet og målgruppen er uendret. Prøvetidspunkt/dosemål fastsettes fortsatt individuelt. |
+
+URL-er ligger i `sources` og vises i kildepanelet/Hjelp. Norske virkestoffomtaler prioriteres foran FK/utenlandske kilder. Nasjonale råd bare for eldre/depresjon legges ikke foran et generelt preparatkontrollpunkt som også kan gjelde andre aldre/indikasjoner. Relevant Metodebok/Helsedirektoratet har prioritet når konteksten faktisk passer; ingen irrelevant kilde legges inn for rangeringens skyld.
+
+LHBs generelle SSRI-startdose skal ikke overføres til alle indikasjoner; preparatomtalene har egne regimer. Ingen mg-doser, natriumgrenser, automatisk seponering, graviditetsregimer eller pediatriske råd er implementert her. Gjenstår SNRI, øvrige antidepressiva, kvetiapin/metabolikk og flere preparater/former. Full tekstlesing er ikke en attest for alle notatenes doser eller kliniske påstander.
