@@ -287,3 +287,24 @@ Depresjonsheftene (12 + 11 sider) er lest i fulltekst. Fire nye kontroller kreve
 URL-er ligger i `sources` og vises i kildepanelet/Hjelp. Norske virkestoffomtaler prioriteres foran FK/utenlandske kilder. Nasjonale råd bare for eldre/depresjon legges ikke foran et generelt preparatkontrollpunkt som også kan gjelde andre aldre/indikasjoner. Relevant Metodebok/Helsedirektoratet har prioritet når konteksten faktisk passer; ingen irrelevant kilde legges inn for rangeringens skyld.
 
 LHBs generelle SSRI-startdose skal ikke overføres til alle indikasjoner; preparatomtalene har egne regimer. Ingen mg-doser, natriumgrenser, automatisk seponering, graviditetsregimer eller pediatriske råd er implementert her. Gjenstår SNRI, øvrige antidepressiva, kvetiapin/metabolikk og flere preparater/former. Full tekstlesing er ikke en attest for alle notatenes doser eller kliniske påstander.
+
+## Fem øvrige antidepressivakontroller, 05.12.2026
+
+Depresjon farmakologi s. 4–7 er utgangspunktet; de tilknyttede norske preparatkildene og LHB-virkestoffkapitlene er kontrollert på nytt. Fem tillegg krever bekreftet FEST-preparat, eksakt form, voksen alder og aktiv bruk. Eksisterende regler for prøvesvar, legemiddel–sykdom, renal eliminasjon og dataformat er uendret. Ingen diagnose eller doseendring utledes.
+
+| Preparat og eksakt form | Kontroll og avgrensning |
+|---|---|
+| Efexor Depot, hard depotkapsel | BT/puls, nyre/lever, natrium/blødning/serotonerge kombinasjoner, administrering og individuell avslutningsplan. Ingen dosegrense overføres mellom angst og depresjon. |
+| Duloxetine Viatris, hard enterokapsel | Lever-/nyrekontraindikasjoner, BT ved oppstart, CYP1A2/MAO-kombinasjoner, faktisk indikasjon og bruk. Preparatomtalens nyrevilkår bruker CrCl, ikke automatisk eGFR. Ikke Cymbalta/Yentreve eller inkontinensregimer. |
+| Remeron, filmdrasjert tablett | Effekt, sedasjon/vekt/fall, organfunksjon og infeksjons-/hud-/leverfaresignaler. Remeron-S er utelatt; tablett- og smelteformråd blandes ikke. |
+| Wellbutrin Retard, tablett med modifisert frisetting | Kramperisiko/kontraindikasjoner, BT, søvn, CYP2D6 og organfunksjon. Ikke Zyban eller Mysimba; ingen SSRI-klassifisering. |
+| Brintellix, filmdrasjert tablett | Toleranse, CYP2D6/induktorer, serotonerge kombinasjoner og individuell oppfølging. Ingen ny renal akkumuleringsregel; SPC angir ikke dosejustering etter nyre-/leverfunksjon alene. |
+
+Kildelenkene ligger i `sources` og vises i kildepanelet/Hjelp. LHB står foran preparatomtaler/FK. Relevans vurderes før rangering: Helsedirektoratets røykeslutt-/eldre-/slagkapitler er ikke generelle preparatveiledere for disse fem kontrollene. Ingen passende generell preparatveileder i Metodebok/Helsedirektoratet ble funnet i denne kontrollen. Duloxetine Viatris har en forkortet FK-tekst, så den faktiske norske EMA-preparatomtalen pkt. 4.1–4.5 er lest direkte; nettoppslaget til PDF feilet, men offentlig PDF kunne hentes og leses lokalt. Originalheftene er ikke sendt til eksterne tjenester.
+
+Kildeavvik som føres med notatsted i lokal rapport:
+- Farmakologi s. 5 lenker LHB L5 og Remeron. LHB mirtazapin omtaler opptil 60 mg; Remeron-preparatomtalen har maksimalt 45 mg. Ingen mg-dose legges i kontrollen, og LHB-lenken merkes «maksdose: se preparatomtalen».
+- Farmakologi s. 4 lenker LHB L5 og Efexor Depot. LHB venlafaksin omtaler 150 mg morgen + 225 mg kveld ved angst; Efexor-preparatomtalen angir maksimalt 225 mg/døgn for GAD/sosial angst/panikklidelse og et annet maksimum ved depresjon. Appen bruker ingen numerisk maksregel, og lenken merkes.
+- Samme side lenker Duloxetine Viatris. LHB angir alvorlig nedsatt leverfunksjon/alvorlig hypertensjon. Egen SPC pkt. 4.3 har leversykdom som fører til nedsatt leverfunksjon og kontraindisert oppstart ved ukontrollert hypertensjon. Appen følger de presise SPC-vilkårene; lenken merkes. Dette er kildeforskjeller, ikke påstander om at alle formuleringene står i PDF-notatet.
+
+Gjenstår flere preparater/former, TCA/MAO-hemmere og kvetiapin/metabolikk. Ingen pediatriske råd, graviditetsregimer, akuttbehandling eller automatiske dose-/bytteplaner lagt inn.
