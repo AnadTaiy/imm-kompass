@@ -17,6 +17,7 @@
   "palliative-ui.js",
   "blood-pressure.js",
   "glycemia-help.js",
+  "treatment-targets.js",
   "stopp-context.js",
   "criteria-policy.js",
   "practical-ui.js",

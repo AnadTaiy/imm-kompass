@@ -119,3 +119,44 @@ check('kit sources follow provider priority within the kit context',`(()=>{const
 check('kit names formulation and disease safety without dosing instructions',`(()=>{const h=palliativeKitGuide();return h.includes('Parkinsons sykdom og demens med Lewy-legemer')&&h.includes('Haldol Depot er ikke et alternativ')&&h.includes('Subkutan bruk av Haldol er utenfor godkjent administrasjonsmåte')&&h.includes('aktive morfinmetabolitter')&&h.includes('sedasjon kan skjule')&&!/\\d+(?:[.,]\\d+)?\\s*mg/.test(h);})()`);
 check('palliative guide render leaves recorded treatment unchanged',`(()=>{const before=JSON.stringify(state);palliativeKitGuide();return JSON.stringify(state)===before;})()`);
 console.log('PASS: palliative safety guide, provider priority and unchanged treatment. Total checks: '+count);
+
+// Treatment goals: real catalog identity + explicit sample/goal confirmation.
+run(`function targetFixture(atc){const p=DATA.catalog.meds.find(m=>m.atc===atc&&m.form);if(!p)throw Error(atc);return {...p,id:atc,catalogId:p.id,ingredients:(p.ingredients||[]).join('; '),schedule:'Fast',status:'Uendret',actualUses:{patient:{dose:'1'}}};}
+ function targetSetup(){state=blank();state.profile.age='60';state.profile.ldl='2,5';state.profile.ldlGoal='diabetes-hd';state.profile.hba1c='65';state.profile.hba1cGoal='53';state.diagnosisList=[{system:'ICD-10',code:'E11.9',text:'Fiktiv diabetes'}];state.meds=[targetFixture('C10AA05'),targetFixture('A10BA02'),targetFixture('A10AB01')];}
+ function targetConfirm(k){state.profile[k+'Confirmed']=targetFingerprint(k);}
+ targetSetup();`);
+check('targets require explicit sample confirmation',`targetReading('ldl').status==='pending'&&!targetMedicineFlags(state.meds[0])`);
+check('LDL exact threshold is not below goal',`targetConfirm('ldl');targetReading('ldl').status==='high'&&targetFindings('ldl').length===1`);
+check('HbA1c linked only to glucose lowering treatment',`targetConfirm('hba1c');targetFindings('hba1c').length===2&&!targetMedicineFlags(state.meds[0]).includes('HbA1c')`);
+check('confirmed goals survive full import',`(()=>{const old=JSON.stringify(state.profile);state=cleanImported({format:'IMM-Kompass',version:3,state},true);return JSON.stringify(state.profile)===old&&targetReading('ldl').status==='high';})()`);
+check('old exports without goal fields remain blank',`(()=>{const s=blank();for(const k of Object.keys(treatmentTargetBlank()))delete s.profile[k];const b=cleanImported({format:'IMM-Kompass',version:3,state:s},true);return Object.keys(treatmentTargetBlank()).every(k=>b.profile[k]==='');})()`);
+for(const [kind,limit] of [['ldl',2.5],['hba1c',53]]){
+ for(const [value,expected] of [[limit-0.1,'within'],[limit,kind==='ldl'?'high':'within'],[limit+0.1,'high']])check(kind+' boundary '+value,`state.profile.${kind}='${value}';targetConfirm('${kind}');targetReading('${kind}').status==='${expected}'`);
+ for(const raw of ['', 'abc','-1','0','Infinity','1e2','>60'])check(kind+' malformed '+raw,`state.profile.${kind}=${JSON.stringify(raw)};targetConfirm('${kind}');!['high','low','within'].includes(targetReading('${kind}').status)`);
+}
+check('HbA1c percentage not interpreted as mmol/mol',`state.profile.hba1c='7';targetConfirm('hba1c');targetReading('hba1c').status==='invalid'`);
+for(const age of ['',17,121])check('known adult required '+age,`targetSetup();state.profile.age='${age}';targetConfirm('ldl');targetConfirm('hba1c');!targetFindings('ldl').length&&!targetFindings('hba1c').length`);
+check('pregnancy excludes generic goals',`targetSetup();state.profile.pregnant=true;targetConfirm('ldl');targetConfirm('hba1c');!targetFindings('ldl').length&&!targetFindings('hba1c').length`);
+for(const key of ['ldl','lipidDate','ldlGoal','age','egfr'])check('changed '+key+' invalidates LDL confirmation',`targetSetup();targetConfirm('ldl');state.profile.${key}='${key==='age'?'61':key==='ldl'?'2.7':key==='egfr'?'25':key==='lipidDate'?'2026-12-10':'individual'}';targetReading('ldl').status!=='high'`);
+check('new diagnosis invalidates sample goal review',`targetSetup();targetConfirm('ldl');state.diagnosisList.push({system:'ICD-10',code:'I25.1'});targetReading('ldl').status==='context'`);
+for(const d of [{system:'',code:'E11.9',text:'Diabetes'},{system:'ICD-10',code:'E1199'},{system:'ICPC-2',code:'T99'},{system:'ICD-10',code:'O24.4'}])check('no inferred diabetes '+JSON.stringify(d),`targetSetup();state.diagnosisList=[${JSON.stringify(d)}];targetConfirm('hba1c');!targetFindings('hba1c').length`);
+check('ICPC diabetes supported',`targetSetup();state.diagnosisList=[{system:'ICPC-2',code:'T90'}];targetConfirm('hba1c');targetFindings('hba1c').length===2`);
+for(const code of ['I48.0','I50.9','I61.9','G45.4'])check('not atherosclerosis '+code,`targetSetup();state.diagnosisList=[{system:'ICD-10',code:'${code}'}];state.profile.ldlGoal='secondary-lhb';targetConfirm('ldl');!targetFindings('ldl').length`);
+for(const [goal,limit] of [['secondary-lhb',1.4],['secondary-hd',1.8]])check('secondary source-specific '+goal,`targetSetup();state.diagnosisList=[{system:'ICD-10',code:'I25.1'}];state.profile.ldlGoal='${goal}';targetConfirm('ldl');targetReading('ldl').goal.limit===${limit}&&targetFindings('ldl').length===1`);
+check('type1 does not inherit type2 relaxed preset',`targetSetup();state.diagnosisList=[{system:'ICD-10',code:'E10.9'}];state.profile.hba1cGoal='53-64';targetConfirm('hba1c');!targetFindings('hba1c').length`);
+check('low selected range flags insulin only, not metformin',`targetSetup();state.profile.hba1c='50';state.profile.hba1cGoal='53-64';targetConfirm('hba1c');targetFindings('hba1c').length===1&&targetFindings('hba1c')[0].atc==='A10AB01'`);
+check('relaxed goal accepts 64 inclusive',`state.profile.hba1c='64';targetConfirm('hba1c');!targetFindings('hba1c').length&&targetReading('hba1c').status==='within'`);
+check('no lower threshold invented for point goal',`state.profile.hba1c='45';state.profile.hba1cGoal='53';targetConfirm('hba1c');!targetFindings('hba1c').length`);
+for(const [key,value] of [['status','Pausert'],['status','Seponert'],['schedule','Bruker ikke']])check('inactive '+value,`targetSetup();targetConfirm('ldl');state.meds[0].${key}='${value}';!targetFindings('ldl').length`);
+for(const value of ['', '0','S'])check('actual use absent or stopped '+value,`targetSetup();targetConfirm('ldl');state.meds[0].actualUses.patient.dose='${value}';!targetFindings('ldl').length`);
+check('unconfirmed catalog identity not enough',`targetSetup();targetConfirm('ldl');state.meds[0].catalogId='unknown';!targetFindings('ldl').length`);
+for(const atc of ['C10AB05','C10AX06','C08CA01'])check('unrelated therapy no LDL flag '+atc,`targetSetup();targetConfirm('ldl');state.meds=[targetFixture('${atc}')];!targetFindings('ldl').length`);
+check('diabetes drug without diabetes is not a diagnosis',`targetSetup();state.diagnosisList=[];targetConfirm('hba1c');!targetFindings('hba1c').length`);
+check('combination ingredient mapping retains LDL therapy',`targetSetup();targetConfirm('ldl');state.meds=[targetFixture('C10BA02')];targetFindings('ldl').length===1`);
+check('individual primary target supported without fabricated diagnosis',`targetSetup();state.diagnosisList=[];state.profile.ldlGoal='individual';state.profile.ldlGoalCustom='3';state.profile.ldl='3.2';targetConfirm('ldl');targetFindings('ldl').length===1`);
+check('total cholesterol never generates LDL goal warning',`targetSetup();state.profile.ldl='';state.profile.totalCholesterol='9';targetConfirm('ldl');!targetFindings('ldl').length`);
+check('anemia and low eGFR show interpretation constraints',`targetSetup();state.profile.egfr='25';state.diagnosisList.push({system:'ICD-10',code:'D50.9'});targetContextText('hba1c').includes('misvisende')`);
+check('help and findings do not mutate recorded treatment',`(()=>{const before=JSON.stringify(state);lipidHelp();glycemiaHelp();treatmentTargetNotices();targetMedicineFlags(state.meds[0]);return before===JSON.stringify(state);})()`);
+check('renal reference separates CrCl and diagnostic criteria',`crclReferenceHelp().includes('97–137')&&crclReferenceHelp().includes('88–128')&&crclReferenceHelp().includes('26,5')&&crclReferenceHelp().includes('minst 3 måneder')&&crclReferenceHelp().includes('ikke CrCl')`);
+check('help sources are static without patient values',`[...lipidHelp().matchAll(/href="([^"]+)"/g)].every(m=>!m[1].includes('65')&&!m[1].includes('E11'))`);
+console.log('PASS: goals, diagnostic exclusions, real catalog drugs, boundaries, import compatibility and renal reference. Total checks: '+count);
