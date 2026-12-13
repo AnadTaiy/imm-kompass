@@ -116,10 +116,10 @@ function compareTherapy(id,c,list=treatmentMedicineList()){
   if(!((focal&&p.epilepsySituation!=='focal')||(general&&p.epilepsySituation!=='general')))check('seizure',['ep','epTx']);
  }
  if(id==='copd'&&['stable','post'].includes(p.copdPhase)&&!copdOverlap(c)&&
-  (!p.saturation||!measurementError('saturation')&&targetNumber(p.saturation)>=92)){
-  const {frequent,known}=copdExacerbations(p);
-  if(p.copdSymptoms==='daily'||frequent)check('bronchodilator',['copdNo']);
-  else if(known&&p.copdSymptoms==='occasional'&&p.copdTherapy==='initial')check('rescue',['copdNo']);
+  copdOxygenOk(p)){
+  const entry=copdEntry(p);
+  if(entry===2)check('bronchodilator',['copdNo']);
+  else if(entry===1&&p.copdTherapy==='initial')check('rescue',['copdNo']);
  }
  if((id==='af'||id==='stroke'&&p.strokeSituation==='af')&&c.af&&p.afState==='stable'&&p.afValve==='neither'&&p.afBleed==='none'&&
   ['parox','persistent','long','permanent'].includes(p.afCourse)&&!c.has(['I48.3','I48.4','I60','I61','I62'])&&
@@ -326,5 +326,5 @@ function treatmentListReview(id){
  const inventory=treatmentInventoryHtml(id,c,list,comparison)+(list.routine?treatmentFollowUpHtml(id,c,comparison):'');
  const html=comparison.length?therapyComparisonHtml(comparison,inventory):
   '<section class="treatment-scope"><h3>Legemiddellisten</h3>'+inventory+'</section>';
- return {rows,controls,comparison,html,priority:!list.routine,planRefs:list.planQuestion?.refs||[]};
+ return {context:c,rows,controls,comparison,html,priority:!list.routine,planRefs:list.planQuestion?.refs||[]};
 }

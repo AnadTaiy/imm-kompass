@@ -1,5 +1,7 @@
 # Behandlingsoversikter – faglig avgrensning
 
+**Behandlingstrapper, kontrollert 13.12.2026.** KOLS følger [Helsedirektoratets fire trinn i stabil fase](https://www.helsedirektoratet.no/retningslinjer/kols/oppfolging-av-kols-i-stabil-fase). GOLD vises separat. Ingen plassering på ICS-trinnet fra opplysning om ICS alene. Astma viser spor 1 for voksne i [GINA 2026, s. 23–26](https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf). MART angir ikke dose. Ingen automatisk opptrapping. Samtidig astma og KOLS krever særskilt vurdering og gir ingen pasienttrapp.
+
 ## 12.12.2026 – kontroll av 63 situasjonsstyrte listesjekker
 
 Avgrensningen til undergruppe, registrert plan og preparatform er lokal. Den skal begrense feilvarsler. Et produkt kan ha flere bruksområder. Indikasjon, pasientens ønsker, kontraindikasjoner, dose og alternativer må kontrolleres manuelt. Endelig klinisk godkjenning gjenstår.

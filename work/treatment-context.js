@@ -271,7 +271,7 @@ function treatmentControlSection(controls){
  const sick=controls.some(c=>c.group==='SADMAN');
  return `<section class="treatment-scope" data-case-controls><h3>${sick?'SADMAN ved væsketap':'Aktuelle legemiddelkontroller'}</h3>
  <p>${sick?'Bekreft faktisk bruk, væsketap og evne til å drikke. Avtal eventuell pause og gjenoppstart med lege. Ved hjertesvikt må også stuvning vurderes.':'Kontroller faktisk bruk og om opplysningene fortsatt gjelder.'}</p>
- ${controls.map(c=>`<p><button type="button" class="small" data-action="control-open" data-key="${esc(c.key)}">Vurder · ${c.group==='Forskrivningskaskader'?'Mulig kaskade · ':''}${esc(c.title)}</button> ${esc(CONTROL_STATUS[controlStatus(c)])}<br>${esc(lrpMedNames(c).join(' · '))}</p>`).join('')}
+ ${treatmentControlButtons(controls)}
  </section>`;
 }
 function treatmentCaseRows(id,controls,comparison,list,c=treatmentCaseContext()){
@@ -341,8 +341,8 @@ function treatmentCaseRows(id,controls,comparison,list,c=treatmentCaseContext())
 }
 function treatmentShortcuts(id){
  const topic=({'heart-failure':'hf','type-2-diabetes':'diabetes'})[id]||id;
- const keys=({hf:['hfCourse','lvef'],diabetes:['dmCourse','hba1c'],hypertension:['htCourse','bpSystolic'],lipids:['lipidPrevention','ldl'],af:['afState','ecgStatus']})[topic]||[];
- const labels={lvef:'EF',hba1c:'HbA1c (mmol/mol)',bpSystolic:'Systolisk BT (mmHg)',ldl:'LDL (mmol/l)',ecgStatus:'EKG'};
+ const keys=({asthma:['asPhase','asRegimen','asControl'],copd:['copdPhase','copdTherapy','copdSymptoms'],hf:['hfCourse','lvef'],diabetes:['dmCourse','hba1c'],hypertension:['htCourse','bpSystolic'],lipids:['lipidPrevention','ldl'],af:['afState','ecgStatus']})[topic]||[];
+ const labels={asRegimen:'Inhalatorbruk',asControl:'Kontroll siste 4 uker',copdTherapy:'Vedlikehold',copdSymptoms:'Symptomer',lvef:'EF',hba1c:'HbA1c (mmol/mol)',bpSystolic:'Systolisk BT (mmHg)',ldl:'LDL (mmol/l)',ecgStatus:'EKG'};
  const fields=TREATMENT_CONTEXT_FIELDS[topic]||[];
  if(!keys.length&&fields.length)keys.push(fields[0][0]);
  const links=keys.map(k=>{
@@ -356,16 +356,56 @@ function treatmentShortcuts(id){
  return links.length?'<div class="case-shortcuts" role="group" aria-label="Gå til feltene i pasientoversikten">'+links.join('')+'</div>':'';
 
 }
+// Only when opening the modal. An exact medicine match is not an indication.
+function treatmentMedicineControls(comparison,controls){
+ const ids=new Set(comparison.filter(r=>r.status==='found').flatMap(r=>r.medIds).filter(Boolean));
+ if(!ids.size)return [];
+ const seen=new Set(controls.map(c=>c.key));
+ return clinicalControls().filter(c=>c.mode==='finding'&&c.medIds.some(id=>ids.has(id))&&
+  !seen.has(c.key)&&['new','changed','clarify'].includes(controlStatus(c)));
+}
+function treatmentControlButtons(controls){
+ return controls.map(c=>`<button type="button" data-action="case-control" data-key="${esc(c.key)}"><span><strong>${c.group==='Forskrivningskaskader'?'Mulig kaskade · ':''}${esc(c.title)}</strong><span class="smalltext">${esc(c.group)}${c.group==='Interaksjoner'?'':' · '+esc(lrpMedNames(c).join(' · '))}</span></span><span>${esc(CONTROL_STATUS[controlStatus(c)])}</span>${icon('arrow')}</button>`).join('');
+}
+function caseControlsHtml(controls,more){
+ if(!controls.length&&!more.length)return '';
+ return `<div class="case-checks">${treatmentControlSection(controls)}
+ ${more.length?`<section data-medicine-controls><h3>Åpne kontrollpunkter for legemidler i bruk</h3>
+ <p>Gjelder legemidler funnet i sammenligningen. Kontrollpunktet kan ha en annen årsak enn diagnosen.</p>
+ ${treatmentControlButtons(more)}</section>`:''}</div>`;
+}
+function caseNavigation(comparison,count,ladder,extra){
+ const reviews=comparison.filter(r=>r.status==='review').length;
+ const conflicts=comparison.filter(r=>r.status==='conflict').length;
+ const info=[reviews&&reviews+' å vurdere',conflicts&&conflicts+' motstrid'].filter(Boolean).join(' · ');
+ const jump=(key,label,note='')=>`<button type="button" data-action="case-jump" data-section="${key}">${esc(label)}${note?'<strong>'+esc(note)+'</strong>':''}${icon('down')}</button>`;
+ return '<nav aria-label="Gå til i behandlingsoversikten" class="case-nav">'+
+ (ladder?jump('airway-ladder','Trapp'):'')+jump('case-list','Legemidler',info)+
+ (count?jump('case-checks','Kontrollpunkter',String(count)):'')+
+ (extra?jump('case-analysis','Vurderinger'):'')+'</nav>';
+}
+function treatmentCaseNode(r){
+ return `<section class="treatment-scope case-node"><h3>${esc(r.title)}</h3><p>${esc(r.text)}</p><details class="treatment-row-source"><summary>Fagkilder</summary><p class="smalltext">${treatmentOverviewSourceLinks(r.sources)}</p></details></section>`;
+}
 function showTreatmentCase(id){
- const {controls,comparison,rows,html,priority,planRefs}=treatmentListReview(id);
+ const review=treatmentListReview(id);
+ const {controls,comparison,rows,html,priority,planRefs}=review;
  if(!rows.length)return;
  const sources=treatmentSourceIds([...rows.flatMap(r=>r.sources),...comparison.flatMap(r=>r.refs),...planRefs]);
  const title=treatmentOverview(id)?.title||'Diabetes';
+ const ladder=caseLadder(id,review);
+ const more=priority?[]:treatmentMedicineControls(comparison,controls);
+ const extra=priority?[]:rows.slice(ladder?0:1);
  modal('Behandlingsoversikt · '+title,`<div class="modalbody treatment-overview" data-case-id="${esc(id)}">
  <p class="hint">Pasientens situasjon · Kontroller opplysningene og vurder behandlingen individuelt.</p>
+ ${priority?'':caseNavigation(comparison,controls.length+more.length,ladder,extra.length)}
  ${priority?'':treatmentShortcuts(id)}
  ${id==='af'&&rows.some(r=>r.sources.includes('afEsc'))&&state.profile.afBleed!=='active'&&state.profile.afState!=='unstable'&&state.profile.afCourse!=='device'?'<button type="button" class="small" data-action="af-score-focus">Gå til CHA₂DS₂-VA</button>':''}
- ${rows.map((r,i)=>`<section class="treatment-scope case-node"><h3>${esc(r.title)}</h3><p>${esc(r.text)}</p><details class="treatment-row-source"><summary>Fagkilder</summary><p class="smalltext">${treatmentOverviewSourceLinks(r.sources)}</p></details></section>${i===(priority?rows.length-1:0)?html+treatmentControlSection(controls):''}`).join('')}
+ ${priority?rows.map(treatmentCaseNode).join(''):ladder}
+ ${!priority&&!ladder?treatmentCaseNode(rows[0]):''}
+ <div class="case-list">${html}</div>
+ ${caseControlsHtml(controls,more)}
+ ${extra.length?'<section class="case-analysis"><h3>Vurderinger for pasienten</h3>'+extra.map(treatmentCaseNode).join('')+'</section>':''}
  <p class="hint">Endre «Behandlingssituasjon» under blodtrykk eller laboratoriefunn ved behov. Ingen behandling eller mål endres av oppslaget.</p>
  ${sources.length?`<details class="treatment-source-details sectiongap"><summary>Kilder og avgrensning</summary><p>Utvalgte vurderingspunkter for læring. Ingen uavhengig klinisk validering.</p>${sources.map(k=>{const s=TREATMENT_OVERVIEW_SOURCES[k];return `<p>${external(s.url,s.title)}<br>${esc(s.version)} · Oppslått ${esc(s.checkedAt)}</p>`;}).join('')}</details>`:''}
  </div>`,`<div class="modalfoot">${treatmentOverview(id)?treatmentOverviewButton(id,id==='childCare'?'Generelt oppslag for barn':'Generelt oppslag for voksne'):''}<button type="button" data-action="close-modal">Lukk</button></div>`);

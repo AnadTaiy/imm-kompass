@@ -69,6 +69,67 @@ function copdExacerbations(p){
  const moderate=count('copdModerate'),hospital=count('copdHospital');
  return {moderate,hospital,frequent:moderate>=2||hospital>=1,known:moderate!==null&&hospital!==null};
 }
+// Same symptom and exacerbation criteria for the case text, list check and visual guide.
+function copdEntry(p){
+ const {frequent,known}=copdExacerbations(p);
+ if(frequent||p.copdSymptoms==='daily')return 2;
+ return known&&p.copdSymptoms==='occasional'?1:0;
+}
+function copdOxygenOk(p){
+ return !p.saturation||!measurementError('saturation')&&targetNumber(p.saturation)>=92;
+}
+function copdCaseLadder(c,comparison){
+ const {p}=c;
+ // Called only after the shared urgency, pregnancy and age checks.
+ if(p.copdPhase!=='stable'||copdOverlap(c)||!copdOxygenOk(p)||!c.has(['J44'],['R95']))return '';
+ const conflict=comparison.some(r=>r.status==='conflict');
+ const initial=p.copdTherapy==='initial';
+ const step=conflict?0:initial?copdEntry(p):p.copdTherapy==='one'?2:p.copdTherapy==='dual'?3:0;
+ const label=conflict?'Avklar motstrid mellom listen og oppgitt behandling.':step?(initial?'Vurder ved oppstart':'Oppgitt behandling'):'Ingen entydig plassering ut fra opplysningene.';
+ return copdLadder(step,label);
+}
+function copdLadder(step=0,label=''){
+ const items=[
+  ['SABA eller SAMA ved behov','Sporadiske symptomer','Korttidsvirkende bronkodilatator. Kartlegg også forverringer siste år.'],
+  ['LAMA eller LABA','Daglige symptomer eller hyppige forverringer','Én langtidsvirkende bronkodilatator. Hyppige forverringer betyr minst to moderate forverringer eller minst én innleggelse siste år.'],
+  ['LAMA + LABA','Utilstrekkelig effekt av ett langtidsvirkende middel','Kontroller faktisk bruk og inhalasjonsteknikk. Avklar om problemet er tungpust eller forverringer.'],
+  ['Vurder tillegg av ICS','Utilstrekkelig effekt av LAMA + LABA','Vurder FEV₁ under 50 % av forventet, minst to moderate forverringer eller én innleggelse siste år og eosinofile over 0,30 × 10⁹/L i stabil fase. Avklar pneumonirisiko.']
+ ];
+ return airwayLadder({title:'Behandlingstrapp · stabil KOLS',step,label,items,refs:['copdNo'],
+  intro:'Gjelder ved minst fire uker uten forverring. Ved samtidig astma følges astmarådene. Kontroller bruk og teknikk før opptrapping.'});
+}
+function asthmaLadder(){
+ return airwayLadder({
+  title:'Astma hos voksne · GINA spor 1',
+  intro:'Kontroller diagnose, inhalasjonsteknikk, faktisk bruk og risiko for anfall før endring. MART alene angir ikke dosetrinn.',
+  refs:['gina'],
+  items:[
+   ['Lavdose ICS/formoterol','Ved behov','Avklar at preparatet og styrken egner seg til behovsbruk. SABA alene gir ikke tilstrekkelig behandling ved astma.','1–2'],
+   ['MART · lav vedlikeholdsdose','ICS/formoterol fast og ved behov','Samme inhalator brukes til vedlikehold og ved symptomer. Kontroller preparatomtalen og samlet bruk.','3'],
+   ['MART · middels vedlikeholdsdose','ICS/formoterol fast og ved behov','Kontroller behandlingsrespons, bivirkninger og handlingsplan. Andre ICS/LABA-kombinasjoner kan ikke uten videre brukes som MART.','4'],
+   ['Spesialistvurdering','Ved vedvarende dårlig kontroll tross optimalisert behandling','Vurder fenotype og eventuelle tillegg som LAMA eller biologisk behandling. Symptomer alene fastslår ikke alvorlig astma.','5']
+  ]
+ });
+}
+function caseLadder(id,review){
+ if(!review.rows.length||review.priority)return '';
+ const {context:c,comparison}=review;
+ if(id==='copd')return copdCaseLadder(c,comparison);
+ if(id!=='asthma'||c.copd||c.p.asPhase!=='stable'||!['air','mart'].includes(c.p.asRegimen)||
+    comparison.some(r=>['conflict','review'].includes(r.status)))return '';
+ return asthmaLadder();
+}
+function airwayLadder({title,intro,refs,items,step=0,label=''}){
+ return `<section class="airway-ladder" aria-label="${esc(title)}">
+ <h3>${esc(title)}</h3>
+ <p>${esc(intro)}</p>
+ ${!step&&label?'<p class="hint">'+esc(label)+'</p>':''}
+ <ol>${items.map(([title,when,detail,number],i)=>`<li><details class="treatment-card" ${i+1===step?'data-step-marked':''}>
+ <summary><span class="step-index">${number||i+1}</span><span><strong>${esc(title)}</strong><span class="step-when">${esc(when)}</span></span>
+ ${i+1===step?'<span class="step-tag">'+esc(label)+'</span>':''}${icon('chevronDown')}</summary>
+ <p>${esc(detail)}</p></details></li>`).join('')}</ol>
+ <div class="smalltext">${treatmentOverviewSourceLinks(refs)}</div></section>`;
+}
 function copdCase(c,add){
  const {p,has}=c;
  if(!['stable','post'].includes(p.copdPhase)){
@@ -88,8 +149,9 @@ function copdCase(c,add){
  if(copdOverlap(c))return;
  if(!p.copdTherapy)add('Avklar vedlikeholdsbehandling','Kartlegg hvilke inhalatorer som er brukt, hva pasienten tar nå og effekten før du velger oppstart eller videre oppfølging.',['copdNo']);
  else if(p.copdTherapy==='initial'){
-  if(frequent||p.copdSymptoms==='daily')add('Norsk retningslinje · oppstart','Daglige symptomer eller hyppige forverringer gir grunn til å vurdere LAMA eller LABA. Avklar teknikk, effektmål og kontroll.',['copdNo']);
-  else if(p.copdSymptoms==='occasional'&&moderate!==null&&hospital!==null)add('Norsk retningslinje · sporadiske symptomer','Korttidsvirkende bronkodilatator ved behov kan vurderes. Avklar risiko og oppfølgingsplan.',['copdNo']);
+  const entry=copdEntry(p);
+  if(entry===2)add('Norsk retningslinje · oppstart','Daglige symptomer eller hyppige forverringer gir grunn til å vurdere LAMA eller LABA. Avklar teknikk, effektmål og kontroll.',['copdNo']);
+  else if(entry===1)add('Norsk retningslinje · sporadiske symptomer','Korttidsvirkende bronkodilatator ved behov kan vurderes. Avklar risiko og oppfølgingsplan.',['copdNo']);
   else add('Norsk retningslinje · avklar symptomer og forverringer','Kartlegg daglige plager, moderate forverringer og innleggelser siste år.',['copdNo']);
   if(any)add('GOLD 2027 · gruppe E','Minst én moderat eller alvorlig forverring siste år. GOLD angir LABA/LAMA ved oppstart.'+(p.eosPhase==='yes'&&eos!==null&&eos>=0.30?' Ved eosinofile ≥ 0,30 × 10⁹/L kan trippelbehandling vurderes etter GOLD. Dette er et annet grunnlag enn det norske opptrappingstrinnet.':''),['gold']);
   else if(none&&caat!==null&&mmrc!==null&&(caat>=10)===(mmrc>=2)){

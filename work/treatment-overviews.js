@@ -73,10 +73,11 @@ function treatmentOverviewSourceLinks(ids){return treatmentSourceIds(ids).map(id
 function treatmentOverviewHtml(id){
  const o=treatmentOverview(id);if(!o)return '';
  const combined=o.combined||TREATMENT_SHARED_HF_DIABETES,sourceIds=treatmentSourceIds([...o.sources,...o.rows.flatMap(r=>r.sources),...combined.sources]);
- return `<div class="modalbody treatment-overview" data-overview-id="${esc(o.id)}"><p class="hint">Generelt oppslag · ingen automatisk pasientvurdering</p><div class="treatment-scope flow-scope"><h3>Hvem gjelder oversikten for?</h3><p>${esc(o.scope)}</p><p class="smalltext">${esc(o.boundary)}</p></div><p>${esc(o.introduction)}</p><div class="flow-root">${icon('down')}<h3>Behandling å undersøke</h3></div><p class="flow-note">Åpne en gren for detaljer og kilder. Grenene viser vurderinger, ikke en fast rekkefølge.</p><div class="treatment-cards care-branches">${o.rows.map(r=>`<details class="treatment-card" ${o.area?'open':''}><summary><span class="branch-arrow">${icon('arrow')}</span><strong>${esc(r.group)}</strong>${icon('chevronDown')}</summary>${o.area?'<p>'+esc(r.examples)+'</p>':`<dl><div><dt>Eksempler</dt><dd>${esc(r.examples)}</dd></div><div><dt>Formål / plass</dt><dd>${esc(r.purpose)}</dd></div><div><dt>Spørsmål til videre vurdering</dt><dd>${esc(r.question)}</dd></div></dl>`}<details class="treatment-row-source"><summary>Fagkilder</summary><p>${treatmentOverviewSourceLinks(r.sources)}</p></details></details>`).join('')}</div><section class="treatment-comorbidity"><h3>${esc(combined.title)}</h3>${combined.paragraphs.map(p=>`<p>${esc(p)}</p>`).join('')}<p class="smalltext">${treatmentOverviewSourceLinks(combined.sources)}</p><div class="actions sectiongap">${[o.related].flat().map(id=>treatmentOverviewButton(id,'Åpne '+treatmentOverview(id).title)).join('')}</div></section>${o.combined?'':'<div class="sectiongap">'+treatmentOverviewButton('hypertension','Ved samtidig hypertensjon')+'</div>'}<section class="sectiongap"><h3>Andre hensyn</h3><ul class="bulletlist">${o.considerations.map(p=>`<li>${esc(p)}</li>`).join('')}</ul><p class="smalltext">${treatmentOverviewSourceLinks(o.sources)}</p></section><details class="treatment-source-details sectiongap"><summary>Kilder, versjon og avgrensning</summary><p>Oversiktsversjon ${esc(o.version)}. Kildeinnhold kontrollert ${esc(o.checkedAt)}. Dette er ikke en uavhengig klinisk validering eller en fullstendig behandlingsveileder. Datoen nedenfor er oppslagsdato, ikke kildens faglige revisjonsdato.</p>${sourceIds.map(id=>{const s=TREATMENT_OVERVIEW_SOURCES[id];return `<p>${external(s.url,s.title)}<br><span class="smalltext muted">${esc(s.version)} · Oppslått ${esc(s.checkedAt)}</span></p>`;}).join('')}<p>Bruk kildene for fullstendige vilkår, dosering, oppfølging og nyere anbefalinger. Oversikten fastsetter ikke individuelle mål og oppretter ikke kontrollpunkter eller LRP.</p></details></div>`;
+ return `<div class="modalbody treatment-overview" data-overview-id="${esc(o.id)}"><p class="hint">Generelt oppslag · ingen automatisk pasientvurdering</p><div class="treatment-scope flow-scope"><h3>Hvem gjelder oversikten for?</h3><p>${esc(o.scope)}</p><p class="smalltext">${esc(o.boundary)}</p></div><p>${esc(o.introduction)}</p>${id==='copd'?copdLadder():id==='asthma'?asthmaLadder():''}<div class="flow-root">${icon('down')}<h3>${['copd','asthma'].includes(id)?'Utdyping og fagkilder':'Behandling å undersøke'}</h3></div><p class="flow-note">Åpne en gren for detaljer og kilder. Grenene viser vurderinger, ikke en fast rekkefølge.</p><div class="treatment-cards care-branches">${o.rows.map(r=>`<details class="treatment-card" ${o.area?'open':''}><summary><span class="branch-arrow">${icon('arrow')}</span><strong>${esc(r.group)}</strong>${icon('chevronDown')}</summary>${o.area?'<p>'+esc(r.examples)+'</p>':`<dl><div><dt>Eksempler</dt><dd>${esc(r.examples)}</dd></div><div><dt>Formål / plass</dt><dd>${esc(r.purpose)}</dd></div><div><dt>Spørsmål til videre vurdering</dt><dd>${esc(r.question)}</dd></div></dl>`}<details class="treatment-row-source"><summary>Fagkilder</summary><p>${treatmentOverviewSourceLinks(r.sources)}</p></details></details>`).join('')}</div><section class="treatment-comorbidity"><h3>${esc(combined.title)}</h3>${combined.paragraphs.map(p=>`<p>${esc(p)}</p>`).join('')}<p class="smalltext">${treatmentOverviewSourceLinks(combined.sources)}</p><div class="actions sectiongap">${[o.related].flat().map(id=>treatmentOverviewButton(id,'Åpne '+treatmentOverview(id).title)).join('')}</div></section>${o.combined?'':'<div class="sectiongap">'+treatmentOverviewButton('hypertension','Ved samtidig hypertensjon')+'</div>'}<section class="sectiongap"><h3>Andre hensyn</h3><ul class="bulletlist">${o.considerations.map(p=>`<li>${esc(p)}</li>`).join('')}</ul><p class="smalltext">${treatmentOverviewSourceLinks(o.sources)}</p></section><details class="treatment-source-details sectiongap"><summary>Kilder, versjon og avgrensning</summary><p>Oversiktsversjon ${esc(o.version)}. Kildeinnhold kontrollert ${esc(o.checkedAt)}. Dette er ikke en uavhengig klinisk validering eller en fullstendig behandlingsveileder. Datoen nedenfor er oppslagsdato, ikke kildens faglige revisjonsdato.</p>${sourceIds.map(id=>{const s=TREATMENT_OVERVIEW_SOURCES[id];return `<p>${external(s.url,s.title)}<br><span class="smalltext muted">${esc(s.version)} · Oppslått ${esc(s.checkedAt)}</span></p>`;}).join('')}<p>Bruk kildene for fullstendige vilkår, dosering, oppfølging og nyere anbefalinger. Oversikten fastsetter ikke individuelle mål og oppretter ikke kontrollpunkter eller LRP.</p></details></div>`;
 }
 // Retain position and disclosure state, never a second copy of patient data.
 let overviewTrail=[];
+const overviewActions='[data-action="treatment-overview"],[data-action="case-control"]';
 function overviewReturn(){
  const last=overviewTrail.pop();
  if(!last){$('#modal').close();return;}
@@ -85,7 +86,7 @@ function overviewReturn(){
  else showTreatmentOverview(last.id);
  const body=d.querySelector('.treatment-overview');
  body.querySelectorAll('details').forEach((el,i)=>el.open=last.open[i]);
- const target=body.parentNode.querySelectorAll('[data-action="treatment-overview"]')[last.index];
+ const target=body.parentNode.querySelectorAll(overviewActions)[last.index];
  requestAnimationFrame(()=>{
   if(!body.isConnected)return;
   (target||d.querySelector('button')).focus({preventScroll:true});
@@ -95,6 +96,9 @@ function overviewReturn(){
 function showTreatmentOverview(id){
  const o=treatmentOverview(id);if(!o)return;
  modal('Behandlingsoversikt: '+o.title,treatmentOverviewHtml(id),'<div class="modalfoot"><button type="button" data-action="close-modal">Lukk</button></div>');
+ overviewBackButton();
+}
+function overviewBackButton(){
  const head=$('#modal .modalhead');
  if(!head)return;
  head.insertAdjacentHTML('afterbegin','<button type="button" class="small overview-return" data-action="overview-return">'+icon('back')+'Tilbake</button>');
@@ -102,13 +106,35 @@ function showTreatmentOverview(id){
 }
 document.addEventListener('click',e=>{
  if(e.target.closest('[data-action="overview-return"]')){overviewReturn();return;}
- const b=e.target.closest('[data-action="treatment-overview"]');
+ const jump=e.target.closest('[data-action="case-jump"]');
+ if(jump){
+  const d=$('#modal'),section=d.querySelector('.'+jump.dataset.section);
+  if(!section)return;
+  const target=section.querySelector('h3')||section;
+  target.tabIndex=-1;
+  target.focus({preventScroll:true});
+  d.scrollTop+=target.getBoundingClientRect().top-d.querySelector('.modalhead').getBoundingClientRect().bottom-12;
+  return;
+ }
+ const b=e.target.closest(overviewActions);
+
  if(!b)return;
  const d=b.closest('#modal'),body=d?.querySelector('.treatment-overview');
  if(!body||b.dataset.caseOverview)overviewTrail=[];
  else overviewTrail.push({caseId:body.dataset.caseId,id:body.dataset.overviewId,top:d.scrollTop,
   open:[...body.querySelectorAll('details')].map(el=>el.open),
-  index:[...d.querySelectorAll('[data-action="treatment-overview"]')].indexOf(b)});
+  index:[...d.querySelectorAll(overviewActions)].indexOf(b)});
+ if(b.dataset.action==='case-control'){
+  controlDialog(b.dataset.key);
+  const note=$('#control-note'),decision=$('#control-decision');
+  if(!note||!decision){overviewTrail.pop();return;}
+  const initialNote=note.value,initialDecision=decision.value;
+  overviewBackButton();
+  $('#modal .overview-return').addEventListener('click',ev=>{
+   if((note.value!==initialNote||decision.value!==initialDecision)&&!confirm('Gå tilbake uten å lagre vurderingen?'))ev.stopPropagation();
+  });
+  return;
+ }
  if(b.dataset.caseOverview)showTreatmentCase(b.dataset.overview);
  else showTreatmentOverview(b.dataset.overview);
 });

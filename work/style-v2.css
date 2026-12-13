@@ -400,7 +400,7 @@ button[data-case-overview][data-signal=review]{background:var(--amber);color:var
 [data-signal=review] .case-signal{background:var(--amber-ink);color:var(--amber)}
 [data-signal=review] .case-signal:before{content:"!";font-weight:800}
 [data-case-overview][data-signal]:hover{text-decoration:underline}
-#modal:has(.treatment-overview) .modalhead{position:sticky;top:0;z-index:3;background:var(--surface);padding-block:12px;gap:12px}
+#modal:has(.treatment-overview,.overview-return) .modalhead{position:sticky;top:0;z-index:3;background:var(--surface);padding-block:12px;gap:12px}
 .overview-return{display:inline-flex;gap:6px;align-items:center;flex:none;min-height:38px}
 .overview-return + h2{flex:1}
 #modal .treatment-overview{padding-block:14px}
@@ -437,12 +437,67 @@ button[data-case-overview][data-signal=review]{background:var(--amber);color:var
 .overview-directory .actions button:after{content:"→";margin-left:6px}
 @media(max-width:700px){
  .treatment-overview .care-branches{grid-template-columns:minmax(0,1fr)}
- #modal:has(.treatment-overview) .modalhead{gap:6px;padding:10px 12px}
- #modal:has(.treatment-overview) .modalhead h2{font-size:18px;overflow-wrap:anywhere}
+ #modal:has(.treatment-overview,.overview-return) .modalhead{gap:6px;padding:10px 12px}
+ #modal:has(.treatment-overview,.overview-return) .modalhead h2{font-size:18px;overflow-wrap:anywhere}
  #modal:has(.treatment-overview) .modalfoot{padding:9px 12px}
  .overview-return{padding-inline:7px;gap:3px}
  .diagnosis-list li{flex-direction:column;align-items:stretch;gap:8px}
  .diagnosis-list .actions{flex-wrap:wrap;justify-content:flex-start}
  .diagnosis-list .actions button,.diagnosis-list .actions .button{min-height:40px}
  .diagnosis-list [data-case-overview][data-signal]{max-width:100%}
+}
+/* Treatment navigation and stepwise care. Flat groups remain parallel. */
+.case-nav,.case-nav button,.airway-ladder h3{display:flex;align-items:center;gap:6px}
+.case-nav{flex-wrap:wrap;margin-bottom:12px;border-bottom:1px solid var(--line);padding-bottom:10px}
+.case-nav button{border:0;background:var(--soft);color:var(--link);font-size:14px;padding:6px 10px;min-height:36px;flex-wrap:wrap;white-space:normal}
+.case-nav button:hover,.case-checks button:hover,.airway-ladder summary:hover{background:var(--accent-soft)}
+.case-nav button strong{background:var(--amber);color:var(--amber-ink);padding:2px 6px;border-radius:5px}
+.case-nav svg,.airway-ladder svg,.case-checks svg{width:17px;height:17px;flex:none}
+.airway-ladder,.case-checks,.case-analysis,.case-list{margin:0 0 18px}
+.airway-ladder h3,.case-checks h3{font-size:18px;margin:0}
+.airway-ladder>p,.case-checks p{font-size:15px;margin:4px 0 10px}
+.airway-ladder ol{list-style:none;padding:0;margin:10px 0 6px}
+.airway-ladder li{position:relative;margin:0 0 7px}
+.airway-ladder li:nth-child(2){margin-left:4%}
+.airway-ladder li:nth-child(3){margin-left:8%}
+.airway-ladder li:nth-child(4){margin-left:12%}
+.airway-ladder li+li:before{content:"";position:absolute;left:-18px;top:-7px;width:12px;height:32px;border:solid var(--control);border-width:0 0 2px 2px;border-radius:0 0 0 7px}
+.airway-ladder .treatment-card{padding:0;border:1px solid var(--line);border-radius:9px;background:var(--surface);margin:0}
+.airway-ladder summary{list-style:none;display:grid;align-items:center;grid-template-columns:auto 1fr auto auto;gap:4px 12px;cursor:pointer;padding:10px 14px;border-radius:8px;color:var(--ink)}
+.airway-ladder summary::-webkit-details-marker{display:none}
+.airway-ladder summary>svg{grid-column:4;color:var(--link)}
+.airway-ladder .step-index{display:grid;place-items:center;border-radius:50%;width:33px;height:33px;font-size:14px;font-weight:700;background:var(--soft);color:var(--link)}
+.airway-ladder .step-when{display:block;font-size:14px;color:var(--muted);margin-top:2px}
+.airway-ladder .step-tag{font-size:13px;font-weight:600;color:var(--link)}
+.airway-ladder [data-step-marked]{background:var(--accent-soft);border:2px solid var(--link)}
+.airway-ladder [data-step-marked] .step-index{color:var(--surface);background:var(--link)}
+.airway-ladder details p{margin:0;padding:8px 14px 12px 55px;font-size:15px}
+.case-checks button{display:grid;grid-template-columns:1fr auto auto;width:100%;gap:10px;align-items:center;padding:10px 12px;margin:5px 0;text-align:left;white-space:normal;overflow-wrap:anywhere;color:var(--link)}
+.case-checks button .smalltext{display:block;color:var(--muted)}
+.case-checks button>span+span{font-size:14px}
+.treatment-overview .case-node{margin:0 0 10px}
+.treatment-overview .case-list>section{margin:0 0 12px}
+@media(max-width:680px){
+ .airway-ladder li:nth-child(n){margin-left:0}
+ .airway-ladder li+li:before{display:none}
+ .airway-ladder summary,.case-checks button{grid-template-columns:auto 1fr auto;gap:4px 8px;padding:9px}
+ .airway-ladder summary>svg{grid-column:3;grid-row:1}
+ .airway-ladder .step-tag{grid-column:2}
+ .airway-ladder details p{padding:6px 10px 12px}
+ .case-nav{gap:4px}
+ .case-nav button{padding:6px;font-size:13px}
+ .case-checks button{grid-template-columns:1fr auto}
+ .case-checks button>span+span{grid-column:1}
+ .case-checks button>svg{grid-area:1 / 2}
+}
+.case-analysis>h3{margin:12px 0 8px;font-size:18px}
+.treatment-overview .case-node h3,.case-list h3,.case-analysis>h3,.case-checks h3,.airway-ladder h3{scroll-margin-top:90px}
+.treatment-overview .case-shortcuts:after{display:none}
+.treatment-overview .case-shortcuts{margin-bottom:12px}
+@media(max-width:680px){
+ .treatment-overview:is([data-case-id=copd],[data-case-id=asthma]) .case-shortcuts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:5px}
+ .treatment-overview:is([data-case-id=copd],[data-case-id=asthma]) .case-shortcuts button{padding:5px 8px;min-height:44px}
+ .treatment-overview:is([data-case-id=copd],[data-case-id=asthma]) .case-shortcuts button:first-child{grid-column:1/-1}
+ .treatment-overview .case-nav button{min-height:40px}
+ .treatment-overview .case-nav{gap:5px}
 }
