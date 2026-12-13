@@ -6,7 +6,7 @@ ROOT=Path(__file__).resolve().parent;W=ROOT/'work';OUT=ROOT/'outputs';SITE=ROOT/
 sys.path.insert(0,str(W))
 from sync_engine import sync_once,read_json,write_json,run_checks,node_executable,process_options
 FILES=json.loads((W/'app-files.json').read_text(encoding='utf-8'))
-STATE=['catalog/fest.zip','catalog/icd.xlsx','catalog/icpc.xlsx','catalog/catalog.json','catalog/download_sources.json','catalog/refresh-meta.json','clinical-rules.json','sync-status.json','sync-cache.json','sync-cache/icd.html','sync-cache/icpc.html']
+STATE=['catalog/fest.zip','catalog/icd.xlsx','catalog/icpc.xlsx','catalog/catalog.json','catalog/download_sources.json','catalog/refresh-meta.json','sync-status.json','sync-cache.json','sync-cache/icd.html','sync-cache/icpc.html']
 def compact(data):return json.dumps(data,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
 
 MAX_SCRIPT_BYTES=1_500_000  # Margin below Googlebot's 2 MB uncompressed resource limit.
@@ -61,14 +61,21 @@ def main():
  parser=argparse.ArgumentParser();parser.add_argument('--sync',action='store_true');args=parser.parse_args()
  stats=stats_site()
  OUT.mkdir(exist_ok=True);SITE.mkdir(exist_ok=True);(SITE/'assets').mkdir(exist_ok=True)
+ refresh_product_ids=False
  if args.sync and (ROOT/'.state/catalog/catalog.json').exists():
   cached=read_json(ROOT/'.state/catalog/catalog.json');seed=read_json(W/'catalog/catalog.json')
-  if cached['meta']['festExtracted']>=seed['meta']['festExtracted'] and cached['meta']['diagnosisYear']>=seed['meta']['diagnosisYear']:cache_copy(ROOT/'.state',W)
+  if cached['meta']['festExtracted']>=seed['meta']['festExtracted'] and cached['meta']['diagnosisYear']>=seed['meta']['diagnosisYear']:
+   refresh_product_ids=any(cached[k]!=seed[k] for k in ('meds','atc'))
+   cache_copy(ROOT/'.state',W)
  # Upgrade locally cached reference parsing even when network data are unchanged.
  old_catalog=read_json(W/'catalog/catalog.json')
  if old_catalog['meta'].get('parserVersion',0)<4 or old_catalog['meta'].get('diagnosisReference',{}).get('sha256')!=read_json(W/'diagnosis-reference.json')['sha256']:
   subprocess.run([sys.executable,str(W/'catalog/build_catalog.py')],check=True,timeout=180,**process_options())
   upgraded=read_json(W/'catalog/catalog.json');upgraded['meta']={**old_catalog['meta'],'parserVersion':4,'diagnosisReference':upgraded['meta']['diagnosisReference']};write_json(W/'catalog/catalog.json',upgraded)
+ # Cached FEST can be newer than the checkout, while its clinical rules can be older.
+ # Derive product IDs from the active catalog and rules from this commit even on a no-change sync.
+ if refresh_product_ids:
+  subprocess.run([sys.executable,str(W/'clinical-rules.py')],check=True,timeout=90,**process_options())
  page=OUT/'index.html';page.write_text(monolith(build_data()),encoding='utf-8')
  if args.sync:
   try:

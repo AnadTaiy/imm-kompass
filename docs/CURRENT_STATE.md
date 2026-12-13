@@ -1,6 +1,6 @@
 # Versjon 2 · 13.12.2026
 
-Publisering til main er godkjent for denne leveransen. Lokalt bygg 395d48824c5284e5a1f8a812. Se [søkerapporten](SEARCH_V2.md) for sammenligning av 120 søk, inkludert egne FEST-treff. Kodeverk og preparater søkes lokalt. Nettportaler åpnes uten søketekst. Ordinært bygg og 121 målrettede kontroller besto. Tidligere statuser nedenfor er historiske. Den lokale tekstkøen er gjennomgått med tre åpne faglige avklaringer. Uavhengig klinisk godkjenning og PDF-arbeidet gjenstår.
+Publisering til main er godkjent for denne leveransen. GitHub-bygget på d8c1099 stanset ved N02AJ07. Gjenskapt med eldre kliniske regler i referansecachen. Bygget gjenbruker nå bare data og synkstatus fra cachen og regenererer produktkoblingene når FEST-preparater eller ATC avviker. Isolert bygg med eldre cache og uendret referansesynk besto. Lokalt bygg 395d48824c5284e5a1f8a812. Se [søkerapporten](SEARCH_V2.md) for sammenligning av 120 søk, inkludert egne FEST-treff. Kodeverk og preparater søkes lokalt. Nettportaler åpnes uten søketekst. Ordinært bygg og 121 målrettede kontroller besto. Tidligere statuser nedenfor er historiske. Den lokale tekstkøen er gjennomgått med tre åpne faglige avklaringer. Uavhengig klinisk godkjenning og PDF-arbeidet gjenstår.
 
 # Lokal revisjon 12.12.2026 · ikke publisert
 
