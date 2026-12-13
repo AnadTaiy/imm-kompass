@@ -1,0 +1,1239 @@
+{
+  "schema": 1,
+  "referenceCommit": "8bfb9e3 + local stage 5b",
+  "cases": [
+    {
+      "q": "hjertesvikt",
+      "count": 8,
+      "top5": [
+        {
+          "id": "r217",
+          "title": "ESC – hjertesvikt 2026",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        },
+        {
+          "id": "folder-49109004a0d2",
+          "title": "Kronisk hjertesvikt – Legemiddelhåndboka",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        },
+        {
+          "id": "folder-6be2789cd332",
+          "title": "Bumetanid – Legemiddelhåndboka",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        },
+        {
+          "id": "folder-43d585f4e071",
+          "title": "Eplerenon – Legemiddelhåndboka",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        },
+        {
+          "id": "folder-07b0a804d2f9",
+          "title": "Furosemid – Legemiddelhåndboka",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        }
+      ],
+      "ids": [
+        "r217",
+        "folder-49109004a0d2",
+        "folder-6be2789cd332",
+        "folder-43d585f4e071",
+        "folder-07b0a804d2f9",
+        "folder-832b1db6326e",
+        "folder-00604878ab7e",
+        "medicine-mcSpironolactone"
+      ],
+      "medianMs": 0.4895999999999958
+    },
+    {
+      "q": "hjertesvikt behandling",
+      "count": 7,
+      "top5": [
+        {
+          "id": "r217",
+          "title": "ESC – hjertesvikt 2026",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        },
+        {
+          "id": "folder-49109004a0d2",
+          "title": "Kronisk hjertesvikt – Legemiddelhåndboka",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        },
+        {
+          "id": "folder-6be2789cd332",
+          "title": "Bumetanid – Legemiddelhåndboka",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        },
+        {
+          "id": "folder-43d585f4e071",
+          "title": "Eplerenon – Legemiddelhåndboka",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        },
+        {
+          "id": "folder-07b0a804d2f9",
+          "title": "Furosemid – Legemiddelhåndboka",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        }
+      ],
+      "ids": [
+        "r217",
+        "folder-49109004a0d2",
+        "folder-6be2789cd332",
+        "folder-43d585f4e071",
+        "folder-07b0a804d2f9",
+        "folder-832b1db6326e",
+        "folder-00604878ab7e"
+      ],
+      "medianMs": 0.5099999999999909
+    },
+    {
+      "q": "heart failure",
+      "count": 8,
+      "top5": [
+        {
+          "id": "r217",
+          "title": "ESC – hjertesvikt 2026",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        },
+        {
+          "id": "folder-49109004a0d2",
+          "title": "Kronisk hjertesvikt – Legemiddelhåndboka",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        },
+        {
+          "id": "folder-6be2789cd332",
+          "title": "Bumetanid – Legemiddelhåndboka",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        },
+        {
+          "id": "folder-43d585f4e071",
+          "title": "Eplerenon – Legemiddelhåndboka",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        },
+        {
+          "id": "folder-07b0a804d2f9",
+          "title": "Furosemid – Legemiddelhåndboka",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        }
+      ],
+      "ids": [
+        "r217",
+        "folder-49109004a0d2",
+        "folder-6be2789cd332",
+        "folder-43d585f4e071",
+        "folder-07b0a804d2f9",
+        "folder-832b1db6326e",
+        "folder-00604878ab7e",
+        "medicine-mcSpironolactone"
+      ],
+      "medianMs": 0.5126000000000204
+    },
+    {
+      "q": "NORRISK",
+      "count": 1,
+      "top5": [
+        {
+          "id": "norrisk-hdir",
+          "title": "NORRISK 2 – risikovurdering og primærforebygging",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        }
+      ],
+      "ids": [
+        "norrisk-hdir"
+      ],
+      "medianMs": 0.7711000000000467
+    },
+    {
+      "q": "NORRISK 2",
+      "count": 1,
+      "top5": [
+        {
+          "id": "norrisk-hdir",
+          "title": "NORRISK 2 – risikovurdering og primærforebygging",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        }
+      ],
+      "ids": [
+        "norrisk-hdir"
+      ],
+      "medianMs": 0.7740000000000009
+    },
+    {
+      "q": "atrieflimmer",
+      "count": 11,
+      "top5": [
+        {
+          "id": "af-metodebok-bergen",
+          "title": "Atrieflimmer – Sykehjemsmedisin (Bergen), Metodebok",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        },
+        {
+          "id": "r151",
+          "title": "ESC – atrieflimmer (2024)",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        },
+        {
+          "id": "eliquis-ema-spc",
+          "title": "Eliquis (apiksaban) – norsk preparatomtale, EMA",
+          "purpose": "Preparatomtale",
+          "olderVersion": false
+        },
+        {
+          "id": "folder-a1d92000d14d",
+          "title": "Amiodaron – Legemiddelhåndboka",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        },
+        {
+          "id": "apixaban-handbook",
+          "title": "Apiksaban (Eliquis) – Legemiddelhåndboka",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        }
+      ],
+      "ids": [
+        "af-metodebok-bergen",
+        "r151",
+        "eliquis-ema-spc",
+        "folder-a1d92000d14d",
+        "apixaban-handbook",
+        "folder-7ec9050f2e36",
+        "folder-ec0e7ed2135c",
+        "folder-66d86b64f7b6",
+        "r153",
+        "r154",
+        "kdigo-ckd-2024"
+      ],
+      "medianMs": 0.44240000000002055
+    },
+    {
+      "q": "AF",
+      "count": 11,
+      "top5": [
+        {
+          "id": "af-metodebok-bergen",
+          "title": "Atrieflimmer – Sykehjemsmedisin (Bergen), Metodebok",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        },
+        {
+          "id": "r151",
+          "title": "ESC – atrieflimmer (2024)",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        },
+        {
+          "id": "eliquis-ema-spc",
+          "title": "Eliquis (apiksaban) – norsk preparatomtale, EMA",
+          "purpose": "Preparatomtale",
+          "olderVersion": false
+        },
+        {
+          "id": "folder-a1d92000d14d",
+          "title": "Amiodaron – Legemiddelhåndboka",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        },
+        {
+          "id": "apixaban-handbook",
+          "title": "Apiksaban (Eliquis) – Legemiddelhåndboka",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        }
+      ],
+      "ids": [
+        "af-metodebok-bergen",
+        "r151",
+        "eliquis-ema-spc",
+        "folder-a1d92000d14d",
+        "apixaban-handbook",
+        "folder-7ec9050f2e36",
+        "folder-ec0e7ed2135c",
+        "folder-66d86b64f7b6",
+        "r153",
+        "r154",
+        "kdigo-ckd-2024"
+      ],
+      "medianMs": 0.39229999999997744
+    },
+    {
+      "q": "atrial fibrillation",
+      "count": 11,
+      "top5": [
+        {
+          "id": "af-metodebok-bergen",
+          "title": "Atrieflimmer – Sykehjemsmedisin (Bergen), Metodebok",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        },
+        {
+          "id": "r151",
+          "title": "ESC – atrieflimmer (2024)",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        },
+        {
+          "id": "eliquis-ema-spc",
+          "title": "Eliquis (apiksaban) – norsk preparatomtale, EMA",
+          "purpose": "Preparatomtale",
+          "olderVersion": false
+        },
+        {
+          "id": "folder-a1d92000d14d",
+          "title": "Amiodaron – Legemiddelhåndboka",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        },
+        {
+          "id": "apixaban-handbook",
+          "title": "Apiksaban (Eliquis) – Legemiddelhåndboka",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        }
+      ],
+      "ids": [
+        "af-metodebok-bergen",
+        "r151",
+        "eliquis-ema-spc",
+        "folder-a1d92000d14d",
+        "apixaban-handbook",
+        "folder-7ec9050f2e36",
+        "folder-ec0e7ed2135c",
+        "folder-66d86b64f7b6",
+        "r153",
+        "r154",
+        "kdigo-ckd-2024"
+      ],
+      "medianMs": 0.3808999999999969
+    },
+    {
+      "q": "antikoagulasjon ved atrieflimmer og nyresvikt",
+      "count": 3,
+      "top5": [
+        {
+          "id": "r151",
+          "title": "ESC – atrieflimmer (2024)",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        },
+        {
+          "id": "kdigo-ckd-2024",
+          "title": "KDIGO 2024 – kronisk nyresykdom",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        },
+        {
+          "id": "eliquis-ema-spc",
+          "title": "Eliquis (apiksaban) – norsk preparatomtale, EMA",
+          "purpose": "Preparatomtale",
+          "olderVersion": false
+        }
+      ],
+      "ids": [
+        "r151",
+        "kdigo-ckd-2024",
+        "eliquis-ema-spc"
+      ],
+      "medianMs": 0.3686999999999898
+    },
+    {
+      "q": "LDL mål etter TIA",
+      "count": 1,
+      "top5": [
+        {
+          "id": "stroke-lipid-hdir",
+          "title": "Lipidsenkende behandling etter hjerneinfarkt/TIA – Helsedirektoratet",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        }
+      ],
+      "ids": [
+        "stroke-lipid-hdir"
+      ],
+      "medianMs": 0.26700000000005275
+    },
+    {
+      "q": "CKD",
+      "count": 2,
+      "top5": [
+        {
+          "id": "kdigo-ckd-2024",
+          "title": "KDIGO 2024 – kronisk nyresykdom",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        },
+        {
+          "id": "folder-72210a53998e",
+          "title": "Kronisk nyresykdom – Legemiddelhåndboka",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        }
+      ],
+      "ids": [
+        "kdigo-ckd-2024",
+        "folder-72210a53998e"
+      ],
+      "medianMs": 0.3180999999999585
+    },
+    {
+      "q": "kronisk nyresykdom",
+      "count": 2,
+      "top5": [
+        {
+          "id": "kdigo-ckd-2024",
+          "title": "KDIGO 2024 – kronisk nyresykdom",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        },
+        {
+          "id": "folder-72210a53998e",
+          "title": "Kronisk nyresykdom – Legemiddelhåndboka",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        }
+      ],
+      "ids": [
+        "kdigo-ckd-2024",
+        "folder-72210a53998e"
+      ],
+      "medianMs": 0.31169999999997344
+    },
+    {
+      "q": "AKI",
+      "count": 1,
+      "top5": [
+        {
+          "id": "folder-26ba697f712a",
+          "title": "Akutt nyreskade – Legemiddelhåndboka",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        }
+      ],
+      "ids": [
+        "folder-26ba697f712a"
+      ],
+      "medianMs": 0.2779999999999063
+    },
+    {
+      "q": "KOLS inhalasjonsbehandling",
+      "count": 2,
+      "top5": [
+        {
+          "id": "folder-7840842229db",
+          "title": "Oppfølging av kols i stabil fase - Helsedirektoratet",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        },
+        {
+          "id": "gold-2027",
+          "title": "GOLD – KOLS-rapport 2027",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        }
+      ],
+      "ids": [
+        "folder-7840842229db",
+        "gold-2027"
+      ],
+      "medianMs": 0.40239999999994325
+    },
+    {
+      "q": "COPD",
+      "count": 4,
+      "top5": [
+        {
+          "id": "r200",
+          "title": "Kols – nasjonal retningslinje",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        },
+        {
+          "id": "folder-7840842229db",
+          "title": "Oppfølging av kols i stabil fase - Helsedirektoratet",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        },
+        {
+          "id": "gold-2027",
+          "title": "GOLD – KOLS-rapport 2027",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        },
+        {
+          "id": "r218",
+          "title": "GOLD – KOLS-rapport 2026",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": true
+        }
+      ],
+      "ids": [
+        "r200",
+        "folder-7840842229db",
+        "gold-2027",
+        "r218"
+      ],
+      "medianMs": 0.30589999999995143
+    },
+    {
+      "q": "astma",
+      "count": 3,
+      "top5": [
+        {
+          "id": "r197",
+          "title": "GINA – astma, strategi 2026",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        },
+        {
+          "id": "folder-1b343b95fdbf",
+          "title": "Alvesco – norsk preparatomtale",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        },
+        {
+          "id": "folder-55a143974bb8",
+          "title": "Obstruktiv lungesykdom – Legemiddelhåndboka",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        }
+      ],
+      "ids": [
+        "r197",
+        "folder-1b343b95fdbf",
+        "folder-55a143974bb8"
+      ],
+      "medianMs": 0.28499999999996817
+    },
+    {
+      "q": "type 2 diabetes HbA1c mål",
+      "count": 1,
+      "top5": [
+        {
+          "id": "course-hdir-diabetes",
+          "title": "Helsedirektoratet – blodsukkersenkende behandling ved type 2-diabetes",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        }
+      ],
+      "ids": [
+        "course-hdir-diabetes"
+      ],
+      "medianMs": 0.2923999999999296
+    },
+    {
+      "q": "sepsis antibiotika",
+      "count": 1,
+      "top5": [
+        {
+          "id": "folder-95e9f7e87efe",
+          "title": "Sepsis - Helsedirektoratet",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        }
+      ],
+      "ids": [
+        "folder-95e9f7e87efe"
+      ],
+      "medianMs": 0.38149999999996
+    },
+    {
+      "q": "STOPP START",
+      "count": 3,
+      "top5": [
+        {
+          "id": "r026",
+          "title": "START v3 – norsk",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        },
+        {
+          "id": "r009",
+          "title": "STOPP v3 – norsk",
+          "purpose": "Seponering",
+          "olderVersion": false
+        },
+        {
+          "id": "r013",
+          "title": "STOPP/START v3 – originalvedlegg (2023)",
+          "purpose": "Seponering",
+          "olderVersion": false
+        }
+      ],
+      "ids": [
+        "r026",
+        "r009",
+        "r013"
+      ],
+      "medianMs": 0.35150000000010095
+    },
+    {
+      "q": "STOPPFrail",
+      "count": 1,
+      "top5": [
+        {
+          "id": "r010",
+          "title": "STOPPFrail – norsk",
+          "purpose": "Seponering",
+          "olderVersion": false
+        }
+      ],
+      "ids": [
+        "r010"
+      ],
+      "medianMs": 0.3020999999999958
+    },
+    {
+      "q": "depreskribering",
+      "count": 29,
+      "top5": [
+        {
+          "id": "r189",
+          "title": "Avrusning fra rusmidler og vanedannende legemidler",
+          "purpose": "Seponering",
+          "olderVersion": false
+        },
+        {
+          "id": "r009",
+          "title": "STOPP v3 – norsk",
+          "purpose": "Seponering",
+          "olderVersion": false
+        },
+        {
+          "id": "r011",
+          "title": "STOPPFall – norsk",
+          "purpose": "Seponering",
+          "olderVersion": false
+        },
+        {
+          "id": "r010",
+          "title": "STOPPFrail – norsk",
+          "purpose": "Seponering",
+          "olderVersion": false
+        },
+        {
+          "id": "r023",
+          "title": "Nedtrapping før seponering – Legemiddelhåndboka",
+          "purpose": "Seponering",
+          "olderVersion": false
+        }
+      ],
+      "ids": [
+        "r189",
+        "r009",
+        "r011",
+        "r010",
+        "r023",
+        "r228",
+        "r229",
+        "r223",
+        "r224",
+        "r230",
+        "r227",
+        "r226",
+        "r225",
+        "palliative-goals",
+        "course-kupp-opioid",
+        "r191",
+        "r158",
+        "r042",
+        "r024",
+        "r022",
+        "r185",
+        "r188",
+        "r062",
+        "r003",
+        "r063",
+        "r025",
+        "r064",
+        "r013",
+        "r186"
+      ],
+      "medianMs": 0.7405999999999722
+    },
+    {
+      "q": "venlafaksin nedtrapping",
+      "count": 1,
+      "top5": [
+        {
+          "id": "r023",
+          "title": "Nedtrapping før seponering – Legemiddelhåndboka",
+          "purpose": "Seponering",
+          "olderVersion": false
+        }
+      ],
+      "ids": [
+        "r023"
+      ],
+      "medianMs": 0.32189999999991414
+    },
+    {
+      "q": "apiksaban dosering ved AF",
+      "count": 3,
+      "top5": [
+        {
+          "id": "r151",
+          "title": "ESC – atrieflimmer (2024)",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        },
+        {
+          "id": "eliquis-ema-spc",
+          "title": "Eliquis (apiksaban) – norsk preparatomtale, EMA",
+          "purpose": "Preparatomtale",
+          "olderVersion": false
+        },
+        {
+          "id": "apixaban-handbook",
+          "title": "Apiksaban (Eliquis) – Legemiddelhåndboka",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        }
+      ],
+      "ids": [
+        "r151",
+        "eliquis-ema-spc",
+        "apixaban-handbook"
+      ],
+      "medianMs": 0.3120000000000118
+    },
+    {
+      "q": "interaksjon NSAID ARB diuretikum",
+      "count": 1,
+      "top5": [
+        {
+          "id": "medicine-mcScottish",
+          "title": "Skotsk veileder 2026–2029 – risikokombinasjoner",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        }
+      ],
+      "ids": [
+        "medicine-mcScottish"
+      ],
+      "medianMs": 0.352800000000002
+    },
+    {
+      "q": "totaltukjentsoekeord",
+      "count": 0,
+      "top5": [],
+      "ids": [],
+      "medianMs": 0.7981999999999516
+    },
+    {
+      "q": "",
+      "count": 457,
+      "top5": [
+        {
+          "id": "norrisk-hdir",
+          "title": "NORRISK 2 – risikovurdering og primærforebygging",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        },
+        {
+          "id": "stroke-lipid-hdir",
+          "title": "Lipidsenkende behandling etter hjerneinfarkt/TIA – Helsedirektoratet",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        },
+        {
+          "id": "oa-hdir",
+          "title": "Artrose – Helsedirektoratets faglige råd",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        },
+        {
+          "id": "course-hdir-diabetes",
+          "title": "Helsedirektoratet – blodsukkersenkende behandling ved type 2-diabetes",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        },
+        {
+          "id": "palliative-last-days",
+          "title": "Helsedirektoratet – lindrende behandling i livets sluttfase",
+          "purpose": "Retningslinje / fagstoff",
+          "olderVersion": false
+        }
+      ],
+      "ids": [
+        "norrisk-hdir",
+        "stroke-lipid-hdir",
+        "oa-hdir",
+        "course-hdir-diabetes",
+        "palliative-last-days",
+        "r200",
+        "folder-7840842229db",
+        "folder-95e9f7e87efe",
+        "folder-1082a6560cd7",
+        "r035",
+        "r034",
+        "stroke-antithrombotic-hdir",
+        "folder-1f291ade555d",
+        "r181",
+        "r166",
+        "folder-a68ab142306c",
+        "folder-325de3d04c97",
+        "r175",
+        "r038",
+        "sadman-hdir",
+        "medicine-mcOpioid",
+        "r155",
+        "folder-0d490984e384",
+        "folder-06817da8a791",
+        "folder-f00ba95a0eae",
+        "folder-8f239e834b77",
+        "folder-ff79e4bad8f7",
+        "r203",
+        "r182",
+        "folder-7cea5ef658d6",
+        "r159",
+        "folder-c7de4adac878",
+        "r187",
+        "folder-e05de2a4ed59",
+        "r192",
+        "folder-d1058e803284",
+        "folder-3612ecd1c548",
+        "r189",
+        "r168",
+        "r141",
+        "af-metodebok-bergen",
+        "oa-nrf",
+        "palliative-kit-north",
+        "r026",
+        "palliative-kit-bergen",
+        "r009",
+        "r011",
+        "r010",
+        "r217",
+        "r151",
+        "r197",
+        "gold-2027",
+        "kdigo-ckd-2024",
+        "r148",
+        "r150",
+        "r167",
+        "r149",
+        "r156",
+        "course-ada-easd",
+        "folder-d9ab2851ce5a",
+        "sadman-kdigo",
+        "eliquis-ema-spc",
+        "folder-1b343b95fdbf",
+        "folder-faacdc452bb3",
+        "r219",
+        "r014",
+        "r057",
+        "r015",
+        "r121",
+        "r119",
+        "natural-source-4",
+        "natural-source-2",
+        "r058",
+        "r016",
+        "folder-26ba697f712a",
+        "r023",
+        "folder-14f3c1c58232",
+        "folder-c9619167e112",
+        "folder-91ae1247169c",
+        "folder-da506be4a80d",
+        "folder-ff2861b8432f",
+        "oa-nlh",
+        "folder-356c88ff63be",
+        "folder-a9b3f4bb8abf",
+        "folder-67c86bed7e98",
+        "r190",
+        "folder-ea7cc14f33fe",
+        "folder-9db965b28c59",
+        "r052",
+        "folder-77418460a5cb",
+        "folder-ad646e004ec4",
+        "folder-cff18070af87",
+        "folder-3717fbc19b97",
+        "folder-9329350e5045",
+        "folder-2e5f762d6212",
+        "folder-5ac53334b55a",
+        "folder-9233a45023ce",
+        "folder-a13bb19109ac",
+        "folder-5187f7a0b42e",
+        "folder-497b677d7794",
+        "folder-297745035a90",
+        "folder-9dd3260e0200",
+        "folder-53b8cb0e6085",
+        "folder-e28fa2cbc724",
+        "folder-d262882e8949",
+        "folder-e6dab51eb985",
+        "folder-33e3fa89ee66",
+        "folder-0bb1e26ae662",
+        "folder-15bca1200f11",
+        "folder-814bd8bd9710",
+        "folder-94a000d4a29e",
+        "folder-00d0b4e4d9be",
+        "folder-49109004a0d2",
+        "folder-e0e224c24182",
+        "medicine-mcMtx",
+        "medicine-mcNsaid",
+        "palliative-handbook",
+        "medicine-mcSteroid",
+        "course-lhb-ra",
+        "folder-8484fcd0e652",
+        "folder-0f644b7b81ba",
+        "folder-2aea2be10e09",
+        "folder-ea502268c5f6",
+        "folder-7d0685b8538d",
+        "folder-55a143974bb8",
+        "folder-466c3e74de99",
+        "folder-f6ae2c0396b7",
+        "folder-4a335083fb07",
+        "folder-a6acb7e15f5c",
+        "folder-62472dee0e6e",
+        "folder-549fce2c948a",
+        "folder-6b6c35a515fc",
+        "r074",
+        "folder-ade8f9bea978",
+        "folder-882831a42f40",
+        "folder-19931ef3de55",
+        "r004",
+        "folder-949bfd8e2dbb",
+        "folder-206a9fe19cc9",
+        "folder-c640432e086d",
+        "folder-4187e8584179",
+        "folder-83c8a95ab465",
+        "folder-202462a33088",
+        "r055",
+        "r056",
+        "r229",
+        "r223",
+        "r224",
+        "r222",
+        "r230",
+        "r221",
+        "r227",
+        "r226",
+        "r225",
+        "r228",
+        "folder-56430c18a063",
+        "folder-4cc5387134d1",
+        "folder-a1d92000d14d",
+        "folder-b42fd2fabc29",
+        "folder-9c2f732622a8",
+        "folder-693228f83d2b",
+        "apixaban-handbook",
+        "folder-c1ca5d12904a",
+        "folder-c431e9b892f1",
+        "folder-323b7f68cdb9",
+        "folder-6be2789cd332",
+        "folder-77bca31c4a17",
+        "folder-c742c0682505",
+        "folder-7ec9050f2e36",
+        "folder-f2f382a5599a",
+        "folder-43d585f4e071",
+        "folder-38d7c9f2959f",
+        "folder-b1814566c586",
+        "folder-8335b6d9ba5c",
+        "folder-ec0e7ed2135c",
+        "folder-07b0a804d2f9",
+        "folder-cf40db41df6e",
+        "folder-d0818b4499fb",
+        "folder-243cfa8c6f3a",
+        "folder-b7bb0af32014",
+        "folder-c869172bbf93",
+        "folder-c01fd8f1f368",
+        "folder-4ba409a5ea59",
+        "folder-361723a4c0d8",
+        "folder-c7cde6ca71d8",
+        "folder-e66982994daa",
+        "folder-832b1db6326e",
+        "folder-5968f2f7ce39",
+        "folder-66d86b64f7b6",
+        "folder-00604878ab7e",
+        "folder-835c4085296f",
+        "folder-ceca30b1f0cb",
+        "folder-c6ab7c42195c",
+        "folder-17855b260e3d",
+        "folder-a73c6656fa38",
+        "folder-8f4d4a7ecd84",
+        "folder-3b9fe73cdf78",
+        "sadman-trial",
+        "r169",
+        "r170",
+        "sadman-review",
+        "sadman-consensus",
+        "r006",
+        "r193",
+        "ref-antibiotika",
+        "ref-kreftlex",
+        "ref-dskp",
+        "r018",
+        "r007",
+        "r209",
+        "r105",
+        "r075",
+        "palliative-goals",
+        "r208",
+        "r206",
+        "r157",
+        "folder-72210a53998e",
+        "folder-3cdf15708189",
+        "r113",
+        "r125",
+        "r126",
+        "r124",
+        "r123",
+        "r036",
+        "folder-5270898c4a24",
+        "r194",
+        "cypinfo",
+        "r202",
+        "r138",
+        "medicine-mcDmp",
+        "r176",
+        "r044",
+        "r045",
+        "folder-691e76f57b69",
+        "r220",
+        "r178",
+        "r211",
+        "r210",
+        "r142",
+        "r120",
+        "r118",
+        "folder-65dff6d68aaf",
+        "r109",
+        "r110",
+        "r207",
+        "r139",
+        "r177",
+        "r111",
+        "sadman-nnf",
+        "r122",
+        "course-aas",
+        "r204",
+        "r046",
+        "course-kupp-opioid",
+        "r131",
+        "r196",
+        "r043",
+        "r179",
+        "r005",
+        "r117",
+        "r172",
+        "folder-9e0cce8cbf4a",
+        "r114",
+        "r184",
+        "r129",
+        "r195",
+        "r050",
+        "r205",
+        "r213",
+        "r212",
+        "r059",
+        "r174",
+        "medicine-mcMetformin",
+        "medicine-mcMg",
+        "medicine-mcMonitoring",
+        "medicine-mcRaas",
+        "medicine-mcAmiodarone",
+        "medicine-mcDoac",
+        "medicine-mcLithium",
+        "medicine-mcMtxMonitor",
+        "medicine-mcSpironolactone",
+        "r173",
+        "course-nice-ra",
+        "medicine-mcB12",
+        "oa-nice",
+        "r180",
+        "r201",
+        "r012",
+        "r040",
+        "r047",
+        "sadman-canada",
+        "r112",
+        "guide-eular-ra-2025",
+        "r130",
+        "r060",
+        "r127",
+        "r183",
+        "r048",
+        "r049",
+        "medicine-mcPincer",
+        "medicine-mcScottish",
+        "r106",
+        "medicine-mcThink",
+        "r066",
+        "r067",
+        "oa-referral",
+        "r191",
+        "r158",
+        "r082",
+        "r084",
+        "r076",
+        "r115",
+        "natural-source-1",
+        "r080",
+        "r140",
+        "r071",
+        "course-patient-leaflets",
+        "r091",
+        "r198",
+        "r088",
+        "r068",
+        "r090",
+        "r199",
+        "r020",
+        "r030",
+        "r031",
+        "r077",
+        "course-relis-sonde",
+        "natural-source-0",
+        "r042",
+        "r089",
+        "r024",
+        "r086",
+        "r087",
+        "r116",
+        "r081",
+        "r022",
+        "r070",
+        "course-inhalers",
+        "r185",
+        "r188",
+        "r107",
+        "r053",
+        "r051",
+        "r133",
+        "r134",
+        "r215",
+        "r002",
+        "r054",
+        "r061",
+        "r062",
+        "r144",
+        "r037",
+        "r069",
+        "r003",
+        "r137",
+        "r132",
+        "r135",
+        "r153",
+        "r154",
+        "r078",
+        "r063",
+        "r079",
+        "r033",
+        "natural-source-3",
+        "natural-source-5",
+        "r214",
+        "r216",
+        "r017",
+        "r136",
+        "r001",
+        "r025",
+        "r064",
+        "r085",
+        "r013",
+        "r073",
+        "r186",
+        "r021",
+        "r108",
+        "r218",
+        "r027",
+        "mb019",
+        "mb024",
+        "mb026",
+        "mb025",
+        "mb007",
+        "mb006",
+        "mb042",
+        "mb028",
+        "mb053",
+        "mb052",
+        "mb011",
+        "mb015",
+        "mb054",
+        "mb002",
+        "mb004",
+        "mb027",
+        "mb005",
+        "mb033",
+        "mb018",
+        "mb029",
+        "mb017",
+        "mb014",
+        "mb008",
+        "mb010",
+        "mb045",
+        "mb048",
+        "mb047",
+        "mb049",
+        "mb046",
+        "mb041",
+        "mb051",
+        "mb038",
+        "mb013",
+        "mb039",
+        "mb023",
+        "mb035",
+        "mb031",
+        "mb032",
+        "mb034",
+        "mb043",
+        "mb050",
+        "mb001",
+        "mb037",
+        "mb044",
+        "mb040",
+        "mb016",
+        "mb012",
+        "mb022",
+        "mb020",
+        "mb021",
+        "mb009",
+        "mb030",
+        "r147",
+        "ref-ada",
+        "r146",
+        "ref-metodebok",
+        "r029",
+        "r099",
+        "r143",
+        "ref-hbib",
+        "r028",
+        "r092",
+        "r100",
+        "r095",
+        "r093",
+        "r065",
+        "r094",
+        "r096",
+        "r145",
+        "r097",
+        "r102",
+        "r101",
+        "r098",
+        "r008",
+        "ref-ukcpa",
+        "r019"
+      ],
+      "medianMs": 8.098700000000008
+    }
+  ],
+  "measuredAt": "2026-12-11",
+  "method": "Same 26 queries; warm median of 10 VM calls. Search only, not browser rendering."
+}
