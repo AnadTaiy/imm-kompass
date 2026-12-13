@@ -380,6 +380,76 @@ for(const [brand,atc,forms,id] of adProducts){
  check('ad actual URL opens correct source panel '+brand,run(`(()=>{const u=new URL(lrpSignalUrl(adFixture,[{rule:adRuleId,kind:'medicine',medIds:[adFixture.id]}]));queryParams.set('lrpSignal',u.searchParams.get('lrpSignal'));sourceContext={catalogId:u.searchParams.get('catalog'),atc:u.searchParams.get('atc')};return lrpSignalSourcePanel().includes('lrp-signal-card')&&!lrpSignalSourcePanel().includes('passer ikke')&&[...u.searchParams.keys()].every(k=>['tool','scope','lrpSignal','catalog','atc'].includes(k));})()`));
 }
 
+// Exact catalog identity is independent of the patient's use. Only findings need both.
+const followUpProducts=[
+ ["Buspirone Orion","N05BE01",["Tablett"],"mc-buspirone-followup","mcProductbuspirone"],
+ ["Atarax","N05BB01",["Tablett, filmdrasjert"],"mc-atarax-followup","mcProductatarax"],
+ ["Lyrica","N02BF02",["Kapsel, hard"],"mc-lyrica-followup","mcProductlyrica"],
+ ["Sobril","N05BA04",["Tablett"],"mc-sobril-followup","mcProductsobril"],
+ ["Seroquel","N05AH04",["Tablett, filmdrasjert"],"mc-seroquel-followup","mcProductseroquel"],
+ ["Haldol","N05AD01",["Tablett"],"mc-haldol-followup","mcProducthaldol"],
+ ["Abilify","N05AX12",["Tablett"],"mc-abilify-followup","mcProductabilify"],
+ ["Risperdal","N05AX08",["Tablett, filmdrasjert"],"mc-risperdal-followup","mcProductrisperdal"],
+ ["Imovane","N05CF01",["Tablett, filmdrasjert"],"mc-imovane-followup","mcProductimovane"],
+ ["Stilnoct","N05CF02",["Tablett, filmdrasjert"],"mc-stilnoct-followup","mcProductstilnoct"],
+ ["Campral","N07BB03",["Enterotablett"],"mc-campral-followup","mcProductcampral"],
+ ["Antabus","N07BB01",["Brusetablett"],"mc-antabus-followup","mcProductantabus"],
+ ["Sarotex","N06AA09",["Tablett, filmdrasjert"],"mc-sarotex-followup","mcProductsarotex"],
+ ["Napren-E","M01AE02",["Enterotablett"],"mc-napren-followup","mcProductnapren"],
+ ["Allopurinol Orion","M04AA01",["Tablett"],"mc-allopurinol-followup","mcProductallopurinol"],
+ ["Plaquenil","P01BA02",["Tablett, filmdrasjert"],"mc-plaquenil-followup","mcProductplaquenil"],
+ ["Imigran","N02CC01",["Tablett, filmdrasjert","Tablett"],"mc-imigran-followup","mcProductimigran"],
+ ["OxyNorm","N02AA05",["Kapsel, hard"],"mc-oxynorm-followup","mcProductoxynorm"],
+ ["Klexane","B01AB05",["Injeksjonsvæske, oppløsning"],"mc-klexane-followup","mcProductklexane"],
+ ["Betmiga","G04BD12",["Depottablett"],"mc-betmiga-followup","mcProductbetmiga"],
+ ["Vesicare","G04BD08",["Tablett, filmdrasjert"],"mc-vesicare-followup","mcProductvesicare"],
+ ["Proscar","G04CB01",["Tablett, filmdrasjert"],"mc-proscar-followup","mcProductproscar"],
+ ["Vancomycin MIP","J01XA01",["Pulver til infusjonsvæske, oppløsning"],"mc-vancomycin-followup","mcProductvancomycin"],
+ ["Dalacin","J01FF01",["Kapsel, hard"],"mc-dalacin-followup","mcProductdalacin"],
+ ["Meropenem Fresenius Kabi","J01DH02",["Pulver til injeksjons-/infusjonsvæske, oppløsning"],"mc-meropenem-followup","mcProductmeropenem"],
+ ["Furadantin","J01XE01",["Tablett"],"mc-furadantin-followup","mcProductfuradantin"],
+ ["Montelukast Teva","R03DC03",["Tablett, filmdrasjert"],"mc-montelukast-followup","mcProductmontelukast"],
+ ["Daxas","R03DX07",["Tablett","Tablett, filmdrasjert"],"mc-daxas-followup","mcProductdaxas"],
+ ["Prolia","M05BX04",["Injeksjonsvæske, oppløsning i ferdigfylt sprøyte"],"mc-prolia-followup","mcProductprolia"],
+ ["Behepan","B03BA01",["Tablett, filmdrasjert"],"mc-behepan-followup","mcProductbehepan"],
+ ["Imodium","A07DA03",["Tablett, filmdrasjert"],"mc-imodium-followup","mcProductimodium"],
+ ["Lamictal","N03AX09",["Tyggetablett/dispergerbar tablett"],"mc-lamictal-followup","mcProductlamictal"]
+];
+check('all new products tested',M.rules.filter(r=>r.verifiedUse).length===followUpProducts.length);
+for(const [brand,atc,forms,id,ref] of followUpProducts){
+ const r=M.rules.find(r=>r.id===id);
+ check('exact source '+brand,r.refs.includes(ref)&&M.sources[ref][0].endsWith('– '+brand)&&M.sources[ref][1].startsWith('https://www.felleskatalogen.no/medisin/'));
+ for(const form of forms){
+  const product=catalog.meds.find(p=>p.atc===atc&&p.brand===brand&&p.form===form&&p.ordinary&&p.spc&&!p.withdrawn);
+  assert.ok(product,brand+' '+form);
+  const item=med(atc,{...product,catalogId:product.id});
+  const before=JSON.stringify(item);
+  check('actual use, exact medicine '+brand,has([item],id,{age:18}));
+  check('only one prompt per product '+brand,hits([item]).filter(f=>f.rule===id).length===1);
+  check('same name typed cannot establish product '+brand,!has([med(atc,{name:product.name,form})],id));
+  for(const age of ['','ukjent',17,121])check(brand+' age '+age,!has([item],id,{age}));
+  for(const actualDose of ['','0','0+0','0 x 3','S','?','ukjent','dose ukjent','ikke i bruk','ikke startet','tar ikke','bruker ikke','pause','avventer','etter liste','eo'])
+   check(brand+' unsupported use '+actualDose,!has([{...item,actualDose}],id));
+  for(const patch of [{status:'Pausert'},{status:'Seponert'},{schedule:'Bruker ikke'},{atc:'C08CA01'},{catalogId:'missing'},{form:'Øyedråper'}])
+   check(brand+' excludes '+JSON.stringify(patch),!has([{...item,...patch}],id));
+  for(const patch of [{brand:brand+' Depot'},{brand:''},{ordinary:false},{withdrawn:true},{spc:''},{form:''},{form:'Øyedråper'},{form:'Ukjent'}]){
+   const alt=S.index([{...product,...patch}]);
+   check(brand+' catalog restriction '+JSON.stringify(patch),!M.matchesSource(r,item,alt)&&!M.findings([item],{age:'70'},[],alt).some(f=>f.rule===id));
+  }
+  check(brand+' source URL and privacy',(()=>{
+   context.followUpFixture=item;context.followUpId=id;context.followUpUrl=M.sources[ref][1];
+   return run(`(()=>{
+    const u=new URL(lrpSignalUrl(followUpFixture,[{rule:followUpId,kind:'medicine',medIds:[followUpFixture.id]}]));
+    queryParams.set('lrpSignal',u.searchParams.get('lrpSignal'));
+    sourceContext={catalogId:u.searchParams.get('catalog'),atc:u.searchParams.get('atc')};
+    return lrpSignalSourcePanel().includes(followUpUrl)&&[...u.searchParams.keys()].every(k=>['tool','scope','lrpSignal','catalog','atc'].includes(k));
+   })()`);
+  })());
+  check('unchanged '+brand,JSON.stringify(item)===before);
+ }
+ for(const other of catalog.meds.filter(p=>p.atc===atc&&(p.brand!==brand||!forms.includes(p.form))))
+  check(brand+' excludes '+other.name,!has([med(atc,{...other,catalogId:other.id})],id));
+}
 // CrCl method review: each supported product/form, no renal impairment required.
 const crclRules=M.rules.filter(r=>r.renalMethod);
 check('seven ingredients have specific method reviews',new Set(crclRules.flatMap(r=>r.atc)).size===7);

@@ -328,3 +328,9 @@ Norske/EU-SPC-er er lest i relevante avsnitt 11.12.2026. Pradaxa/Lixiana/Xarelto
 [Legemiddelhåndboka – nyrefunksjon/dosering](https://www.legemiddelhandboka.no/extended/spesielle-pasientgrupper/legemiddelbruk-og-dosering-ved-nedsatt-nyrefunksjon/nedsatt-nyrefunksjon) står foran preparatomtalene som generell metodekilde. Norske/EU-preparatomtaler avgjør de konkrete vilkårene. Ingen nye dosegrenser eller doseforslag er implementert. Eksisterende DOAK-/digoksinoppfølging er beholdt; nye kontrollpunkter samles under samme knapp. Ingen endring i lagringsformat eller pasientdata i lenkeparametere.
 
 Testgrunnlag: test_medicine_checks.cjs omfatter faktiske katalogformer, alle sju virkestoffer, negative naboer (bl.a. platehemmere, andre antikoagulantia, øyegentamicin, andre antivirale midler), alder/status/faktisk bruk, ukjent/falsk identitet og form, eGFR-uavhengighet, kilder/personvern og uendret tilstand. Se CURRENT_STATE for utførte tester og publisering.
+
+## Preparatspesifikke oppslag 13.12.2026
+
+De 32 reglene merket `verifiedUse` i `medicine-checks.js` er oppslag ved registrert bruk hos voksne. De krever ordinært FEST-preparat med SPC, samsvarende katalog-ID, merkenavn, ATC og godkjent form for oppslaget. `confirmedUse` i `lrp-signals.js` deler kriteriene med målefeltene. Kildevisningen verifiserer preparatet uten å sende dose eller pasientdata. Ingen garanti for at registrert dose er korrekt.
+
+Direktelenker i hver regels `refs` er kontrollert 13.12.2026. Felleskatalogen er supplert med DMPs preparatomtaler for Montelukast Teva 10 mg og Vancomycin MIP, norske retningslinjer ved psykose, delirium og antibiotika samt Legemiddelhåndboka ved B12-mangel. Ulike orale startregimer for Behepan er ikke automatisert. Buspirons indekserte clearancegrense er ikke overført til nyrekalkulatoren. Gentamicin Panpharma har fortsatt ett metodeoppslag. Avgrensninger, kildevisning og negative tilfeller testes i `test_medicine_checks.cjs`.

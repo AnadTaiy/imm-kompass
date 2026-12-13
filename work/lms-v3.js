@@ -9,10 +9,8 @@ function initiativeMarkup(v){return v?`<p class="smalltext muted">${esc(initiati
 function actualUse(m){return observation(m.actualUses?.[reporter().id]);}
 // A list entry alone never confirms intake. Use the selected reporter and a matching FEST product.
 function currentMedicineProduct(m){
- const S=window.IMMLrpSignals,dose=String(actualUse(m).dose||'').trim();
- if(/^(?:ukjent dose|dose ukjent|ikke i bruk|ikke tatt|ikke startet|pause|tar ikke|bruker ikke lenger|avventer|0+(?:[,.]0+)?\s*[x×]\s*\d+)$/i.test(dose))return null;
- if(!dose||/^(?:ukjent|uavklart|ikke avklart|vet ikke|eo|etter liste|etter ordinasjon|[?–-]+|0+(?:[,.]0+)?(?:\s*\+\s*0+)*)$/i.test(dose)||!S.active({...m,actualDose:dose}))return null;
- return S.product(m,lrpSignalIndex)||null;
+ const S=window.IMMLrpSignals;
+ return S.confirmedUse({...m,actualDose:actualUse(m).dose})?S.product(m,lrpSignalIndex)||null:null;
 }
 function doseText(raw,m){return IMMDose.parse(raw,m.doseUnit||IMMDose.inferUnit(m.form)).text;}
 function compareDose(raw,m){return norm(IMMDose.parse(raw,m.doseUnit||IMMDose.inferUnit(m.form)).code).replace(/\s+/g,' ').trim();}

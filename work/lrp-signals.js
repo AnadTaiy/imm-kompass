@@ -52,6 +52,12 @@
   // G20 is more precise than the broad N87 category if both were entered.
   return out.filter(f=>f.rule!=='parkinsonism-metoclopramide'||!out.some(g=>g.rule==='parkinson-metoclopramide'&&g.medIds[0]===f.medIds[0]));
  }
- const api={sources,rules,index,product,codes,labValue,findings,active,adult,route};
+ function confirmedUse(m){
+ const dose=String(m.actualDose||'').trim();
+ if(/^(?:ukjent dose|dose ukjent|ikke i bruk|ikke tatt|ikke startet|pause|tar ikke|bruker ikke lenger|avventer|0+(?:[,.]0+)?\s*[x×]\s*\d+)$/i.test(dose))return false;
+ if(!dose||/^(?:ukjent|uavklart|ikke avklart|vet ikke|eo|etter liste|etter ordinasjon|[?–-]+|0+(?:[,.]0+)?(?:\s*\+\s*0+)*)$/i.test(dose)||!active({...m,actualDose:dose}))return false;
+ return true;
+ }
+ const api={sources,rules,index,product,codes,labValue,findings,active,adult,route,confirmedUse};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;root.IMMLrpSignals=api;
 })(typeof window!=='undefined'?window:globalThis);
