@@ -18,13 +18,18 @@ def stats_site():
   raise ValueError('IMM_GOATCOUNTER_SITE must be an HTTPS GoatCounter site address without credentials, query or path')
  return value
 
+def js_json_text(value):
+ # A JS string containing JSON. Count the escaped bytes, including backslashes.
+ return compact(value).replace('\\','\\\\').replace("'","\\'")
+
 def catalog_scripts(key,rows):
- """Keep complete records and their order; every chunk is independently valid JS."""
+ """Native JSON parsing avoids compiling each catalog entry as application code."""
  target='DATA.catalog.'+key
  first=True;records=[];size=0
- def wrapper():return (target+'=[','];') if first else (target+'='+target+'.concat([',']);')
+ def wrapper():
+  return (target+"=JSON.parse('[","]');") if first else (target+'='+target+".concat(JSON.parse('[","]'));")
  for row in rows:
-  encoded=compact(row);row_bytes=len(encoded.encode('utf-8'))
+  encoded=js_json_text(row);row_bytes=len(encoded.encode('utf-8'))
   prefix,suffix=wrapper()
   if records and len((prefix+suffix).encode('utf-8'))+size+1+row_bytes>MAX_SCRIPT_BYTES:
    yield prefix+','.join(records)+suffix
