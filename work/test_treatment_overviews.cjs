@@ -1065,4 +1065,57 @@ check('dynamic comparison keeps uncertain and found separate',`(()=>{
  const h=therapyComparisonHtml(checks);
  return h.includes('therapy-branches')&&checks.every(r=>h.includes('data-therapy-status="'+r.status+'"'))&&h.includes('Samstemming gjenstår')&&h.includes('Motstridende opplysninger');
 })()`);
+// Check the rendered placement as well as the comparison engine, including safety gates.
+run(`function ladderFixture(codes,p={},atcs=[]){
+ listFixture(codes,{copdPhase:'stable',copdTherapy:'initial',copdSymptoms:'occasional',copdHospital:'0',copdModerate:'0',...p},atcs);
+ const before=JSON.stringify(state),review=treatmentListReview('copd');
+ const h=caseLadder('copd',review);
+ if(before!==JSON.stringify(state))throw Error('Ladder mutated case');
+ return h?Math.max(0,h.split('<li>').findIndex(x=>x.includes('data-step-marked'))):-1;
+}`);
+for(const [name,codes,p,step,atcs=[]] of [
+ ['occasional',['J44.9'],{},1],
+ ['daily',['J44.9'],{copdSymptoms:'daily'},2],
+ ['frequent',['R95'],{copdModerate:'2'},2],
+ ['admission',['J44'],{copdHospital:'1'},2],
+ ['missing history',['J44'],{copdHospital:''},0],
+ ['no regimen',['J44'],{copdTherapy:''},0],
+ ['combination unspecified',['J44'],{copdTherapy:'ics'},0],
+ ['reported single',['J44'],{copdTherapy:'one',copdSymptoms:'daily'},2,['R03BB04']],
+ ['reported dual',['J44'],{copdTherapy:'dual'},3],
+ ['conflict',['J44'],{copdSymptoms:'daily'},0,['R03BB04']],
+ ['asthma',['J44','J45'],{},-1],
+ ['emphysema only',['J43'],{},-1],
+ ['acute code',['J44.1'],{},-1],
+ ['recent exacerbation',['J44'],{copdPhase:'post'},-1],
+ ['unconfirmed',['J44'],{copdPhase:'suspected'},-1],
+ ['low saturation',['J44'],{saturation:'91'},-1],
+ ['invalid saturation',['J44'],{saturation:'110'},-1],
+ ['child',['J44'],{age:'16'},-1],
+ ['unknown age',['J44'],{age:''},-1],
+ ['frailty',['J44'],{frail:true},-1],
+ ['acute heart failure',['I50','J44'],{hfCourse:'acute'},-1]
+])check('COPD steps '+name,`ladderFixture(${JSON.stringify(codes)},${JSON.stringify(p)},${JSON.stringify(atcs)})===${step}`);
+check('general guidance does not borrow a marked step',`(()=>{
+ ladderFixture(['J44.9']);const h=treatmentOverviewHtml('copd');
+ return h.includes('airway-ladder')&&!h.includes('data-step-marked')&&h.includes(TREATMENT_OVERVIEW_SOURCES.copdNo.url)&&!treatmentOverviewHtml('heart-failure').includes('airway-ladder');
+})()`);
+check('only current findings for matched medicine IDs, excluding existing links',`(()=>{
+ listFixture(['E11'],{dmCourse:'stable',dmDrugNeed:'yes',stability:'stable',egfr:'45'},['A10BA02','M01AE01']);
+ const checks=compared('type-2-diabetes'),before=JSON.stringify(state);
+ const linked=treatmentMedicineControls(checks,[]);
+ if(!linked.length||linked.some(c=>c.mode!=='finding'||!c.medIds.includes('rx0'))||before!==JSON.stringify(state))return false;
+ if(treatmentMedicineControls(checks,linked).length||treatmentMedicineControls(checks.map(r=>({...r,status:'uncertain'})),[]).length)return false;
+ const first=linked[0];saveControlReview(first.key,'reviewed','Fiktiv');
+ return !treatmentMedicineControls(checks,[]).some(c=>c.key===first.key);
+})()`);
+for(const [name,codes,p,expected] of [
+ ['MART',['J45'],{},true],['AIR',['J45'],{asRegimen:'air'},true],['missing',['J45'],{asRegimen:''},false],
+ ['other track',['J45'],{asRegimen:'regular'},false],['acute',['J45'],{asPhase:'acute'},false],
+ ['overlap',['J45','J44'],{},false],['SABA only',['J45'],{asRegimen:'saba'},false]
+])check('Asthma steps '+name,`(()=>{
+ caseFixture(${JSON.stringify(codes)},{asPhase:'stable',asRegimen:'mart',...${JSON.stringify(p)}});
+ const h=caseLadder('asthma',treatmentListReview('asthma'));
+ return !!h===${expected}&&!h.includes('data-step-marked')&&(!h||h.includes(TREATMENT_OVERVIEW_SOURCES.gina.url));
+})()`);
 console.log('Treatment overviews: '+checks+' checks passed.');
