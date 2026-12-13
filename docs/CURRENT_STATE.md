@@ -1,3 +1,7 @@
+# Versjon 2.3 · 13.12.2026
+
+Pasientoppslag har snarveier til liste og tilknyttede kontrollpunkter. Trapper for stabil KOLS og astma (GINA spor 1) er avgrenset til relevante situasjoner. Ordinært bygg, 2 295 kontroller av oversikter, 209 av kontrollpunkter og visning av alle 108 generelle oppslag ved 320 px besto. Testet tilbake, lagring og motstrid med fiktive kasus. Neste steg er faglig gjennomgang og måling på fysisk mobil. Tiden for å åpne dialogene varierer. Prioriter måling av selve dialogen ved videre ytelsesarbeid.
+
 # Versjon 2.2 · 13.12.2026
 
 Nettbygget leser katalogdelene som JSON. Søket kan vise treff før oppslagsindeksene er klargjort. Kliniske regler, datakrav og eksportformat er uendret. Ordinært bygg besto. Sammenlignet med 2.1 på samme lokale data var hele katalogen, interaksjonskoblingene og resultatene i 147 diagnosesøk, 35 preparatsøk og 120 fagkildesøk like. På simulert treg enhet var første søk og gjenåpning raskere. Lokal kaldstart var fortsatt ca. 4,2 sekunder. Videre arbeid bør prioritere kaldstart på fysiske mobiler. Uavhengig klinisk godkjenning og PDF-arbeid gjenstår.
