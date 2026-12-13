@@ -1,3 +1,9 @@
+# Symptomer og legemidler · 13.12.2026
+
+Pasientoversikten sammenholder registrerte symptomer med identifiserte FEST-preparater hos voksne. Nettvisningen bruker det eksisterende utvalget på 39 preparatomtaler. Uavklart bruk vises separat. Det finnes ingen automatisk overføring av maskinleste frekvenser til Pages.
+
+GitHub Actions vedlikeholder en egen ordindeks kl. 02.17 UTC på spc-index-data. Første kontroll ga 3 326 avgrensede omtaler av 4 152 lenker. Lokal utprøving av frekvensuttrekk er adskilt fra produksjon. Se [kilder og vedlikehold](../work/adverse-sources.md). Videre validering av tidligere tekstfragmenter er fortsatt satt på pause.
+
 # Behandlingsoversikter og målefelt · 13.12.2026
 
 Alle 108 generelle behandlingsoversikter viser nå behandlingsvalg direkte. 33 har en samlet trapp eller trinnvis plan og 47 har trinn i minst én undergruppe. 19 skiller akuttfase, pågående behandling og tidligere hendelse. 9 viser parallelle situasjoner uten felles behandlingsrekkefølge. Ingen automatisk doseendring. Målefelt forklarer nå diagnosetilknytning etter feltet. Fem preparattekster er presisert. Bygg og nettlesertest i lys og smal mørk visning besto. Videre kontroll av enkeltutsagn er satt på pause. Uavhengig faglig godkjenning gjenstår.
