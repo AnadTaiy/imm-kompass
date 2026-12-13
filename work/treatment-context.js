@@ -68,8 +68,44 @@ function treatmentCaseContext(){
   vascular:has(['I20','I21','I22','I25','I63','I69.3','I70'],['K74','K75','K76']),
   pregnant:p.pregnant||active.has('pregnancy')||has(['O10','O11','O12','O13','O14','O15','O16','O24'])};
 }
+// Use exactly the case gates and statuses behind the dialog. No inference from
+// a diagnosis, free text, an unanswered plan or lack of a FEST link alone.
+function treatmentButtonSignal(id,c,list){
+ const checks=[];
+ treatmentCaseRows(id,null,checks,list,c);
+ if(!list.routine||!checks.length)return null;
+ const review=checks.filter(r=>r.status==='review');
+ if(list.complete&&review.length)return {level:'review',label:'Ikke i listen',detail:'Ikke funnet i samstemt liste. Vurder '+review.map(r=>r.title).join(', ')+'. Avklar årsak før eventuell endring.'};
+ if(checks.some(r=>r.status==='conflict'))return {level:'clarify',label:'Avklar opplysninger',detail:'Opplysningene om behandlingen og listen stemmer ikke overens.'};
+ if(checks.some(r=>r.status==='uncertain'&&r.names.length))return {level:'clarify',label:'Avklar bruk',detail:'Mulig treff. Avklar preparat, form, indikasjon og faktisk bruk.'};
+ if(checks.some(r=>r.status==='pending')&&list.medicines.length)return {level:'pending',label:'Samstem listen',detail:'Listen er uavklart. Fravær kan ikke vurderes ennå.'};
+ return null;
+}
+let treatmentButtonFrame;
+function refreshTreatmentButtons(){
+ const buttons=document.querySelectorAll('#main [data-case-overview]');
+ if(!buttons.length)return;
+ const c=treatmentCaseContext(),base=treatmentMedicineList(),signals=new Map();
+ for(const b of buttons){
+  const id=b.dataset.overview;
+  if(!signals.has(id))signals.set(id,treatmentButtonSignal(id,c,{...base}));
+  const signal=signals.get(id);
+  if((b.title||'')===(signal?.detail||''))continue;
+  b.querySelector('.case-signal')?.remove();
+  b.setAttribute('aria-label',b.dataset.label+(signal?' · '+signal.detail:''));
+  if(signal){
+   b.dataset.signal=signal.level;b.title=signal.detail;
+   const note=document.createElement('span');
+   note.className='case-signal';note.textContent=signal.label;b.append(note);
+  }else{delete b.dataset.signal;b.removeAttribute('title');}
+ }
+}
+function scheduleTreatmentButtons(){
+ if(treatmentButtonFrame)return;
+ treatmentButtonFrame=requestAnimationFrame(()=>{treatmentButtonFrame=null;refreshTreatmentButtons();});
+}
 function caseTopicButton(topic,label='Behandlingsoversikt'){
- return `<button type="button" class="small" data-action="treatment-overview" data-overview="${esc(topic)}" data-case-overview="true" aria-label="${esc(label+' – '+(treatmentOverview(topic)?.title||'Diabetes'))}">${esc(label)}</button>`;
+ return `<button type="button" class="small" data-action="treatment-overview" data-overview="${esc(topic)}" data-case-overview="true" data-label="${esc(label+' – '+(treatmentOverview(topic)?.title||'Diabetes'))}" aria-label="${esc(label+' – '+(treatmentOverview(topic)?.title||'Diabetes'))}">${esc(label)}</button>`;
 }
 function heartFailureCase(c,add){
  const {p}=c,ef=targetNumber(p.lvef);
@@ -326,7 +362,7 @@ function showTreatmentCase(id){
  const sources=treatmentSourceIds([...rows.flatMap(r=>r.sources),...comparison.flatMap(r=>r.refs),...planRefs]);
  const title=treatmentOverview(id)?.title||'Diabetes';
  modal('Behandlingsoversikt · '+title,`<div class="modalbody treatment-overview" data-case-id="${esc(id)}">
- <p class="hint">Kontroller at opplysningene er aktuelle. Listen dekker utvalgte legemidler. Vurder behandlingen individuelt.</p>
+ <p class="hint">Pasientens situasjon · Kontroller opplysningene og vurder behandlingen individuelt.</p>
  ${priority?'':treatmentShortcuts(id)}
  ${id==='af'&&rows.some(r=>r.sources.includes('afEsc'))&&state.profile.afBleed!=='active'&&state.profile.afState!=='unstable'&&state.profile.afCourse!=='device'?'<button type="button" class="small" data-action="af-score-focus">Gå til CHA₂DS₂-VA</button>':''}
  ${rows.map((r,i)=>`<section class="treatment-scope case-node"><h3>${esc(r.title)}</h3><p>${esc(r.text)}</p><details class="treatment-row-source"><summary>Fagkilder</summary><p class="smalltext">${treatmentOverviewSourceLinks(r.sources)}</p></details></section>${i===(priority?rows.length-1:0)?html+treatmentControlSection(controls):''}`).join('')}

@@ -174,13 +174,13 @@ function therapyComparisonHtml(checks,inventory=''){
  if(!checks.length)return '';
  const labels={pending:'Utilstrekkelig grunnlag · Samstemming gjenstår',found:'Registrert i bruk',uncertain:'Avklar preparat, form eller bruk',conflict:'Motstridende opplysninger'};
  const heading=r=>r.status==='review'?(r.plan?'Mulig behandlingsmangel':'Bør vurderes')+' · Ikke funnet i samstemt liste':labels[r.status];
- return `<section class="treatment-scope" data-therapy-comparison><h3>Legemiddellisten mot behandlingsoversikten</h3>
+ return `<section class="treatment-scope" data-therapy-comparison><h3>${icon('down')}Legemiddellisten mot behandlingsoversikten</h3>
  <p>Utvalgte grupper. Et treff sier ingenting om riktig dose eller indikasjon.</p>
  ${checks.some(r=>r.status==='pending')?'<p>Avklar faktisk bruk og fullfør Samstemmingssjekk før fravær vurderes.</p>':''}
- <div class="care-branches therapy-branches">${checks.map(r=>`<div class="therapy-state sectiongap" data-therapy-status="${r.status}" data-level="${therapyLevel(r)}"><strong>${esc(r.title)}</strong><span class="therapy-outcome">${heading(r)}</span>
+ <div class="care-branches therapy-branches">${[...checks].sort((a,b)=>Number(b.status==='review')-Number(a.status==='review')).map(r=>`<div class="therapy-state sectiongap" data-therapy-status="${r.status}" data-level="${therapyLevel(r)}"><strong>${esc(r.title)}</strong><span class="therapy-outcome">${icon('arrow')}${heading(r)}</span>
  ${r.purpose?'<p>'+esc(r.purpose)+'. Avklar samlet indikasjon. Ett middel kan ha flere formål.</p>':''}
  ${r.caution?'<p>'+esc(r.caution)+'</p>':''}
- ${r.names.length?'<br>'+esc(r.names.join(' · ')):''}
+ ${r.names.length?'<p class="therapy-names">'+esc(r.names.join(' · '))+'</p>':''}
  ${r.status==='found'?(r.infectionCourse?'<p>Antibiotikatreff alene bekrefter verken infeksjon, legemiddelvalg eller fullstendig kur.</p>':''):'<p>'+esc(r.advice)+'</p>'}</div>`).join('')}
  </div>
  ${checks.some(r=>r.status==='review')?'<p>Undersøk om behandlingen er vurdert, fravalgt, kontraindisert eller registrert utenfor listen. Drøft med lege før eventuell endring.</p>':''}

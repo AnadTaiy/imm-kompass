@@ -390,3 +390,59 @@
  .source-tools>details>.panelhead{padding:6px 10px;min-height:42px}
  .source-query .source-jump{padding:8px 4px;font-size:.85rem}
 }
+
+/* Treatment maps show parallel assessments. Arrows lead into each branch. */
+.source-completions{gap:7px;margin:8px 0 14px;align-items:center}
+.source-completions strong{font-size:14px;margin-right:4px}
+button[data-case-overview][data-signal]{display:inline-flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:5px 9px;min-height:36px}
+.case-signal{display:inline-flex;align-items:center;gap:5px;color:var(--ink);background:var(--soft);border-radius:5px;padding:2px 7px;font-size:13px;font-weight:600}
+button[data-case-overview][data-signal=review]{background:var(--amber);color:var(--amber-ink);border-color:var(--amber-ink)}
+[data-signal=review] .case-signal{background:var(--amber-ink);color:var(--amber)}
+[data-signal=review] .case-signal:before{content:"!";font-weight:800}
+[data-case-overview][data-signal]:hover{text-decoration:underline}
+#modal:has(.treatment-overview) .modalhead{position:sticky;top:0;z-index:3;background:var(--surface);padding-block:12px;gap:12px}
+.overview-return{display:inline-flex;gap:6px;align-items:center;flex:none;min-height:38px}
+.overview-return + h2{flex:1}
+#modal .treatment-overview{padding-block:14px}
+.treatment-overview>p:first-child{margin:0 0 10px}
+.treatment-overview>.treatment-scope{margin:0 0 12px}
+.treatment-overview .flow-scope,.treatment-overview .case-node{padding:12px 16px;background:var(--soft);border-radius:0 8px 8px 0}
+.flow-scope h3,.case-node h3{margin:0;font-size:17px}
+.treatment-overview .flow-scope p,.treatment-overview .case-node p,.treatment-overview .therapy-state p{margin:5px 0}
+.treatment-overview .treatment-row-source{margin:6px 0 0;font-size:14px}
+.treatment-overview .flow-root,.treatment-overview [data-therapy-comparison]>h3{display:flex;align-items:center;gap:8px;text-align:left;font-size:17px;padding:9px 12px}
+.treatment-overview [data-therapy-comparison]>h3{text-align:left}
+.flow-root svg,[data-therapy-comparison]>h3 svg{flex:none;color:var(--link)}
+.treatment-overview .flow-root h3{margin:0;font-size:inherit}
+.treatment-overview .flow-note{font-size:14px;margin:6px 0 10px}
+.treatment-overview [data-therapy-comparison]{border:0;padding:0;margin:16px 0}
+.treatment-overview [data-therapy-comparison]>p{margin:7px 0;font-size:14px}
+.treatment-overview .care-branches{grid-template-columns:repeat(2,minmax(0,1fr));padding:0;margin:0 0 12px;gap:10px 14px}
+.treatment-overview .care-branches:before,.treatment-overview .care-branches>*:before{display:none}
+.treatment-overview .care-branches>:only-child{grid-column:1/-1}
+.treatment-overview .care-branches>.treatment-card>summary{padding:10px 12px;gap:8px;min-height:46px}
+.treatment-card>summary strong{flex:1}
+.treatment-overview .treatment-card>summary>.branch-arrow{display:inline-flex;align-items:center}
+.treatment-overview .treatment-card[open] .branch-arrow svg{transform:none}
+.treatment-overview .therapy-state{padding:11px 13px;border:1px solid var(--line);border-left:4px solid var(--control);border-radius:7px}
+.treatment-overview .therapy-state[data-level=found]{border-left-color:#41835b}
+.treatment-overview .therapy-state[data-level=gap],.treatment-overview .therapy-state[data-level=consider]{background:var(--amber);color:var(--amber-ink);border-left-color:var(--amber-ink)}
+.therapy-names{font-size:15px;font-weight:600}
+.treatment-overview .therapy-state .therapy-outcome{display:flex;gap:7px;align-items:center}
+.therapy-outcome svg{flex:none}
+.treatment-overview .therapy-state p{font-size:15px}
+.treatment-overview .treatment-comorbidity h3{margin-top:0}
+.overview-directory .actions{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:8px}
+.overview-directory .actions button{display:flex;align-items:center;justify-content:space-between;text-align:left;min-height:42px}
+.overview-directory .actions button:after{content:"→";margin-left:6px}
+@media(max-width:700px){
+ .treatment-overview .care-branches{grid-template-columns:minmax(0,1fr)}
+ #modal:has(.treatment-overview) .modalhead{gap:6px;padding:10px 12px}
+ #modal:has(.treatment-overview) .modalhead h2{font-size:18px;overflow-wrap:anywhere}
+ #modal:has(.treatment-overview) .modalfoot{padding:9px 12px}
+ .overview-return{padding-inline:7px;gap:3px}
+ .diagnosis-list li{flex-direction:column;align-items:stretch;gap:8px}
+ .diagnosis-list .actions{flex-wrap:wrap;justify-content:flex-start}
+ .diagnosis-list .actions button,.diagnosis-list .actions .button{min-height:40px}
+ .diagnosis-list [data-case-overview][data-signal]{max-width:100%}
+}

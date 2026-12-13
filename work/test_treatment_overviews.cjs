@@ -602,8 +602,10 @@ function compareCase(label,id,codes,p,meds,expected){
  check(label,`listFixture(${JSON.stringify(codes)},${JSON.stringify(p)},${JSON.stringify(meds)});summaryOf('${id}')==='${expected}'`);
 }
 compareCase('one group absent in stable HF',hf,['I50.9'],stableHF,['C09DX04','C07AB02','A10BD15'],'raas=found beta=found mra=review sglt=found');
+check('one review deserves attention even with three hits',"treatmentButtonSignal('heart-failure',treatmentCaseContext(),treatmentMedicineList()).level==='review'");
 check('unconfirmed is not a gap',`state.lms.confirmed=false;summaryOf('heart-failure').includes('mra=pending')&&!therapyComparisonHtml(compared('heart-failure')).includes('Ikke funnet')`);
 compareCase('all groups present with fixed combinations',hf,['K77'],stableHF,['C09DB01','C07AB07','C03DA04','A10BK03'],'raas=found beta=found mra=found sglt=found');
+check('all groups found leave button unmarked',"!treatmentButtonSignal('heart-failure',treatmentCaseContext(),treatmentMedicineList())");
 check('paused never counted as active',`state.meds[2].status='Pausert';summaryOf('heart-failure').includes('mra=uncertain')`);
 check('unknown dose, product and reporter',`state.meds[2].status='Uendret';state.meds[2].actualUses.patient.dose='ukjent';summaryOf('heart-failure').includes('mra=uncertain')`);
 check('unknown product cannot establish absence',`state.meds[2].catalogId='not-matched';summaryOf('heart-failure').includes('mra=pending')`);
@@ -803,6 +805,12 @@ function listStatus(id){return compared(id).map(x=>x.status).join(',')}
 assert.deepEqual(extraListCases.map(x=>x[0]).sort(),Array.from(run('Object.keys(EXTRA_LIST_RULES)')).sort());
 for(const fixture of extraListCases){
  const [id,,,atc,,negative]=fixture,setup='extraListFixture('+JSON.stringify(fixture)+');',result="listStatus('"+id+"')";
+ const badge="treatmentButtonSignal('"+id+"',treatmentCaseContext(),treatmentMedicineList())?.level";
+ check(id+' button flags scoped review',setup+badge+"==='review'");
+ check(id+' incomplete list is not a gap',setup+"state.lms.confirmed=false;"+badge+"!=='review'");
+ check(id+' button neutral when group found',setup+"state.meds.push(listProduct('"+atc+"'));"+badge+"===undefined");
+ check(id+' paused treatment requires clarification',setup+"state.meds.push({...listProduct('"+atc+"'),status:'Pausert'});"+badge+"==='clarify'");
+ check(id+' blocked context stays neutral','extraListFixture('+JSON.stringify(fixture)+','+JSON.stringify(negative)+');'+badge+"===undefined");
  check(id+' scoped missing',setup+result+"==='review'");
  check(id+' marker without reconciliation',setup+"state.lms.confirmed=false;"+result+"==='pending'");
  check(id+' selected product',setup+"state.meds.push(listProduct('"+atc+"'));"+result+"==='found'");
@@ -891,6 +899,7 @@ const matrix=run(`(()=>{
  state.diagnosisList=[...new Set([b.only?.find(k=>codes.includes(k))||codes[0],...add])].filter(Boolean).map(d);
  const before=JSON.stringify(state);
  const {rows:rr,html}=treatmentListReview(id);
+ check(treatmentButtonSignal(id,treatmentCaseContext(),treatmentMedicineList())?.level!=='review','unconfirmed button '+id);
  check(html.includes("data-list-inventory")&&!html.includes("Ikke funnet i samstemt liste"),"inventory "+id);
  const render=patientBackground();
  const a=measurementGroups().includes(g),unique=g.fields.every(f=>render.split('data-bind="profile.'+f[0]+'"').length===2);

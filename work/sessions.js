@@ -67,7 +67,7 @@ function persistCurrent(){
   dirty=false;saveError='';updateSaveStatus();return true;
  }catch(error){dirty=true;storageError(error);return false;}
 }
-function markChanged(){if(resourceOnly)return;syncRenal();captureUndo();dirty=true;persistCurrent();if(typeof refreshWorkStatus==='function')refreshWorkStatus();if(typeof scheduleControlRefresh==='function')scheduleControlRefresh();}
+function markChanged(){if(resourceOnly)return;syncRenal();captureUndo();dirty=true;persistCurrent();if(typeof refreshWorkStatus==='function')refreshWorkStatus();if(typeof scheduleControlRefresh==='function')scheduleControlRefresh();if(typeof scheduleTreatmentButtons==='function')scheduleTreatmentButtons();}
 function updateSaveStatus(){
  const el=$('#save-status');if(!el||resourceOnly)return;
  el.className=`save-status ${saveError?'save-failed':''}`;
