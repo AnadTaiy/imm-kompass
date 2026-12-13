@@ -14,6 +14,8 @@ if(process.argv[2]==='--source-index'){
    for(const key of item.slice(4))refs['drug.'+key]=medicineLabSource(key);
   }
   refs['drug.mcLithiumNorway']=medicineLabSource('mcLithiumNorway');
+  for(const [id,[url,title]] of Object.entries(PATH_REFERENCES))refs['path.'+id]=[title,url];
+  refs['lab.htGlucose']=['ESC 2024, tabell 8','https://academic.oup.com/eurheartj/article/45/38/3912/7741010'];
   return refs;
  })()`);
  for(const [key,value] of Object.entries(refs))assert.ok(value?.[0]&&/^https:\/\//.test(value[1]),key);
@@ -1060,6 +1062,47 @@ check('all topics retain scope, branches and source access',`TREATMENT_OVERVIEWS
  const h=treatmentOverviewHtml(o.id);
  return h.includes('care-branches')&&h.includes(esc(o.scope))&&o.rows.every(r=>h.includes(esc(r.group))&&h.includes(esc(r.examples))&&r.sources.every(s=>h.includes(esc(TREATMENT_OVERVIEW_SOURCES[s].url))));
 })`);
+check('each general overview shows every choice before opening notes',`TREATMENT_OVERVIEWS.every(o=>{
+ const html=treatmentOverviewHtml(o.id),top=html.split('<details class="path-notes">')[0];
+ return html.includes('path-notes')&&(['asthma','copd'].includes(o.id)?top.includes('<details class="treatment-card" open'):top.split('data-path-row=').length-1===o.rows.length&&o.rows.every(r=>top.includes(esc(r.group))&&(BRANCH_STEPS[r.id]?BRANCH_STEPS[r.id].every(t=>top.includes(esc(t))):top.includes(esc(r.examples)))&&top.includes('data-path-row="'+r.id+'"')));
+})`);
+check('hypertension separates indication from escalation',`(()=>{
+ const h=treatmentOverviewHtml('hypertension');
+ return h.indexOf('Vanlige førstevalg')<h.indexOf('Kombinasjon ved behov')&&h.includes('ACE-hemmer og ARB skal ikke kombineres')&&h.includes('Mulig resistent')&&h.includes('side-path')&&h.indexOf('Egen indikasjon')<h.indexOf('ht-beta');
+})()`);
+check('urgent presentations first and no artificial escalation',`['epilepsy','glaucoma','stroke'].every(id=>{
+ const h=treatmentOverviewHtml(id);
+ return h.includes('urgent-path')&&h.indexOf('urgent-path')<h.indexOf('side-path')&&!h.includes('next-path');
+})`);
+check('bipolar crisis outside the treatment sequence',`(()=>{
+ const h=treatmentOverviewHtml('bipolar');
+ return h.includes('urgent-path')&&h.indexOf('bipolar-danger')<h.indexOf('bipolar-mania')&&h.includes('1 · Velg etter fase')&&!h.includes('1 · Akutt fare');
+})()`);
+check('separate active and historical events',`['aki','highPotassium','acidBase','volumeShock','hypoglycemia'].every(id=>{
+ const h=treatmentOverviewHtml(id);
+ return h.includes('Under behandling')&&h.includes('Etter hendelsen')&&!h.includes('next-path');
+})`);
+check('no orphaned stages or subtypes',`Object.keys(GENERAL_ESCALATION).every(id=>treatmentOverview(id)&&generalStages(treatmentOverview(id)).filter(s=>!s[3]).length>=2)&&Object.keys(BRANCH_STEPS).every(id=>TREATMENT_OVERVIEWS.some(o=>o.rows.some(r=>r.id===id)))`);
+check('acute exceptions have no step number and HFrEF groups stay together',`(()=>{
+ const h=treatmentOverviewHtml('migraine'),hf=treatmentOverviewHtml('heart-failure');
+ return h.includes('1 · Kjent migrene')&&h.includes('3 · Ved betydelig')&&!h.includes('1 · Nye nevrologiske')&&hf.indexOf('hf-sglt2')<hf.indexOf('data-path-step="1"')&&hf.indexOf('hf-diuretic')>hf.indexOf('data-path-step="1"');
+})()`);
+check('subtype ladders stay in scope',`(()=>{
+ const e=treatmentOverviewHtml('epilepsy').split('data-path-row="epilepsy-general"'),u=treatmentOverviewHtml('hives');
+ return e[0].includes('det andre som monoterapi')&&!e[1].includes('det andre som monoterapi')&&u.indexOf('omalizumab')>u.indexOf('hives-chronic')&&u.includes('xolair-novartis');
+})()`);
+check('each branch has a source and references are reachable',`Object.entries(PATH_REFERENCES).every(([id,[url,title]])=>{
+ const o=TREATMENT_OVERVIEWS.find(o=>o.rows.some(r=>r.id===id));
+ return BRANCH_STEPS[id]&&o&&url.startsWith("https://")&&title&&treatmentOverviewHtml(o.id).includes(esc(url));
+})&&Object.keys(BRANCH_STEPS).every(id=>TREATMENT_OVERVIEWS.some(o=>o.rows.some(r=>r.id===id&&r.sources.length)))`);
+check('independent stroke pathways and emergency first',`(()=>{
+ const h=treatmentOverviewHtml("stroke").split('path-notes')[0],sections=h.split('data-path-row="stroke-af"');
+ return h.indexOf("Ring 113")<h.indexOf("NIHSS")&&sections[0].includes("21 dager")&&sections[1].includes("antikoagulasjon")&&!sections[1].includes("21 dager");
+})()`);
+check('urgent cases remain outside escalation even with a subtype plan',`["arteritis","adrenalCare","oncology","cirrhosis","neutropenia","dizziness","falls"].every(id=>{
+ const h=treatmentOverviewHtml(id);return h.includes("urgent-path")&&h.includes("branch-steps")&&h.indexOf("urgent-path")<h.indexOf("branch-steps");
+})`);
+check('conditional treatment is not a default',`treatmentOverviewHtml("orthostatic").includes("autonom dysfunksjon")&&!treatmentOverviewHtml("dizziness").includes("midodrin")&&treatmentOverviewHtml("hypertension").includes("Fagkilder for trinnet")`);
 check('dynamic comparison keeps uncertain and found separate',`(()=>{
  const checks=['found','pending','uncertain','review','conflict'].map(status=>({status,title:'Fiktiv',advice:'Avklar',names:[],refs:[]}));
  const h=therapyComparisonHtml(checks);

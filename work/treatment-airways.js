@@ -88,18 +88,18 @@ function copdCaseLadder(c,comparison){
  const label=conflict?'Avklar motstrid mellom listen og oppgitt behandling.':step?(initial?'Vurder ved oppstart':'Oppgitt behandling'):'Ingen entydig plassering ut fra opplysningene.';
  return copdLadder(step,label);
 }
-function copdLadder(step=0,label=''){
+function copdLadder(step=0,label='',expanded=false){
  const items=[
   ['SABA eller SAMA ved behov','Sporadiske symptomer','Korttidsvirkende bronkodilatator. Kartlegg også forverringer siste år.'],
   ['LAMA eller LABA','Daglige symptomer eller hyppige forverringer','Én langtidsvirkende bronkodilatator. Hyppige forverringer betyr minst to moderate forverringer eller minst én innleggelse siste år.'],
   ['LAMA + LABA','Utilstrekkelig effekt av ett langtidsvirkende middel','Kontroller faktisk bruk og inhalasjonsteknikk. Avklar om problemet er tungpust eller forverringer.'],
   ['Vurder tillegg av ICS','Utilstrekkelig effekt av LAMA + LABA','Vurder FEV₁ under 50 % av forventet, minst to moderate forverringer eller én innleggelse siste år og eosinofile over 0,30 × 10⁹/L i stabil fase. Avklar pneumonirisiko.']
  ];
- return airwayLadder({title:'Behandlingstrapp · stabil KOLS',step,label,items,refs:['copdNo'],
+ return airwayLadder({expanded,title:'Behandlingstrapp · stabil KOLS',step,label,items,refs:['copdNo'],
   intro:'Gjelder ved minst fire uker uten forverring. Ved samtidig astma følges astmarådene. Kontroller bruk og teknikk før opptrapping.'});
 }
-function asthmaLadder(){
- return airwayLadder({
+function asthmaLadder(expanded=false){
+ return airwayLadder({expanded,
   title:'Astma hos voksne · GINA spor 1',
   intro:'Kontroller diagnose, inhalasjonsteknikk, faktisk bruk og risiko for anfall før endring. MART alene angir ikke dosetrinn.',
   refs:['gina'],
@@ -119,12 +119,12 @@ function caseLadder(id,review){
     comparison.some(r=>['conflict','review'].includes(r.status)))return '';
  return asthmaLadder();
 }
-function airwayLadder({title,intro,refs,items,step=0,label=''}){
+function airwayLadder({expanded=false,title,intro,refs,items,step=0,label=''}){
  return `<section class="airway-ladder" aria-label="${esc(title)}">
  <h3>${esc(title)}</h3>
  <p>${esc(intro)}</p>
  ${!step&&label?'<p class="hint">'+esc(label)+'</p>':''}
- <ol>${items.map(([title,when,detail,number],i)=>`<li><details class="treatment-card" ${i+1===step?'data-step-marked':''}>
+ <ol>${items.map(([title,when,detail,number],i)=>`<li><details class="treatment-card" ${expanded?"open ":""}${i+1===step?'data-step-marked':''}>
  <summary><span class="step-index">${number||i+1}</span><span><strong>${esc(title)}</strong><span class="step-when">${esc(when)}</span></span>
  ${i+1===step?'<span class="step-tag">'+esc(label)+'</span>':''}${icon('chevronDown')}</summary>
  <p>${esc(detail)}</p></details></li>`).join('')}</ol>

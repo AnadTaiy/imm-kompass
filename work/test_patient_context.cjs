@@ -264,6 +264,13 @@ check('HT alone does not imply DM',`bpCase(['I10'],{age:'44'});!bpDiagnosisConte
 check('goal and measurement separate',`bpCase(['I11.0','E11.9'],{age:'69',bpMethod:'home',bpSystolic:'131',bpDiastolic:'83',bpGoal:'Kontor etter avtale',uAkr:'2'});bpDiagnosisContext(measurementGroups()).includes('ett samlet mål')&&noteText().includes('131/83 mmHg')&&noteText().includes('Kontor etter avtale')&&noteText().split('U-AKR (mg/mmol)').length===2&&bpAssessment().kind==='reference'`);
 check('BP round trip',`state=cleanImported({format:'IMM-Kompass',version:3,state},true);state.profile.bpGoal==='Kontor etter avtale'&&state.profile.bpMethod==='home'&&state.profile.uAkr==='2'`);
 check('remove HT',`state.diagnosisList=state.diagnosisList.filter(d=>d.code==='E11.9');uniqueReadings(patientBackground())&&!diagnosisPanel().includes('profile.bpGoal')&&!noteText().includes('Kontor etter avtale')`);
+check('glucose first, reason below and separate from U-AKR',`(()=>{
+ bpCase(['I10','I25.1'],{});
+ const h=findingsMeasurements(measurementGroups()),i=h.indexOf('data-bind="profile.glucose"'),j=h.indexOf('data-bind="profile.uAkr"');
+ const block=h.slice(i,j);
+ return i>=0&&j>i&&block.includes('Hypertensjon · Koronarsykdom')&&block.includes('ESC 2024, tabell 8')&&block.indexOf('profile.glucoseTiming')<block.indexOf('Hvorfor vises dette?')&&!state.profile.glucose&&!state.profile.glucoseTiming;
+})()`);
+check('glucose reason limited to hypertension',`!bpCase(['E11'],{}).includes('ESC 2024, tabell 8')&&!bpCase(['I25.1'],{}).includes('ESC 2024, tabell 8')`);
 check('keep HT',`uniqueReadings(bpCase(['I10'],{bpGoal:'Avklart',uAkr:'2',glucose:'5'}))&&!diagnosisPanel().includes('profile.glucose')&&findingsMeasurements(measurementGroups()).includes('profile.glucose')`);
 check('remove all',`state.diagnosisList=[];uniqueReadings(patientBackground())&&!measurementPanel(measurementGroups())`);
 for(const [p,word] of [[{},'alder'],[{age:'17'},'Barn'],[{age:'33',pregnant:true},'svangerskap'],[{age:'81'},'funksjonsnivå'],[{age:'55',frail:true},'funksjonsnivå'],[{age:'52',dialysis:true},'nyrefunksjon'],[{age:'65',endOfLife:'yes'},'behandlingsbyrde']]){

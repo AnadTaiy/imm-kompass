@@ -135,6 +135,10 @@ function sharedTopics(groups){
  }
  return [...rows].map(([tag,labels])=>'<p class="hint">'+labels.join(' · ')+' '+tag+'</p>').join('');
 }
+function measurementBlock(inputs,tag,reason=''){
+ if(!tag)return inputs;
+ return `<div class="measurement-block">${inputs}<details class="measurement-why"><summary>Hvorfor vises dette?</summary><p class="hint">Relevant ved ${tag}</p>${reason?'<p class="hint">'+reason+'</p>':''}</details></div>`;
+}
 function measurementGroupHtml(group,groups,previous=false){
  if(group.medicines&&!group.fields.length)return '';
  const links=[...(group.sources||[])].sort((a,b)=>sourcePriority({url:a[1]})-sourcePriority({url:b[1]})).map(([title,url])=>external(url,title)).join(' · ');
@@ -147,12 +151,17 @@ function measurementGroupHtml(group,groups,previous=false){
   if(!previous&&names.length===1&&(['dementia','hf','boneLoss','weightLoss','weightGain','fatigue'].includes(group.id))&&['albumin','crp','esr','leukocytes','platelets','vitD25','asat','alp','serumCalcium','serumPhosphate','freeT4','alat','ferritin','tsat','tsh','folate'].includes(item[0])){optional.push(item);continue;}
   if(group.medicines&&MEDICINE_OPTIONAL_LABS[item[0]]){optional.push({item,names});continue;}
   const tag=previous?'':measurementTag(names);
-  if(!fieldSets.has(tag))fieldSets.set(tag,[]);
-  fieldSets.get(tag).push(measurementEntry(item));
+  if(!fieldSets.has(tag))fieldSets.set(tag,{inputs:[],keys:[]});
+  fieldSets.get(tag).inputs.push(measurementEntry(item));
+  fieldSets.get(tag).keys.push(item[0]);
  }
  const shared=!previous&&group.id==='diabetes'&&groups.some(g=>g.id==='hypertension');
  return `<section class="sectiongap">
-  ${[...fieldSets].map(([tag,inputs])=>tag+'<div class="formgrid three sectiongap">'+inputs.join('')+'</div>').join('')}
+  ${[...fieldSets].map(([tag,{inputs,keys}])=>{
+   const reason=!previous&&keys.includes('glucose')&&groups.some(g=>g.id==='hypertension')?
+    'Ved utredning av høyt blodtrykk kan fastende glukose bidra til å kartlegge hjerte- og karrisiko og samtidig sykdom. Feltet angir ikke en diabetesdiagnose. '+external('https://academic.oup.com/eurheartj/article/45/38/3912/7741010','ESC 2024, tabell 8'):'';
+   return measurementBlock('<div class="formgrid three">'+inputs.join('')+'</div>',tag,reason);
+  }).join('')}
 
   ${!previous&&fields.some(([k])=>k==='priorWeight')?`<p class="notice info sectiongap" data-weight-change role="status">${esc(weightChangeText())}</p>`:''}
   ${group.medicines?optional.map(({item,names})=>`<details class="plan-details sectiongap" data-ui-key="drug-test-${item[0]}" ${state.profile[item[0]]?'open':''}><summary>${esc(MEDICINE_OPTIONAL_LABS[item[0]])} · ${esc(names.join(' · '))}</summary>${measurementEntry(item)}</details>`).join(''):optional.length?`<details class="plan-details sectiongap" data-ui-key="extra-labs-${group.id}" ${optional.some(([k])=>state.profile[k])?'open':''}><summary>${esc(group.title)} · tilleggsprøver ved behov</summary><div class="formgrid three sectiongap">${optional.map(measurementEntry).join('')}</div></details>`:''}
@@ -187,10 +196,10 @@ function findingsMeasurements(groups){
  const targetFields=(a,b)=>a||b?treatmentTargetFields(a,a&&b?'':a?'hba1c':'ldl'):'';
  const extra=(!electrolytes?electrolyteFields():'')+targetFields(!includeGlycemia,!includeLipids);
  const hasExtra=(!electrolytes&&(state.profile.potassium||state.profile.sodium))||(!includeGlycemia&&(state.profile.hba1c||state.profile.hba1cGoal))||(!includeLipids&&(state.profile.ldl||state.profile.ldlGoal||state.profile.totalCholesterol));
- return medicineMeasurementGuide(groups)+(pulseRelevant(groups)?'<div class="sectiongap">'+measurementTag(groups.filter(g=>pulseRelevant([g])).map(g=>g.title))+field('Hvilepuls (slag/min)','clinicalFacts.pulse','decimal')+'</div>':'')+measurementLayout(groups).map(g=>measurementGroupHtml(g,groups)).join('')+
- (ecg.length?`<div class="sectiongap">${measurementTag(ecg)}${ecgField()}</div>`:'')+
- (electrolytes?`<div class="sectiongap">${electrolytes}${electrolyteFields()}</div>`:'')+
- (targets.length?`<div class="sectiongap">${measurementTag(targets)}${targetFields(includeGlycemia,includeLipids)}</div>`:'')+
+ return medicineMeasurementGuide(groups)+(pulseRelevant(groups)?measurementBlock(field('Hvilepuls (slag/min)','clinicalFacts.pulse','decimal'),measurementTag(groups.filter(g=>pulseRelevant([g])).map(g=>g.title))):'')+measurementLayout(groups).map(g=>measurementGroupHtml(g,groups)).join('')+
+ (ecg.length?measurementBlock(ecgField(),measurementTag(ecg)):'')+
+ (electrolytes?measurementBlock(electrolyteFields(),electrolytes):'')+
+ (targets.length?measurementBlock(targetFields(includeGlycemia,includeLipids),measurementTag(targets)):'')+
  (extra?`<details class="plan-details sectiongap" data-ui-key="other-labs" ${hasExtra?'open':''}><summary>${[!electrolytes?'Kalium og natrium':'',!includeLipids?'Lipider':'',!includeGlycemia?'HbA1c':''].filter(Boolean).join(' · ')}</summary>${extra}</details>`:'')+
  (previous.length||!ecg.length&&state.profile.ecgStatus?'<h4 class="sectiongap">Tidligere målinger og mål</h4>'+previous.map(g=>measurementGroupHtml(g,groups,true)).join('')+(!ecg.length&&state.profile.ecgStatus?ecgField():''):'')+
  `<p class="hint sectiongap">Kontroller enhet og referanseområde hos laboratoriet. ${external('https://labhandbok.unn.no/','UNNs laboratoriehåndbok')}</p>`;
