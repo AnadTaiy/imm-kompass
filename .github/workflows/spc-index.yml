@@ -1,0 +1,79 @@
+name: Vedlikehold av SPC-indeks
+on:
+  schedule:
+    - cron: '17 2 * * *'
+  workflow_dispatch:
+  push:
+    branches: [codex/spc-maintenance]
+    paths:
+      - '.github/workflows/spc-index.yml'
+      - 'work/spc_*.py'
+      - 'work/adverse_sync.py'
+permissions:
+  contents: read
+concurrency:
+  group: imm-spc-index
+  cancel-in-progress: false
+jobs:
+  index:
+    outputs:
+      seed: ${{ steps.seed.outputs.commit }}
+    if: github.repository == 'AnadTaiy/imm-kompass' && (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/codex/spc-maintenance')
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        id: seed
+        with:
+          ref: spc-index-data
+          path: previous
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: 'python -m pip install --only-binary=:all: pypdfium2==5.13.0'
+      - uses: actions/cache/restore@v4
+        with:
+          path: .spc-fest
+          key: spc-fest-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: spc-fest-v1-
+      - run: python work/spc_online.py
+      - uses: actions/cache/save@v4
+        with:
+          path: .spc-fest
+          key: spc-fest-v1-${{ github.run_id }}-${{ github.run_attempt }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: spc-index
+          path: result/index.json.gz
+          if-no-files-found: error
+          retention-days: 1
+  store:
+    if: github.ref == 'refs/heads/main'
+    needs: index
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: spc-index-data
+      - uses: actions/download-artifact@v4
+        with:
+          name: spc-index
+          path: incoming
+      - name: Lagre bare oppdatert indeks
+        run: |
+          test "$(git rev-parse HEAD)" = "${{ needs.index.outputs.seed }}"
+          gzip -t incoming/index.json.gz
+          cp incoming/index.json.gz index.json.gz
+          git add -- index.json.gz
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Oppdater ordindeks fra FEST, DMP og EMA"
+          git push origin HEAD:refs/heads/spc-index-data
