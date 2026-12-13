@@ -198,7 +198,7 @@ def _sync_once(work,app,status):
  with staging_directory(work) as tmp:
   stage=Path(tmp)/'work';cat=stage/'catalog';cat.mkdir(parents=True);(stage.parent/'outputs').mkdir()
   for name in ['fest.zip','icd.xlsx','icpc.xlsx']:shutil.copy2(work/'catalog'/name,cat/name)
-  sources=read_json(work/'catalog/download_sources.json');fest=update_fest(cat/'fest.zip',cache,sources['fest.zip'],old['meta']['festExtracted']);changed=fest['changed'] or old['meta'].get('parserVersion',0)<4;received=fest['bytes']
+  sources=read_json(work/'catalog/download_sources.json');fest=update_fest(cat/'fest.zip',cache,sources['fest.zip'],old['meta']['festExtracted']);changed=fest['changed'] or old['meta'].get('parserVersion',0)<5;received=fest['bytes']
   changed|=old['meta'].get('diagnosisReference',{}).get('sha256')!=read_json(work/'diagnosis-reference.json')['sha256']
   year=datetime.datetime.now().year
   for system in ['icd','icpc']:

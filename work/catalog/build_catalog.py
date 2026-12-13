@@ -37,7 +37,7 @@ for wrapper in root.findall('KatLegemiddelpakning/OppfLegemiddelpakning'):
  if attr(wrapper,'Status')!='A':continue
  e=wrapper.find('Legemiddelpakning')
  for ref in e.findall('Pakningsinfo/RefLegemiddelMerkevare'):
-  packings[ref.text].append({k:e.findtext('Markedsforingsinfo/'+k,'') for k in ['Markedsforingsdato','Avregistreringsdato','MidlUtgattDato']})
+  packings[ref.text].append(e.findtext('Markedsforingsinfo/AvregDato') or e.findtext('Markedsforingsinfo/Avregistreringsdato',''))
   # DMP FEST implementation guide 3.6 §5.12: centrally authorised products
   # carry SPC links on the package, connected by this exact brand reference.
   link=attr(e,'Preparatomtaleavsnitt/Lenke/Www')
@@ -66,7 +66,7 @@ for wrapper in root.findall('KatLegemiddelMerkevare/OppfLegemiddelMerkevare'):
   'ingredientsEn':[substances_en.get(i,'') for i in ingredient_ids],
   'ingredientIds':ingredient_ids,
   'ordinary':ptype in ['6','7','8','12','13','19'],
-  'withdrawn':bool(packings[medid]) and all(p['Avregistreringsdato'] and p['Avregistreringsdato']<=datetime.date.today().isoformat() for p in packings[medid])})
+  'withdrawn':bool(packings[medid]) and all(date and date<=datetime.date.today().isoformat() for date in packings[medid])})
 meds.sort(key=lambda m:m['name'].lower())
 diagnoses=[]
 for row in xlsx('icd.xlsx'):
@@ -78,10 +78,15 @@ sources=json.loads((P/'download_sources.json').read_text())
 publication=re.search(r'(\d{4})(\d{2})(\d{2})',z.namelist()[0])
 publication='-'.join(publication.groups()) if publication else root.findtext('HentetDato','')[:10]
 provenance=json.loads((P/'refresh-meta.json').read_text()) if (P/'refresh-meta.json').exists() else {'downloaded':'2026-10-21','diagnosisYear':2026}
-data={'meta':{'parserVersion':4,'downloaded':provenance['downloaded'],'festPublication':publication,'festExtracted':root.findtext('HentetDato'),'diagnosisYear':provenance['diagnosisYear'],'diagnosisReference':diagnosis_reference,
+data={'meta':{'parserVersion':5,'downloaded':provenance['downloaded'],'festPublication':publication,'festExtracted':root.findtext('HentetDato'),'diagnosisYear':provenance['diagnosisYear'],'diagnosisReference':diagnosis_reference,
  'sources':sources,'coverage':'Alle aktive humane merkevareoppføringer i FEST Rekvirent 2.5.1. ATC omfatter humane koder som brukes i FEST og deres overordnede nivåer, ikke hele WHOs internasjonale register. Godkjente preparater som ikke er markedsført kan mangle.',
  'hashes':{f:hashlib.sha256((P/f).read_bytes()).hexdigest() for f in ['fest.zip','icd.xlsx','icpc.xlsx']}},
  'meds':meds,'atc':atc,'uses':label_codes,'diagnoses':diagnoses}
+# Next future date at which an entire brand can become withdrawn, even
+# without another FEST revision. An undated package prevents that inference.
+today=datetime.date.today().isoformat()
+data['meta']['nextWithdrawal']=min((max(dates) for dates in packings.values()
+                                  if dates and all(dates) and max(dates)>today),default=None)
 # FEST interaction endpoints are ATC prefixes OR exact substance references, not guessed name matches.
 def group(g):return {'name':g.findtext('Navn','') or ' / '.join(x.findtext('Substans','') for x in g.findall('Substans')),'atc':list(dict.fromkeys(x.get('V') for x in g.findall('Substans/Atc'))),'refs':list(dict.fromkeys(x.text for x in g.findall('Substans/RefVirkestoff')))}
 interactions=[];not_assessed=[]

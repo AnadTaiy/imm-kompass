@@ -106,9 +106,9 @@ def main():
    cache_copy(ROOT/'.state',W)
  # Upgrade locally cached reference parsing even when network data are unchanged.
  old_catalog=read_json(W/'catalog/catalog.json')
- if old_catalog['meta'].get('parserVersion',0)<4 or old_catalog['meta'].get('diagnosisReference',{}).get('sha256')!=read_json(W/'diagnosis-reference.json')['sha256']:
+ if old_catalog['meta'].get('parserVersion',0)<5 or old_catalog['meta'].get('diagnosisReference',{}).get('sha256')!=read_json(W/'diagnosis-reference.json')['sha256']:
   subprocess.run([sys.executable,str(W/'catalog/build_catalog.py')],check=True,timeout=180,**process_options())
-  upgraded=read_json(W/'catalog/catalog.json');upgraded['meta']={**old_catalog['meta'],'parserVersion':4,'diagnosisReference':upgraded['meta']['diagnosisReference']};write_json(W/'catalog/catalog.json',upgraded)
+  upgraded=read_json(W/'catalog/catalog.json');upgraded['meta']={**old_catalog['meta'],'parserVersion':5,'diagnosisReference':upgraded['meta']['diagnosisReference']};write_json(W/'catalog/catalog.json',upgraded)
  # Cached FEST can be newer than the checkout, while its clinical rules can be older.
  # Derive product IDs from the active catalog and rules from this commit even on a no-change sync.
  if refresh_product_ids:
