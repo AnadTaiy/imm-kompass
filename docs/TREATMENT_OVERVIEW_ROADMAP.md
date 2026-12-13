@@ -1,5 +1,13 @@
 # Utvidelsesplan for behandlingsoversikter
 
+## Generelle behandlingsoversikter · lokalt 13.12.2026
+
+- 33 av 108 temaer har en samlet trinnvis fremstilling. Trinn kan omfatte utredning, behandlingsstart, tillegg og kontroll. Hypertensjon viser førstevalg, kombinasjon, trippelbehandling og utredning ved mulig resistens. Egen indikasjon for betablokker står separat.
+- 47 andre temaer har minst ett avgrenset forløp. Det er 62 slike forløp totalt, også i enkelte temaer med en samlet trapp. Nummereringen gjelder kun den aktuelle undergruppen.
+- 19 akuttoversikter skiller fasene. De siste 9 gjelder transplantasjon, prevensjon, svangerskap, amming, barn, ødem, dyspné, tretthet og vektøkning. Vis situasjoner parallelt inntil målgruppe og årsak gir grunnlag for et mer spesifikt forløp.
+- Ved utvidelse, verifiser indikasjon og rekkefølge mot relevant kilde. Skill mellom parallelle valg, opptrapping, bytte, henvisning og akutte tegn. Behold pasientvurderingen separat. Test både aktuell og uaktuell undergruppe, alle lenker internt, retur, mobil og mørk modus.
+- Kontrollert lokalt med 846 gjengivelser i testmatrisen og 108 oppslag i hver av to nettleservisninger. Klinisk sluttgodkjenning gjenstår.
+
 ## Arbeidsplan 12.12.2026 · sju etapper
 
 | Etappe | Status | Resultat |

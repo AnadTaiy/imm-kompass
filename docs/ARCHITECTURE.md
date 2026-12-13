@@ -2,6 +2,8 @@
 
 ## System og dataflyt
 
+Generelle oppslag bruker `generalTreatmentPath()` i `work/treatment-overviews.js`. `generalStages()` skiller trinn fra parallelle valg og akutte forløp. `BRANCH_STEPS` kobler trinn til rad-ID og `PATH_REFERENCES` supplerer radens kilder. Generelle oppslag leser ingen pasientverdier. Kontroller med `work/test_treatment_overviews.cjs`.
+
 `work/treatment-airways.js` deler vilkår for stabil KOLS med `treatment-comparison.js`. Trappene for KOLS og astma vises i `treatment-overviews.js` og etter sikkerhetskontroll i `treatment-context.js`. Pasientoppslaget henter åpne funn først når dialogen åpnes, via eksakte legemiddel-ID-er og eksisterende `clinicalControls()`.
 
 I nettbygget pakker `interaction_scripts` i `build_site.py` gjentatte FEST-felt én gang. Katalogen gjenopprettes før oppstart. `test_web_build.cjs` kontrollerer alle data og feltrekkefølgen i interaksjoner. Nettbygget leser katalogdelene med `JSON.parse` og sjekker komplett datagrunnlag før første visning. `interactions.js` bygger begge koblingsindeksene samlet ved første behov, før matching. `diagnosis-search.js` bruker samme treffvilkår ved tidlig søk som ved ferdig indeks. Bare komplette treff på ett ord, før filtrering og sideinndeling, kan gjenbrukes ved videre skriving. `medicine-batch.js` bruker samme navneutvalg for tidlige preparatsøk og innliming. Kontroller begge tilstander med `test_diagnosis_search.cjs` og `test_medicine_batch.cjs`.

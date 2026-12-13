@@ -1,3 +1,7 @@
+# Behandlingsoversikter og målefelt · 13.12.2026
+
+Alle 108 generelle behandlingsoversikter viser nå behandlingsvalg direkte. 33 har en samlet trapp eller trinnvis plan og 47 har trinn i minst én undergruppe. 19 skiller akuttfase, pågående behandling og tidligere hendelse. 9 viser parallelle situasjoner uten felles behandlingsrekkefølge. Ingen automatisk doseendring. Målefelt forklarer nå diagnosetilknytning etter feltet. Fem preparattekster er presisert. Bygg og nettlesertest i lys og smal mørk visning besto. Videre kontroll av enkeltutsagn er satt på pause. Uavhengig faglig godkjenning gjenstår.
+
 # Versjon 2.4 · 13.12.2026
 
 32 nye preparatspesifikke kontrollpunkter på 34 kombinasjoner av merke og form. Gentamicin Panpharma har fått utvidet oppfølging. FEST «ikke vurdert» er markert med gul boks. Ordinært bygg og målrettede tester besto. Alle 34 varianter kontrollert i nettleseren med fiktive tilfeller, også ved pause og uavklart bruk. PDF-arbeidet er gjenopptatt. Utvalgte kontrollpunkter er kildekontrollert. Full faglig gjennomgang av øvrige råd og uavhengig godkjenning gjenstår. Leselogg og dokumentoversikt holdes lokalt.
