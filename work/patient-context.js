@@ -15,6 +15,7 @@ function diagnosisSearch(value,limit=20,system=''){
  const q=normCatalog(value).trim();if(q.length<2)return [];
  const key=limit===20&&!system?q:q+'|'+limit+'|'+system;
  if(diagnosisQueryCache.has(key))return diagnosisQueryCache.get(key);
+ prepareDiagnoses();
  const abbrRows=diagnosisAbbreviations.get(q),words=q.split(/\s+/);
  const candidates=abbrRows&&q.length<=4?abbrRows:indexedDiagnoses.filter(x=>diagnosisQueryWordsMatch(x,words)||abbrRows?.includes(x));
  const rows=candidates.filter(x=>!system||x.d[0]===system).map(x=>({x,rank:diagnosisSearchRank(x,q)})).sort((a,b)=>compareDiagnosisRanks(a.rank,b.rank)).slice(0,limit).map(({x})=>x);

@@ -3,10 +3,19 @@ let batchNames;
 function batchKey(value){
  return medicineQueryText(value).replace(/[‐‑–-]/g,' ').replace(/,\s+/g,' ').replace(/\s+/g,' ').trim();
 }
-function batchMedicineIndex(){
+// Prepare the same exact name index in short idle batches. Searches finish it
+// synchronously if necessary, so a partial list can never affect matching.
+let batchCursor;
+if(typeof requestIdleCallback==='function')requestIdleCallback(function warmNames(deadline){
+ if(batchNames)return;
+ while(!batchNames&&deadline.timeRemaining()>4)batchMedicineIndex(150);
+ if(!batchNames)requestIdleCallback(warmNames);
+});
+function batchMedicineIndex(limit=Infinity){
  if(batchNames)return batchNames;
- const names=new Map();
- let width=1;
+ batchCursor??={names:new Map(),width:1,remaining:medicineIndex.values()};
+ const {names,remaining}=batchCursor;
+ let width=batchCursor.width;
  function add(label,m){
   const key=batchKey(label);
   if(key.length<2||!/\p{L}/u.test(key))return;
@@ -14,7 +23,9 @@ function batchMedicineIndex(){
   if(!names.has(key))names.set(key,new Set());
   names.get(key).add(m);
  }
- for(const m of medicineIndex.values()){
+ while(limit-->0){
+  const {value:m,done}=remaining.next();
+  if(done){batchCursor=null;return batchNames={names,width};}
   if(!m.ordinary||m.withdrawn||m.type==='16'||!m.ingredients?.length||m.ingredients.some(x=>!x.trim()))continue;
   add(m.name,m);add(m.brand,m);
   if(m.ingredients.length===1){
@@ -22,7 +33,7 @@ function batchMedicineIndex(){
    if(m.ingredientsEn?.length===1)add(m.ingredientsEn[0],m);
   }
  }
- return batchNames={names,width};
+ batchCursor.width=width;
 }
 function batchComposition(names){
  return names.map(batchKey).sort().join('|');

@@ -148,9 +148,9 @@ function sourceDrugSpelling(){
  const name=esc([...names][0]);
  return '<p>Mente du <button class="textlink" data-action="source-suggest" data-query="'+name+'">'+name+'</button>? Kontroller navnet før du velger.</p>';
 }
-function sourceNoResults(q){
+function sourceNoResults(q,suggested=false){
  const advice=q.dx&&!q.dx.diagnoses.length?'Kontroller koden og kodeverket.':q.topics.includes('pediatri')&&!filters.pediatric?'Velg «Vis også pediatri» i Filtre og tilgang. Voksenkilder kan ha andre avgrensninger.':'Kontroller stavemåte og filtre. Behold alder, graviditet og behandlingssted når de har betydning.';
  const externalOptions=['https://www.helsedirektoratet.no/retningslinjer','https://metodebok.no/','https://www.legemiddelhandboka.no/','https://www.legemiddelsok.no/'].map((url,i)=>external(url,['Helsedirektoratet','Metodebok','Legemiddelhåndboka','Legemiddelsøk'][i])).join(' · ');
  const separate=!sourceDirectoryMode()&&q.topics.length>1&&!q.topics.some(k=>['pediatri','graviditet'].includes(k))&&!q.qualifiers.length&&!q.words.length&&!q.aspects.length?'<p>Vil du søke på ett tema om gangen? '+q.topics.map(k=>'<button class="textlink" data-action="source-suggest" data-query="'+esc(DATA.searchTopics[k].terms[0])+'">'+esc(DATA.searchTopics[k].label)+'</button>').join(' · ')+'</p>':'';
- return '<div class="empty"><h3>Ingen direkte treff</h3><p>'+advice+'</p>'+(sourceSpellingSuggestion()||sourceDrugSpelling())+separate+'<details><summary>Søk selv hos en fagkilde</summary><p>Åpner fagportalen uten å sende søket ditt. Skriv bare faguttrykk, aldri pasientopplysninger.</p>'+externalOptions+'</details></div>';
+ return '<div class="empty">'+(suggested?'':'<h3>Ingen direkte treff</h3><p>'+advice+'</p>'+(sourceSpellingSuggestion()||sourceDrugSpelling())+separate)+'<details><summary>Søk selv hos en fagkilde</summary><p>Åpner fagportalen uten å sende søket ditt. Skriv bare faguttrykk, aldri pasientopplysninger.</p>'+externalOptions+'</details></div>';
 }

@@ -84,4 +84,14 @@ check('footer version and existing data status', "footer().includes('Versjon 2')
 for(const q of ['elqiuis','Eliquiss']){search(q);check('voluntary brand correction '+q,"!filteredResources().length&&resourceResults().includes('data-query=\"Eliquis\"')");}
 for(const [q,id] of [['hjertesvikt Forxiga','r217'],['I50.9 Forxiga','r217'],['metformin E11.9','course-hdir-diabetes']]){assert.equal(search(q)[0],id,q);count++;}
 assert.equal(search('Eliquis J44.9').length,0);count++;
+for(const q of ['dia','diab']){
+ search(q);check('completions for '+q,`resourceResults().includes('data-query="Diabetes type 2"')&&!resourceResults().includes('Ingen direkte treff')&&filters.q===query`);
+}
+for(const q of ['di','ACE','ARB','AKI','E11','K77','XYZ']){
+ search(q);check('preserve short query '+q,"!sourceCompletionsHtml()");
+}
+for(const term of run("sourceCompletions")){
+ const ids=search(term);
+ assert(ids.length||run("resourceResults().includes('source-products')"),term);count++;
+}
 console.log(`PASS: ${count} source ranking, version, metadata and NORRISK regression checks.`);
