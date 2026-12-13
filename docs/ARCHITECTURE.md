@@ -2,6 +2,8 @@
 
 ## System og dataflyt
 
+I nettbygget pakker `interaction_scripts` i `build_site.py` gjentatte FEST-felt én gang. Katalogen gjenopprettes før oppstart. `test_web_build.cjs` kontrollerer alle data og feltrekkefølgen i interaksjoner. `catalog-ui.js` og `medicine-batch.js` klargjør søkeindekser i ledig tid og fullfører dem ved første behov.
+
 IMM Kompass er en statisk HTML/CSS/JavaScript-app på [GitHub Pages](https://anadtaiy.github.io/imm-kompass/). Brukeren trenger bare nettleser. Det finnes ingen egen applikasjonsserver eller pasientdatabase på serveren.
 
 `work/index.template.html` + `style-v2.css` + modulene i `app-files.json` + referansedata → `build_site.py` → `site/`.
@@ -93,6 +95,8 @@ Fingeravtrykk er grunnlag fra funnet, berørte legemidler, utvalgte målinger og
 `python work/check_treatment_sources.py <lokal-rapportmappe>` kjøres separat fra bygg og synk. `node work/test_treatment_overviews.cjs --source-index` eksporterer bare kildetitler og adresser fra oppslag og legemiddelprøver. Bruk samme rapportmappe for sammenligning med nærmeste tidligere dato. Kontroll av URL, synlig HTML-tekst eller PDF, endret mål og manglende adresser gir kandidater for manuell vurdering. Kort eller skriptstyrt respons kan kreve nettleser. Daglige rapporter og fingeravtrykk forblir lokale. Ingen automatisk innlesing av råd i appen.
 
 ## Behandlingsoversikter og generell diagnoserangering
+
+`treatmentButtonSignal` i `treatment-context.js` bruker samme `treatmentCaseRows` som oppslaget. Bare ordinær, samstemt sammenligning med status `review` gir gult. Status beregnes ved visning og etter endringer. `treatment-overviews.js` husker kun oppslag, åpne seksjoner, fokus og rulleposisjon ved retur.
 
 `treatment-comparison.js` viser også valgt behandlingsmål og oppfølging fra `medicine-measurements.js` for legemidler med bekreftet bruk i aktuelle grupper. `test_clinical_controls.cjs` kontrollerer kombinasjoner og bortfall ved pause.
 
