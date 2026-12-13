@@ -158,6 +158,14 @@ for(const [prefix,id] of [['C10AA','mc-statin-monitor'],['A10A','mc-insulin-use'
  check('verified FEST combination matches '+id,has([{...product,catalogId:product.id,id:'combination',status:'Uendret',actualDose:'1x1',schedule:'Fast'}],id));
 }
 check('no routine INR target or automatic CK threshold',!M.rules.find(r=>r.id==='mc-warfarin-monitor').advice.includes('2–3')&&M.rules.find(r=>r.id==='mc-statin-monitor').advice.includes('ikke en rutineprøve'));
+const safetyText=id=>{const r=M.rules.find(r=>r.id===id);return r.detail+' '+r.advice;};
+check('clozapine infection needs immediate differential count',safetyText('mc-clozapine-safety').includes('umiddelbar legekontakt og differensialtelling med ANC'));
+for(const brand of ['imovane','stilnoct']){
+ const text=safetyText('mc-'+brand+'-followup');
+ check(brand+' complex sleep behaviour and immediate interruption',/kompleks søvnatferd/i.test(text)&&text.includes('umiddelbart')&&text.includes('kontraindikasjon'));
+}
+check('mirabegron either blood pressure limit suffices',safetyText('mc-betmiga-followup').includes('≥180 mmHg eller diastolisk blodtrykk ≥110 mmHg'));
+check('roflumilast distinguishes clinically significant unexplained weight loss',safetyText('mc-daxas-followup').includes('uforklarlig, klinisk betydningsfullt vekttap')&&safetyText('mc-daxas-followup').includes('avbrytes'));
 check('clozapine distinguishes current ANC advice and dose re-titration',M.rules.find(r=>r.id==='mc-clozapine-safety').refs.includes('mcClozapineAnc')&&M.rules.find(r=>r.id==='mc-clozapine-safety').advice.includes('mer enn to dager'));
 
 const rybelsus=catalog.meds.find(p=>/^Rybelsus /i.test(p.name)&&p.atc==='A10BJ06'&&/tablett/i.test(p.form));assert.ok(rybelsus);
