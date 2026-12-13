@@ -24,7 +24,7 @@ check('related explicitly extends results',related.length>direct.length&&direct.
 check('general explicitly includes subscriptions',general.includes('r019')&&general.includes('r008'));
 check('general Norwegian portal only appears when requested',general.includes('r029')&&!direct.includes('r029'));
 const doseIds=query('',{tags:['nyre']},{priority:'dose'});context.doseIds=doseIds;
-check('publisher order cannot be overridden by clinical tiers',run(`const ranks=doseIds.map(id=>(()=>{const r=DATA.resources.find(r=>r.id===id);return sourcePriority(r)})());ranks.every((r,i)=>!i||r>=ranks[i-1])`));
+check('document rank is deterministic',run(`const pass=sourceSearchPass(),rs=doseIds.map(id=>DATA.resources.find(r=>r.id===id));rs.every((r,i)=>!i||compareSourceRank(rs[i-1],r,pass)<=0)`));
 const all=query('',{tags:['nyre','vekt'],mode:'all'}),any=query('',{tags:['nyre','vekt'],mode:'any'});
 check('all/any combination',all.includes('r020')&&all.length<any.length&&all.every(id=>any.includes(id)));
 check('topic+patient facet intersection',query('',{topic:'infeksjon',tags:['nyre']}).includes('r020')&&!query('',{topic:'infeksjon',tags:['nyre']}).includes('r055'));
@@ -59,9 +59,9 @@ check('dose presets visible for every source',run("doseInput('EPJ','dose_baselin
 check('FEST headings separated without changing paragraphs',run("const ss=handlingSections('Dosetilpasning: Første linje.\\nFortsettelse.\\nLegemiddelalternativer: Andre.\\nMonitorering: Tredje.\\nJusteringAvDoseringstidspunkt: Fjerde.');ss.length===4&&ss[0].text==='Første linje.\\nFortsettelse.'&&ss[3].label==='Justering av doseringstidspunkt'"));
 check('handling HTML is escaped',run("handlingMarkup('Dosetilpasning: <script>bad</script>').includes('&lt;script&gt;')"));
 // DOM stand-ins exercise input handling without accessing any real stored review.
-run("markChanged=()=>syncRenal();state=blank();Object.assign(state.profile,{age:'60',sex:'male',creatinine:'88.4',stability:'stable',egfrMode:'manual',egfr:'42'});page='renal';updateBound({dataset:{bind:'profile.creatinine'},type:'text',value:'100'});");
-check('new calculator input replaces manual eGFR',run("state.profile.egfrMode==='auto'&&Number(state.profile.egfr)!==42&&state.profile.egfrMethod.includes('2021')"));
-run("page='workspace';updateBound({dataset:{bind:'profile.egfr'},type:'text',value:'45'});state.profile.weight='70';markChanged();");
+run("markChanged=()=>syncRenal();state=blank();Object.assign(state.profile,{age:'60',sex:'male',creatinine:'88.4',stability:'stable',egfrMode:'manual',egfr:'42'});page='renal';startRenalDraft();updateBound({dataset:{bind:'renal.creatinine'},type:'text',value:'100'});");
+check('calculator input leaves patient eGFR and creatinine unchanged',run("renalProfile().creatinine==='100'&&state.profile.creatinine==='88.4'&&state.profile.egfrMode==='manual'&&state.profile.egfr==='42'"));
+run("renalDraft=null;page='workspace';updateBound({dataset:{bind:'profile.egfr'},type:'text',value:'45'});state.profile.weight='70';markChanged();");
 check('direct eGFR entry remains editable',run("state.profile.egfr==='45'&&state.profile.egfrMode==='manual'"));
 console.log(`PASS: ${count} filter taxonomy, bilingual search, ranking and usability checks.`);
 check('snapshot date uses publication rather than earlier technical extraction',run("festDateLabel({festPublication:'2026-10-13',festExtracted:'2026-10-08T14:02:49'})==='13.10.2026'"));
@@ -99,7 +99,7 @@ check('national guideline first for COPD; no asthma guideline',query('',{},{diag
 check('national COPD guideline first for ICPC and text; GOLD retained',query('',{},{diagnosisSystem:'ICPC-2',diagnosisCode:'R95'})[0]==='r200'&&query('kols')[0]==='r200'&&query('kols').includes('r218'));
 check('practical tapering source retained from medicine shortcut',query('',{tags:['seponering']},{atc:'N05BA01'}).includes('r228'));
 check('palliative terms produce relevant guideline sources',query('',{},{indication:'palliativ behandling'}).includes('palliative-goals')&&query('',{topic:'palliasjon'}).includes('palliative-handbook'));
-check('Metodebok first for palliation; national guideline and kit sources retained',['mb041','palliative-kit-north'].includes(query('',{topic:'palliasjon'})[0])&&['palliative-last-days','palliative-kit-north','palliative-kit-bergen'].every(id=>query('',{topic:'palliasjon'}).includes(id)));
+check('National advice precedes local palliation procedures; kit sources retained',query('',{topic:'palliasjon'})[0]==='palliative-last-days'&&['palliative-last-days','palliative-kit-north','palliative-kit-bergen'].every(id=>query('',{topic:'palliasjon'}).includes(id)));
 check('unrelated filters continue to narrow preferred sources',!query('asthma',{purpose:'Interaksjonssøk'}).includes('r197'));
 check('diagnosis suggestions offer actual codes and abbreviations',run(`diagnosisSearch('astma').some(x=>x.d[1]==='J45.0')&&diagnosisSearch('AF').some(x=>x.d[1]==='I48.0')&&sourceDiagnosisField().includes('Diagnoseforslag til fagkilder')`));
 check('control point view no longer offers a JSON download',!fs.readFileSync(__dirname+'/clinical-ui.js','utf8').includes('risk-export')&&!fs.readFileSync(__dirname+'/workflow.js','utf8').includes('risk-export'));
@@ -142,10 +142,10 @@ console.log('PASS: typing coalescing, stale search exclusion, fresh patient cont
 
 
 // Strict publisher order is a user requirement, including formerly boosted topics.
-const orderedPublishers=ids=>{const ranks=ids.map(id=>run('sourcePriority(DATA.resources.find(r=>r.id==='+JSON.stringify(id)+'))'));return ranks.every((rank,i)=>!i||rank>=ranks[i-1]);};
+const orderedPublishers=ids=>{context.orderedIds=ids;return run(`(()=>{const pass=sourceSearchPass(),rs=orderedIds.map(id=>DATA.resources.find(r=>r.id===id));return rs.every((r,i)=>!i||compareSourceRank(rs[i-1],r,pass)<=0);})()`);};
 for(const ctx of [{atc:'B01AF02',diagnosisSystem:'ICD-10',diagnosisCode:'I48'},{atc:'B01AF02',diagnosisSystem:'ICPC-2',diagnosisCode:'K78'},{atc:'B01AF02',indication:'Atrieflimmer'}]){
  const ids=query('',{},ctx);
- check('Eliquis + AF opens the requested current Metodebok chapter first',ids[0]==='af-metodebok-bergen'&&ids[1]==='apixaban-handbook'&&orderedPublishers(ids));
+ check('Eliquis + AF opens the requested current Metodebok chapter first',ids[0]==='af-metodebok-bergen'&&ids.indexOf('apixaban-handbook')>ids.indexOf('r151')&&orderedPublishers(ids));
  check('stroke-specific national guideline not implied by AF or apixaban',!ids.includes('stroke-antithrombotic-hdir')&&!ids.includes('r155'));
  check('older NSTH PDF is visibly dated and ranked below current AF sources',ids.indexOf('r027')>ids.indexOf('r151')&&run("resourceRow(DATA.resources.find(r=>r.id==='r027')).includes('Eldre 2020-utgave')"));
 }
@@ -154,10 +154,10 @@ check('other anticoagulants cannot borrow apixaban monograph',!query('',{},{atc:
 check('recorded stroke reaches national secondary prevention guidance',query('',{},{diagnosisSystem:'ICD-10',diagnosisCode:'I63.9'}).includes('stroke-antithrombotic-hdir'));
 check('AF Metodebok source exposes population, date and actual dose caveat',run("(()=>{const html=resourceRow(DATA.resources.find(r=>r.id==='af-metodebok-bergen'));return html.includes('Gjelder sykehjem')&&html.includes('02.02.2026')&&html.includes('preparatomtale');})()"));
 check('publisher uses real destination and rejects look-alike hosts',run("sourcePriority({url:'https://example.org',directUrl:'https://metodebok.no/emne/test'})===0&&sourcePriority({url:'https://falskmetodebok.no'})===3&&sourcePriority({url:'https://finnkode.helsedirektoratet.no'})===3"));
-for(const topic of Object.keys(DATA.searchTopics))check('strict priority across all topics: '+topic,orderedPublishers(query('',{topic})));
+for(const topic of Object.keys(DATA.searchTopics))check('document-type priority across all topics: '+topic,orderedPublishers(query('',{topic})));
 run("favorites=new Set(['r197','r218','r027'])");
-for(const topic of ['astma','kols','palliasjon','seponering','af'])check('favorites and clinical boosts cannot override publisher order: '+topic,orderedPublishers(query('',{topic})));
-console.log('PASS: '+count+' filter/source checks including strict publisher order, AF route and negative clinical contexts.');
+for(const topic of ['astma','kols','palliasjon','seponering','af'])check('favorites preserve document ranking: '+topic,orderedPublishers(query('',{topic})));
+console.log('PASS: '+count+' filter/source checks including document-type order, AF route and negative clinical contexts.');
 
 check('main Eliquis search reaches the verified Metodebok chapter',query('Eliquis')[0]==='af-metodebok-bergen');
 check('substance spellings reach the same Metodebok chapter',query('apiksaban').includes('af-metodebok-bergen')&&query('apixaban').includes('af-metodebok-bergen'));

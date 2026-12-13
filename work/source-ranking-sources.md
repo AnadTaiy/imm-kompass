@@ -1,3 +1,5 @@
+> Historisk notat. Prioritetskravet nedenfor er erstattet av utviklingsspesifikasjonen 11.12.2026. Se [ny rangering og audit](../docs/SEARCH_AUDIT_20261211.md).
+
 # Fagkilder: prioritet og AF-kontroll
 
 Kontrollert 01.12.2026. Brukeren krever fast rekkefølge blant treff som allerede passer søk, filtre og klinisk kontekst: **Metodebok → Helsedirektoratet → Legemiddelhåndboka → øvrige**. Favoritter, kliniske temafordeler, GINA/GOLD og oppslagsverksrekkefølge kan ikke overstyre denne rekkefølgen. GINA/GOLD beholdes som relevante kilder. Faktisk lenkemål brukes ved leverandørklassifisering; FinnKode er ikke en behandlingsretningslinje.

@@ -218,3 +218,175 @@
 
 /* Keep the new reference tables readable without horizontal scrolling on phones. */
 @media(max-width:600px){.target-reference thead{display:none}.target-reference,.target-reference tbody,.target-reference tr{display:block;width:100%;min-width:0}.target-reference tr{padding:12px 0;border-bottom:1px solid var(--line)}.target-reference td{display:block;width:100%;padding:5px 10px;border:0;overflow-wrap:break-word}.target-reference td:first-child{font-weight:600}.target-reference a{overflow-wrap:anywhere}}
+
+.body-measurements>.field{min-width:0}.bmi-field strong{font-size:1.15rem}.bmi-field button{align-self:flex-start;margin-top:8px}.bmi-help .actions{flex-wrap:wrap}.bmi-help a{overflow-wrap:anywhere}
+
+.renal-intro{display:flex;align-items:center;justify-content:space-between;gap:18px}.renal-intro>p{margin:0}.renal-tools{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}.renal-tools .actions{flex-wrap:wrap}.renal-tools p{margin:0}.renal-calculator{align-items:start}.renal-calculator>.stack{min-width:0}.renal-switch,.renal-switch label{display:flex;align-items:center;gap:7px}.renal-switch{gap:14px;flex-wrap:wrap}.renal-switch label{cursor:pointer;font-weight:600}.renal-calculator .panelhead{flex-wrap:wrap;gap:10px}.renal-calculator summary{cursor:pointer;font-weight:600}.renal-calculator .renal-transfer{margin-top:16px}.renal-calculator .renal-formula{overflow-wrap:anywhere}.renal-formula{padding:16px;background:var(--soft);border:1px solid var(--line);border-radius:7px}.renal-formula h3{font-size:1rem}.renal-equation{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:14px 0;font-variant-numeric:tabular-nums}.renal-fraction{display:inline-flex;flex-direction:column;align-items:stretch;text-align:center;max-width:100%}.renal-fraction>span{padding:4px 8px;overflow-wrap:anywhere}.renal-fraction>span:first-child{border-bottom:1px solid currentColor}.renal-cg-info{background:transparent;color:var(--muted);border:0;padding:5px;margin-left:8px;vertical-align:middle}.renal-help details>summary,.renal-weight-options>summary{cursor:pointer;font-weight:600}.renal-help details{padding:14px 0;border-top:1px solid var(--line)}.renal-help .actions{flex-wrap:wrap}.renal-help a{overflow-wrap:anywhere}.renal-calculator .metric strong{display:flex;align-items:center}.renal-dose-step .renal-dose-panel{margin:0;border:0;box-shadow:none}.renal-dose-step .renal-dose-panel .panelhead{padding:0 0 12px}.renal-dose-step .renal-dose-panel .panelbody{padding:0}
+@media(max-width:700px){.renal-intro{align-items:flex-start;flex-direction:column}.renal-calculator{grid-template-columns:minmax(0,1fr)}.renal-formula{padding:12px}.renal-equation{gap:7px;font-size:.92rem}}
+
+/* Two free workflow destinations; no mandatory journal step. */
+.workflow-nav{grid-template-columns:repeat(2,minmax(0,1fr))}
+.app-tagline{font-size:13px;color:var(--muted);margin:0 0 14px;text-align:center}
+
+.quick-registration .source-heading,.quick-registration [data-source-id],.quick-registration .actual-heading,.quick-registration .actual-cell{display:none}
+.quick-dose-cell{min-width:210px;max-width:300px}.quick-med-form .extended-dose-grid,.quick-med-form .extended-dose-help{display:none}
+#med-form:not([data-registration-mode="quick"]) .quick-dose-fields{display:none}
+
+.lrp-card-list{padding:16px;display:grid;gap:14px}.lrp-work-card{border:1px solid var(--line);border-radius:7px;background:var(--surface);min-width:0}.lrp-order-controls{display:flex;gap:6px;padding:8px 12px;border-bottom:1px solid var(--line)}.lrp-work-card>details>summary{padding:16px;display:flex;gap:14px;align-items:flex-start;cursor:pointer;list-style:none}.lrp-work-card>details>summary>span:nth-child(2){flex:1;min-width:0}.lrp-work-card summary small{display:block;font-size:12px;color:var(--muted);margin-top:5px}.lrp-number{white-space:nowrap;font-weight:600}.lrp-drag-handle{cursor:grab;touch-action:none}.lrp-drop-target{outline:3px solid var(--link)}.lrp-work-card .quicklink{overflow-wrap:anywhere}.lrp-work-card>details[open]>summary svg{transform:rotate(180deg)}
+.lrp-work-card{--priority-ink:var(--muted);--priority-bg:var(--soft);border-inline-start:4px solid var(--priority-ink)}
+.lrp-work-card[data-priority=high]{--priority-ink:var(--red);--priority-bg:var(--error-bg)}
+.lrp-work-card[data-priority=medium]{--priority-ink:var(--amber-ink);--priority-bg:var(--amber)}
+.lrp-work-card[data-priority=low]{--priority-ink:#205e88;--priority-bg:#e6f3fc}
+:root[data-theme=dark] .lrp-work-card[data-priority=low]{--priority-ink:#95d4ff;--priority-bg:#162c40}
+.lrp-priority{display:inline-block;background:var(--priority-bg);color:var(--priority-ink);padding:2px 7px;border-radius:5px;font-weight:600}
+
+
+.measurement-error{color:var(--red);font-size:.9rem}
+.measurement-error:not(:empty){display:block;margin-top:5px}
+
+.lrp-work-card[data-priority=unknown] .lrp-priority{color:var(--ink)}
+@media(max-width:600px){.lrp-card-list{padding:9px}.lrp-work-card>details>summary{padding:12px;gap:8px}.lrp-order-controls button{min-width:44px;min-height:44px}}
+
+.control-row{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}.control-row>div{min-width:0;overflow-wrap:anywhere}.control-row>button{flex-shrink:0}@media(max-width:600px){.control-row{align-items:flex-start;flex-direction:column}}
+
+/* Read-only treatment overviews. Reuse existing theme tokens and modal. */
+.treatment-overview{overflow-wrap:anywhere}.treatment-overview>p,.treatment-overview section p,.treatment-scope p{margin:10px 0}.treatment-scope{padding:16px;border-left:3px solid var(--link);background:var(--surface);margin:14px 0 20px}.treatment-cards{display:grid;gap:12px;margin:14px 0 24px}.treatment-card{padding:16px;border:1px solid var(--line);border-radius:7px}.treatment-card h4{margin:0 0 12px;font-size:18px}.treatment-card dl{display:grid;grid-template-columns:1fr 1fr 1.4fr;gap:16px;margin:0}.treatment-card dt{font-size:12px;font-weight:600;color:var(--muted);margin-bottom:5px}.treatment-card dd{margin:0}.treatment-row-source{margin-top:12px}.treatment-row-source summary,.treatment-source-details summary{cursor:pointer}.treatment-comorbidity{padding:16px;border:1px solid var(--line);border-radius:7px;background:var(--surface)}.treatment-source-details{border-top:1px solid var(--line);padding-top:16px}
+.therapy-state{padding:12px 14px;border-left:4px solid var(--control);background:var(--soft);border-radius:var(--radius);overflow-wrap:anywhere}
+.therapy-state[data-level=found]{border-color:#41835b}
+.therapy-state[data-level=consider]{border-color:var(--amber-ink);background:var(--amber);color:var(--amber-ink)}
+.therapy-state[data-level=gap]{border-color:var(--red);background:var(--error-bg);color:var(--red)}
+.therapy-state p:last-child{margin-bottom:0}
+@media(max-width:600px){.treatment-card dl{grid-template-columns:1fr;gap:12px}.treatment-card,.treatment-scope,.treatment-comorbidity{padding:12px}.treatment-overview button{min-height:44px}}
+
+.patient-entry{margin-bottom:18px;min-width:0}
+.entry-row{display:flex;align-items:end;gap:8px;flex-wrap:wrap}
+.entry-row .field{flex:1 1 220px;min-width:0}
+.entry-row button{min-height:39px}
+.entry-options,.patient-values{display:flex;flex-wrap:wrap;gap:6px;padding:0;list-style:none}
+.entry-options:not(:empty),.patient-values{margin:8px 0}
+.entry-options button,.patient-values li{max-width:100%;text-align:left;overflow-wrap:anywhere;white-space:normal}
+.patient-values li{display:flex;align-items:center;gap:6px;background:var(--accent-soft);color:var(--ink);border-radius:6px;padding:3px 4px 3px 10px}
+.patient-values li button{border:none;background:transparent;padding:5px;flex:none}
+.patient-values li button:hover{background:var(--hover)}
+.measurement-tag{display:inline-block;font-size:13px;font-weight:600;color:var(--link);background:var(--accent-soft);padding:2px 8px;border-radius:5px;margin:5px 0}
+[data-pregnancy][hidden]{display:none}
+@media(max-width:560px){.entry-row .field{flex-basis:100%}.entry-row button{width:100%}}
+.entry-options>.hint,.patient-entry [data-entry-list]>.hint{display:block;flex-basis:100%;margin-top:6px}
+
+.bp-fields+.field{margin-top:14px}
+
+/* Connected branches indicate parallel questions, never an order of prescribing. */
+:root[data-theme=dark]{--ink:#e1e2df;--muted:#b0b9c7}
+:root:not([data-theme=dark]){--muted:#5c6259}
+.flow-root,.treatment-overview [data-therapy-comparison]>h3{background:var(--accent-soft);border:1px solid var(--line);padding:12px 16px;border-radius:8px;text-align:center;margin:0}
+.flow-root h3{margin:0 0 4px}.flow-root span,.treatment-overview .smalltext,.treatment-overview .hint{font-size:14px}
+.care-branches{display:grid;position:relative;grid-template-columns:repeat(auto-fit,minmax(min(100%,275px),1fr));align-items:start;gap:16px 22px;margin:0 0 20px;padding:20px 0 0 22px}
+.care-branches:before,.care-branches>*:before{content:"";position:absolute;background:var(--control);pointer-events:none}
+.care-branches:before{top:0;bottom:24px;left:6px;width:2px}
+@media(min-width:721px){
+ .care-branches{grid-template-columns:1fr 1fr;padding-left:0;gap:14px 32px}
+ .care-branches:before{left:calc(50% - 1px)}
+ .care-branches>*:nth-child(odd):before{left:auto;right:-17px}
+ .care-branches:has(>:only-child){grid-template-columns:1fr}
+ .care-branches:has(>:only-child):before{bottom:auto;height:20px}
+ .care-branches>:only-child:before{display:none}
+}
+.care-branches>*:before{height:2px;width:17px;left:-17px;top:23px}
+.care-branches>*{position:relative;background:var(--surface);margin:0}
+.care-branches>.treatment-card{padding:0}
+.care-branches>.treatment-card>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px;min-height:50px;list-style:none;cursor:pointer;color:var(--link)}
+.care-branches>.treatment-card>summary::-webkit-details-marker{display:none}
+.treatment-card>summary svg{flex-shrink:0}
+.treatment-card[open]>summary svg{transform:rotate(180deg)}
+.treatment-card[open]>summary{background:var(--soft);border-radius:7px 7px 0 0}
+.care-branches .treatment-card dl{display:block;margin:12px 14px}
+.care-branches .treatment-card dt{font-size:14px;margin:10px 0 2px}
+.care-branches .treatment-card>p,.care-branches .treatment-card>details{margin:8px 14px}
+.therapy-outcome{display:block;margin-top:4px;font-weight:600;font-size:14px}
+.therapy-branches{align-items:stretch}
+.therapy-branches .therapy-state{margin:0}
+.treatment-overview .case-node{border-radius:0 7px 7px 0;background:var(--soft);margin:12px 0;padding:12px 16px}
+.case-node h3{margin:0}
+.case-shortcuts{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 18px;position:relative}
+.case-shortcuts:after{content:"";position:absolute;left:24px;bottom:-15px;width:8px;height:8px;transform:rotate(45deg);border:solid var(--link);border-width:0 2px 2px 0}
+.case-shortcuts button{display:grid;flex:auto;gap:2px;text-align:left;justify-content:start;padding:7px 12px;white-space:normal;min-width:0}
+.case-shortcuts span{font-size:13px;color:var(--muted)}
+.case-shortcuts strong{font-size:15px;color:var(--link);overflow-wrap:anywhere}
+.treatment-row-source summary,.treatment-source-details summary,button[data-action=renal-reference],.work-status button{min-height:32px;line-height:1.5;padding-block:5px}
+.source-query{display:flex;align-items:center;gap:12px;border:1px solid var(--control);border-radius:8px;background:var(--input);padding:0 14px;color:var(--link)}
+.source-query:focus-within{outline:2px solid var(--link);outline-offset:2px}
+.source-query .searchbox{flex:1;min-width:0;margin:0}
+.source-query #resource-search{background:none;padding:11px 0;color:var(--ink);box-shadow:none;outline:none;border:0;width:100%;font-size:16px}
+.source-tools{display:flex;gap:10px;flex-wrap:wrap;margin-block:12px}
+.source-tools>details{flex:1 1 auto;min-width:0;align-self:start;margin:0}
+.source-tools>details[open]{flex-basis:100%}
+.source-tools>details>.panelhead{padding:10px 14px;min-height:46px}
+.source-tools>details>.panelhead h2{font:600 15px/1.35 var(--font);color:var(--link)}
+.source-tools .filters{margin:0;border:0;padding:14px}
+#resource-results summary,.resultbar button.textlink,#resource-results a[href]{min-height:28px;line-height:1.55}
+#resource-results a[href]:not(.button){display:inline-block;max-width:100%;overflow-wrap:anywhere}
+#resource-results .resourceactions a.button{display:inline-flex;align-items:center;justify-content:center;gap:.45rem}
+.batch-row{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:6px 14px;align-items:center;padding:10px 0;border-top:1px solid var(--line);overflow-wrap:anywhere}
+.batch-row label{display:flex;align-items:center;gap:10px;cursor:pointer}
+.batch-row input[type=checkbox]{width:18px;height:18px;flex:none}
+.batch-row small{grid-column:1/-1;font-weight:600}
+.batch-row select{min-width:0;width:100%}
+#batch-status{margin-top:12px;font-weight:600}
+@media(max-width:600px){.batch-row{grid-template-columns:minmax(0,1fr)}}
+.source-tools summary:hover,.care-branches summary:hover{background:var(--hover)}
+.source-tools .source-scope,.source-tools .source-context{margin-top:6px}
+#med-form .modalbody>[role=group]{margin-top:0}
+#med-form .modalbody>[role=group] button[aria-pressed=true]{background:var(--accent-soft);color:var(--link);border-color:var(--link)}
+#med-form details.full>summary{color:var(--link);font-weight:600;min-height:32px;cursor:pointer}
+#med-form .hint,.patient-sections .hint,.work-status{font-size:13px}
+#med-form .formgrid{row-gap:12px}
+@media(max-width:720px){
+ .header-inner{padding:10px 16px;gap:9px}
+ .workflow-nav button>span{margin-right:7px}
+ .source-tools>details:not([open]){flex-grow:1}
+ .source-tools>details>.panelhead svg{flex-shrink:0}
+ .case-shortcuts button{flex:1 1 110px;align-content:start}
+ .case-shortcuts button:first-child{flex-grow:2;flex-basis:158px}
+ .renal-egfr>summary,.renal-weight-options>summary{min-height:38px;padding-block:7px}
+ .treatment-overview h3{text-wrap:balance}
+ .treatment-overview .case-node h3{line-height:1.4}
+ .header-inner>.actions{gap:6px}
+ .workflow-nav button{padding:8px 4px}
+ .pagehead{margin-block:12px}.pagehead .lead{font-size:15px;margin-top:4px}
+ .source-tools{gap:6px}.source-tools>details>.panelhead{padding:8px 10px;min-height:40px}
+ .source-tools>details>.panelhead h2{font-size:14px}
+ #main .panelhead{gap:8px}
+ #med-form .modalbody,#modal .treatment-overview{padding:14px}
+ #med-form .formgrid{row-gap:10px}
+ #med-form [role=group] button[data-mode]{flex:1 1 120px;white-space:normal;min-height:44px;padding:6px}
+ #med-form input:not([type=checkbox],[type=radio]),#med-form select,#med-form textarea{font-size:16px}
+ .treatment-overview .case-node{padding:10px 12px}
+ .treatment-overview .case-node p{margin:6px 0}
+}
+@media print{.care-branches{display:block;padding:0}.care-branches:before,.care-branches>*:before{display:none}}
+
+.source-tools+.filter-summary{margin-top:6px}
+.source-tools~.resultbar{padding-block:3px 6px;align-items:center}
+#resource-results>.source-result-group:first-child h2{margin-top:6px}
+.source-tools>details>.panelhead{flex-wrap:nowrap;gap:6px}
+.source-tools>details>.panelhead h2{min-width:0;overflow-wrap:anywhere}
+.source-query .source-jump{flex:none;font-size:.9rem;padding:8px}
+.source-products{padding:12px 16px;border:1px solid var(--line);border-radius:8px;margin-block:10px}
+.source-products summary,#resource-results .empty summary{cursor:pointer;font-weight:600;color:var(--link)}
+.source-products ul{padding-inline-start:20px;margin-bottom:0;max-height:16rem;overflow:auto}
+.source-products li{margin-block:6px;overflow-wrap:anywhere}
+#resource-results{scroll-margin-block-start:6rem}
+#resource-results .empty details{margin-top:1em}
+@media(max-width:600px){
+ .pagehead:has(+.source-query){margin-block:8px}
+ .pagehead:has(+.source-query) .lead{margin-block:2px}
+ .source-tools{margin-block:7px}
+ .source-tools>details:not([open]){flex-basis:44%}
+ .source-tools>details:first-child:not([open]){flex-basis:100%}
+ .source-tools>details>.panelhead h2{font-size:13.5px}
+ .source-tools>details>.panelhead svg{width:16px}
+ .source-tools~.resultbar{gap:6px}
+ .source-query{gap:6px}
+ .source-tools>details>.panelhead{padding:6px 10px;min-height:42px}
+ .source-query .source-jump{padding:8px 4px;font-size:.85rem}
+}
