@@ -554,3 +554,14 @@ button[data-case-overview][data-signal=review]{background:var(--amber);color:var
 .general-path .branch-steps li{padding:4px 0;background:none;border:0;margin:0}
 .general-path .branch-steps li::marker{color:var(--link);font-weight:700}
 .general-path .branch-steps li+li{border-top:1px solid var(--line);border-radius:0}
+
+.symptom-screen{margin:12px 0;padding:14px 16px;border:1px solid var(--line);border-radius:8px;background:var(--soft);overflow-wrap:anywhere}
+.symptom-screen h4{font-weight:600;font-size:16px;line-height:1.4;margin:0 0 6px}
+.symptom-screen.has-reactions{border-inline-start:4px solid var(--amber-ink)}
+.symptom-screen ul{list-style:none;margin:10px 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,275px),1fr));gap:8px}
+.symptom-screen li{background:var(--surface);padding:10px 12px;border:1px solid var(--line);border-radius:6px;font-size:14px;line-height:1.5}
+.symptom-screen .reaction-title{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:4px 10px;margin-bottom:5px;font-size:15px}
+.reaction-title span{font-size:13px;font-weight:600;background:var(--amber);color:var(--amber-ink);padding:2px 7px;border-radius:5px}
+.symptom-screen details{margin-top:8px}
+.symptom-screen summary{cursor:pointer;font-weight:600;color:var(--link);font-size:14px;line-height:1.55}
+.symptom-screen p{margin:4px 0}

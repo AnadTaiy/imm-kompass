@@ -5,7 +5,8 @@ const PATIENT_ENTRY_TYPES={
  symptoms:['Symptomer og aktuelle funn','Søk etter symptom eller skriv selv']
 };
 const PATIENT_SYMPTOMS=[
- 'Tungpust|dyspné kortpustet pustevansker','Tungpust ved aktivitet|anstrengelsesdyspné','Tungpust i liggende stilling|ortopné','Brystsmerter|brysttrykk','Hjertebank|palpitasjoner','Uregelmessig puls','Hevelse i beina|hevelse i bena ødem benødem leggødem hovne bein','Ødem','Vektøkning','Vekttap','Svimmelhet','Svimmelhet ved oppreisning|ortostatisk','Besvimelse|synkope','Fall','Ustøhet|balanseproblemer','Tretthet|trøtthet fatigue slapphet','Nedsatt allmenntilstand|redusert','Feber','Frysninger','Svette','Tørste','Hyppig vannlating|polyuri','Nattlig vannlating|nokturi','Redusert urinmengde|oliguri','Svie ved vannlating|dysuri','Urinretensjon','Urininkontinens|urinlekkasje','Blod i urinen|hematuri',
+ 'Utmattelse|exhaustion fatigue','Smaksforstyrrelser|dysgeusi','Langsom puls|bradykardi','Rask puls|takykardi','Dehydrering|væskemangel',
+ 'Tungpust|dyspné kortpustet pustevansker','Tungpust ved aktivitet|anstrengelsesdyspné','Tungpust i liggende stilling|ortopné','Brystsmerter|brysttrykk','Hjertebank|palpitasjoner','Uregelmessig puls','Hevelse i beina|hevelse i bena ødem benødem leggødem hovne bein','Ødem','Vektøkning','Vekttap','Svimmelhet','Svimmelhet ved oppreisning|ortostatisk','Besvimelse|synkope','Fall','Ustøhet|balanseproblemer','Tretthet|trøtthet slapphet','Nedsatt allmenntilstand|redusert','Feber','Frysninger','Svette','Tørste','Hyppig vannlating|polyuri','Nattlig vannlating|nokturi','Redusert urinmengde|oliguri','Svie ved vannlating|dysuri','Urinretensjon','Urininkontinens|urinlekkasje','Blod i urinen|hematuri',
  'Hoste','Tørrhoste','Slimhoste','Pipende pust','Sår hals','Tett nese','Rennende nese|rhinoré','Munntørrhet','Svelgevansker|dysfagi','Nedsatt matlyst|appetitt','Kvalme','Oppkast|brekninger','Magesmerter','Halsbrann|sure oppstøt','Oppblåsthet','Diaré|løs avføring','Forstoppelse|obstipasjon treg mage','Blod i avføring','Svart avføring|melena','Blødning','Neseblod','Blåmerker','Hudutslett','Kløe','Elveblest|urtikaria','Sår','Tørr hud',
  'Hodepine','Synsforstyrrelser','Tåkesyn','Øresus|tinnitus','Nedsatt hørsel','Forvirring','Hukommelsesvansker','Konsentrasjonsvansker','Døsighet|søvnighet sedasjon','Søvnvansker|insomni','Uro','Angst','Nedstemthet','Hallusinasjoner','Skjelving|tremor','Nummenhet','Prikking','Kramper','Muskelsmerter|myalgi','Muskelsvakhet','Muskelkramper','Leddsmerter|artralgi','Ryggsmerter','Smerter','Stivhet','Nedsatt funksjonsnivå','Redusert fysisk kapasitet'
 ];
@@ -17,7 +18,11 @@ function patientEntryMatches(key,value){
   seen.add(norm(name));rows.push(name);
  };
  const options=key==='cave'?['Penicillin','Lateks','Kontrastmiddel','Klorheksidin']:key==='reason'?ADMISSION_REASONS:PATIENT_SYMPTOMS;
- const matches=options.filter(x=>q.split(/\s+/).every(w=>norm(x).includes(w)));
+ const matches=options.filter(x=>{
+  const aliases=key==='symptoms'?symptomSearchTerms(x.split('|')[0]):'';
+  const terms=norm(x+' '+aliases);
+  return q.split(/\s+/).every(w=>terms.includes(w));
+ });
  if(q)matches.sort((a,b)=>Number(norm(b).startsWith(q))-Number(norm(a).startsWith(q)));
  for(const x of matches)add(x.split('|')[0]);
  if(q.length>=2&&key==='cave'){
@@ -44,7 +49,8 @@ function patientEntryField(key){
  ${cave?`<label class="field">Reaksjonstype<input data-reaction list="reaction-types" placeholder="Velg eller skriv selv" autocomplete="off" maxlength="300"></label><datalist id="reaction-types">${['Uavklart reaksjon','Hudutslett','Kløe','Urtikaria','Angioødem','Pustevansker','Anafylaksi','Kvalme','Oppkast','Diaré'].map(x=>`<option value="${x}"></option>`).join('')}</datalist>`:''}
  <button type="button" class="small" data-entry-add aria-label="Legg til ${label.toLowerCase()}">Legg til</button></div>
  <div class="entry-options" id="matches-${key}"></div>
- <div data-entry-list aria-live="polite">${patientEntryList(key)}</div></section>`;
+ <div data-entry-list aria-live="polite">${patientEntryList(key)}</div>
+ ${key==='symptoms'?'<div data-adverse-screen aria-live="polite">'+adverseScreenHtml(patientEntryItems(key))+'</div>':''}</section>`;
 }
 function patientEntryOptions(input){
  const area=input.closest('[data-entry]'),key=area.dataset.entry;

@@ -221,6 +221,7 @@ function updateBound(target){
   const section=target.closest('.journal-entry,.lrp-work-card')?.querySelector('.journal-measure');
   if(section)section.hidden=!target.checked;
  }
+ if(path==='profile.symptoms'||path==='profile.age'||path.startsWith('meds.'))refreshAdverseScreen();
  if(['profile.age','profile.fall','profile.endOfLife','profile.frailAdl','profile.frailIrreversible','profile.frailPrognosis'].includes(path))refreshOlder();
  if(path.startsWith('clinicalFacts.')){refreshRenalMarkers();refreshStart();refreshCriterionCandidates();}
  if(path.startsWith('chaReview.'))refreshCha();
