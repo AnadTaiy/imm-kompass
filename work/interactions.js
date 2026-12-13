@@ -1,12 +1,30 @@
 /* DMP/FEST 2.5.1: match both substance groups by ATC prefix or exact substance IDs.
    Situation criteria remain visible; no inference from dose prose and no auto-prescribing. */
 const interactionIndex=new Map(DATA.catalog.interactions.map(i=>[i.id,i]));
-const interactionAtc=new Map(),interactionRefs=new Map();
-for(const r of DATA.catalog.interactions)for(let side=0;side<2;side++)for(const [keys,index] of [[r.groups[side].atc,interactionAtc],[r.groups[side].refs,interactionRefs]])for(const key of keys){if(!index.has(key))index.set(key,[]);index.get(key).push([r.id,1<<side]);}
+let interactionEndpoints;
+function ensureInteractionEndpoints(){
+ if(interactionEndpoints)return interactionEndpoints;
+ const interactionAtc=new Map(),interactionRefs=new Map();
+ for(const r of DATA.catalog.interactions){
+  for(let side=0;side<2;side++){
+   const group=r.groups[side],entry=[r.id,1<<side];
+   for(const key of group.atc){
+    if(!interactionAtc.has(key))interactionAtc.set(key,[]);
+    interactionAtc.get(key).push(entry);
+   }
+   for(const key of group.refs){
+    if(!interactionRefs.has(key))interactionRefs.set(key,[]);
+    interactionRefs.get(key).push(entry);
+   }
+  }
+ }
+ // Publish the indexes together. No match can run against an unfinished map.
+ return interactionEndpoints={interactionAtc,interactionRefs};
+}
 const substanceParents=new Map();
 for(const [parent,children] of Object.entries(DATA.catalog.substanceRelations||{}))for(const child of children){if(!substanceParents.has(child))substanceParents.set(child,[]);substanceParents.get(child).push(parent);}
 let interactionCache={key:'',pairs:[]};
-function medEndpoints(m){const result=new Map(),code=String(m.atc||'').trim().toUpperCase();const catalog=medicineIndex.get(m.catalogId),refs=new Set([...(catalog&&(catalog.atc===code||catalog.atc==='WITHOUT'&&!code)?catalog.ingredientIds:[]),...trustedNaturalRefs(m)]);
+function medEndpoints(m){const {interactionAtc,interactionRefs}=ensureInteractionEndpoints();const result=new Map(),code=String(m.atc||'').trim().toUpperCase();const catalog=medicineIndex.get(m.catalogId),refs=new Set([...(catalog&&(catalog.atc===code||catalog.atc==='WITHOUT'&&!code)?catalog.ingredientIds:[]),...trustedNaturalRefs(m)]);
  const visit=id=>{for(const parent of substanceParents.get(id)||[])if(!refs.has(parent)){refs.add(parent);visit(parent);}};for(const id of [...refs])visit(id);
  const add=entries=>{for(const [id,side] of entries||[])result.set(id,(result.get(id)||0)|side);};for(let n=1;n<=code.length;n++)add(interactionAtc.get(code.slice(0,n)));for(const id of refs)add(interactionRefs.get(id));return result;
 }
