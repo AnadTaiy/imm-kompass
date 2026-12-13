@@ -1,3 +1,7 @@
+# Versjon 2.4 · 13.12.2026
+
+32 nye preparatspesifikke kontrollpunkter på 34 kombinasjoner av merke og form. Gentamicin Panpharma har fått utvidet oppfølging. FEST «ikke vurdert» er markert med gul boks. Ordinært bygg og målrettede tester besto. Alle 34 varianter kontrollert i nettleseren med fiktive tilfeller, også ved pause og uavklart bruk. PDF-arbeidet er gjenopptatt. Utvalgte kontrollpunkter er kildekontrollert. Full faglig gjennomgang av øvrige råd og uavhengig godkjenning gjenstår. Leselogg og dokumentoversikt holdes lokalt.
+
 # Versjon 2.3 · 13.12.2026
 
 Pasientoppslag har snarveier til liste og tilknyttede kontrollpunkter. Trapper for stabil KOLS og astma (GINA spor 1) er avgrenset til relevante situasjoner. Ordinært bygg, 2 295 kontroller av oversikter, 209 av kontrollpunkter og visning av alle 108 generelle oppslag ved 320 px besto. Testet tilbake, lagring og motstrid med fiktive kasus. Neste steg er faglig gjennomgang og måling på fysisk mobil. Tiden for å åpne dialogene varierer. Prioriter måling av selve dialogen ved videre ytelsesarbeid.
