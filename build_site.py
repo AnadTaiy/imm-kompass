@@ -35,6 +35,38 @@ def catalog_scripts(key,rows):
  if records or first:
   prefix,suffix=wrapper();yield prefix+','.join(records)+suffix
 
+def interaction_scripts(rows):
+ """Intern repeated FEST fields without delaying or dropping any clinical checks."""
+ if not rows:
+  yield from catalog_scripts('interactions',rows)
+  return
+ fields=list(rows[0])
+ if any(list(r)!=fields or len(r['groups'])!=2 for r in rows):
+  raise ValueError('Unexpected FEST interaction schema')
+ # Preserve field order too. Saved assessments compare serialized rule content.
+ values=set()
+ def values_for(row):
+  for k in fields:
+   if k=='groups':yield from row[k]
+   elif k not in ('id','level'):yield row[k]
+ for row in rows:values.update(compact(v) for v in values_for(row))
+ table=sorted(values)
+ lookup={v:i for i,v in enumerate(table)}
+ yield from catalog_scripts('_terms',[json.loads(v) for v in table])
+ yield from catalog_scripts('_rows',[[r['id'],r['level'],*[lookup[compact(v)] for v in values_for(r)]] for r in rows])
+ yield """(()=>{
+ const c=DATA.catalog,fields="""+compact(fields)+""";
+ const term=i=>{if(!Number.isInteger(i)||i<0||i>=c._terms.length)throw Error('Invalid FEST reference');return c._terms[i];};
+ if(c._terms?.length==="""+str(len(table))+"""&&c._rows?.length==="""+str(len(rows))+"""){
+  c.interactions=c._rows.map(row=>{
+   let pos=2;const record={};
+   for(const field of fields)record[field]=field==='id'?row[0]:field==='level'?row[1]:field==='groups'?[term(row[pos++]),term(row[pos++])]:term(row[pos++]);
+   return record;
+  });
+ }
+ delete c._terms;delete c._rows;
+})();"""
+
 def catalog_guard(parts):
  expected={key:len(rows) for key,rows in parts.items()}
  return """(()=>{
@@ -91,7 +123,8 @@ def main():
  parts={k:data['catalog'].pop(k) for k in ['meds','diagnoses','interactions']}
  scripts=[asset('grunnlag','const DATA='+compact(data)+';')]
  for key,rows in parts.items():
-  for i,chunk in enumerate(catalog_scripts(key,rows),1):scripts.append(asset(f'{key}-{i:02d}',chunk))
+  chunks=interaction_scripts(rows) if key=="interactions" else catalog_scripts(key,rows)
+  for i,chunk in enumerate(chunks,1):scripts.append(asset(f'{key}-{i:02d}',chunk))
  code=catalog_guard(parts)+'\n'.join((W/f).read_text(encoding='utf-8') for f in FILES)
  app=asset('app',code);style=asset('style',(W/'style-v2.css').read_text(encoding='utf-8'),'css')
  pdf_assets={key:asset(key,(W/name).read_text(encoding='utf-8')) for key,name in [('pdf','pdf-lib.min.js'),('fontkit','fontkit.umd.min.js')]}
@@ -102,13 +135,14 @@ def main():
  stats_tags=('<meta name="imm-stats-site" content="'+stats+'"><script defer src="'+counter+'"></script>') if stats else ''
  stats_privacy=('<p>En enkel besøksteller hos GoatCounter brukes til samlet besøksstatistikk. Bare appens faste sideadresse og navn sendes; innhold, søk og valg fra gjennomgangene inngår ikke. Tjenesten mottar tekniske tilkoblingsopplysninger for å telle besøk. Statistikkoversikten krever innlogging. <a href="https://www.goatcounter.com/help/privacy" target="_blank" rel="noopener noreferrer">GoatCounters personverninformasjon</a>.</p>') if stats else ''
  revision=hashlib.sha256('|'.join(asset_paths+[stats]).encode()).hexdigest()[:24]
- html=re.sub(r'<script>\s*const DATA=.*?</script>\s*<script>.*?</script>\s*</body>',lambda m:'<script>window.IMM_WEB_VERSION='+json.dumps(revision)+';window.IMM_PDF_ASSETS='+compact(pdf_assets)+';</script>\n'+'\n'.join('<script src="'+p+'"></script>' for p in scripts+[app])+'\n</body>',html,flags=re.S)
+ html=re.sub(r'<script>\s*const DATA=.*?</script>\s*<script>.*?</script>\s*</body>',lambda m:'<script>window.IMM_WEB_VERSION='+json.dumps(revision)+';window.IMM_PDF_ASSETS='+compact(pdf_assets)+';</script>\n'+'\n'.join('<script defer src="'+p+'"></script>' for p in scripts+[app])+'\n</body>',html,flags=re.S)
  html=re.sub(r'<style>.*?</style>',lambda m:'<link rel="stylesheet" href="'+style+'">',html,count=1,flags=re.S)
  url='https://anadtaiy.github.io/imm-kompass/'
  html=html.replace('<title>IMM Kompass · Klinisk farmasi</title>','<title>IMM Kompass – Mohanad Taiy | Klinisk farmasi</title>')
  html=re.sub(r'<meta name="description"[^>]*>','<meta name="description" content="IMM Kompass av Mohanad Taiy. Et selvstendig studentprosjekt for læring i klinisk farmasi: legemiddelsamstemming, legemiddelgjennomgang og journalutkast.">',html)
  metadata={'@context':'https://schema.org','@type':'LearningResource','name':'IMM Kompass','url':url,'inLanguage':'nb','isAccessibleForFree':True,'author':{'@type':'Person','name':'Mohanad Taiy'},'description':'Selvstendig studentprosjekt for læring i klinisk farmasi.'}
  html=html.replace('</head>','<meta name="author" content="Mohanad Taiy"><link rel="canonical" href="'+url+'"><script type="application/ld+json">'+compact(metadata)+'</script></head>')
+ html=html.replace('<main id="main" tabindex="-1"></main>','<main id="main" tabindex="-1"><section class="panel sectiongap" id="startup"><div class="panelbody"><h1>IMM Kompass</h1><p>Et læringsverktøy for klinisk farmasi av Mohanad Taiy.</p><p>Samstem legemiddellisten, undersøk interaksjoner og sammenlign med behandlingsoversikter. Her finner du også nyrekalkulator og fagkilder.</p><p role="status">Klargjør pasientoversikten og kontrollerer datagrunnlaget …</p><a href="om-meg.html">Om prosjektet</a> · <a href="./">Last på nytt</a></div></section></main>')
  html=html.replace('<body>','<body><noscript><h1>IMM Kompass av Mohanad Taiy</h1><p>Læringsverktøy for klinisk farmasi. Aktiver JavaScript for å bruke appen.</p></noscript>')
  html=html.replace('</head>',stats_tags+'</head>')
  (SITE/'index.html').write_text(html,encoding='utf-8');(SITE/'.nojekyll').touch()

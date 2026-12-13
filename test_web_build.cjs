@@ -21,7 +21,8 @@ if(statsSite){
 }
 assert(!about.includes('<!--VISIT_PRIVACY-->'));
 require('./work/test_visit_counter.cjs');
-const scripts = [...html.matchAll(/<script src="([^"]+)"><\/script>/g)].map(m => m[1]);
+assert(html.includes('id="startup"') && html.includes('nyrekalkulator'));
+const scripts = [...html.matchAll(/<script defer src="(assets\/(?!visits-)[^"]+)"><\/script>/g)].map(m => m[1]);
 assert(scripts.length > 4, 'Catalog must be split into bounded scripts');
 assert.equal(new Set(scripts).size, scripts.length, 'No duplicate script loads');
 assert.match(scripts[0], /\/grunnlag-/);
@@ -37,6 +38,7 @@ for (const [i, file] of scripts.entries()) {
 const actual = JSON.parse(vm.runInContext('JSON.stringify(DATA.catalog)', context));
 const expected = JSON.parse(fs.readFileSync(path.join(__dirname, 'work/catalog/catalog.json'), 'utf8'));
 assert.deepEqual(actual, expected, 'Published catalog must match source, including every record, field and order');
+assert.equal(JSON.stringify(actual.interactions),JSON.stringify(expected.interactions),'Saved interaction fingerprints require field order');
 const guard = fs.readFileSync(path.join(site, scripts.at(-1)), 'utf8').split('/* IMM_CATALOG_READY */')[0];
 vm.runInContext(guard, context); // Complete data allows startup without needing the DOM.
 for (const key of ['meds', 'diagnoses', 'interactions']) {
