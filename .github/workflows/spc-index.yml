@@ -40,7 +40,10 @@ jobs:
           path: .spc-fest
           key: spc-fest-v1-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: spc-fest-v1-
+      - run: python work/test_spc_monitor.py
       - run: python work/spc_online.py
+      - name: Kontroller ordindeks og referansefiler før lagring
+        run: python work/spc_monitor.py
       - uses: actions/cache/save@v4
         with:
           path: .spc-fest
