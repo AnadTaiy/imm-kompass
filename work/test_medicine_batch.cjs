@@ -5,6 +5,14 @@ DATA.older.translations={...JSON.parse(fs.readFileSync(__dirname+'/start-nb.json
 const context={DATA,URL,URLSearchParams,console,crypto:require('node:crypto').webcrypto,setTimeout:()=>0,clearTimeout(){},requestAnimationFrame(){},location:{href:'http://localhost/',search:''},localStorage:{getItem:()=>null,setItem(){}},document:{addEventListener(){},querySelector:()=>null,querySelectorAll:()=>[],documentElement:{dataset:{}}},window:{addEventListener(){}}};vm.createContext(context);
 let app=JSON.parse(fs.readFileSync(__dirname+'/app-files.json','utf8')).map(n=>fs.readFileSync(__dirname+'/'+n,'utf8')).join('\n');vm.runInContext(app.slice(0,app.lastIndexOf("if(resourceOnly){page='library'")),context);context.IMMCalc=context.window.IMMCalc;context.IMMDose=context.window.IMMDose;
 const run=s=>vm.runInContext(s,context);let checks=0;
+// All ambiguous matches must be retained even on the first keystrokes.
+const terms=['dia','Eliquis','Metformin','Metoprolol','Paracet','Albyl-E','ukjent fiktivt navn','Ibuprofen','insulin glargin','acetylsalisylsyre','Marevan tab 2,5 mg'];
+const identifiers=()=>terms.map(term=>run('Array.from(exactBatchProducts(batchKey('+JSON.stringify(term)+'))||[],m=>m.id).join(",")'));
+const cold=identifiers();
+run('batchMedicineIndex(137)');
+assert.deepEqual(identifiers(),cold,'partial medicine lookup');
+run('batchMedicineIndex()');
+assert.deepEqual(identifiers(),cold,'full medicine lookup');
 const rows=s=>run('batchMedicineRows('+JSON.stringify(s)+',[])');
 const names=s=>rows(s).filter(x=>x.selected).map(x=>x.choice.name).join(';');
 assert.equal(names('Eliquis,metformin Paracet\r\nAtacand Plus  insulin glargin\tAlbyl E'),'Apiksaban;Metformin;Paracetamol;Kandesartancileksetil + Hydroklortiazid;Insulin glargin;Acetylsalisylsyre');

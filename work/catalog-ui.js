@@ -8,14 +8,16 @@ let sourceContext=resourceOnly?{scope:queryParams.get('scope')||'',indication:qu
 let codeBrowser={kind:'ATC',q:'',parent:''},indicationChoices=[];
 const atcIndex=new Map(DATA.catalog.atc.map(x=>[x[0],x]));
 const medicineIndex=new Map(DATA.catalog.meds.map(x=>[x.id,x]));
-const indexedMedicines=DATA.catalog.meds.map(m=>({m,search:normCatalog([m.name,m.brand,m.substance,m.form,m.atc,...(m.ingredients||[]),...(m.ingredientsEn||[])].join(' '))}));
+const indexedMedicines=DATA.catalog.meds.map(m=>({m,search:medicineQueryText([m.name,m.brand,m.substance,m.form,m.atc,...(m.ingredients||[]),...(m.ingredientsEn||[])].join(' '))}));
 const ABBR={'ICD-10:I10':'HT','ICD-10:I11':'HT','ICD-10:I12':'HT','ICD-10:I13':'HT','ICD-10:I15':'HT','ICPC-2:K86':'HT','ICPC-2:K87':'HT','ICD-10:J45':'Astma','ICD-10:G45':'TIA','ICPC-2:K89':'TIA','ICD-10:N18':'CKD','ICD-10:M05':'RA','ICD-10:M06':'RA','ICD-10:E11':'DM2','ICD-10:E10':'DM1','ICD-10:I48':'AF','ICD-10:J44':'KOLS','ICD-10:K21':'GERD','ICD-10:G35':'MS','ICD-10:I50':'HF','ICD-10:F90':'ADHD','ICD-10:F43.1':'PTSD','ICPC-2:T90':'DM2','ICPC-2:T89':'DM1','ICPC-2:K78':'AF','ICPC-2:R95':'KOLS','ICPC-2:K77':'HF','ICPC-2:N86':'MS'};
 const indexedDiagnoses=[],diagnosisAbbreviations=new Map();
 const abbreviationEntries=Object.entries(ABBR);
+const abbreviationCache=new Map();
 function prepareDiagnoses(end=DATA.catalog.diagnoses.length){
  const stop=Math.min(end,DATA.catalog.diagnoses.length);
  for(let i=indexedDiagnoses.length;i<stop;i++){
-  const d=DATA.catalog.diagnoses[i],abbr=normCatalog(abbreviation(d)),row={d,i,abbr,search:diagnosisSearchText(d,abbr)};
+  const d=DATA.catalog.diagnoses[i],abbr=abbreviation(d).toLowerCase();
+  const row={d,i,abbr,search:diagnosisSearchText(d,abbr)};
   indexedDiagnoses.push(row);
   if(!abbr)continue;
   if(!diagnosisAbbreviations.has(abbr))diagnosisAbbreviations.set(abbr,[]);
@@ -29,11 +31,24 @@ if(typeof requestIdleCallback==='function')requestIdleCallback(function warm(dea
 });
 const nonreportableDiagnoses=new Set(DATA.catalog.diagnoses.filter(d=>d[3]==='nonreportable').map(d=>d[0]+':'+d[1]));
 const diagnosisQueryCache=new Map();
-const diagnosisCodeIndex=new Set(DATA.catalog.diagnoses.map(d=>d[0]+':'+d[1].toUpperCase().replace(/\./g,'')));
-function validSourceDiagnosis(system,code){const dx=String(code||'').trim().toUpperCase().replace(/\./g,'');return diagnosisCodeIndex.has(system+':'+dx)||(system==='ICD-10'&&/^[A-Z][0-9]{2}$/.test(dx)&&DATA.catalog.diagnoses.some(d=>d[0]===system&&d[1].replace(/\./g,'').startsWith(dx)));}
+let diagnosisCodeIndex;
+function validSourceDiagnosis(system,code){
+ const dx=String(code||'').trim().toUpperCase().replace(/\./g,'');
+ if(!dx)return false;
+ diagnosisCodeIndex??=new Set(DATA.catalog.diagnoses.map(d=>d[0]+':'+d[1].toUpperCase().replace(/\./g,'')));
+ return diagnosisCodeIndex.has(system+':'+dx)||(system==='ICD-10'&&/^[A-Z][0-9]{2}$/.test(dx)&&DATA.catalog.diagnoses.some(d=>d[0]===system&&d[1].replace(/\./g,'').startsWith(dx)));
+}
 function sourceContextErrors(){const c=sourceContext,errors=[],atc=(c.atc||'').trim().toUpperCase(),dx=(c.diagnosisCode||'').trim().toUpperCase().replace(/\./g,'');if(atc&&!atcIndex.has(atc))errors.push('ATC-koden finnes ikke i det lokale kodeverket.');if(dx&&!c.diagnosisSystem)errors.push('Velg ICD-10 eller ICPC-2 for diagnosekoden.');else if(dx&&!validSourceDiagnosis(c.diagnosisSystem,dx))errors.push('Diagnosekoden finnes ikke i valgt kodeverk.');return errors;}
-function normCatalog(v){return String(v??'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ø/g,'o').replace(/æ/g,'ae');}
-function abbreviation(d){if((d[1].startsWith('I48')||d[1]==='K78')&&!normCatalog(d[2]).includes('atrieflimmer'))return '';const key=d[0]+':'+d[1];return abbreviationEntries.find(([prefix])=>key.startsWith(prefix))?.[1]||'';}
+function normCatalog(v){const text=String(v??'').toLowerCase();if(!/[^\x00-\x7f]/.test(text))return text;return text.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ø/g,'o').replace(/æ/g,'ae');}
+function abbreviation(d){
+ if((d[1].startsWith('I48')||d[1]==='K78')&&!normCatalog(d[2]).includes('atrieflimmer'))return '';
+ const key=d[0]+':'+d[1],family=key.slice(0,10);
+ // Reuse the result only if every matching prefix covers this entire family.
+ if(abbreviationCache.has(family))return abbreviationCache.get(family);
+ const value=abbreviationEntries.find(([prefix])=>key.startsWith(prefix))?.[1]||'';
+ if(!abbreviationEntries.some(([p])=>p.length>family.length&&p.startsWith(family)))abbreviationCache.set(family,value);
+ return value;
+}
 function atcPath(code){const s=code?.toUpperCase()||'';return [1,3,4,5,7].filter(n=>n<=s.length).map(n=>atcIndex.get(s.slice(0,n))).filter(Boolean).map(x=>`${esc(x[0])} ${esc(x[1])}`).join(' › ')||'Ingen ATC valgt';}
 function drugSourceUrl(m,topic=''){const url=new URL(location.href);url.search='';url.hash='';url.searchParams.set('tool','sources');if(topic)url.searchParams.set('topic',topic);if(m.name)url.searchParams.set('scope','drug');const term=sourceIndicationTerm(m.indication);if(term)url.searchParams.set('indication',term);if(m.catalogId)url.searchParams.set('catalog',m.catalogId);if(m.atc&&m.atc!=='WITHOUT')url.searchParams.set('atc',m.atc);if(m.naturalId)url.searchParams.set('natural',m.naturalId);if(m.naturalMode==='on'||isNaturalProduct(medicineIndex.get(m.catalogId)))url.searchParams.set('naturalMode','on');if(['ICD-10','ICPC-2'].includes(m.diagnosisSystem)&&m.diagnosisCode){url.searchParams.set('system',m.diagnosisSystem);url.searchParams.set('code',m.diagnosisCode);}return url.href;}
 function sourceContextPanel(){const drug=medicineIndex.get(sourceContext.catalogId);return `<details class="panel sectiongap source-context"><summary class="panelhead"><div><h2>Koble fagkilder til legemiddel og indikasjon</h2>${drug||sourceContext.atc||sourceContext.diagnosisCode?`<p class="smalltext muted">${esc([drug?.name,sourceContext.atc,sourceContext.diagnosisSystem,sourceContext.diagnosisCode].filter(Boolean).join(' · '))}</p>`:''}</div>${icon('chevronDown')}</summary><div class="panelbody"><label class="field">Legemiddel / preparat<input id="source-drug" value="${esc(drug?.name||'')}" placeholder="Søk på navn, virkestoff eller ATC" autocomplete="off" role="combobox" aria-controls="source-drug-suggestions" aria-expanded="false"></label><div id="source-drug-suggestions" class="suggestions" role="listbox" aria-label="Legemiddelforslag til fagkilder"></div>${sourceDiagnosisField()}<div class="formgrid three sectiongap"><label class="field">ATC-kode<input id="source-atc" value="${esc(sourceContext.atc||'')}" placeholder="F.eks. B01AF02"></label><label class="field">Diagnosekodeverk<select id="source-system"><option value="">Ikke valgt</option>${['ICD-10','ICPC-2'].map(x=>`<option ${sourceContext.diagnosisSystem===x?'selected':''}>${x}</option>`).join('')}</select></label><div class="field"><label for="source-code">Diagnosekode</label><input id="source-code" value="${esc(sourceContext.diagnosisCode||'')}" placeholder="F.eks. I48 eller K78" autocomplete="off" role="combobox" aria-controls="source-code-suggestions" aria-expanded="false"><div id="source-code-suggestions" class="suggestions" role="listbox" aria-label="Kodeforslag til fagkilder"></div></div></div><p class="smalltext sectiongap" id="source-atc-path">${atcPath(sourceContext.atc)}</p>${drug?.spc?`<div class="sectiongap">${external(drug.spc,'Preparatomtale for valgt preparat','button')}</div>`:''}<div class="actions sectiongap"><label class="checkline"><input type="checkbox" id="source-all" ${sourceContext.showAll?'checked':''}>Vis også kilder uten emnetreff</label><button class="small" data-action="reset-drug-context">Fjern emnevalg</button></div></div></details>`;}
@@ -130,10 +145,16 @@ function sourceQueryMatches(r,q){
  const text=sourceSearchRecord(r).text;
  return q.words.every(word=>sourceWordMatches(text,word));
 }
-function sourceWordMatches(text,word){
+function sourceWordMatches(text,word){return sourceWordPattern(word).test(text);}
+const sourceWordPatterns=new Map();
+function sourceWordPattern(word){
+ if(sourceWordPatterns.has(word))return sourceWordPatterns.get(word);
  // Short abbreviations and numbers are whole tokens, never AKI in cøliaki or 5 in 2,5.
  const escaped=word.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
- return new RegExp('(?:^|[^a-z0-9.,])'+escaped+(word.length<=3||/\d/.test(word)?'(?=$|[^a-z0-9.,])':'')).test(text);
+ const pattern=new RegExp('(?:^|[^a-z0-9.,])'+escaped+(word.length<=3||/\d/.test(word)?'(?=$|[^a-z0-9.,])':''));
+ if(sourceWordPatterns.size>=80)sourceWordPatterns.clear();
+ sourceWordPatterns.set(word,pattern);
+ return pattern;
 }
 function sourceWhy(r,q){const explanation=sourceQueryExplanation(r,q);if(explanation)return explanation;const parts=[...q.topics.filter(t=>sourceQueryTopic(r,t)).map(t=>DATA.searchTopics[t]?.label),...(q.qualifiers||[]).map(t=>({aki:'Akutt nyreskade',ckd:'Kronisk nyresykdom',type1:'Type 1-diabetes',type2:'Type 2-diabetes'}[t])),...(q.aspects||[]).map(t=>({target:'Behandlingsmål',treatment:'Behandling',diagnosis:'Diagnostikk',monitoring:'Monitorering'}[t]))].filter(Boolean);return parts.length?'Treff i kuraterte emner: '+[...new Set(parts)].join(' · '):q.words.length?'Treff i tittel, sammendrag eller registrerte søkeord':'Kuratert kildeoversikt';}
 function sourceSpellingSuggestion(){const q=norm(filters.q||'').trim();if(!/^[a-z]{6,}$/.test(q))return '';const close=(a,b)=>{if(Math.abs(a.length-b.length)>1)return false;let i=0,j=0,n=0;while(i<a.length&&j<b.length){if(a[i]===b[j]){i++;j++;continue;}if(++n>1)return false;if(a.length>=b.length)i++;if(b.length>=a.length)j++;}return n+(i<a.length||j<b.length?1:0)<=1;};const candidate=[...sourceWordIndex.keys()].filter(w=>/^[a-z]{6,}$/.test(w)&&w!==q&&close(q,w));return candidate.length===1?`<p>Mente du <button class="textlink" data-action="source-suggest" data-query="${esc(candidate[0])}">${esc(candidate[0])}</button>? Søket endres først når du velger forslaget.</p>`:'';}
@@ -194,7 +215,8 @@ function searchMedicines(value,limit=18){
  const other=!!$('#include-other-meds')?.checked,key=q+'|'+other;
  if(!medicineSearchCache.has(key)){
   const score=m=>{const brand=medicineQueryText(m.brand),ingredients=(m.ingredients||[]).map(medicineQueryText);return medicineQueryText(m.name)===q||medicineQueryText(m.atc)===q?0:brand===q?1:ingredients.includes(q)?(ingredients.length===1?2:3):brand.startsWith(words[0])?4:5;};
-  const rows=indexedMedicines.filter(x=>(other||x.m.ordinary)&&x.m.type!=='16'&&words.every(w=>/\d/.test(w)?sourceWordMatches(x.normalizedSearch??=medicineQueryText(x.search),w):(x.normalizedSearch??=medicineQueryText(x.search)).includes(w))).map(x=>({m:x.m,rank:score(x.m)})).sort((a,b)=>a.rank-b.rank||Number(a.m.withdrawn)-Number(b.m.withdrawn)||SOURCE_TITLE_COLLATOR.compare(a.m.name,b.m.name)||a.m.id.localeCompare(b.m.id)).map(x=>x.m);
+  const matchers=words.map(w=>/\d/.test(w)?sourceWordPattern(w):w);
+  const rows=indexedMedicines.filter(x=>(other||x.m.ordinary)&&x.m.type!=='16'&&matchers.every(w=>typeof w==='string'?x.search.includes(w):w.test(x.search))).map(x=>({m:x.m,rank:score(x.m)})).sort((a,b)=>a.rank-b.rank||Number(a.m.withdrawn)-Number(b.m.withdrawn)||SOURCE_TITLE_COLLATOR.compare(a.m.name,b.m.name)||a.m.id.localeCompare(b.m.id)).map(x=>x.m);
   if(medicineSearchCache.size>=40)medicineSearchCache.delete(medicineSearchCache.keys().next().value);medicineSearchCache.set(key,rows);
  }
  return medicineSearchCache.get(key).slice(0,limit);

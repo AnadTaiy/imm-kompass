@@ -6,6 +6,19 @@ const context={DATA,URL,URLSearchParams,console,crypto:require('node:crypto').we
 let app=JSON.parse(fs.readFileSync(__dirname+'/app-files.json','utf8')).map(n=>fs.readFileSync(__dirname+'/'+n,'utf8')).join('\n');vm.runInContext(app.slice(0,app.lastIndexOf("if(resourceOnly){page='library'")),context);context.IMMCalc=context.window.IMMCalc;context.IMMDose=context.window.IMMDose;
 const run=s=>vm.runInContext(s,context);let checks=0;
 function check(name,s){assert.equal(run(s),true,name);checks++;}
+// A first search may arrive before any idle callback, between batches, or after completion.
+const probes=['dia','diab','diabetes type 2','ødem','hypertensjon','hjertesvikt','pneumoni','brudd','astma','åre','blå','zzzikkefinnes'];
+function diagnosticHits(){
+ run('diagnosisQueryCache.clear()');
+ return probes.map(q=>run('diagnosisSearch('+JSON.stringify(q)+',Infinity).map(x=>x.i).join(",")'));
+}
+run("diagnosisSearch('dia',1,'ICD-10')");
+const coldHits=diagnosticHits();
+run('prepareDiagnoses(3107);diagnosisPrefixHits=null');
+assert.deepEqual(diagnosticHits(),coldHits,'partially built search gives identical matches and order');
+run('prepareDiagnoses()');
+assert.deepEqual(diagnosticHits(),coldHits,'complete index gives identical matches and order');
+checks+=2;
 run(`state=blank();state.profile.age='78';state.diagnosisList=[{text:'Lokalisert ødem',system:'ICD-10',code:'R60.0'},{text:'Essensiell hypertensjon (HT)',system:'ICD-10',code:'I10'},{text:'Diaré',system:'ICD-10',code:'R19.7'},{text:'Tørrhoste',system:'',code:''},{text:'Urininkontinens',system:'ICD-10',code:'R32'}];var norvasc=DATA.catalog.meds.find(m=>m.atc==='C08CA01'&&m.uses.length);`);
 check('amlodipine does not inherit edema from patient background',`indicationOptions(norvasc,'').every(x=>x.origin==='product'&&!/ødem/i.test(x.text))`);
 

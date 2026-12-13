@@ -26,14 +26,30 @@ function batchMedicineIndex(limit=Infinity){
  while(limit-->0){
   const {value:m,done}=remaining.next();
   if(done){batchCursor=null;return batchNames={names,width};}
-  if(!m.ordinary||m.withdrawn||m.type==='16'||!m.ingredients?.length||m.ingredients.some(x=>!x.trim()))continue;
-  add(m.name,m);add(m.brand,m);
-  if(m.ingredients.length===1){
-   add(m.ingredients[0],m);
-   if(m.ingredientsEn?.length===1)add(m.ingredientsEn[0],m);
-  }
+  visitBatchNames(m,add);
  }
  batchCursor.width=width;
+}
+// While the full paste index is warming, locate exact names by testing the
+// same labels on a superset of candidates. A letter run survives batchKey.
+function exactBatchProducts(key){
+ if(batchNames)return batchNames.names.get(key);
+ const anchor=key.match(/[a-z]{2,}/)?.[0];
+ if(!anchor)return batchMedicineIndex().names.get(key);
+ const products=new Set();
+ for(const {m,search} of indexedMedicines){
+  if(!search.includes(anchor))continue;
+  visitBatchNames(m,label=>{if(batchKey(label)===key)products.add(m);});
+ }
+ return products;
+}
+function visitBatchNames(m,add){
+ if(!m.ordinary||m.withdrawn||m.type==='16'||!m.ingredients?.length||m.ingredients.some(x=>!x.trim()))return;
+ add(m.name,m);add(m.brand,m);
+ if(m.ingredients.length===1){
+  add(m.ingredients[0],m);
+  if(m.ingredientsEn?.length===1)add(m.ingredientsEn[0],m);
+ }
 }
 function batchComposition(names){
  return names.map(batchKey).sort().join('|');

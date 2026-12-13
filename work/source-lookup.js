@@ -30,13 +30,12 @@ function sourceCodeLabels(r,dx){
 function sourceProductQuery(text){
  if(text.length<3||text.length>160)return null;
  const key=batchKey(text),atc=/^[a-z]\d\d[a-z]{2}\d\d$/.test(text);
- const names=batchMedicineIndex().names;
- let meds=atc?searchMedicines(text,500).filter(m=>m.atc===text.toUpperCase()&&m.ordinary&&!m.withdrawn):[...(names.get(key)||[])];
+ let meds=atc?searchMedicines(text,500).filter(m=>m.atc===text.toUpperCase()&&m.ordinary&&!m.withdrawn):[...(exactBatchProducts(key)||[])];
  if(!meds.length){
   const split=key.match(/^(.+?) (?:((?:tab|kaps|depottab|enterotab)) )?(\d+(?:\.\d+)?) (mg|g|mikrog|mcg|ml|ie)$/);
   if(!split)return null;
   const strength=split[3]+' '+split[4];
-  meds=[...(names.get(split[1])||[])].filter(m=>{
+  meds=[...(exactBatchProducts(split[1])||[])].filter(m=>{
    const name=medicineQueryText(m.name);
    return (!split[2]||sourceWordMatches(name,split[2]))&&sourceWordMatches(name,strength)&&!name.includes(strength+'/');
   });
