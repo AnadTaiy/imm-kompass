@@ -16,6 +16,8 @@ concurrency:
   cancel-in-progress: false
 jobs:
   index:
+    outputs:
+      seed: ${{ steps.seed.outputs.commit }}
     if: github.repository == 'AnadTaiy/imm-kompass' && (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/codex/spc-maintenance')
     runs-on: ubuntu-latest
     timeout-minutes: 35
@@ -24,6 +26,7 @@ jobs:
         with:
           persist-credentials: false
       - uses: actions/checkout@v4
+        id: seed
         with:
           ref: spc-index-data
           path: previous
@@ -65,6 +68,7 @@ jobs:
           path: incoming
       - name: Lagre bare oppdatert indeks
         run: |
+          test "$(git rev-parse HEAD)" = "${{ needs.index.outputs.seed }}"
           gzip -t incoming/index.json.gz
           cp incoming/index.json.gz index.json.gz
           git add -- index.json.gz
