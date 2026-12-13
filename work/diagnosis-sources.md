@@ -12,3 +12,11 @@ Kontrollert 30.11.2026 mot Helsedirektoratets offisielle kodeverk. Dette er søk
 Tillegget er et kontrollert øyeblikksbilde, ikke en direkte forbindelse fra pasientens nettleser til FinnKode. Oppdater eksplisitt med `python work/refresh_diagnoses.py --date YYYY-MM-DD`, kontroller endringene og kjør test/bygg før publisering. Planlagt referansesynk leser det innlagte tillegget og bygger katalogen på nytt ved endret hash. Det garanteres ikke løpende identitet med alle FinnKode-kodeverk eller fremtidige endringer. Eksisterende lagrede gjennomganger omskrives ikke.
 
 `test_diagnosis_catalog.py` kontrollerer M81/underkode, ICPC-2B-foreldrekode, avvisning av inaktive/fremtidige poster og idempotent sammenslåing. `test_indications.cjs` kontrollerer eksakt/dotløst søk, tomme treff, systemfiltrering, utvidet treffliste og at FEST-bruksområder ikke blir diagnosekoder.
+
+## 11.12.2026 – generell ordlyd før smale treff
+
+Rangering ligger i diagnosis-search.js, separat fra originaldata og kataloggenerator. Ingen liste over antatt diagnosehyppighet eller faste arrayposisjoner. Eksakt kode/beriket ID prioriteres; deretter eksakt/generell betegnelse, direkte ordtreff og øvrige substrengtreff. Kodeverk, kode, full betegnelse, original indeks og rapporterbarhetsmerking beholdes. Kategorien «uten komplikasjon» utledes aldri fra et bredt søk.
+
+Numeriske ord i fritekstsøk må finnes i diagnoseteksten, ikke bare kode/ICPC-alias. Dette fjerner bl.a. type 1-treff ved søk på type 2. «Astma» kan nå søke fritekst i begge kodeverk selv om ordet også er registrert som forkortelse. Andre ord kan fortsatt gi beslektede substrengtreff, men de kommer senere. Ingen fuzzy kodevalg eller automatisk registrering.
+
+Alle fire brukerflater bruker samme søk: pasientdiagnoser, manuelt indikasjonsfelt, begge diagnosefelt i Fagkilder og kodeverk. Katalogtreff kommer før eventuelle ekstra pasientfriteksttreff; produktspesifikke indikasjoner beholdes i egne grupper. Ved referanseoppdatering bygges indeksen fra de nye postene. Ingen endring av synkfrekvens eller kodeverkfiler. Se test_diagnosis_search.cjs og docs/DIAGNOSIS_SEARCH_AUDIT_20261211.md.

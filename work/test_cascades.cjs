@@ -80,6 +80,7 @@ check('new patient diagnosis invalidates cache',run(`cascadeFindings().length===
 check('diagnosis badge explains evidence without exposing text in URL',run(`(()=>{const flag=cascadeFlag(state.meds[0]);const u=flag.match(/href="([^"]+)"/)[1];return flag.includes('Pasientgrunnlag:')&&flag.includes('&lt;privat&gt;')&&u.includes('basis=patient')&&!u.includes('privat')&&!u.includes('R60');})()`));
 check('removing patient diagnosis clears cached finding',run(`state.diagnosisList=[];cascadeFindings().length===0`));
 check('symptoms text in patient context also refreshes findings',run(`state.profile.symptoms='Lokalisert ødem';cascadeFindings().length===1`));
+check('selected symptom on its own line retains cascade context',run(`state.profile.symptoms=['Ingen kvalme',patientEntryMatches('symptoms','hevelse i bena')[0]].join('\\n');cascadeFindings().length===1`));
 check('negated patient symptom does not match',run(`state.profile.symptoms='Ingen ødem';cascadeFindings().length===0`));
 check('source panel cites paper and correction',run(`queryParams.set('cascade','PIPC-05');const panel=cascadeSourcePanel();panel.includes('PMC12712104')&&panel.includes('PMC12945913')&&panel.includes('legemiddelhandboka.no/virkestoff/kalsiumantagonister')`));
 check('patient-source panel does not assert a known treatment indication',run(`queryParams.set('basis','patient');cascadeSourcePanel().includes('Avklar om behandlingen faktisk gjelder dette symptomet')`));

@@ -59,3 +59,5 @@ hele byggkontrollen. Ikke legg uverifisert PDF-uttrekk direkte inn i appen.
 Spontanrapporterte antall er ikke et mål på bivirkningsfrekvens.
 
 Bakgrunn: [DMP – bivirkninger av ditt legemiddel](https://www.dmp.no/bivirkninger-og-sikkerhet/bivirkningsrapporter-og-oversikter/bivirkninger-av-ditt-legemiddel).
+
+12.12.2026. Punkt 4.8 i de lenkede preparatomtalene. Presisert Lyrica (sløret syn og dobbeltsyn), atorvastatin (leverfunksjonsprøver og CK), Prednisolon 2,5 mg (s. 7, eufori fremfor samlebetegnelsen humørendringer) og Cymbalta (s. 10–11, spesifikke vanlige symptomer). Ved tabeller over flere sider må kolonneplasseringen kontrolleres.

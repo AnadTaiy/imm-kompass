@@ -29,3 +29,5 @@ Source-tab URLs contain only public catalog ID/ATC, tool/topic selection; no pat
 ## Verification
 
 `test_sadman.cjs` covers named single/combination products, nonmember controls, age, renal independence, status/actual reporter use, source-tab privacy, escaped content, exact SPC identity, live refresh, bilingual retrieval, source priority and CYP scope. Included in the normal pre-build and sync checks. Existing interaction layout and other clinical/navigation/persistence suites must also pass before publication.
+
+12.12.2026. KDIGO 2024 kap. 4 nevner direkte reninhemmere som gruppe i SADMANS. Aliskiren er appens eksempel.

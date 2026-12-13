@@ -208,7 +208,7 @@ const records=[
       "Hodepine",
       "Kvalme, forstoppelse eller diaré",
       "Økt blodsukker",
-      "Forhøyede leverenzymer eller kreatinkinase"
+      "Unormale leverfunksjonsprøver eller økt kreatinkinase"
     ],
     "note": "",
     "contexts": []
@@ -613,7 +613,7 @@ const records=[
       "Vektøkning og økt appetitt",
       "Ustøhet og koordinasjonsvansker",
       "Munntørrhet, kvalme eller forstoppelse",
-      "Synsforstyrrelser",
+      "Sløret syn eller dobbeltsyn",
       "Tretthet"
     ],
     "note": "",
@@ -732,8 +732,8 @@ const records=[
       "Svimmelhet",
       "Forstoppelse, diaré og mageplager",
       "Økt svetting",
-      "Søvnproblemer",
-      "Seksuelle funksjonsforstyrrelser"
+      "Søvnløshet",
+      "Nedsatt libido eller erektil dysfunksjon"
     ],
     "note": "",
     "contexts": []
@@ -956,7 +956,7 @@ const records=[
       "Lavt kalium",
       "Tynnere hud",
       "Muskelatrofi",
-      "Humørendringer, depresjon eller psykose"
+      "Eufori, depresjon eller kortikosteroidutløst psykose"
     ],
     "note": "Risikoen avhenger blant annet av dose og behandlingsvarighet. Økt blodsukker og osteoporose er omtalt uten kjent frekvens i denne preparatomtalen og inngår derfor ikke i frekvensgruppen over.",
     "contexts": []

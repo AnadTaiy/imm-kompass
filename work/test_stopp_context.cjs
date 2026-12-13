@@ -72,4 +72,15 @@ check('all 133 criteria selectable manually',`stoppManualPicker().includes('Finn
 for(const age of ['',64,65,78,140])check('age selection '+age,`state.profile.age='${age}';stoppReviewCandidates().length>0===${age>=65&&age<140}`);
 // Optional local-only regression input; never serialize case content to the build or logs.
 if(process.argv[2]){context.localCase=JSON.parse(fs.readFileSync(process.argv[2],'utf8'));run(`state=cleanImported(localCase);`);check('attached case no unsupported apixaban review',`!stoppReviewCandidates().some(x=>x.m.atc==='B01AF02')`);console.log('Local case checked; '+run('stoppReviewCandidates().length')+' contextual STOPP review points.');}
+reset();
+for(const [value,recent,status] of [['129','','matched'],['130','','pending'],['140','yes','matched'],['140','no','excluded'],['','no','pending'],['','yes','matched']]){
+ run(`state.clinicalFacts={sodium:'${value}',recentLowSodium:'${recent}'}`);
+ check('STOPP-D6 current and recent sodium',`criterionApplicability(olderCriteria.get('STOPP-D6'),{atc:'N06AB04',form:'Tablett',name:'Citalopram'}).status==='${status}'`);
+}
+reset();meds([{atc:'J01CA04'}]);
+check('no automatic probiotic suggestion',`!startCandidates().some(r=>r.id==='START-F6')`);
+run("state.startChecks['START-F6']=''");
+check('manual probiotic review includes updated guidance',`startPanel().includes('NICE fraråder')`);
+for(const id of ['B3','C1','D6','E1','E3','F6','G2'])check('current advice plus original '+id,`criterionDetail(olderCriteria.get('START-${id}')).includes('Vurdering i dag')&&criterionDetail(olderCriteria.get('START-${id}')).includes('Kriteriet i START versjon 3')`);
+check('infusion unit confirmation',`needsDoseUnitCheck({form:'Infusjonsvæske',dose_entry:'1',doseUnit:'enhet'})&&!needsDoseUnitCheck({form:'Infusjonsvæske',dose_entry:'1',doseUnit:'ml'})&&!needsDoseUnitCheck({form:'Tablett',dose_entry:'1',doseUnit:'enhet'})`);
 console.log('PASS: '+count+' STOPP context, combinations, exclusions, translations and manual-review checks.');

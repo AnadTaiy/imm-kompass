@@ -1,10 +1,10 @@
 /* Local export of the recorded comparison. No network calls or source inference. */
 function comparisonExportData(){
- const sources=comparisonSources();
+ const sources=[...comparisonSources(),...(state.meds.some(m=>m.entryDose)?[{type:'Dosegrunnlag',name:'Hurtigregistrering',quickEntry:true}]:[])];
  const cell=(o,m)=>[o.dose.trim()?(IMMDose.parse(o.dose,m.doseUnit||IMMDose.inferUnit(m.form)).code||o.dose):'Ikke registrert',initiativeLabel(o.initiative),o.comment].filter(Boolean).join('\n');
  return {date:new Intl.DateTimeFormat('nb-NO',{day:'2-digit',month:'2-digit',year:'numeric',timeZone:'Europe/Oslo'}).format(new Date()),patientNumber:String(state.profile?.patientNumber||''),headers:['Legemiddel',...sources.map(s=>[sourceLabel(s),s.date].filter(Boolean).join('\n')),reporterLabel()],rows:state.meds.map(m=>[
   [m.name,m.indication?'Indikasjon: '+m.indication:'',m.schedule?'Bruksmønster: '+m.schedule:''].filter(Boolean).join('\n'),
-  ...sources.map(s=>cell(observation(m.observations?.[s.id]),m)),cell(actualUse(m),m)
+  ...sources.map(s=>cell(s.quickEntry?{dose:m.entryDose||'',comment:[m.entryBasis==='actual'?'Registrert som pasient-/pårørendeopplysning':m.entryBasis==='list'?'Oppgitt legemiddelliste – faktisk bruk ikke bekreftet':'Uavklart doseringskilde – faktisk bruk ikke bekreftet',m.entryComment].filter(Boolean).join(' · ')}:observation(m.observations?.[s.id]),m)),cell(actualUse(m),m)
  ])};
 }
 function comparisonExportSections(data){

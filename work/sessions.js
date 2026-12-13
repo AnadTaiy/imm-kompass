@@ -10,7 +10,7 @@ function rememberEdit(event){
  if(event.type==='click'&&!a)return;
  if(event.type==='focusin'||event.type==='click'||event.type==='submit'||t!==undoTarget){
   undoGroup={};undoTarget=t;
-  const labels={'confirm-remove-med':'Legemiddel fjernet','confirm-remove-lrp':'LRP fjernet','confirm-remove-source':'Kilde fjernet','patient-diagnosis-remove':'Diagnose fjernet','save-review-name':'Navn endret','lrp-up':'LRP flyttet','lrp-down':'LRP flyttet','discard-draft':'Kladd fjernet','add-source':'Kilde lagt til'};
+  const labels={'confirm-remove-med':'Legemiddel fjernet','confirm-remove-lrp':'LRP fjernet','confirm-remove-source':'Kilde fjernet','patient-diagnosis-remove':'Diagnose fjernet','save-review-name':'Navn endret','lrp-up':'LRP flyttet','lrp-down':'LRP flyttet','confirm-lrp-move':'LRP flyttet og prioritet endret','discard-draft':'Kladd fjernet','add-source':'Kilde lagt til'};
   undoLabel=labels[a]||(event.type==='submit'?(t.id==='med-form'?'Legemiddel lagret':'LRP lagret'):'Endring');
  }
 }
@@ -67,7 +67,7 @@ function persistCurrent(){
   dirty=false;saveError='';updateSaveStatus();return true;
  }catch(error){dirty=true;storageError(error);return false;}
 }
-function markChanged(){if(resourceOnly)return;syncRenal();captureUndo();dirty=true;persistCurrent();if(typeof refreshWorkStatus==='function')refreshWorkStatus();}
+function markChanged(){if(resourceOnly)return;syncRenal();captureUndo();dirty=true;persistCurrent();if(typeof refreshWorkStatus==='function')refreshWorkStatus();if(typeof scheduleControlRefresh==='function')scheduleControlRefresh();}
 function updateSaveStatus(){
  const el=$('#save-status');if(!el||resourceOnly)return;
  el.className=`save-status ${saveError?'save-failed':''}`;
@@ -80,7 +80,7 @@ function restoreReview(record){
  syncRenal();drafts=cleanDrafts(record.drafts);
  activeReview=record;dirty=false;saveError='';
  page=navItems.some(x=>x[0]===record.page)?record.page:'workspace';if(page==='lrp')page='workspace';
- step=[1,2,3].includes(record.step)?record.step:1;
+ step=record.page==='journal'||record.page==='lrp'||record.step===3?2:record.step===2?2:1;
  try{reviewStore.select(record.id);}catch{}
  resetUndo();
 }

@@ -35,7 +35,7 @@ const paths={
   close:'<path d="m6 6 12 12M6 18 18 6"/>'
 };
 const icon=n=>`<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">${paths[n]||paths.file}</svg>`;
-const navItems=[['sessions','Gjennomganger','folder'],['workspace','Arbeidsflate','clipboard'],['library','Kildebibliotek','book'],['renal','Dosering og nyrefunksjon','calc'],['lrp','LRP og tiltak','check'],['journal','Journalskriving','file'],['discharge','Utskrivning','file'],['codes','Kodeverk','book']];
+const navItems=[['sessions','Gjennomganger','folder'],['workspace','Pasientoversikt','clipboard'],['library','Kildebibliotek','book'],['renal','Dosering og nyrefunksjon','calc'],['lrp','LRP og tiltak','check'],['discharge','Utskrivning','file'],['codes','Kodeverk','book']];
 const REVIEW=[
  {title:'Monitorering og TDM',cat:'Monitorering og TDM',questions:['Er nødvendig effekt- og sikkerhetsmonitorering utført og fulgt opp?','Vurder TDM ved blant annet litium, digoksin, aminoglykosider, vankomycin, antiepileptika og immunsuppressiva.','Noter siste dose, prøvetidspunkt, resultat, målområde og plan for ny kontroll. Vurder farmakogenetikk når relevant.'],source:'Prosedyre D56621, side 3; forelesning, side 23.'},
  {title:'Bivirkninger og symptomer',cat:'Bivirkninger',questions:['Kan nye symptomer, fall eller endrede laboratorieverdier skyldes et legemiddel?','Vurder tidsforløp, doseendring, interaksjoner og alternative forklaringer. Unngå forskrivningskaskader.','Beskriv mistenkt legemiddel og funn; avklar tiltak, videre observasjon og eventuell bivirkningsmelding.'],source:'Prosedyre D56621, side 3–4 og 6.'},
@@ -50,14 +50,14 @@ const REVIEW=[
 ];
 const LMS_CHECKS=['Pasient/pårørende intervjuet om faktisk bruk','Liste kontrollert mot aktuelle kilder og datoer','Reseptfrie midler, kosttilskudd og naturmidler avklart','Behovsmedisin, kurer og legemidler som ikke tas daglig avklart','Inhalatorer, øyedråper, plaster, kremer og injeksjoner avklart','CAVE, reaksjonstype, etterlevelse og håndtering kartlagt','Uoverensstemmelser avklart eller dokumentert med ansvarlig'];
 const DISCHARGE_CHECKS=['Legemiddellisten samstemt på nytt ved utskrivning','Nye, endrede, pauserte og seponerte legemidler forklart med begrunnelse','Pasient/pårørende har fått oppdatert skriftlig liste','Forståelse kontrollert: pasienten forklarer bruken med egne ord','Resepter, utlevering og eventuell multidose/dosett avklart','Fastlege/kommune og andre relevante mottakere informert','Kontrollprøver og videre tiltak avtalt med ansvarlig og tidspunkt'];
-const profileBlank=()=>({...bpBlank(),...treatmentTargetBlank(),...renalDoseBlank(),endOfLife:'',frailAdl:'',frailIrreversible:'',frailPrognosis:'',adherenceBarriers:'',adherenceSupport:'',patientNumber:'',gfr:'',cyp:'',journalInfo:'',sensory:false,cognition:false,language:false,substances:false,age:'',weight:'',height:'',egfr:'',egfrMode:'auto',egfrMethod:'',sex:'',creatinine:'',scrUnit:'umol',cystatin:'',stability:'',cgWeightType:'',cgWeight:'',fall:false,frail:false,sonde:false,dialysis:false,pregnant:false,liver:false,goals:'',reason:'',diagnoses:'',cave:'',support:'',symptoms:'',labs:'',potassium:'',sodium:'',headacheDays:''});
+const profileBlank=()=>({...bpBlank(),...treatmentTargetBlank(),...diagnosisMeasurementBlank(),...treatmentContextBlank(),...renalDoseBlank(),endOfLife:'',frailAdl:'',frailIrreversible:'',frailPrognosis:'',adherenceBarriers:'',adherenceSupport:'',patientNumber:'',gfr:'',cyp:'',journalInfo:'',sensory:false,cognition:false,language:false,substances:false,age:'',weight:'',height:'',egfr:'',egfrMode:'auto',egfrMethod:'',sex:'',creatinine:'',scrUnit:'umol',cystatin:'',stability:'',cgWeightType:'',cgWeight:'',fall:false,frail:false,sonde:false,dialysis:false,pregnant:false,liver:false,goals:'',reason:'',diagnoses:'',cave:'',support:'',symptoms:'',labs:'',potassium:'',sodium:'',headacheDays:'',ecgStatus:''});
 const blank=()=>newWorkflowState();
 let state=blank(),dirty=false,page='workspace',step=1;
 let filters={q:'',cat:'',tags:[],mode:'any',fav:false,pediatric:false,access:''};
 let auditFilter={q:'',status:''};
 let favorites=new Set();try{favorites=new Set(JSON.parse(localStorage.getItem('imm-favorites-v1')||'[]'));}catch{}
 const tagLabels={seponering:'Seponering',alder:'Alder / eldre',vekt:'Vekt',nyre:'Nyrefunksjon',lever:'Lever',fall:'Fall',sonde:'Sonde / svelg',graviditet:'Graviditet / amming'};
-const get=(path)=>path.split('.').reduce((v,k)=>v?.[k],state);
+const get=(path)=>path.startsWith('renal.')?renalProfile()[path.slice(6)]:path.split('.').reduce((v,k)=>v?.[k],state);
 function set(path,value){const keys=path.split('.');let obj=state;keys.slice(0,-1).forEach(k=>obj=obj[k]);obj[keys.at(-1)]=value;markChanged();}
 function field(label,path,type='text',hint='',opts={}){
  const value=get(path);const attrs=`data-bind="${esc(path)}" ${opts.inputmode?'inputmode="'+esc(opts.inputmode)+'"':''} ${opts.required?'required':''} ${opts.maxlength?'maxlength="'+opts.maxlength+'"':''}`;
@@ -74,7 +74,7 @@ function contextPanel(){
 }
 function contextAlerts(){
  const p=state.profile,items=[];
- if(p.age&&IMMCalc.number(p.age)<18)items.push('Arbeidsflaten er rettet mot voksne. CKD-EPI vises fra 18 år; Cockcroft–Gault fra 16 år.');
+ if(p.age&&IMMCalc.number(p.age)<18)items.push('Arbeidsflaten er rettet mot voksne. CKD-EPI og Cockcroft–Gault vises fra 18 år.');
  if(IMMCalc.number(p.age)>=65||p.frail)items.push('Vurder antikolinerg belastning, behandlingsbyrde og pasientens mål. Se kilder for eldre og skrøpelighet.');
  if(p.fall)items.push('Vurder sedasjon, ortostase og samlet legemiddelbelastning. Se STOPPFall.');
  if(p.sonde)items.push('Kontroller hvert preparat for knusing, formulering og egnethet ved sonde.');
@@ -90,24 +90,55 @@ const calcSources={
  sps:'https://sps.nhs.uk/articles/calculating-kidney-function/'
 };
 function renderRenal(){
- const p=state.profile;
- return heading('Nyrekalkulator','Beregn CrCl med alder, kjønn, vekt og kreatinin. Høyde og cystatin C er ikke nødvendig ved bruk av faktisk vekt.')+`<div class="split sectiongap"><section class="panel"><div class="panelhead"><h2>CrCl · Cockcroft–Gault</h2></div><div class="panelbody"><div class="formgrid">${field('Alder (år)','profile.age','decimal')}${field('Kjønn i formelen','profile.sex','select','',{options:[['','Velg kjønn'],['female','Kvinne'],['male','Mann']]})}${field('Faktisk vekt (kg)','profile.weight','decimal')}${creatinineField()}${field('Nyrefunksjonens stabilitet','profile.stability','select','Standardformlene forutsetter stabil nyrefunksjon.',{full:true,options:[['','Ikke avklart'],['stable','Vurdert som stabil'],['unstable','Akutt / skiftende nyrefunksjon']]})}</div>${toggle('Dialyse','profile.dialysis')}${toggle('Graviditet','profile.pregnant')}<button class="primary sectiongap" data-action="renal-actual-weight">Beregn CrCl med faktisk vekt</button><p class="hint sectiongap">Resultatet oppdateres når du endrer inndata. Annet vektgrunnlag kan velges under «Flere valg».</p></div></section><section class="panel"><div class="panelhead"><h2>Estimert kreatininclearance</h2></div><div class="panelbody" id="renal-results" aria-live="polite">${renalResults()}</div></section></div>
-<details class="panel sectiongap" ${(p.cgWeightType&&p.cgWeightType!=='actual')||p.height||p.cystatin||p.labEgfr?'open':''}><summary class="panelhead"><h2>Flere valg: vektgrunnlag, høyde og eGFR</h2><span aria-hidden="true">${icon('chevronDown')}</span></summary><div class="panelbody"><h3>Vekt i Cockcroft–Gault</h3><p class="smalltext muted">Velg vektgrunnlaget som preparatomtalen eller lokal prosedyre anbefaler. Valget kan endre CrCl vesentlig.</p><div class="formgrid sectiongap">${field('Vektgrunnlag','profile.cgWeightType','select','',{options:[['','Velg vektgrunnlag'],['actual','Faktisk kroppsvekt'],['ousIdeal','Beregnet idealvekt · OUS'],['ousAdjusted','Beregnet justert vekt · OUS'],['ideal','Idealvekt – oppgitt av deg'],['adjusted','Justert vekt – oppgitt av deg'],['other','Annen begrunnet vekt']]})}${field('Valgt beregningsvekt (kg)','profile.cgWeight','decimal','Kun ved idealvekt, justert vekt eller annen vekt oppgitt av deg.')}${field('Høyde (cm)','profile.height','decimal','For beregnet ideal-/justert vekt og kroppsoverflate.')}${field('Cystatin C (mg/L)','profile.cystatin','decimal','For eGFRcys og eGFRcr-cys. Ikke nødvendig for CrCl.')}</div><button class="textlink smalltext sectiongap" data-action="convert-body">Har du vekt i lb eller høyde i tommer? Konverter ${icon('arrow')}</button>${renalWeightHelp()}<hr class="divider">${renalLabPanel()}<hr class="divider"><h3>eGFR og kroppsoverflate</h3><div id="renal-other-results" aria-live="polite">${renalOtherResults()}</div><p class="smalltext muted sectiongap">Bruk standardiserte prøver: kreatinin sporbar til IDMS og cystatin C til IFCC. Cystatin C og kreatinin påvirkes også av andre forhold enn GFR.</p></div></details>
-<details class="sectiongap" ${p.doseDrug||p.doseMetric?'open':''}><summary>Legemiddel og dosekilder</summary>${renalDosePanel()}</details><details class="panel sectiongap"><summary class="panelhead"><h2>Formler, versjoner og begrensninger</h2><span aria-hidden="true">${icon('chevronDown')}</span></summary><div class="panelbody"><button class="small" data-action="calibration">Sammenligningstest med UpToDate</button><p>Full presisjon brukes internt. Resultater vises med én desimal; kroppsoverflate med to. Dette uttrykker beregningspresisjon, ikke målepresisjon.</p><ul class="bulletlist"><li><strong>eGFRcr, CKD-EPI 2021:</strong> 142 × min(SCr/κ,1)<sup>α</sup> × max(SCr/κ,1)<sup>−1,200</sup> × 0,9938<sup>alder</sup> × 1,012 ved female. κ = 0,7/0,9 og α = −0,241/−0,302 (female/male).</li><li><strong>eGFRcr-cys, CKD-EPI 2021:</strong> 135 × min(SCr/κ,1)<sup>α</sup> × max(SCr/κ,1)<sup>−0,544</sup> × min(Scys/0,8,1)<sup>−0,323</sup> × max(Scys/0,8,1)<sup>−0,778</sup> × 0,9961<sup>alder</sup> × 0,963 ved female. α = −0,219/−0,144.</li><li><strong>eGFRcys, CKD-EPI 2012:</strong> 133 × min(Scys/0,8,1)<sup>−0,499</sup> × max(Scys/0,8,1)<sup>−1,328</sup> × 0,996<sup>alder</sup> × 0,932 ved female.</li><li><strong>CrCl, Cockcroft–Gault:</strong> (140 − alder) × valgt vekt / (72 × SCr), × 0,85 ved female. SCr i mg/dL, vekt i kg. Ingen oppjustering av lavt kreatinin.</li><li><strong>Mosteller BSA:</strong> √(høyde × faktisk vekt / 3600). <strong>Absolutt eGFR:</strong> indeksert eGFR × BSA / 1,73. Dette er fortsatt estimert GFR, ikke CrCl.</li></ul><p class="smalltext">CKD-EPI: fra 18 år. Cockcroft–Gault: fra 16 år. Øvre teknisk aldersgrense her er under 140 år, ikke en dokumentert valideringsgrense. Standardestimatene forutsetter stabil nyrefunksjon. Ett resultat diagnostiserer ikke kronisk nyresykdom. Lav muskelmasse, ekstrem kroppsstørrelse og resultater nær dosegrenser kan kreve et bedre nyrefunksjonsgrunnlag. Kombinert kreatinin/cystatin C gir ofte bedre estimat, men valg av metode må vurderes klinisk.</p><p class="smalltext sectiongap">Referansetester: ${external('https://www.tuftsmedicine.org/sites/default/files/2023-06/Implementation-of-2021-CKD-EPI-Equations%20-8%20Dec-21.pdf','CKD-EPI/Tufts – 16 kontrolltilfeller')}. Formler: ${external(calcSources.niddk,'NIDDK – eGFR for voksne')} · ${external('https://www.kidney.org/sites/default/files/441-8491_2202_faqs_aboutgfr_v5.pdf','NKF – GFR og Cockcroft–Gault')} · ${external(calcSources.dosing,'NIDDK – legemiddeldosering og BSA')} · ${external(calcSources.sps,'NHS SPS – metode og vektgrunnlag')}</p></div></details>`+footer();
+ const p=renalProfile();
+ return heading('Nyrekalkulator','Ved dosering følger du nyremålet og enheten i preparatomtalen.')+`
+  <div class="renal-tools"><p class="hint">${renalDraft?.empty?'Tomt utgangspunkt.':'Kopi fra pasientoversikten.'} Endringer her forkastes når du forlater kalkulatoren.</p>
+ <div class="actions"><button class="small" data-action="renal-clear">Tøm kalkulator</button><button class="small" data-action="renal-reload">Hent fra pasientoversikt</button><button class="small primary" data-action="renal-preview">Overfør til pasientoversikt</button></div></div>
+ <div class="split sectiongap renal-calculator">
+ <section class="panel"><div class="panelhead"><h2>Pasientopplysninger</h2></div><div class="panelbody">
+ <div class="formgrid">${field('Alder (år)','renal.age','decimal')}${field('Kjønn i formelen','renal.sex','select','',{options:[['','Velg kjønn'],['female','Kvinne'],['male','Mann']]})}
+ ${field('Faktisk vekt (kg)','renal.weight','decimal')}${field('Høyde (cm)','renal.height','decimal')}
+ ${creatinineField('renal')}${field('Nyrefunksjon','renal.stability','select','',{options:[['','Ikke avklart'],['stable','Vurdert som stabil'],['unstable','Akutt / skiftende']]})}</div>
+ <div class="formgrid">${toggle('Dialyse','renal.dialysis')}${pregnancyField('renal')}</div>
+ <p class="hint">Høyde og faktisk vekt trengs for absolutt eGFR. CrCl med faktisk vekt krever ikke høyde.</p>
+ <details class="sectiongap renal-egfr" ${p.cystatin?'open':''}><summary>Cystatin C (valgfritt)</summary>
+ <p class="hint sectiongap">Aktuelt når kreatinin kan gi et usikkert estimat, for eksempel ved lav muskelmasse. CKD-EPI kombinerer prøvene når begge er oppgitt. MDRD og CrCl bruker ikke cystatin C. ${external(RENAL_GUIDES.cystatin,'Metodebok')}</p>
+ ${field('Cystatin C (mg/L)','renal.cystatin','decimal')}<div id="renal-other-results">${renalOtherResults()}</div></details>
+ ${renalLabPanel()}
+ <button class="textlink smalltext sectiongap" data-action="renal-reference">Nyrefunksjon – tolkningsstøtte</button>
+ </div></section>
+ <div class="stack">
+ <section class="panel"><div class="panelhead"><h2>eGFR</h2>
+ <div class="renal-switch" role="group" aria-label="Vis eGFR som">
+ <label><input type="radio" name="renal-display" value="absolute" ${renalDraft?.display!=='indexed'?'checked':''}>Absolutt</label>
+ <label><input type="radio" name="renal-display" value="indexed" ${renalDraft?.display==='indexed'?'checked':''}>Normalisert</label></div></div>
+ <div class="panelbody">
+ <div class="formgrid"> <label class="field">Beregningsmetode<select id="renal-method">${['manual','lab'].includes(p.egfrMode)?'<option value="review">Hentet eGFR</option>':''}<option value="ckd" ${renalDraft?.method==='ckd'?'selected':''}>CKD-EPI</option><option value="mdrd" ${renalDraft?.method==='mdrd'?'selected':''}>MDRD (IDMS)</option></select></label>
+ <div id="renal-area-choice" ${renalDraft?.display==='indexed'?'hidden':''}>${field('Kroppsoverflate','renal.bsaMethod','select','',{options:[['dubois','Du Bois'],['mosteller','Mosteller']]})}</div></div>
+ <div id="renal-egfr-result" aria-live="polite">${renalEgfrResult(renalDraft?.method,renalDraft?.display)}</div>
+ </div></section>
+ <section class="panel"><div class="panelhead"><h2>CrCl · Cockcroft–Gault</h2></div><div class="panelbody">
+ <button class="small" data-action="renal-actual-weight">Beregn CrCl med faktisk vekt</button>
+ <details class="sectiongap renal-weight-options" ${p.cgWeightType&&p.cgWeightType!=='actual'?'open':''}><summary>Annet vektgrunnlag for CrCl</summary>
+ <div class="formgrid sectiongap">${field('Vektgrunnlag','renal.cgWeightType','select','',{full:true,options:[['','Velg vektgrunnlag'],['actual','Faktisk kroppsvekt'],['ousIdeal','Beregnet idealvekt · OUS'],['ousAdjusted','Beregnet justert vekt · OUS'],['ideal','Idealvekt – oppgitt av deg'],['adjusted','Justert vekt – oppgitt av deg'],['other','Annen begrunnet vekt']]})}${field('Valgt beregningsvekt (kg)','renal.cgWeight','decimal','Bare ved vekt oppgitt av deg.')}</div>${renalWeightHelp()}</details>
+ <div id="renal-results" aria-live="polite">${renalResults()}</div></div></section></div></div>
+ <details class="panel sectiongap renal-dose-step" ${p.doseDrug||p.doseMetric?'open':''}><summary class="panelhead"><h2>Legemiddel og dosekilder</h2><span aria-hidden="true">${icon('chevronDown')}</span></summary><div class="panelbody">${renalDosePanel()}</div></details>`+footer();
 }
 const fmt=(v,d=1)=>v===null||!Number.isFinite(v)?'—':v.toLocaleString('nb-NO',{minimumFractionDigits:d,maximumFractionDigits:d});
 function renalResults(){
- const p=state.profile,r=IMMCalc.evaluate(p),v=r.values.cg;
+ const p=renalProfile(),r=IMMCalc.evaluate(p),v=r.values.cg;
  const weights={actual:'Faktisk kroppsvekt',ideal:'Oppgitt idealvekt',adjusted:'Oppgitt justert vekt',other:'Annen begrunnet vekt',ousIdeal:'Beregnet idealvekt (OUS)',ousAdjusted:'Beregnet justert vekt (OUS)'};
- const missing=[];
+ const missing=[...r.messages,...r.warnings];
  if(!p.creatinine)missing.push('Oppgi kreatinin.');
- if(!p.cgWeightType)missing.push('Velg «Beregn CrCl med faktisk vekt», eller velg et annet vektgrunnlag under «Flere valg».');
- return `<div class="metric"><span>CrCl · Cockcroft–Gault</span><strong data-result="cg">${fmt(v)}${renalBadge(v,'cg')}</strong><span>ml/min</span></div><p class="smalltext sectiongap">Vektgrunnlag: <strong>${esc(weights[p.cgWeightType]||'Ikke valgt')}${r.cgWeight>0?' · '+fmt(r.cgWeight)+' kg':''}</strong></p>${[...r.messages,...missing].length?`<div class="notice sectiongap">${[...r.messages,...missing].map(esc).join('<br>')}</div>`:''}${r.warnings?.length?`<p class="notice info sectiongap">${r.warnings.map(esc).join('<br>')}</p>`:''}<p class="hint sectiongap">CrCl vises fra 16 år. Vektgrunnlaget må vurderes ved avvikende kroppsbygning. CrCl og eGFR er ulike estimater; kontroller mål og enhet i doseringskilden.</p>`;
+ if(!p.cgWeightType)missing.push('Velg «Beregn CrCl med faktisk vekt» eller et annet vektgrunnlag.');
+ return `${v!==null?`<p class="smalltext sectiongap">${esc(weights[p.cgWeightType])} · ${fmt(r.cgWeight)} kg</p>`:''}
+ ${renalCgFormula(p,r)}
+ ${missing.length?`<p class="hint sectiongap">${missing.map(esc).join(' ')}</p>`:''}`;
 }
 function renalOtherResults(){
- const r=IMMCalc.evaluate(state.profile),v=r.values;
- const cards=[['cr','eGFRcr','CKD-EPI 2021'],['combined','eGFRcr-cys','CKD-EPI 2021'],['cys','eGFRcys','CKD-EPI 2012']];
- return `${renalTransfer()}${r.warnings?.length?`<div class="notice info">${r.warnings.map(esc).join('<br>')}</div>`:''}${r.messages.length?`<div class="notice">${r.messages.map(esc).join('<br>')}</div>`:''}<div class="metricrow">${cards.map(([k,t,method])=>`<div class="metric"><span>${t} · ${method}</span><strong data-result="${k}">${fmt(v[k])}${renalBadge(v[k],k==='cg'?'cg':'egfr')}</strong><span>${k==='cg'?'ml/min':'ml/min/1,73 m²'}</span>${k!=='cg'&&v[k]!==null&&v.bsa?`<p class="smalltext">Absolutt: <b>${fmt(v[k]*v.bsa/1.73)}</b> ml/min</p>`:''}</div>`).join('')}</div><p class="smalltext muted">Kroppsoverflate (Mosteller): <b>${fmt(v.bsa,2)} m²</b><br>CrCl-vekt: ${state.profile.cgWeightType?esc({actual:'Faktisk',ideal:'Idealvekt',adjusted:'Justert',other:'Annen',ousIdeal:'Beregnet idealvekt (OUS)',ousAdjusted:'Beregnet justert vekt (OUS)'}[state.profile.cgWeightType]):'Ikke valgt'}${r.cgWeight>0?' · '+fmt(r.cgWeight)+' kg':''}</p>${r.valid&&!v.cr&&!v.cys&&!v.cg?'<p class="notice info sectiongap">Oppgi kreatinin og/eller cystatin C for eGFR. CrCl krever også valgt vektgrunnlag.</p>':''}<div class="notice info sectiongap">Indeksert eGFR, absolutt eGFR og CrCl må ikke byttes om. Kontroller mål og enhet i aktuell doseringskilde.</div>`;
+ const v=IMMCalc.evaluate(renalProfile()).values;
+ return [['cr','Kreatinin'],['combined','Begge prøver'],['cys','Cystatin C']].filter(([k])=>v[k]!==null)
+  .map(([k,label])=>`<p class="smalltext">${label} · <strong data-result="${k}">${fmt(v[k])}</strong> ml/min/1,73 m² ${renalBadge(v[k])}</p>`).join('');
 }
 function renderLrp(){
  const sorted=[...state.lrps].sort((a,b)=>({high:0,medium:1,low:2}[a.priority]-{high:0,medium:1,low:2}[b.priority]));
@@ -134,7 +165,7 @@ function modalField(label,name,value='',type='text',options=[]){
 function noteText(){
  const p=state.profile,r=IMMCalc.evaluate(p),v=r.values;
  const checkLines=(list,sel)=>list.map((x,i)=>`${sel.includes(i)?'[x]':'[ ]'} ${x}`).join('\n');
- return `IMM – ARBEIDSNOTAT\nUtkast til faglig vurdering – må kontrolleres og dokumenteres i godkjent journal.\n\nPASIENTENS MÅL OG FORUTSETNINGER\nPasientnummer: ${p.patientNumber||'Ikke angitt'} | Kjønn: ${p.sex}\nAktuelt fra journal: ${p.journalInfo}\nGFR: ${p.gfr} | CYP-test: ${p.cyp}\nBistand: ${state.lms.supportChecks.map(i=>SUPPORT[i]).join(", ")}\nSærskilte hensyn: ${[["sensory","Hørsel/syn"],["cognition","Kognisjon"],["language","Språk/tolk"],["substances","Rus/røyk/alkohol"],["fall","Fall"],["frail","Skrøpelighet"],["sonde","Sonde/svelging"],["dialysis","Dialyse"],["liver","Leversykdom"],["pregnant","Graviditet"]].filter(([k])=>p[k]).map(([,v])=>v).join(", ")}\nMål: ${p.goals||'Ikke angitt'}\nBakgrunn: ${p.reason||'Ikke angitt'}\nDiagnoser: ${p.diagnoses||'Ikke angitt'}\nCAVE: ${p.cave||'Ikke angitt'}\nBistand/funksjon: ${p.support||'Ikke angitt'}\nSymptomer/funn: ${p.symptoms||'Ikke angitt'}\nLab/EKG: ${p.labs||'Ikke angitt'}\nAlder: ${p.age||'—'} år | Vekt: ${p.weight||'—'} kg | Høyde: ${p.height||'—'} cm\neGFR i gjennomgangen: ${p.egfr||'—'} ml/min/1,73 m²\n\nSAMSTEMMING\nBekreftet: ${state.lms.confirmed?'Ja':'Nei'}\nKilder/dato: ${state.lms.sourceList.map(s=>[sourceLabel(s),s.date,s.note].filter(Boolean).join(" · ")).join("; ")}\nTidligere kildenotat: ${state.lms.sources||'Ikke angitt'}\nUoverensstemmelser: ${state.lms.discrepancies||'Ikke angitt'}\n${checkLines(LMS_CHECKS,state.lms.checks)}\n${INTERVIEW.map((x,i)=>i===8&&p.sex!=='male'?'':`${state.lms.interview.includes(i)?'[x]':'[ ]'} ${x}`).filter(Boolean).join('\n')}\nSamtalenotat: ${state.lms.notes}\nEtterlevelse – barrierer: ${p.adherenceBarriers||'Ikke angitt'}\nEtterlevelse – støtte: ${p.adherenceSupport||'Ikke angitt'}\n\nLEGEMIDLER\n${state.meds.length?state.meds.map(m=>`${m.name} | ${m.form} | ${doseText(actualUse(m).dose,m)} | ${m.schedule}\nATC: ${m.atc||"—"} | Virkestoff: ${(m.ingredients||"").replace(/\n/g,", ")}\n${comparisonSources().map(s=>`${sourceLabel(s)}: ${doseText(observation(m.observations?.[s.id]).dose,m)||"Ikke registrert"} ${observation(m.observations?.[s.id]).comment}`).join("\n")}\n${reporterLabel()}: ${doseText(actualUse(m).dose,m)} ${actualUse(m).comment}\nAvklaring: ${m.reconciliation||"—"} | ${m.resolution||"—"}\nIndikasjon: ${m.indication||'—'} | Kilde: ${m.source||'—'}\nUtskrivning: ${m.status} | ${m.change||'—'}`).join('\n\n'):'Ingen registrert.'}\n\nNYREFUNKSJON – BEREGNET ESTIMAT\nKreatinin: ${p.creatinine||'—'} ${p.scrUnit==='umol'?'µmol/L':'mg/dL'} | Cystatin C: ${p.cystatin||'—'} mg/L\nKoeffisient: ${p.sex||'Ikke valgt'} | Stabilitet: ${p.stability||'Ikke avklart'}\n${r.valid?`eGFRcr (2021): ${fmt(v.cr)} ml/min/1,73 m²\neGFRcr-cys (2021): ${fmt(v.combined)} ml/min/1,73 m²\neGFRcys (2012): ${fmt(v.cys)} ml/min/1,73 m²\nCrCl (Cockcroft–Gault): ${fmt(v.cg)} ml/min; vektgrunnlag ${p.cgWeightType||'—'}, ${fmt(r.cgWeight)} kg\nBSA (Mosteller): ${fmt(v.bsa,2)} m²${v.bsa?`\nAbsolutt eGFRcr: ${fmt(v.cr===null?null:v.cr*v.bsa/1.73)} ml/min\nAbsolutt eGFRcr-cys: ${fmt(v.combined===null?null:v.combined*v.bsa/1.73)} ml/min\nAbsolutt eGFRcys: ${fmt(v.cys===null?null:v.cys*v.bsa/1.73)} ml/min`:''}`:r.messages.join('\n')}\nIngen doseringsanbefaling utledes automatisk.\n\nTI VURDERINGSOMRÅDER\n${REVIEW.map((q,i)=>`${state.review[i].checked?'[x]':'[ ]'} ${q.title}\n${state.review[i].note||'Ingen vurdering notert.'}\n${(REVIEW_SUB[i]||[]).filter((_,j)=>state.review[i].sub.includes(j)).join('; ')}`).join('\n\n')}\n\nPRIORITERTE LRP OG TILTAK\n${orderedLrps().map((l,i)=>`${i+1}. ${l.drug||REVIEW[+l.type]?.title} – ${l.kind}, ${{high:'høy',medium:'middels',low:'lav'}[l.priority]} prioritet\nProblem: ${l.problem}\nBegrunnelse: ${l.evidence||'Ikke angitt'}\nTiltak: ${l.action||'Ikke angitt'}\nMål/monitorering: ${l.monitor||'Ikke angitt'}\nAnsvarlig: ${l.owner||'Ikke angitt'} | Tidspunkt: ${l.when||'Ikke angitt'}\nStatus: ${l.status} | Resultat: ${l.result||'Ikke angitt'}\nKilde: ${l.source||'Ikke angitt'}`).join('\n\n')||'Ingen registrert.'}\n\nJOURNALUTKAST\n${journalText()}\n\nUTSKRIVNING OG VIDERE OPPFØLGING\n${checkLines(DISCHARGE_CHECKS,state.discharge.checks)}\nMottakere: ${state.discharge.recipient||'Ikke angitt'}\nPasientinformasjon/forståelse: ${state.discharge.education||'Ikke angitt'}\nOppfølgingsplan: ${state.discharge.followup||'Ikke angitt'}\nUavklarte forhold: ${state.discharge.notes||'Ikke angitt'}\n\nGrunnlag: IMM Kompass, versjon 3.0. Datagrunnlag og lenkehistorikk finnes i kildeoversikten.\n`;
+ return `IMM – ARBEIDSNOTAT\nUtkast til faglig vurdering – må kontrolleres og dokumenteres i godkjent journal.\n\nPASIENTENS MÅL OG FORUTSETNINGER\nPasientnummer: ${p.patientNumber||'Ikke angitt'} | Kjønn: ${p.sex}\nAktuelt fra journal: ${p.journalInfo}\nGFR: ${p.gfr} | CYP-test: ${p.cyp}\nBistand: ${state.lms.supportChecks.map(i=>SUPPORT[i]).join(", ")}\nSærskilte hensyn: ${[["sensory","Hørsel/syn"],["cognition","Kognisjon"],["language","Språk/tolk"],["substances","Rus/røyk/alkohol"],["fall","Fall"],["frail","Skrøpelighet"],["sonde","Sonde/svelging"],["dialysis","Dialyse"],["liver","Leversykdom"],["pregnant","Graviditet"]].filter(([k])=>p[k]).map(([,v])=>v).join(", ")}\nMål: ${p.goals||'Ikke angitt'}\nBakgrunn: ${p.reason||'Ikke angitt'}\nDiagnoser: ${[...patientDiagnoses().map(d=>[d.code,d.text].filter(Boolean).join(' ')),p.diagnoses].filter(Boolean).join(', ')||'Ikke angitt'}\nCAVE: ${p.cave||'Ikke angitt'}\nBistand/funksjon: ${p.support||'Ikke angitt'}\nSymptomer/funn: ${p.symptoms||'Ikke angitt'}\nLab/EKG: ${p.labs||'Ikke angitt'}\n${diagnosisMeasurementNote()}Alder: ${p.age||'—'} år | Vekt: ${p.weight||'—'} kg | Høyde: ${p.height||'—'} cm\neGFR i gjennomgangen: ${p.egfr||'—'} ml/min/1,73 m²\n\nSAMSTEMMING\nBekreftet: ${state.lms.confirmed?'Ja':'Nei'}\nKilder/dato: ${state.lms.sourceList.map(s=>[sourceLabel(s),s.date,s.note].filter(Boolean).join(" · ")).join("; ")}\nTidligere kildenotat: ${state.lms.sources||'Ikke angitt'}\nUoverensstemmelser: ${state.lms.discrepancies||'Ikke angitt'}\n${checkLines(LMS_CHECKS,state.lms.checks)}\n${INTERVIEW.map((x,i)=>i===8&&p.sex!=='male'?'':`${state.lms.interview.includes(i)?'[x]':'[ ]'} ${x}`).filter(Boolean).join('\n')}\nSamtalenotat: ${state.lms.notes}\nEtterlevelse – barrierer: ${p.adherenceBarriers||'Ikke angitt'}\nEtterlevelse – støtte: ${p.adherenceSupport||'Ikke angitt'}\n\nLEGEMIDLER\n${state.meds.length?state.meds.map(m=>`${m.name} | ${m.form} | ${doseText(actualUse(m).dose,m)} | ${m.schedule}\nATC: ${m.atc||"—"} | Virkestoff: ${(m.ingredients||"").replace(/\n/g,", ")}\n${comparisonSources().map(s=>`${sourceLabel(s)}: ${doseText(observation(m.observations?.[s.id]).dose,m)||"Ikke registrert"} ${observation(m.observations?.[s.id]).comment}`).join("\n")}\n${m.entryDose?'Hurtigregistrert doseringsgrunnlag ('+(m.entryBasis==='actual'?'pasient/pårørende':m.entryBasis==='list'?'oppgitt liste – faktisk bruk ikke bekreftet':'uavklart kilde')+'): '+doseText(m.entryDose,m)+' '+(m.entryComment||'')+'\n':''}${reporterLabel()}: ${doseText(actualUse(m).dose,m)} ${actualUse(m).comment}\nAvklaring: ${m.reconciliation||"—"} | ${m.resolution||"—"}\nIndikasjon: ${m.indication||'—'} | Kilde: ${m.source||'—'}\nUtskrivning: ${m.status} | ${m.change||'—'}`).join('\n\n'):'Ingen registrert.'}\n\nNYREFUNKSJON – BEREGNET ESTIMAT\nKreatinin: ${p.creatinine||'—'} ${p.scrUnit==='umol'?'µmol/L':'mg/dL'} | Cystatin C: ${p.cystatin||'—'} mg/L\nKoeffisient: ${p.sex||'Ikke valgt'} | Stabilitet: ${p.stability||'Ikke avklart'}\n${r.valid?`eGFRcr (2021): ${fmt(v.cr)} ml/min/1,73 m²\neGFRcr-cys (2021): ${fmt(v.combined)} ml/min/1,73 m²\neGFRcys (2012): ${fmt(v.cys)} ml/min/1,73 m²\nCrCl (Cockcroft–Gault): ${fmt(v.cg)} ml/min; vektgrunnlag ${p.cgWeightType||'—'}, ${fmt(r.cgWeight)} kg\nBSA (${renalAreaName(p)}): ${fmt(v.bsa,2)} m²${v.bsa?`\nAbsolutt eGFRcr: ${fmt(v.cr===null?null:v.cr*v.bsa/1.73)} ml/min\nAbsolutt eGFRcr-cys: ${fmt(v.combined===null?null:v.combined*v.bsa/1.73)} ml/min\nAbsolutt eGFRcys: ${fmt(v.cys===null?null:v.cys*v.bsa/1.73)} ml/min`:''}`:r.messages.join('\n')}\nIngen doseringsanbefaling utledes automatisk.\n\nPRIORITERTE LRP OG TILTAK\n${prioritizedLrpText()||'Ingen registrert.'}\n\nJOURNALUTKAST\n${journalText()}\n\nUTSKRIVNING OG VIDERE OPPFØLGING\n${checkLines(DISCHARGE_CHECKS,state.discharge.checks)}\nMottakere: ${state.discharge.recipient||'Ikke angitt'}\nPasientinformasjon/forståelse: ${state.discharge.education||'Ikke angitt'}\nOppfølgingsplan: ${state.discharge.followup||'Ikke angitt'}\nUavklarte forhold: ${state.discharge.notes||'Ikke angitt'}\n\nGrunnlag: IMM Kompass, versjon 3.0. Datagrunnlag og lenkehistorikk finnes i kildeoversikten.\n`;
 }
 function reportModal(){modal('Samlet arbeidsnotat',`<div class="modalbody"><p class="formintro">Kontroller innholdet før eventuell overføring til godkjent journal.</p><pre class="report">${esc(noteText())}</pre></div>`,`<div class="modalfoot"><button data-action="copy-note">Kopier tekst</button><button data-action="export-text">Last ned</button><button class="primary" data-action="print">Skriv ut</button></div>`);}
 function download(name,content,type='text/plain;charset=utf-8'){
@@ -150,20 +181,10 @@ function institution(){
  const proxy=DATA.audit.find(a=>a.id===72)?.original;
  modal('Tilgang via skole eller arbeidsplass',`<div class="modalbody"><p>Åpne ressursen i nettleseren der du vanligvis er innlogget. Bruk arbeidsplassens/skolens nett, VPN, bibliotekportal eller personlige konto etter din avtale.</p><ul class="bulletlist"><li>${external('https://www.helsebiblioteket.no/innhold/artikler/om-helsebiblioteket/oversikt-over-avtaler-og-tilgang-pa-helsebiblioteket.no','Helsebiblioteket – avtaler og tilgang')}</li><li>${external('https://www.uptodate.com/contents/search','UpToDate – direkte søk')}</li><li>${external('https://kidneydosing.uptodate.com/uptodate','UpToDate Kidney Dosing Tool – direkte inngang')}</li><li>${external('https://www.micromedexsolutions.com/micromedex2/librarian/ssl/true','Micromedex')}</li><li>${external('https://www.new.medicinescomplete.com/log-in/','MedicinesComplete')}</li>${proxy?`<li>${external(proxy,'UiT-proxy for MedicinesComplete (fra originalsamlingen)')}</li>`:''}</ul><p class="smalltext muted">Din konkrete lisens avgjør hvilke moduler du har. Logg inn direkte hos kilden eller gjennom bibliotekportalen.</p></div>`,`<div class="modalfoot"><button class="primary" data-action="close-modal">Lukk</button></div>`);
 }
-function calibration(){
- const cases=DATA.calibration||[];
- modal('Sammenlign med UpToDate',`<div class="modalbody"><p>Bruk samme formelår, koeffisient og enhet. Velg <strong>faktisk vekt</strong> i Cockcroft–Gault for disse testene. Alle er fiktive voksne med stabil nyrefunksjon, uten dialyse eller graviditet.</p><p class="smalltext sectiongap">Tallene er referanseberegninger fra de publiserte formlene. De er ikke målinger eller allerede bekreftede UpToDate-resultater.</p><div class="tablewrap sectiongap"><table class="datatable"><thead><tr><th>Test</th><th>Alder / kjønn</th><th>Kreatinin µmol/L</th><th>Cys mg/L</th><th>kg / cm</th><th>Åpne</th></tr></thead><tbody>${cases.map(c=>`<tr><td>${esc(c.id)}</td><td>${c.age} / ${c.sex==='female'?'K':'M'}</td><td>${c.creatinine}</td><td>${c.cystatin}</td><td>${c.weight} / ${c.height}</td><td><button class="small" data-action="test-case" data-id="${c.id}">Fyll inn</button></td></tr>`).join('')}</tbody></table></div><p class="smalltext sectiongap">«Fyll inn» erstatter kun kalkulatorens inndata. Det overskriver ikke legemidler eller LRP. Bruk gjerne en ny gjennomgang ved testing.</p><p class="smalltext sectiongap">Ved avvik: noter nøyaktig kalkulatornavn, årstall, alle inndata, valgt vekt og viste resultater. Vi retter dokumenterte feil; formlene justeres ikke vilkårlig for å treffe ett resultat.</p></div>`,`<div class="modalfoot"><button data-action="download-calibration">Last ned testsett med resultater</button><button class="primary" data-action="close-modal">Lukk</button></div>`);
-}
-function calibrationText(){
- return 'SAMMENLIGNING MED UPTODATE – FIKTIVE TESTDATA\nFormler: CKD-EPI kreatinin 2021, kreatinin+cystatin C 2021, cystatin C 2012, Cockcroft–Gault.\nStabil nyrefunksjon. CrCl bruker faktisk vekt. Ingen avrunding av kreatinin.\nResultater er beregnet lokalt fra publiserte formler; UpToDate-kolonnene fylles ut av deg.\n\n'+(DATA.calibration||[]).map(c=>{
- const r=IMMCalc.evaluate({...profileBlank(),...c,scrUnit:'umol',stability:'stable',cgWeightType:'actual'}),v=r.values;
- return `TEST ${c.id}\nAlder ${c.age} år, ${c.sex==='female'?'female / kvinne':'male / mann'}, kreatinin ${c.creatinine} µmol/L (= ${r.scrMgDl.toFixed(6)} mg/dL), cystatin C ${c.cystatin} mg/L, vekt ${c.weight} kg, høyde ${c.height} cm.\nVårt eGFRcr: ${fmt(v.cr)} ml/min/1,73 m² | UpToDate: ____\nVårt eGFRcr-cys: ${fmt(v.combined)} ml/min/1,73 m² | UpToDate: ____\nVårt eGFRcys: ${fmt(v.cys)} ml/min/1,73 m² | UpToDate: ____\nVårt CrCl: ${fmt(v.cg)} ml/min | UpToDate: ____\nBSA: ${fmt(v.bsa,4)} m²\nAbsolutt eGFRcr / cr-cys / cys: ${fmt(v.cr*v.bsa/1.73)} / ${fmt(v.combined*v.bsa/1.73)} / ${fmt(v.cys*v.bsa/1.73)} ml/min.\nKommentar/formelår/avrunding/vekt: ____`;
- }).join('\n\n');
-}
 function updateBound(target){
  const path=target.dataset.bind;if(!path)return;
  if(path==='profile.patientNumber')target.value=target.value.replace(/\D/g,'').slice(0,6);
- if(page==='renal'&&state.profile.egfrMode!=='lab'&&['age','sex','creatinine','scrUnit','cystatin','stability','dialysis','pregnant'].some(k=>path==='profile.'+k))state.profile.egfrMode='auto';
+ if(path.startsWith('renal.')){updateRenalDraft(target);return;}
  if(path==='profile.egfr'){state.profile.egfrMode='manual';state.profile.egfrMethod='Manuelt registrert';}
  if(/^meds\.\d+\.reconciliation$/.test(path)&&target.value==='Avklart'){
   const m=state.meds[Number(path.split('.')[1])],d=discrepancy(m);
@@ -175,7 +196,11 @@ function updateBound(target){
    if(old!==null&&old>0){state.profile.creatinine=String(state.profile.scrUnit==='umol'?old/88.4:old*88.4);const e=$('[data-bind="profile.creatinine"]');if(e)e.value=state.profile.creatinine;}
  }
  if(path==='lms.confirmed'&&target.checked&&(!state.lms.sourceList.length||state.meds.some(m=>m.reconciliation!=='Avklart'||discrepancy(m).missing))){target.checked=false;toast('Avklar legemidlene og registrer kilder før du bekrefter samstemmingen.');return;}
+ if(path.startsWith('profile.')&&target.tagName==='SELECT')changeListPlanContext(target,path);
  set(path,target.type==='checkbox'?target.checked:target.value);
+ if(path==='profile.sex'||path==='profile.pregnant'){
+  const box=$('[data-pregnancy]');if(box)box.hidden=state.profile.sex!=='female'&&!state.profile.pregnant;
+ }
  if(path==='profile.sex'){
   if(target.value!=='male'){state.lms.interview=state.lms.interview.filter(i=>i!==8);markChanged();}
   if($('#interview-checks'))$('#interview-checks').innerHTML=interviewChecks();
@@ -189,32 +214,33 @@ function updateBound(target){
  }
  if(path==='lms.reporterId'){for(const m of state.meds)m.reconciliation='Ikke avklart';state.lms.confirmed=false;markChanged();render();}
  if(path.startsWith('meds.')){state.lms.confirmed=false;markChanged();const row=target.closest('tr'),m=state.meds[Number(path.split('.')[1])];row?.classList.toggle('unresolved-row',discrepancy(m).different&&m.reconciliation!=='Avklart');const c=$('[data-bind="lms.confirmed"]');if(c)c.checked=false;}
- if(/^meds\.\d+\.(status|schedule|headacheUseDays|headacheOver3Months)$/.test(path)){refreshRenalMarkers();refreshStart();refreshCha();refreshCriterionCandidates();refreshCascades();refreshLrpSignals();refreshPalliative();refreshBloodPressure();refreshTreatmentTargets();}
- if(path.startsWith('lrps.')&&path.endsWith('.implemented')){const section=target.closest('.journal-entry')?.querySelector('.journal-measure');if(section)section.hidden=!target.checked;}
+ if(/^meds\.\d+\.(status|schedule|headacheUseDays|headacheOver3Months)$/.test(path)){if(/\.(status|schedule)$/.test(path))refreshDiagnosisMeasurements();refreshRenalMarkers();refreshStart();refreshCha();refreshCriterionCandidates();refreshCascades();refreshLrpSignals();refreshPalliative();refreshBloodPressure();refreshTreatmentTargets();refreshBmi();}
+ if(path.startsWith('lrps.')&&path.endsWith('.implemented')){const section=target.closest('.journal-entry,.lrp-work-card')?.querySelector('.journal-measure');if(section)section.hidden=!target.checked;}
  if($('#journal-live'))$('#journal-live').textContent=journalText();
  if(path.startsWith('journal.entries.')&&path.endsWith('.implemented')){
-  const section=target.closest('.journal-entry')?.querySelector('.journal-measure');
+  const section=target.closest('.journal-entry,.lrp-work-card')?.querySelector('.journal-measure');
   if(section)section.hidden=!target.checked;
  }
  if(['profile.age','profile.fall','profile.endOfLife','profile.frailAdl','profile.frailIrreversible','profile.frailPrognosis'].includes(path))refreshOlder();
  if(path.startsWith('clinicalFacts.')){refreshRenalMarkers();refreshStart();refreshCriterionCandidates();}
  if(path.startsWith('chaReview.'))refreshCha();
  if(path.startsWith('profile.')){
-  refreshCascades();refreshLrpSignals();refreshPalliative();refreshBloodPressure();refreshTreatmentTargets();refreshCha();refreshStart();refreshRenalMarkers();refreshCriterionCandidates();
+  refreshMeasurementValues(path);
+  refreshCascades();refreshLrpSignals();refreshPalliative();refreshBloodPressure();refreshTreatmentTargets();refreshBmi();refreshCha();refreshStart();refreshRenalMarkers();refreshCriterionCandidates();
   const ef=$('[data-bind="profile.egfr"]');if(ef&&path!=='profile.egfr')ef.value=state.profile.egfr;
   if($('#egfr-badge'))$('#egfr-badge').innerHTML=renalBadge(state.profile.egfr);
   if($('#egfr-method'))$('#egfr-method').textContent=state.profile.egfrMethod||'Ikke angitt';
   if($('#creatinine-badge'))$('#creatinine-badge').innerHTML=renalBadge(state.profile.creatinine,'creatinine');
 
-  if($('#renal-results'))$('#renal-results').innerHTML=renalResults();
-  if($('#renal-other-results'))$('#renal-other-results').innerHTML=renalOtherResults();
-  refreshRenalDose();
+
+
+
   if($('#context-alerts'))$('#context-alerts').innerHTML=contextAlerts();
  }
 }
 document.addEventListener('click',e=>{
  if(!e.target.closest('[data-action="renal-actual-weight"]'))return;
- const select=$('[data-bind="profile.cgWeightType"]');
+ const select=$('[data-bind="renal.cgWeightType"]');
  if(select){select.value='actual';updateBound(select);}
 });
 document.addEventListener('input',e=>{
@@ -228,13 +254,11 @@ document.addEventListener('compositionend',e=>{if(e.target.id==='resource-search
 document.addEventListener('change',e=>{
  const t=e.target;
  captureDraft(t);
+ if(renalDraft&&(t.name==='renal-display'||t.id==='renal-method')){renalDraft[t.id==='renal-method'?'method':'display']=t.value;refreshRenalEgfr();return;}
  if(t.name==='implemented'&&$('#lrp-measure'))$('#lrp-measure').hidden=!t.checked;
- if(t.dataset.bind)updateBound(t);
- if(t.dataset.review!==undefined){
-  const i=+t.dataset.review;state.review[i].checked=t.checked;markChanged();
-  t.closest('.reviewitem').classList.toggle('done',t.checked);
-  const n=state.review.filter(x=>x.checked).length;$('#review-count').textContent=`${n} av 10 vurdert`;$('#review-progress').value=n;
- }
+ // Text inputs already update on input. Repeating an unchanged profile update
+ // on blur would replace help/result buttons between pointerdown and click.
+ if(t.dataset.bind&&(!t.dataset.bind.startsWith('profile.')&&!t.dataset.bind.startsWith('renal.')||get(t.dataset.bind)!==(t.type==='checkbox'?t.checked:t.value)))updateBound(t);
  if(t.dataset.list){const current=get(t.dataset.list),i=+t.dataset.index;set(t.dataset.list,t.checked?[...new Set([...current,i])]:current.filter(x=>x!==i));}
  if(t.id==='resource-category')filters.cat=t.value;
  if(t.id==='resource-access')filters.access=t.value;
@@ -256,7 +280,7 @@ function importJson(){
   const f=input.files?.[0];if(!f)return;
   try{
    if(f.size>3_000_000)throw Error('Filen er for stor (maks 3 MB).');
-   const raw=JSON.parse(await f.text()),imported=cleanImported(raw,true),importedDrafts=cleanDrafts(raw.drafts);
+   const raw=JSON.parse(await f.text()),prepared=prepareImportedReview(raw),imported=prepared.state,importedDrafts=prepared.drafts;
    modal('Importer som ny gjennomgang?',`<div class="modalbody"><p>Filen inneholder ${imported.meds.length} legemidler og ${imported.lrps.length} LRP og ${imported.journal.entries.filter(e=>e.lrp).length} journalpunkter. Importen opprettes som en egen gjennomgang. Eksisterende gjennomganger beholdes.</p></div>`,`<div class="modalfoot"><button data-action="close-modal">Avbryt</button><button class="primary" id="confirm-import">Importer</button></div>`);
    $('#confirm-import').onclick=()=>{if(startNewReview(imported,importedDrafts))$('#modal').close();};
   }catch(err){toast(`Kunne ikke importere: ${err.message}`);}
@@ -282,6 +306,7 @@ document.addEventListener('click',async e=>{
  if(a==='context-search')contextSearch();
  if(a==='dose-sources'){sourceContext={priority:'dose'};filters={q:'',cat:'',tags:['nyre'],mode:'any',fav:false,pediatric:false,access:''};route('library');}
  if(a==='tag'){const tag=t.dataset.tag;filters.tags=filters.tags.includes(tag)?filters.tags.filter(x=>x!==tag):[...filters.tags,tag];t.classList.toggle('active',filters.tags.includes(tag));t.setAttribute('aria-pressed',String(filters.tags.includes(tag)));$('#resource-results').innerHTML=resourceResults();}
+ if(a==='source-suggest'){filters.q=t.dataset.query;render();}
  if(a==='clear-filters'){filters={q:'',cat:'',tags:[],mode:'any',fav:false,pediatric:false,access:''};render();}
  if(a==='favorite'){
   favorites.has(id)?favorites.delete(id):favorites.add(id);try{localStorage.setItem('imm-favorites-v1',JSON.stringify([...favorites]));}catch{toast('Favoritten beholdes bare i denne fanen. Nettleseren blokkerer lokal lagring.');}
@@ -290,7 +315,7 @@ document.addEventListener('click',async e=>{
  if(a==='add-med')medModal();
  if(a==='edit-med')medModal(id);
  if(a==='remove-med'){state.meds=state.meds.filter(x=>x.id!==id);markChanged();$('#modal').close();render();toast('Legemiddel fjernet.');}
- if(a==='add-lrp')lrpModal('',+(t.dataset.type||0));
+ if(a==='add-lrp')lrpModal('',+(t.dataset.type??9));
  if(a==='edit-lrp')lrpModal(id);
  if(a==='source-lrp'){const r=DATA.resources.find(x=>x.id===id);lrpModal('',(REVIEW.findIndex(x=>x.cat===r.category)<0?9:REVIEW.findIndex(x=>x.cat===r.category)),`${r.title}\n${r.directUrl||r.url}`);}
  if(a==='remove-lrp'){
@@ -316,21 +341,8 @@ document.addEventListener('click',async e=>{
   const r=DATA.resources.find(x=>x.id===id),items=DATA.audit.filter(x=>r.ids.includes(x.id));
   modal('Opprinnelige lenker',`<div class="modalbody">${items.map(x=>`<h3>#${x.id} · ${esc(x.outcome)}</h3><p class="smalltext" style="overflow-wrap:anywhere;margin:8px 0 16px">${isWeb(x.original)?external(x.original,x.original):esc(x.original)}<br>${esc(x.note)}</p>`).join('')}</div>`,`<div class="modalfoot"><button data-action="close-modal">Lukk</button></div>`);
  }
- if(a==='convert-body'){
-  modal('Konverter vekt og høyde',`<div class="modalbody"><p class="formintro">1 lb = 0,45359237 kg. 1 tomme = 2,54 cm. Tomme felt beholdes som de er.</p><div class="formgrid"><label class="field">Vekt (lb)<input id="weight-lb" inputmode="decimal"></label><label class="field">Høyde (tommer)<input id="height-in" inputmode="decimal"></label></div></div>`,`<div class="modalfoot"><button data-action="close-modal">Avbryt</button><button class="primary" data-action="apply-body">Konverter og bruk</button></div>`);
- }
- if(a==='apply-body'){
-  const w=$('#weight-lb').value.trim(),h=$('#height-in').value.trim(),wn=IMMCalc.number(w),hn=IMMCalc.number(h);
-  if((w&&!(wn>0&&wn*.45359237<=1000))||(h&&!(hn>0&&hn*2.54<=300))){toast('Kontroller tallene før konvertering.');return;}
-  if(w)state.profile.weight=String(wn*.45359237);if(h)state.profile.height=String(hn*2.54);
-  markChanged();$('#modal').close();route('renal');toast('Vekt og høyde er omregnet til kg og cm.');
- }
  if(a==='institution')institution();
- if(a==='calibration')calibration();
- if(a==='download-calibration')download('IMM-sammenligning-UpToDate.txt',calibrationText());
- if(a==='test-case'){
-  const c=DATA.calibration.find(x=>x.id===id);if(c){Object.assign(state.profile,c,{scrUnit:'umol',stability:'stable',cgWeightType:'actual',dialysis:false,pregnant:false});markChanged();$('#modal').close();route('renal');toast(`Fiktiv test ${id} er lagt inn.`);}
- }
+
 });
 function closeHeaderMenus(){for(const menu of document.querySelectorAll('.header-inner details.tools'))menu.open=false;}
 document.addEventListener('pointerdown',e=>{for(const menu of document.querySelectorAll('.header-inner details.tools'))if(menu.open&&!menu.contains(e.target))menu.open=false;});

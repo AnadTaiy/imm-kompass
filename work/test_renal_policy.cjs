@@ -7,6 +7,9 @@ const candidates=atc=>(index.get(atc)?.rules||[]).map(id=>rules.get(id));
 const assess=(atc,p={},cg=null,med={})=>policy.assess({atc,...med},{...profile,...p},candidates(atc),cg);
 let checks=0;
 function check(name,fn){assert.ok(fn(),name);checks++;}
+check('heparin reminder retained for heparin and low molecular weight heparins',()=>['B01AB01','B01AB04','B01AB05','B01AB10'].every(code=>candidates(code).some(r=>r.id==='renal-21')));
+check('no heparin-specific reminder for other B01AB substances',()=>['B01AB02','B01AB09','B01AB11'].every(code=>!candidates(code).some(r=>r.id==='renal-21')));
+check('J01D label also covers monobactams',()=>['J01DF01','J01DH02','J01DD04'].every(code=>candidates(code).some(r=>r.id==='renal-46'&&r.label.includes('betalaktam'))));
 // An absent value never becomes zero or an inferred impairment, across the full registry.
 for(const egfr of ['',null,undefined,'0','-1','abc','Infinity','<60']){
  check('no inferred impairment for '+egfr,()=>clinical.entries.every(e=>assess(e.atc,{egfr})===null));

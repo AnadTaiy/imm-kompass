@@ -309,7 +309,7 @@
     "kind": "mixed",
     "concern": false,
     "detail": "Utskilles uendret både i urin og galle; ikke-renal utskillelse kan kompensere ved redusert nyrefunksjon.",
-    "advice": "Vanligvis ingen dosereduksjon ved isolert redusert nyrefunksjon og normal leverfunksjon. CrCl under 10 ml/min og samtidig alvorlig leversykdom krever særskilt kildekontroll.",
+    "advice": "Vanligvis ingen dosereduksjon ved isolert redusert nyrefunksjon og normal leverfunksjon. Ved CrCl under 10 ml/min må øvre døgndose kontrolleres i preparatomtalen. Ved samtidig alvorlig nedsatt lever- og nyrefunksjon anbefales tett klinisk oppfølging av effekt og sikkerhet.",
     "scope": "parenteral",
     "source": "https://produktinformasjon.legemiddelsok.no/preparatomtaler/12-9161.pdf",
     "sourceName": "Ceftriaxon Fresenius Kabi pulv til inf væske oppl 2 g",

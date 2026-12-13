@@ -1,13 +1,14 @@
-function substanceEnglishDose(m){return IMMDose.english(actualUse(m).dose,m.doseUnit||IMMDose.inferUnit(m.form));}
+function substanceRecordedDose(m){return actualUse(m).dose||m.entryDose||'';}
+function substanceEnglishDose(m){return IMMDose.english(substanceRecordedDose(m),m.doseUnit||IMMDose.inferUnit(m.form));}
 function substanceDoseLine(m,names,lang='no'){
  const oneLine=value=>String(value||'').replace(/\s+/g,' ').trim();
  const en=lang==='en',translated=en?substanceEnglishDose(m):null;
- const form=oneLine(m.form),name=oneLine(m.name),originalDose=oneLine(doseText(actualUse(m).dose,m));
+ const form=oneLine(m.form),name=oneLine(m.name),originalDose=oneLine(doseText(substanceRecordedDose(m),m));
  const dose=en?(translated.translated?oneLine(translated.text)||'Dose not recorded':'Original dosage (not translated): '+oneLine(translated.text)):originalDose||'Dosering ikke registrert';
  // FEST commonly keeps the strength in the product name and only the form in m.form.
  // Preserve that label verbatim rather than guessing or converting the strength.
  const presentation=/\d/.test(name)&&!/\d/.test(form)?name:form;
- const extra=[];
+ const extra=[];if(!actualUse(m).dose&&m.entryDose)extra.push(en?'Listed dose – actual use not confirmed':'Oppgitt dose – faktisk bruk ikke bekreftet');
  const labels={'Ved behov':'As needed','Uregelmessig bruk':'Irregular use',Kur:'Treatment course','Ukentlig / periodisk':'Weekly / periodic use','Bruker ikke':'Not taking',Pausert:'Temporarily withheld',Seponert:'Discontinued'};
  const label=value=>en?labels[value]||value:value;
  if(m.schedule&&m.schedule!=='Fast'&&!norm(originalDose).includes(norm(m.schedule))&&!norm(dose).includes(norm(label(m.schedule))))extra.push(label(m.schedule));
@@ -29,7 +30,7 @@ function substanceDoseSelected(){return !!$('#substances-include-dose')?.checked
 function updateSubstanceSelection(){
  const ids=substanceSelection(),includeDose=substanceDoseSelected();
  $('#substance-format-hint').textContent=includeDose
-  ?'Ett legemiddel per linje med registrert form/styrke og dosering fra '+reporterLabel()+'. Engelsk liste oversetter dosering og bruksstatus. Preparatnavn beholdes som registrert. Fritekst som ikke kan oversettes sikkert, merkes.'
+  ?'Ett legemiddel per linje med registrert form/styrke og dosering fra '+reporterLabel()+'. Hurtigregistrert listedose merkes når faktisk bruk ikke er bekreftet. Engelsk liste oversetter dosering og bruksstatus. Preparatnavn beholdes som registrert. Fritekst som ikke kan oversettes sikkert, merkes.'
   :'Ett virkestoff per linje, kombinasjoner delt opp og duplikater fjernet. Engelsk navn hentes fra FEST. Kontroller at oppslagsverktøyet gjenkjenner navnene.';
  for(const lang of ['no','en']){const r=substanceList(lang,ids,includeDose);$('#substances-'+lang).value=r.text;$('#substances-error-'+lang).textContent=r.error||r.warning||'';$('#copy-substances-'+lang).disabled=!!r.error||!r.text;}
 }

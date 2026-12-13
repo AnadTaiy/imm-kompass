@@ -37,7 +37,11 @@ for(const delta of [
  assert.ok(!r.valid,JSON.stringify(delta));
  assert.ok(Object.values(r.values).every(x=>x===null),'Blocked input must clear results');count+=2;
 }
-const onlyCG=c.evaluate({...base,age:'16'});assert.ok(onlyCG.values.cg>0);assert.equal(onlyCG.values.cr,null);assert.equal(onlyCG.values.cys,null);assert.equal(onlyCG.values.combined,null);count+=4;
+for(const age of ['16','17','17,9']){
+ const under=c.evaluate({...base,age});
+ assert.equal(under.valid,false);assert.ok(Object.values(under.values).every(v=>v===null));count+=2;
+}
+assert.ok(c.evaluate({...base,age:'18'}).values.cg>0);count++;
 const onlyCys=c.evaluate({...base,creatinine:''});assert.ok(onlyCys.values.cys>0);assert.equal(onlyCys.values.cr,null);assert.equal(onlyCys.values.combined,null);assert.equal(onlyCys.values.cg,null);count+=4;
 const onlyCr=c.evaluate({...base,cystatin:''});assert.ok(onlyCr.values.cr>0);assert.ok(onlyCr.values.cg>0);assert.equal(onlyCr.values.cys,null);assert.equal(onlyCr.values.combined,null);count+=4;
 assert.equal(c.evaluate({...base,cgWeightType:''}).values.cg,null);count++;
@@ -45,7 +49,8 @@ assert.equal(c.evaluate({...base,height:''}).values.bsa,null);count++;
 equal(c.evaluate({...base,scrUnit:'mgdl',creatinine:String(105/88.4)}).values.cr,result.values.cr,'SI equivalence');
 equal(c.evaluate({...base,cystatin:'1,5'}).values.combined,result.values.combined,'Decimal comma');
 equal(c.evaluate({...base,cgWeightType:'adjusted',cgWeight:'65'}).values.cg,result.values.cg*65/55,'Explicit alternative weight');
-equal(c.bsa(180,80),2,'Mosteller reference');
+equal(c.bsa(180,80,'mosteller'),2,'Mosteller reference');
+equal(c.bsa(180,80),1.996421022275045,'Du Bois reference');
 equal(Math.round(c.crcl(80,'male',120/88.4,60)),37,'NHS published CG example');
 equal(c.crcl(50,'male',1,80),100,'CG hand worked');
 equal(c.crcl(50,'female',1,80),85,'CG female hand worked');

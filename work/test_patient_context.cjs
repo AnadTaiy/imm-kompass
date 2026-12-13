@@ -157,6 +157,118 @@ check('individual primary target supported without fabricated diagnosis',`target
 check('total cholesterol never generates LDL goal warning',`targetSetup();state.profile.ldl='';state.profile.totalCholesterol='9';targetConfirm('ldl');!targetFindings('ldl').length`);
 check('anemia and low eGFR show interpretation constraints',`targetSetup();state.profile.egfr='25';state.diagnosisList.push({system:'ICD-10',code:'D50.9'});targetContextText('hba1c').includes('misvisende')`);
 check('help and findings do not mutate recorded treatment',`(()=>{const before=JSON.stringify(state);lipidHelp();glycemiaHelp();treatmentTargetNotices();targetMedicineFlags(state.meds[0]);return before===JSON.stringify(state);})()`);
-check('renal reference separates CrCl and diagnostic criteria',`crclReferenceHelp().includes('97–137')&&crclReferenceHelp().includes('88–128')&&crclReferenceHelp().includes('26,5')&&crclReferenceHelp().includes('minst 3 måneder')&&crclReferenceHelp().includes('ikke CrCl')`);
+check('renal reference separates CrCl and diagnostic criteria',`!crclReferenceHelp().includes('97–137')&&!crclReferenceHelp().includes('<table')&&renalReferenceContent().includes('26,5')&&renalReferenceContent().includes('minst 3 måneder')&&renalReferenceContent().includes('ikke CrCl')`);
 check('help sources are static without patient values',`[...lipidHelp().matchAll(/href="([^"]+)"/g)].every(m=>!m[1].includes('65')&&!m[1].includes('E11'))`);
+
+// BMI: real products, derived measurements, narrow matching and explicit context.
+run(`function bmiFixture(name,form){const p=DATA.catalog.meds.find(p=>p.name.startsWith(name+' ')&&p.form===form);if(!p)throw Error(name+' '+form);return {...p,id:'bmi-'+name,catalogId:p.id,ingredients:(p.ingredients||[]).join('; '),status:'Uendret',schedule:'Fast',actualUses:{patient:{dose:'1'}}};}
+function bmiSetup(){state=blank();state.profile.age='60';state.profile.height='200';state.profile.weight='120';state.meds=[bmiFixture('Zyprexa','Tablett, drasjert'),bmiFixture('Leponex','Tablett'),bmiFixture('Wegovy','Injeksjonsvæske, oppløsning i ferdigfylt penn'),bmiFixture('Saxenda','Injeksjonsvæske, oppløsning i ferdigfylt penn'),targetFixture('C08CA01')];}`);
+for(const [v,label] of [[18.499,'Undervekt'],[18.5,'Normalvekt'],[24.999,'Normalvekt'],[25,'Overvekt'],[29.999,'Overvekt'],[30,'Fedme grad 1'],[34.999,'Fedme grad 1'],[35,'Fedme grad 2'],[39.999,'Fedme grad 2'],[40,'Fedme grad 3']])check('BMI boundary '+v,`bmiSetup();state.profile.weight='${v*4}';bmiReading().category==='${label}'`);
+check('BMI automatic shared formula and comma inputs',`bmiSetup();state.profile.height='170';state.profile.weight='70,5';Math.abs(bmiReading().value-70.5/2.89)<1e-10&&bmiReading().value===IMMCalc.body(state.profile).bmi`);
+check('BMI independent of sex and renal labs',`bmiSetup();state.profile.sex='';state.profile.scr='';state.profile.cys='';bmiReading().value===30&&bmiFindings().length===2`);
+for(const [key,v] of [['height',''],['height','1.75'],['height','301'],['height','0'],['height','abc'],['weight',''],['weight','0'],['weight','1001'],['weight','-4'],['weight','NaN']])check('BMI input guard '+key+v,`bmiSetup();state.profile.${key}='${v}';!bmiFindings().length&&bmiReading().value===undefined`);
+for(const age of ['',17,121])check('BMI age exclusion '+age,`bmiSetup();state.profile.age='${age}';!bmiFindings().length&&!bmiReading().category`);
+check('BMI pregnancy exclusion',`bmiSetup();state.profile.pregnant=true;!bmiFindings().length&&!bmiReading().category`);
+check('BMI high exact oral matches only',`bmiSetup();bmiFindings().length===2&&bmiFindings().every(f=>['olanzapine','clozapine'].includes(f.source))`);
+check('BMI below high boundary no flags',`bmiSetup();state.profile.weight='119.99';!bmiFindings().length`);
+check('weight change uses baseline and current BMI, including high BMI',`bmiSetup();Object.assign(state.profile,{priorWeight:'150',weightPeriod:'6'});state.diagnosisList=[{system:'ICD-10',code:'R63.4'}];weightChange()==='Vekttap 30,0 kg (20,0 %) · 6 måneder'&&bmiResult().includes(weightChange())&&weightChangeText().includes('BMI nå 30,00')`);
+check('height is optional for change, comma decimals and no implied interval',`Object.assign(state.profile,{height:'',priorWeight:'80,5',weight:'72,45',weightPeriod:''});weightChangeText().includes('10,0 %')&&weightChangeText().includes('Tidsrom ukjent')&&!weightChangeText().includes('kg/m²')`);
+check('invalid, absent or unchanged weights are never reported as loss',`['','0','-1','abc','Infinity','1001','72,45'].every(v=>{state.profile.priorWeight=v;return !weightChange().includes('Vekttap')})&&weightChange().includes('Uendret')`);
+check('weight gain positive and shared inputs unique',`state.profile.priorWeight='60';state.diagnosisList.push({system:'ICD-10',code:'R63.0'});weightChange().includes('Vektøkning')&&['priorWeight','weightPeriod','foodIntake','weight','height'].every(k=>patientBackground().split('data-bind="profile.'+k+'"').length===2)&&patientBackground().split('data-weight-change').length===2`);
+check('removed symptom hides change context but preserves original weight',`state.diagnosisList=[];!bmiResult().includes('Vektøkning')&&!patientBackground().includes('data-weight-change')&&state.profile.priorWeight==='60'`);
+check('BMI drug lookup for low BMI retains exact product and actual use',`bmiSetup();state.diagnosisList=[{system:'ICD-10',code:'R63.4'}];state.profile.weightLossSituation='unplanned';state.profile.weight='72';(()=>{const list=[];treatmentCaseRows('weightLoss',list);return list.length===2&&list.every(c=>['bmi-wegovy','bmi-saxenda'].includes(c.ruleId))})()`);
+check('high BMI follow-up for other medicines is separate from weight loss',`state.profile.weight='120';(()=>{const list=[];treatmentCaseRows('weightLoss',list);return bmiFindings().length===2&&!list.length})()`);
+check('BMI low exact obesity brands only',`bmiSetup();state.profile.weight='72';bmiFindings().length===2&&bmiFindings().every(f=>['wegovy','saxenda'].includes(f.source))`);
+check('BMI underweight boundary is exclusive',`bmiSetup();state.profile.weight='74';!bmiFindings().length`);
+for(const name of ['Ozempic','Victoza','Mounjaro'])check('BMI no class-wide GLP1 flag '+name,`bmiSetup();state.profile.weight='68';state.meds=[bmiFixture('${name}','${name==='Victoza'?'Injeksjonsvæske, oppløsning':'Injeksjonsvæske, oppløsning i ferdigfylt penn'}')];!bmiFindings().length`);
+for(const atc of ['C03CA01','N06AX11','N05AH04','A10BA02'])for(const weight of [68,140])check('BMI unrelated '+atc+' '+weight,`bmiSetup();state.profile.weight='${weight}';state.meds=[targetFixture('${atc}')];!bmiFindings().length`);
+for(const form of ['Pulver til injeksjonsvæske, oppløsning','Pulver og væske til depotinjeksjonsvæske, suspensjon'])check('BMI excludes acute/depot '+form,`bmiSetup();state.meds=[bmiFixture('Zyprexa','${form}')];!bmiFindings().length`);
+for(const [k,v] of [['status','Pausert'],['status','Seponert'],['schedule','Bruker ikke'],['catalogId','unknown'],['atc','N05AH04']])check('BMI inactive/mismatch '+k+v,`bmiSetup();state.meds=state.meds.slice(0,1);state.meds[0].${k}='${v}';!bmiFindings().length`);
+for(const v of ['', '0','S'])check('BMI actual use required '+v,`bmiSetup();state.meds=state.meds.slice(0,1);state.meds[0].actualUses.patient.dose='${v}';!bmiFindings().length`);
+for(const [system,code] of [['ICD-10','F50.0'],['ICPC-2','P86']])check('BMI eating-disorder interpretation suppressed '+code,`bmiSetup();state.diagnosisList=[{system:'${system}',code:'${code}'}];!bmiFindings().length&&!bmiReading().category&&bmiDiagnosisText().includes('spiseforstyrrelse')`);
+for(const [system,code] of [['ICD-10','E66.9'],['ICPC-2','T82']])check('BMI obesity context '+code,`bmiSetup();state.diagnosisList=[{system:'${system}',code:'${code}'}];bmiContext().obesity&&bmiDiagnosisText().includes('fedmediagnose')`);
+check('BMI nutrition and diabetes context',`bmiSetup();state.diagnosisList=[{system:'ICD-10',code:'E46.00'},{system:'ICD-10',code:'E11.9'}];bmiContext().nutrition&&bmiContext().diabetes&&bmiDiagnosisText().includes('ernæringsrisiko')`);
+for(const [system,code] of [['','E66.9'],['ICD-10','T82'],['ICD-10','R63.6'],['ICPC-2','T91'],['ICD-10','E6699']])check('BMI no overbroad code '+system+code,`bmiSetup();state.diagnosisList=[{system:'${system}',code:'${code}'}];!bmiContext().obesity&&!bmiContext().nutrition`);
+check('BMI diagnosis alone no measurement warning',`bmiSetup();state.diagnosisList=[{system:'ICD-10',code:'E66.9'}];state.profile.weight='';!bmiFindings().length`);
+check('BMI phenotype does not diagnose or mutate renal/treatment state',`bmiSetup();(()=>{const before=JSON.stringify(state);const renal=JSON.stringify(IMMCalc.evaluate(state.profile));bmiReading();bmiHelp();bmiNotices();bmiMedicineFlag(state.meds[0]);return JSON.stringify(state)===before&&JSON.stringify(IMMCalc.evaluate(state.profile))===renal&&!('bmi' in state.profile);})()`);
+check('BMI static source URLs, no values in URLs',`bmiSetup();bmiHelp().includes(BMI_SOURCES.olanzapine)&&[...bmiHelp().matchAll(/href="([^"]+)"/g)].every(m=>Object.values(BMI_SOURCES).includes(m[1]))`);
+check('BMI relevant guideline before SPC',`bmiSetup();state.diagnosisList=[{system:'ICD-10',code:'F20.0'}];bmiHelp().indexOf(BMI_SOURCES.psychosis)<bmiHelp().indexOf(BMI_SOURCES.olanzapine)`);
+check('BMI no psychosis source inferred from medication',`bmiSetup();!bmiHelp().includes(BMI_SOURCES.psychosis)`);
+check('BMI height/weight once in measurements, not basic demographics',`bmiSetup();(()=>{const h=renderLms(),b=patientBackground();return (h.match(/data-bind="profile.height"/g)||[]).length===1&&(h.match(/data-bind="profile.weight"/g)||[]).length===1&&b.indexOf('profile.height')<b.indexOf('profile.weight')&&b.includes('body-measurements')&&h.indexOf('Pasientgrunnlag')<h.indexOf('profile.height');})()`);
+check('BMI existing height/weight survive export import',`bmiSetup();state=cleanImported({format:'IMM-Kompass',version:3,state},true);state.profile.height==='200'&&state.profile.weight==='120'&&bmiReading().value===30&&!('bmi' in state.profile)`);
+run(`state=blank();function measurementSetup(system,code){
+ state.diagnosisList=[{id:'fake',system,code,text:'Fiktivt kasus'}];
+ return measurementGroups().map(g=>g.id).join(',');
+}`);
+for(const [system,codes,expected] of [
+ ['ICD-10',['I50','I50.0','I50.1','I50.9'],'hf'],
+ ['ICD-10',['I11.0','I13.0','I13.2'],'hf,hypertension'],
+ ['ICD-10',['I10','I11','I11.9','I12.0','I12.9','I13','I13.1','I13.9','I15.1'],'hypertension'],
+ ['ICPC-2',['K86','K87'],'hypertension'],
+ ['ICPC-2',['K77'],'hf'],
+ ['ICD-10',['E10.9'],'diabetes,type1'],
+ ['ICD-10',['E12.1'],'diabetes,glucoseCrisis'],
+ ['ICD-10',['E11','E11.9','E13.0','E14.9'],'diabetes'],
+ ['ICPC-2',['T89'],'diabetes,type1'],
+ ['ICPC-2',['T90'],'diabetes'],
+ ['ICD-10',['O10.0','O24.4'],'pregnancy'],
+ ['ICD-10',['R60.0','R60.1','R60.9'],'edema'],
+ ['ICD-10',['I50.999','R03.0','I27.0','R73.0','K77','T90'],''],
+ ['ICPC-2',['K76'],'lipids,coronary'],
+ ['ICPC-2',['T93'],'lipids'],
+ ['ICD-10',['E78','E78.01','E78.41','E78.5'],'lipids'],
+ ['ICD-10',['I69.3'],'lipids,stroke'],
+ ['ICD-10',['I70.2'],'lipids,pad'],
+ ['ICD-10',['I25.1','I25.2'],'lipids,coronary'],
+ ['ICPC-2',['K85','I50','I10','E11','T99'],'']
+])for(const code of codes)check('measurements '+system+' '+code,`measurementSetup('${system}','${code}')==='${expected}'`);
+check('no inference from medicines or free text',`state=blank();state.meds=[{diagnosisSystem:'ICD-10',diagnosisCode:'E11.9'}];state.diagnosisList=[{text:'Hjertesvikt, diabetes'}];!measurementGroups().length&&!diagnosisPanel().includes('profile.glucose')`);
+run(`state=blank();measurementSetup('ICD-10','I50.9');state.diagnosisList.push({system:'ICPC-2',code:'K77',text:'Hjertesvikt'},{system:'ICD-10',code:'E11.9',text:'Diabetes'});`);
+check('shared readings, goals and two code systems only once',`(()=>{const h=patientBackground();return ['lvef','ntProBnp','glucose','uAkr','hba1c','hba1cGoal','ldl','ldlGoal','potassium','bpSystolic','egfr'].every(k=>h.split('data-bind="profile.'+k+'"').length===2)&&h.split('id="shared-topics"').length===2&&!state.profile.hba1cGoal&&!state.profile.ldlGoal})()`);
+for(const value of ['101','-5','60%','<30','4.5.6'])check('EF format '+value,`state.profile.lvef='${value}';!!measurementError('lvef')`);
+for(const value of ['','0','39,5','45.5','100'])check('EF accepted '+value,`state.profile.lvef='${value}';!measurementError('lvef')`);
+check('new fields survive import without new goals or LRP',`Object.assign(state.profile,{swallowFood:'solids',painAttacks:'3',freeCalcium:'1,24',creatineKinase:'90',fluidIn24:'1900',fluidOut24:'1300',urea:'6,1',gasSample:'arterial',gasPco2:'5,1',chloride:'102',priorWeight:'84,5',weightPeriod:'3',foodIntake:'less',fatigueWeeks:'4',fallCount:'2',vomitDaily:'2',coughWeeks:'3',lyingSys:'128',lyingDia:'80',stand1Sys:'115',stand1Dia:'71',stand3Sys:'119',stand3Dia:'73',vitB12:'320',phq9:'7',gad7:'9',painNrs:'5',jointNrs:'7',refluxDays:'2',ferritin:'33',giWarning:'clear',hpTest:'negative',urineBlood:'neg',bicarbonate:'23',serumCalcium:'2,3',serumPhosphate:'1',serumPth:'7',temperature:'37',leukocytes:'7',crp:'4',respRate:'14',urineCulture:'sent',rednessCm:'5',abiRight:'1',abiLeft:'1',walkMeters:'200',freeT4:'15',antiTpo:'neg',freeT3:'4',tras:'pos',timeInRange:'80',glucoseLow:'2',waistCm:'93',urate:'301',goutCount:'2',vitD25:'60',boneDxa:'low',esr:'20',das28:'2,7',bowelWeekly:'3',bowelDaily:'1',fecalCal:'34',diarrheaWeeks:'4',folate:'19',ttgIgA:'neg',totalIgA:'2',mcv:'85',tsat:'25',mma:'0,21',albumin:'40',sleepHours:'7',sleepLatency:'25',awakeNight:'17',badNights:'2',lithiumLevel:'0,6',adhdEffect:'same',headDays:'10',rescueDays:'4',seizures30:'1',seizureMinutes:'2',offHours:'2',dyskinesia:'no',dailyFunction:'stable',rhinitisDays:'5',hiveDays:'2',angioSigns:'skin',adrenalinePlan:'trained',nightVoids:'1',residualUrine:'33',psaLevel:'2',leaksDaily:'3',nitrateUse:'no',itchNights:'2',psoriasisArea:'2',skinJoint:'no',acneScar:'no',acneWeeks:'3',eyeRight:'15',eyeLeft:'16',visualField:'stable',eyeIrritation:'daily',bloodKetones:'2',bloodPh:'7,3',magnesium:'0,8',septicSituation:'past',urineSixHours:'400',priorCreatinine:'72',osmPlasma:'290',osmUrine:'350',urineSodium:'43',sampleHemolysis:'no',troponinTrend:'rise',bloodCulture:'taken',lactate:'1',hypoContact:'safe',asat:'30',alp:'73',bilirubin:'10',inr:'1',ascites:'no',tacroLevel:'6',digoxinLevel:'0,8',digoxinSample:'maintenance',alatUpper:'70',ckUpper:'200',neutrophils:'3',nauseaScore:'1',morningCortisol:'390',acth:'9',bleedDays:'6',contraceptiveAim:'daily',uterus:'present',flushDays:'4',gestationWeek:'14',proteinDip:'neg',infantWeeks:'8',prematurity:'no',milkAmount:'some',childForm:'liquid',careGoal:'comfort',breathScore:'2',adlChange:'stable',followPlan:'pending',urineNitrite:'pos',urineLeukocytes:'neg',troponinT:'12',prolactin:'231',caat:'8',mmrc:'1',copdModerate:'0',copdHospital:'0',fevPercent:'85',fevRatio:'0,78',saturation:'97',eosinophils:'0,2',technique:'ok',smoking:'past',pef:'430',feno:'20',hemoglobin:'14',platelets:'245',tsh:'1,2',alat:'20',lvef:'37',hfGoal:'Gå tur',bpGoal:'Kontor etter avtale',hdl:'1',triglycerides:'2',lipidFasting:'fasting',glucose:'6,8',glucoseTiming:'fasting',uAkr:'3',ntProBnp:'310',hba1c:'54'});state=cleanImported({format:'IMM-Kompass',version:3,state},true);Object.values(diagnosisMeasurementBlank()).every(v=>v==='')&&Object.keys(diagnosisMeasurementBlank()).every(k=>state.profile[k])&&state.profile.hba1c==='54'&&!state.lrps.length&&!state.profile.hba1cGoal`);
+check('HbA1c first only for diabetes',`(()=>{const h=findingsMeasurements(measurementGroups()),f=treatmentTargetFields();return h.indexOf('profile.hba1c')<h.indexOf('profile.ldl')&&f.indexOf('profile.hba1c')>f.indexOf('profile.ldl')})()`);
+check('active measurements in note',`noteText().includes('EF (%) – 37')&&noteText().includes('6,8 (Fastende)')&&!noteText().includes('TI VURDERINGSOMRÅDER')`);
+check('removal retains readings with no active group',`state.diagnosisList=[];!measurementPanel(measurementGroups())&&['hba1c','glucose','lvef'].every(k=>patientBackground().split('data-bind="profile.'+k+'"').length===2)&&state.profile.glucose==='6,8'`);
+check('old review has empty new fields',`(()=>{const p=cleanImported({format:'IMM-Kompass',version:3,state:{meds:[],lrps:[],profile:{hba1c:'47'}}},true).profile;return p.hba1c==='47'&&Object.keys(diagnosisMeasurementBlank()).every(k=>p[k]==='')})()`);
+run(`function bpCase(codes,profile={}){
+ state=blank();
+ Object.assign(state.profile,profile);
+ state.diagnosisList=codes.map((code,i)=>({id:'f'+i,system:/^[KT]/.test(code)?'ICPC-2':'ICD-10',code,text:'Fiktiv'}));
+ return patientBackground();
+}
+function uniqueReadings(h){return ['bpSystolic','bpDiastolic','bpMethod','bpGoal','glucose','glucoseTiming','uAkr','hba1c','ldl','egfr','potassium','sodium','creatinine'].every(k=>h.split('data-bind="profile.'+k+'"').length===2)&&h.split('id="bp-unit"').length===2;}`);
+for(const codes of [['I10'],['I10','K86'],['K87'],['I13.2'],['K86','T89'],['I10','E11.9'],['I50','I10'],['I10','E10','E11','K77'],['E11','K77','K86'],['K77','I10','T90'],['K86','K77','T90'],['T90','K86','K77'],['I10','E11','I50'],['E11','I10','I50'],['I50','E11','I10']]){
+ check('one editable set for '+codes,`uniqueReadings(bpCase(${JSON.stringify(codes)},{age:'65'}))&&!state.profile.bpGoal&&!state.profile.hba1cGoal&&!state.profile.ldlGoal&&!state.lrps.length`);
+}
+check('three sections, no obsolete text areas',`bpCase(['I10','I50','E11','E78.5']);(()=>{
+ const body=patientBackground();
+ return body.split('class="patient-section"').length===4&&['support','conversation','diagnoses','journalInfo','goals','labs'].every(k=>!body.includes('data-bind="profile.'+k+'"')&&!body.includes('data-ui-key="patient:'+k+'"'))&&!body.includes('lms.notes')&&!body.includes('supportChecks')&&!body.includes('<textarea')&&['cave','symptoms','reason'].every(k=>body.includes('data-entry="'+k+'"'))
+})()`);
+check('no lab fields under history, BP goal in measurements, others in findings',`(()=>{
+ const [history,rest]=patientBackground().split('data-ui-key="patient:measurements"'),[measures,findings]=rest.split('data-ui-key="patient:findings"');
+ return !history.includes('data-bind="profile.')&&history.includes('measurement-focus')&&['bpGoal','bpMethod','bpSystolic','dialysis','creatinine'].every(k=>measures.includes('profile.'+k))&&['fall','frail','liver','sonde','lvef','ntProBnp','hdl','hba1c','glucose','ecgStatus','uAkr'].every(k=>findings.includes('profile.'+k))&&findings.includes('Diabetes · Hypertensjon')&&findings.includes('Hjertesvikt · Hypertensjon')
+})()`);
+check('AF gives EKG, EF and pulse',`bpCase(['I48.9']);measurementGroups().some(g=>g.id==='af')&&['profile.ecgStatus','profile.lvef','clinicalFacts.pulse'].every(k=>patientBackground().includes(k))`);
+check('no EKG from lipid or diabetes alone',`!bpCase(['E11','E78.5']).includes('profile.ecgStatus')`);
+check('EKG kept once and imported',`bpCase(['I50','I10','K78'],{ecgStatus:'pending'});state=cleanImported({format:'IMM-Kompass',version:3,state},true);state.profile.ecgStatus==='pending'&&patientBackground().split('profile.ecgStatus').length===2&&noteText().includes('EKG – Venter på svar')`);
+check('EKG retained but not in active note after removal',`state.diagnosisList=[];patientBackground().includes('profile.ecgStatus')&&!noteText().includes('EKG – Venter på svar')`);
+check('pregnancy visibility and prior selection',`state=blank();pregnancyField().includes('hidden')&&(state.profile.sex='female',!pregnancyField().includes('hidden'))&&(state.profile.sex='male',pregnancyField().includes('hidden'))&&(state.profile.pregnant=true,!pregnancyField().includes('hidden'))`);
+check('symptoms and reasons never create codes',`state=blank();patientEntryMatches('symptoms','dyspne').includes('Tungpust')&&patientEntryMatches('symptoms','obstipasjon').includes('Forstoppelse')&&patientEntryMatches('reason','I50.9').some(x=>/hjertesvikt/i.test(x))&&!patientEntryMatches('symptoms','xyzqz').length&&!state.diagnosisList.length`);
+check('CAVE accepts brand and substance without prescribing',`patientEntryMatches('cave','Eliquis').some(x=>/Eliquis/i.test(x))&&patientEntryMatches('cave','apiksaban').some(x=>/apiksaban/i.test(x))&&!state.meds.length`);
+check('legacy fields persist, entries are escaped',`Object.assign(state.profile,{symptoms:'Hoste\\n<test>',reason:'Fiktiv',cave:'A – B',labs:'Tidligere prøve',journalInfo:'Historikk'});state=cleanImported({format:'IMM-Kompass',version:3,state},true);patientEntryItems('symptoms').length===2&&patientEntryList('symptoms').includes('&lt;test&gt;')&&state.profile.labs==='Tidligere prøve'&&state.profile.journalInfo==='Historikk'&&state.profile.cave==='A – B'&&state.profile.reason==='Fiktiv'`);
+check('not inferred from drug or BP',`bpCase([],{age:'48',bpMethod:'office',bpSystolic:'154',bpDiastolic:'90'});state.meds=[{diagnosisSystem:'ICD-10',diagnosisCode:'I10'}];!measurementGroups().length&&!diagnosisPanel().includes('profile.bpGoal')&&bpAssessment().kind==='high'`);
+check('no assumed HF from K87',`bpCase(['K87'],{age:'54'});!patientBackground().includes('profile.lvef')&&bpDiagnosisContext(measurementGroups()).includes('årsak')`);
+check('HT alone does not imply DM',`bpCase(['I10'],{age:'44'});!bpDiagnosisContext(measurementGroups())&&!findingsMeasurements(measurementGroups()).includes('Diabetes · Hypertensjon')`);
+check('goal and measurement separate',`bpCase(['I11.0','E11.9'],{age:'69',bpMethod:'home',bpSystolic:'131',bpDiastolic:'83',bpGoal:'Kontor etter avtale',uAkr:'2'});bpDiagnosisContext(measurementGroups()).includes('ett samlet mål')&&noteText().includes('131/83 mmHg')&&noteText().includes('Kontor etter avtale')&&noteText().split('U-AKR (mg/mmol)').length===2&&bpAssessment().kind==='reference'`);
+check('BP round trip',`state=cleanImported({format:'IMM-Kompass',version:3,state},true);state.profile.bpGoal==='Kontor etter avtale'&&state.profile.bpMethod==='home'&&state.profile.uAkr==='2'`);
+check('remove HT',`state.diagnosisList=state.diagnosisList.filter(d=>d.code==='E11.9');uniqueReadings(patientBackground())&&!diagnosisPanel().includes('profile.bpGoal')&&!noteText().includes('Kontor etter avtale')`);
+check('keep HT',`uniqueReadings(bpCase(['I10'],{bpGoal:'Avklart',uAkr:'2',glucose:'5'}))&&!diagnosisPanel().includes('profile.glucose')&&findingsMeasurements(measurementGroups()).includes('profile.glucose')`);
+check('remove all',`state.diagnosisList=[];uniqueReadings(patientBackground())&&!measurementPanel(measurementGroups())`);
+for(const [p,word] of [[{},'alder'],[{age:'17'},'Barn'],[{age:'33',pregnant:true},'svangerskap'],[{age:'81'},'funksjonsnivå'],[{age:'55',frail:true},'funksjonsnivå'],[{age:'52',dialysis:true},'nyrefunksjon'],[{age:'65',endOfLife:'yes'},'behandlingsbyrde']]){
+ check('individual context '+word,`bpCase(['I10','E11','I50'],${JSON.stringify(p)});bpDiagnosisContext(measurementGroups()).includes('${word}')&&!state.profile.bpGoal`);
+}
+check('standing and incomplete',`bpCase(['I10'],{age:'68',bpSystolic:'135',bpMethod:'standing'});bpAssessment().kind==='incomplete'&&bpMeasurementNote().includes('Oppgi både')&&(state.profile.bpDiastolic='84')&&bpAssessment().kind==='context'&&bpMeasurementNote().includes('Stående')`);
+check('goals in help',`bpHelp().includes(HT_DIABETES_GOAL)&&bpHelp().includes(TREATMENT_OVERVIEW_SOURCES.htDiabetes.url)&&bpHelp().includes(HT_HF_GOAL)`);
 console.log('PASS: goals, diagnostic exclusions, real catalog drugs, boundaries, import compatibility and renal reference. Total checks: '+count);

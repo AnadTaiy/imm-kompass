@@ -4,6 +4,9 @@ let count=0;const check=(label,value)=>{assert.equal(value,true,label);count++;}
 const med=(atc,extra={})=>({id:atc,name:'Synthetic '+atc,atc,form:'Tablett',status:'Uendret',actualDose:'1x1',schedule:'Fast',...extra});
 const dx=code=>({system:'ICD-10',code,text:'Synthetic'});
 const hits=(meds,p={},d=[])=>M.findings(meds,{age:'50',...p},d,idx),has=(ms,id,p={},d=[])=>hits(ms,p,d).some(f=>f.rule===id);
+for(const [id,term] of [['mc-cinacalcet-viatris-review','korrigert serumkalsium'],['mc-parsabiv-review','korrigert serumkalsium'],['mc-paricalcitol-capsule-review','før dialyse'],['mc-remeron-tablet-review','vanlige effektive doseintervallet']]){
+ check(id+' avgrensning',M.rules.find(r=>r.id===id).advice.includes(term));
+}
 const newChecks=[['B01AA03','mc-warfarin-monitor'],['C01AA05','mc-digoxin-monitor'],['A10AE04','mc-insulin-use','Injeksjonsvæske, oppløsning'],['C10AA05','mc-statin-monitor'],['H03AA01','mc-levothyroxine-use'],['H03BB01','mc-carbimazole-safety'],['N05AH02','mc-clozapine-safety']];
 newChecks.push(['H02AA02','mc-fludrocortisone-monitor'],['C01BC04','mc-flecainide-monitor'],['C01BD07','mc-dronedarone-monitor'],['C07AA07','mc-sotalol-monitor'],['C07AB02','mc-beta-pulse'],['C07AB07','mc-beta-pulse'],['C08DA01','mc-ccb-conduction'],['C08DB01','mc-ccb-conduction']);
 newChecks.push(['A10BB12','mc-su-hypoglycemia'],['A10BJ06','mc-semaglutide-injection','Injeksjonsvæske, oppløsning'],['A10BX16','mc-tirzepatide-use','Injeksjonsvæske, oppløsning'],['A10BG03','mc-pioglitazone-monitor'],['C03DA05','mc-finerenone-monitor']);
@@ -376,4 +379,26 @@ for(const [brand,atc,forms,id] of adProducts){
  const product=catalog.meds.find(p=>p.name.startsWith(brand+' ')&&p.atc===atc&&p.form===forms[0]);context.adFixture=med(atc,{...product,catalogId:product.id});context.adRuleId=id;
  check('ad actual URL opens correct source panel '+brand,run(`(()=>{const u=new URL(lrpSignalUrl(adFixture,[{rule:adRuleId,kind:'medicine',medIds:[adFixture.id]}]));queryParams.set('lrpSignal',u.searchParams.get('lrpSignal'));sourceContext={catalogId:u.searchParams.get('catalog'),atc:u.searchParams.get('atc')};return lrpSignalSourcePanel().includes('lrp-signal-card')&&!lrpSignalSourcePanel().includes('passer ikke')&&[...u.searchParams.keys()].every(k=>['tool','scope','lrpSignal','catalog','atc'].includes(k));})()`));
 }
+
+// CrCl method review: each supported product/form, no renal impairment required.
+const crclRules=M.rules.filter(r=>r.renalMethod);
+check('seven ingredients have specific method reviews',new Set(crclRules.flatMap(r=>r.atc)).size===7);
+for(const r of crclRules){
+ const products=catalog.meds.filter(p=>r.atc.includes(p.atc)&&r.forms.includes(p.form)&&(!r.brand||p.name.startsWith(r.brand+' ')));
+ check('CrCl catalog coverage '+r.id,products.length>0);
+ for(const p of products){const m=med(p.atc,{...p,catalogId:p.id});check('CrCl match '+p.name,has([m],r.id));}
+ const p=products[0],m=med(p.atc,{...p,catalogId:p.id});
+ for(const age of ['',17,121])check('CrCl adult context '+r.id+age,!has([m],r.id,{age}));
+ for(const [key,value] of [['status','Pausert'],['status','Seponert'],['schedule','Bruker ikke'],['actualDose',''],['actualDose','0'],['actualDose','S'],['catalogId','unknown'],['atc','B01AC06']])check('CrCl exclusion '+r.id+key+value,!has([{...m,[key]:value}],r.id));
+ check('CrCl no diagnosis or low-eGFR requirement '+r.id,has([m],r.id,{age:'50',egfr:'100'}));
+ check('CrCl rule does not authorize calculation during AKI '+r.id,has([m],r.id,{age:'50',stability:'unstable'})&&r.advice.includes('standard-CrCl brukes ikke'));
+ check('CrCl source panel validates product/form '+r.id,M.matchesSource(r,m,idx)&&!M.matchesSource(r,{...m,catalogId:'unknown'},idx));
+ const wrong={...p,id:'wrong-crcl-'+r.id,form:'Øyedråper, oppløsning'},wrongIdx=S.index([wrong]);
+ check('CrCl no local preparation '+r.id,!M.findings([med(p.atc,{...wrong,catalogId:wrong.id})],{age:'50'},[],wrongIdx).some(f=>f.rule===r.id));
+ context.crclFixture=m;context.crclRuleId=r.id;
+ check('CrCl real source URL and privacy '+r.id,run(`(()=>{const u=new URL(lrpSignalUrl(crclFixture,[{rule:crclRuleId,kind:'medicine',medIds:[crclFixture.id]}]));queryParams.set('lrpSignal',u.searchParams.get('lrpSignal'));sourceContext={catalogId:u.searchParams.get('catalog'),atc:u.searchParams.get('atc')};const h=lrpSignalSourcePanel();return h.includes('lrp-signal-card')&&!h.includes('passer ikke')&&h.includes('Ingen automatisk doseendring')&&[...u.searchParams.keys()].every(k=>['tool','scope','lrpSignal','catalog','atc'].includes(k));})()`));
+}
+for(const atc of ['B01AC06','B01AA03','C08CA01','J05AB01','J01GB01'])check('CrCl no class spillover '+atc,!hits([med(atc)]).some(f=>f.rule.startsWith('mc-crcl-')));
+for(const brand of ['Pradaxa','Xarelto']){const p=catalog.meds.find(p=>p.name.startsWith(brand+' ')&&/Granulat/i.test(p.form));check('CrCl pediatric formulation excluded '+brand,!!p&&!hits([med(p.atc,{...p,catalogId:p.id})]).some(f=>f.rule.startsWith('mc-crcl-')));}
+check('CrCl rules leave medication records untouched',(()=>{const p=catalog.meds.find(p=>p.atc==='B01AF02'),m=med(p.atc,{...p,catalogId:p.id}),before=JSON.stringify(m);hits([m]);return JSON.stringify(m)===before;})());
 console.log('PASS: '+count+' medicine-specific matching, exclusion, combination, privacy and UI checks.');

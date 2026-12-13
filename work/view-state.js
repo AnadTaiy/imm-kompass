@@ -64,9 +64,10 @@ function jumpWorkStatus(kind){
  else if(target.type==='lrp'&&page!=='journal'&&(page!=='workspace'||step!==2)){step=2;route('workspace');}
  requestAnimationFrame(()=>{
   const row=workTargetElement(target);if(!row)return;
+  if(target.type==='lrp')row.querySelectorAll(':scope > details, .lrp-assessment').forEach(d=>d.open=true);
   for(let n=row.parentElement;n;n=n.parentElement)if(n.tagName==='DETAILS')n.open=true;
   const control=target.type==='med'?row.querySelector('[data-action="edit-med"]'):row.querySelector('textarea[data-bind$=".action"],[data-action="edit-lrp"]');
-  row.scrollIntoView({block:'center',inline:'nearest',behavior:'instant'});
+  (target.type==='lrp'&&control?control:row).scrollIntoView({block:'center',inline:'nearest',behavior:'instant'});
   if(control)control.focus({preventScroll:true});else {row.tabIndex=-1;row.focus({preventScroll:true});}
   markWorkTarget(row);drawInteractionLines();
  });
