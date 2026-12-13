@@ -1,3 +1,7 @@
+# Versjon 2.2 · 13.12.2026
+
+Nettbygget leser katalogdelene som JSON. Søket kan vise treff før oppslagsindeksene er klargjort. Kliniske regler, datakrav og eksportformat er uendret. Ordinært bygg besto. Sammenlignet med 2.1 på samme lokale data var hele katalogen, interaksjonskoblingene og resultatene i 147 diagnosesøk, 35 preparatsøk og 120 fagkildesøk like. På simulert treg enhet var første søk og gjenåpning raskere. Lokal kaldstart var fortsatt ca. 4,2 sekunder. Videre arbeid bør prioritere kaldstart på fysiske mobiler. Uavhengig klinisk godkjenning og PDF-arbeid gjenstår.
+
 # Versjon 2.1 · 13.12.2026
 
 Fagkilder foreslår blant annet diabetes fra «dia». Behandlingsoversikter har tilbakevei, parallelle grener og markering ved aktuell listesjekk. Gult betyr at en gruppe ikke er gjenkjent i samstemt liste. En nøytral knapp bekrefter aldri at behandlingen er fullstendig. Kliniske regler, lagring og eksport er uendret. 108 temaer, 846 visninger og 120 søk er kontrollert lokalt. Uavhengig klinisk godkjenning og PDF-arbeid gjenstår.
