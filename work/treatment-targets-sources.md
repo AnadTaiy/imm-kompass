@@ -24,7 +24,7 @@ Metodebok ble søkt først. NEFs offentlige diabeteskapittel ble hentet og kontr
 
 ## CrCl, AKI og CKD i nyrehjelpen
 
-- [MedlinePlus – CrCl](https://medlineplus.gov/ency/article/003611.htm): eksempelområder menn 97–137, kvinner 88–128 ml/min, fall med alder og metode-/laboratorievariasjon. Orientering, ikke universell Cockcroft–Gault-grense.
+- 11.12.2026: Eksempelområdene for «normal CrCl» og MedlinePlus-lenken er fjernet. Estimert CrCl får ingen universell normalgrense eller GFR-stadier. Nyrehjelpen prioriterer norske kilder, med KDIGO for CKD/AKI. Se [oppdatert nyregrunnlag](renal-dose-sources.md).
 - [KDIGO 2024 CKD, tabell 1–3](https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf#page=22): kronisitet minst 3 måneder, GFR/albuminuri/årsak. CrCl gis ingen G-stadier.
 - [KDIGO AKI 2012, 2.1.1](https://kdigo.org/wp-content/uploads/2016/10/KDIGO-2012-AKI-Guideline-English.pdf#page=22): kreatinintrend og urinvolum, ingen enkelt CrCl-grense. KDIGOs oppdateringsside beskrev 2026-utgaven som høringsutkast ved kontroll; utkast er ikke behandlet som publisert erstatning.
-- [NKF – begrensninger ved Cockcroft–Gault](https://www.kidney.org/professionals/kdoqi/cockcroft-gault-equation-estimating-creatinine-clearance): CrCl er ikke GFR, vekt/metode har betydning. Ingen kalkulator-, klassifiserings- eller doseringsregel endret i denne oppgaven.
+- Cockcroft–Gault skilles fra GFR; vekt/metode har betydning. Beregningsformlene er uendret. Den generelle CrCl-markeringen under 90 er 11.12 erstattet med en nøytral hjelpeknapp, ikke en ny klassifisering.
