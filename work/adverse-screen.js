@@ -22,7 +22,7 @@ const ADVERSE_SYMPTOMS={
  '614739aeb7b5':[['very','Dehydrering']],
  '50a10f091198':[['common','Døsighet|Tretthet|Hodepine|Kvalme|Diaré']],
  '76411985e99c':[['common','Tørrhoste|Svimmelhet|Hodepine|Kvalme|Diaré|Hudutslett'],['common','Hoste','','Tørrhoste']],
- '1f9f719e39e0':[['ungraded','Svimmelhet|Hodepine','Hos voksne er begge vanlige ved hypertensjon og svært sjeldne ved hjertesvikt. Avklar indikasjonen.']],
+ '1f9f719e39e0':[['ungraded','Svimmelhet|Hodepine','Hos voksne er svimmelhet og hodepine vanlige ved hypertensjon og svært sjeldne ved hjertesvikt. Avklar indikasjonen.']],
  '1ae3d70d8d07':[['very','Tretthet'],['common','Svimmelhet|Hodepine|Langsom puls|Hjertebank|Tungpust ved aktivitet|Kvalme']],
  '7ff6fc7409a3':[['common','Muskelsmerter|Muskelkramper|Leddsmerter|Hodepine|Kvalme|Forstoppelse|Diaré']],
  'd1db14f34d87':[['rare','Hodepine|Svimmelhet|Tåkesyn|Forstoppelse|Magesmerter|Diaré|Kvalme|Oppkast|Hudutslett|Kløe|Muskelsmerter|Muskelkramper'],['veryRare','Søvnvansker|Hukommelsesvansker']],
@@ -78,6 +78,36 @@ function adverseFresh(date){
  const days=(Date.now()-Date.parse(date+'T00:00:00Z'))/86400000;
  return days>=-1&&days<35;
 }
+function unavailableAdverseSource(index,product,name){
+ const url=product.spc;
+ if(!url)return {name,reason:'FEST mangler lenke til preparatomtalen.'};
+ const [code,day]=index.unavailable[url]||[];
+ if(code==='notFound')return {name,reason:'Lenken ga «ikke funnet» (404) den '+day+'. Kontroller gjeldende preparatomtale.'};
+ if(code==='form')return {name,reason:'Preparatomtalen er hentet, men styrke og legemiddelform må kontrolleres.',url};
+ if(code==='leaflet')return {name,reason:'Lenken viste et pakningsvedlegg. Punkt 4.8 er ikke undersøkt.',url,link:'Pakningsvedlegg'};
+ if(code==='english')return {name,reason:'Engelsk preparatomtale. Kontroller punkt 4.8 manuelt.',url,link:'Åpne engelsk SPC'};
+ if(code==='boundary')return {name,reason:'Overgangen fra punkt 4.8 til 4.9 er uklar i tekstuttrekket. Kontroller manuelt.',url};
+ return {name,url,link:'Åpne kilde',reason:code?'Kilden må kontrolleres før søk.':'Kilden mangler i den lokale indeksen. Kontroller punkt 4.8 manuelt.'};
+}
+
+// Only the local index names exact, separately checked source terms.
+function respiratorySelection(items){
+ if(!DATA.adverseIndex?.respiratoryRows)return null;
+ const keys=new Set(items.map(symptomKey));
+ const broad=['tungpust','dyspnea','dyspnoea'].some(k=>keys.has(k));
+ return {dyspnea:broad||keys.has('dyspne'),long:broad||keys.has('tungpustethet')};
+}
+function respiratoryFindings(product,selection,entry,proof){
+ const fallback={...entry,candidate:0};
+ if(!entry.candidate)return [fallback];
+ const [url,name,form,rows]=proof||[];
+ if(url!==product.spc||name!==product.name||form!==product.form||
+    rows?.[0]?.[1]!==entry.candidate||rows[0][2]!==entry.pages[0])return [fallback];
+ if(rows.length===1&&!selection.dyspnea)return [{...fallback,sourceTerm:rows[0][0],relatedOnly:true}];
+ const different=rows.length===2&&rows[1][1]>0&&rows[1][1]!==rows[0][1];
+ return rows.filter((r,i)=>i?selection.long:selection.dyspnea).map(([sourceTerm,candidate,page,wordScope])=>
+  ({...entry,sourceTerm,candidate,pages:[page],wordScope,different,sourceChecked:rows.length===2}));
+}
 function symptomScreen(items){
  if(!adverseDictionary){
   adverseDictionary=new Map();
@@ -86,9 +116,10 @@ function symptomScreen(items){
    for(const term of [name,...(ADVERSE_TERMS[name]||[])])adverseDictionary.set(symptomKey(term),name);
   }
  }
+ const respiratory=respiratorySelection(items);
  const selected=new Set(),manual=[];
  for(const item of items){
-  const name=adverseDictionary.get(symptomKey(item));
+  const name=respiratory&&symptomKey(item)==='tungpustethet'?'Tungpust':adverseDictionary.get(symptomKey(item));
   if(name)selected.add(name);else manual.push(item);
  }
  const result={selected,manual,hits:[],texts:[],scanned:0,other:[],count:0,covered:0};
@@ -101,7 +132,7 @@ function symptomScreen(items){
   if(!window.IMMLrpSignals.active({...m,actualDose:dose})||/^(?:ikke i bruk|ikke tatt|ikke startet|pause|tar ikke|bruker ikke lenger|avventer|0+(?:[,.]0+)?(?:\s*\+\s*0+)*|0+(?:[,.]0+)?\s*[x×]\s*\d+)$/i.test(dose))continue;
   const product=medicineIndex.get(m.catalogId);
   const name=m.name||'Ukjent legemiddel';
-  const skip=reason=>result.other.push({name,reason,url:product?.spc});
+  const skip=(reason,noHit=false)=>result.other.push({name,reason,noHit,url:product?.spc});
   result.count++;
   if(!product||product.atc!==m.atc||norm(product.name)!==norm(name)||norm(product.form)!==norm(m.form)||
      (m.spc&&m.spc!==product.spc)||(Array.isArray(m.ingredients)&&m.ingredients.length&&
@@ -110,7 +141,11 @@ function symptomScreen(items){
   }
   if(product.withdrawn){skip('Alle kjente pakninger er merket avregistrert i FEST.');continue;}
   const index=DATA.adverseIndex;
-  const doc=index?.documents[index.byUrl[product.spc]];
+  const base=index?.documents[index.byUrl[product.spc]];
+  const scoped=index?.byProduct?.[product.id];
+  const doc=base?.[1]>1&&index.candidates===true&&scoped?.[0]===product.spc&&
+   scoped[1]===product.name&&scoped[2]===product.form&&scoped[3]?.[0]===base[0]&&scoped[3][1]===1
+   ?scoped[3]:index?.unavailable?.[product.spc]?.[0]==='form'?null:base;
   const used=!!currentMedicineProduct(m);
   const match=reviewedAdverse(m);
   const source=match?.exact?match:null;
@@ -123,17 +158,39 @@ function symptomScreen(items){
    for(const [id,level,...pages] of doc[2]){
     const symptom=index.names[id];
     if(!selected.has(symptom)||!pages.length)continue;
-    if(usable&&ADVERSE_SYMPTOMS[source.sha256.slice(0,12)]?.some(rule=>rule[1].split('|').includes(symptom)))continue;
+    const breathing=respiratory&&symptom==='Tungpust';
+    const longOnly=breathing&&!respiratory.dyspnea;
+    if(!longOnly&&usable&&ADVERSE_SYMPTOMS[source.sha256.slice(0,12)]?.some(rule=>rule[1].split('|').includes(symptom)))continue;
+    const detail=doc[1]===1&&(!source||usable)&&index.candidates===true&&doc[3]?.[id];
+    if(!longOnly&&Array.isArray(detail)&&Number.isInteger(detail[0])&&detail[0]>=0&&detail[0]<=6&&pages.includes(detail[1])){
+     const [candidate,page,condition,extra]=detail;
+     result.texts.push({name,symptom,used,url:product.spc,pages:extra?[page,extra]:[page],date:doc[0],candidate,condition,qualified:true});
+     continue;
+    }
     const candidate=doc[1]===1&&pages.length===1&&Number.isInteger(level)&&SPC_LEVELS[level]&&
      (!source||usable)&&index.candidates===true?level:0;
-    result.texts.push({name,symptom,used,url:product.spc,pages,date:doc[0],multiple:doc[1]>1,candidate});
+    const wordScope=!candidate&&doc===base&&doc[1]===1&&index.wordScopes?.[product.spc]?.[id];
+    const entry={name,symptom,used,url:product.spc,pages,date:doc[0],multiple:doc[1]>1,candidate,wordScope};
+    if(breathing&&wordScope){
+     entry.sourceTerm='tungpustethet';
+     entry.relatedOnly=!respiratory.long;
+    }
+    if(breathing&&candidate)result.texts.push(...respiratoryFindings(product,respiratory,entry,index.respiratoryRows[product.id]));
+    else result.texts.push(entry);
    }
   }
   const found=result.texts.length>prior;
-  if(!source||!activeAdverseSources.has(source.url)){if(!found)skip(doc&&adverseFresh(doc[0])?'Ingen ordtreff i utvalget.':'Preparatet er ikke dekket av dette utvalget.');continue;}
+  if(!source||!activeAdverseSources.has(source.url)){
+   if(!found){
+    if(!doc&&index?.unavailable)result.other.push(unavailableAdverseSource(index,product,name));
+    else if(!doc||!adverseFresh(doc[0]))skip('Ingen oppdatert preparatomtale i utvalget.');
+    else if(doc[1]!==1)skip('Flere preparatomtaler i samme fil. Kontroller formen.');
+    else skip('Ingen av de valgte symptomene ble funnet i ordindeksen.',true);
+   }
+   continue;}
   const status=DATA.adverseChecks?.[source.sha256];
   if(!validDate||(DATA.adverseChecks&&status!=='verified')){
-   if(!found)skip(status==='changed'?'Preparatomtalen er endret. Ny fagkontroll kreves.':'Kilden kunne ikke bekreftes ved siste kontroll.');continue;
+   if(!found)skip(status==='conflict'?'Kildene gir ulike frekvenser.':status==='changed'?'Preparatomtalen er endret. Ny fagkontroll kreves.':'Kilden kunne ikke bekreftes ved siste kontroll.');continue;
   }
   const rules=ADVERSE_SYMPTOMS[source.sha256.slice(0,12)];
   if(!rules){skip('Mangler symptomkoblinger.');continue;}
@@ -141,16 +198,47 @@ function symptomScreen(items){
   const before=result.hits.length;
   for(const [frequency,terms,condition,related] of rules){
    for(const symptom of terms.split('|'))if(selected.has(symptom)){
+    if(symptom==='Tungpust'&&respiratory&&!respiratory.dyspnea)continue;
     const entry=doc&&adverseFresh(doc[0])&&doc[1]===1&&doc[2].find(([id])=>index.names[id]===symptom);
-    result.hits.push({symptom,frequency,condition,related,source,name,used,product,page:entry?.length===3?entry[2]:reviewedSymptomPage(source,symptom)});
+    const proof=entry&&doc!==base&&doc[3]?.[entry[0]];
+    const rowPage=proof&&SPC_LEVELS[proof[0]]===ADVERSE_LABELS[frequency]&&entry.slice(2).includes(proof[1])?proof[1]:null;
+    result.hits.push({symptom,frequency,condition,related,source,name,used,product,pages:frequency==='ungraded'&&entry?.length>3?entry.slice(2):undefined,page:rowPage??(entry?.length===3?entry[2]:reviewedSymptomPage(source,symptom))});
    }
   }
-  if(!found&&result.hits.length===before)skip('Ingen treff i utvalget.');
+  if(!found&&result.hits.length===before)skip('Ingen av de valgte symptomene ble funnet i kildeutvalget.',true);
  }
  result.texts.sort((a,b)=>(a.candidate||7)-(b.candidate||7)||a.name.localeCompare(b.name,'nb'));
  const ranks=Object.keys(ADVERSE_LABELS);
  result.hits.sort((a,b)=>ranks.indexOf(a.frequency)-ranks.indexOf(b.frequency)||a.name.localeCompare(b.name,'nb'));
  return result;
+}
+
+function reactionGroups(selected,entries,wordOnly=false){
+ const groups=new Map([...selected].map(symptom=>[symptom,[]]));
+ for(const hit of entries)groups.get(hit.symptom).push(hit);
+ const rank=hit=>hit.frequency?Object.keys(ADVERSE_LABELS).indexOf(hit.frequency)+1:(hit.candidate||8);
+ const row=hit=>{
+  const label=hit.frequency?ADVERSE_LABELS[hit.frequency]:SPC_LEVELS[hit.candidate];
+  const machine=hit.candidate&&!hit.qualified&&!hit.sourceChecked;
+  const pages=hit.pages||[hit.page];
+  const notes=[wordOnly&&'Kun ordtreff',hit.relatedOnly&&'Beslektet ord',hit.different&&'Ulike frekvenser i samme SPC',wordOnly&&hit.wordScope,!hit.used&&'Bruk uavklart',machine&&'Maskinlest frekvens',
+   (hit.condition||hit.related)&&'Med forbehold'].filter(Boolean);
+  return `<li><details class="reaction-info">
+   <summary><span class="reaction-product">${esc(hit.name)}${hit.sourceTerm?' · <strong>'+esc(hit.sourceTerm)+'</strong>':''}${notes.length?'<small>'+notes.join(' · ')+'</small>':''}</span>
+    ${label?'<span class="reaction-frequency"><span>'+esc(label)+'</span></span>':''}</summary>
+   <div class="reaction-source">
+    ${hit.different?'<p>Dyspné og tungpustethet står i ulike frekvenskolonner. Kategorien gjelder bare ordet på denne raden.</p>':''}
+    ${hit.related?'<p>Beslektet funn i kilden: '+esc(hit.related)+'</p>':''}
+    ${hit.condition?'<p>'+esc(hit.condition)+'</p>':''}
+    ${hit.multiple?'<p>PDF-en inneholder flere preparatomtaler. Kontroller preparat og form.</p>':''}
+    ${pages.map(n=>external((hit.url||hit.source.url)+'#page='+n,'SPC 4.8 · side '+n)).join(' · ')}
+    ${hit.date?' · Kontrollert for endringer '+esc(hit.date):''}
+   </div></details></li>`;
+ };
+ return [...groups].filter(([,hits])=>hits.length).map(([symptom,hits])=>{
+  hits.sort((a,b)=>rank(a)-rank(b)||a.name.localeCompare(b.name,'nb'));
+  return '<section class="reaction-group"><h5>'+esc(symptom)+'</h5><ul>'+hits.map(row).join('')+'</ul></section>';
+ }).join('');
 }
 
 function adverseScreenHtml(items){
@@ -162,26 +250,25 @@ function adverseScreenHtml(items){
  const manual=r.manual.length?'<p class="hint">Ikke tolket automatisk: '+r.manual.map(esc).join(' · ')+'. Velg et symptom fra listen.</p>':'';
  if(!r.selected.size)return manual;
  if(!r.count)return '<p class="hint">Ingen aktuelle legemidler å sammenligne med.</p>'+manual;
- const confirmed=r.hits.filter(h=>h.used);
- const pending=r.hits.filter(h=>!h.used);
- const textRow=h=>`<li><strong>${esc(h.symptom)}</strong> · ${esc(h.name)}${h.used?'':' · Bruk uavklart'}
-  <div>${h.candidate?'<strong>Maskinlest frekvens · '+SPC_LEVELS[h.candidate]+'</strong>':'Frekvens ikke fastslått'}</div>
-  <div class="smalltext">${h.multiple?'Flere omtaler i PDF-en. ':''}${h.pages.map(n=>external(h.url+'#page='+n,'Punkt 4.8 · side '+n)).join(' · ')} · Kontrollert for endringer ${esc(h.date)}</div></li>`;
- const row=h=>`<li><div class="reaction-title"><strong>${esc(h.symptom)}</strong><span>${ADVERSE_LABELS[h.frequency]}</span></div>
-  <div>${esc(h.name)}${h.used?'':' · <strong>Bruk uavklart</strong>'}</div>
-  ${h.related?'<div>Beslektet funn i kilden: '+esc(h.related)+'</div>':''}
-  ${h.condition?'<div>'+esc(h.condition)+'</div>':''}
-  <div class="smalltext">${external(h.source.url+'#page='+h.page,'Preparatomtale 4.8 · side '+h.page)}</div></li>`;
- return `<section class="symptom-screen${confirmed.length?' has-reactions':''}" aria-label="Mulige bivirkninger">
-  <h4>${confirmed.length?'Mulige bivirkninger · '+confirmed.length+' treff':'Bivirkningssøk'}</h4>
-  <p class="smalltext">Voksne · ${r.covered} av ${r.count} legemidler har et kildeutvalg. ${DATA.adverseIndex?'Punkt 4.8 søkt for '+r.scanned+' av '+r.count+' legemidler. ':'Avgrenset til 39 preparatomtaler kontrollert mot kildefilene 13.12.2026. '} Et treff viser en mulig sammenheng. Manglende treff utelukker ikke bivirkning.</p>
-  ${confirmed.length?'<ul>'+confirmed.map(row).join('')+'</ul>':''}
-  ${pending.length?'<details><summary>Avklar bruk · '+pending.length+' mulige treff</summary><ul>'+pending.map(row).join('')+'</ul></details>':''}
-  ${r.texts.length?`<details${confirmed.length&&r.texts.length>2?'':' open'}><summary>Automatiske teksttreff · ${r.texts.length}</summary>
-   <p class="smalltext">Kontroller maskinleste treff i punkt 4.8. Les fotnotene og sjekk styrke, indikasjon, pasientgruppe og eventuell seponering.</p>
-   <ul>${r.texts.map(textRow).join('')}</ul></details>`:''}
+ const graded=r.texts.filter(h=>h.candidate);
+ const withdrawal=r.texts.filter(h=>h.qualified&&!h.candidate);
+ const unresolved=r.texts.filter(h=>!h.qualified&&!h.candidate);
+ const missing=r.other.filter(x=>!x.noHit);
+ const negative=r.other.filter(x=>x.noHit);
+ const found=[...r.hits,...graded];
+ const otherGroup=(title,rows)=>rows.length?'<details><summary>'+title+' · '+rows.length+'</summary><ul>'+
+  rows.map(o=>'<li><strong>'+esc(o.name)+'</strong> · '+esc(o.reason)+(o.url?' '+external(o.url,o.link||'Preparatomtale'):'')+'</li>').join('')+'</ul></details>':'';
+ return `<section class="symptom-screen${found.length?' has-reactions':''}" aria-label="Mulige bivirkninger">
+  <h4>Bivirkningssøk</h4>
+  <p class="smalltext">Voksne · ${DATA.adverseIndex?'Punkt 4.8 søkt for '+r.scanned+' av '+r.count+' legemidler.':r.covered+' av '+r.count+' legemidler har et kildeutvalg. Avgrenset til 39 preparatomtaler kontrollert mot kildefilene 13.12.2026.'}
+   ${unresolved.length?'Ordtreff viser bare at symptomet er nevnt i teksten. ':found.length||withdrawal.length?'Et treff viser en mulig sammenheng. ':''}Manglende treff utelukker ikke bivirkning.</p>
+  ${found.length||withdrawal.length?'<p class="smalltext">Åpne preparatraden for kilde og forbehold.</p>':''}
+  ${reactionGroups(r.selected,found)}
+  ${withdrawal.length?'<h4 class="reaction-withdrawal">Ved seponering</h4>'+reactionGroups(r.selected,withdrawal):''}
+  ${unresolved.length?'<details><summary>Usikre ordtreff · '+unresolved.length+'</summary><p class="smalltext">Frekvens ikke fastslått. Ordet kan gjelde andre situasjoner enn vanlig bruk.</p>'+reactionGroups(r.selected,unresolved,true)+'</details>':''}
+  ${otherGroup('Mangler grunnlag for søk',missing)}
+  ${otherGroup(DATA.adverseIndex?.unavailable?'Ingen treff i undersøkt kilde':'Ingen treff i utvalget',negative)}
   ${manual}
-  ${r.other.length?'<details><summary>Uten treff eller grunnlag · '+r.other.length+'</summary><ul>'+r.other.map(o=>'<li><strong>'+esc(o.name)+'</strong> · '+esc(o.reason)+(o.url?' '+external(o.url,'Preparatomtale'):'')+'</li>').join('')+'</ul></details>':''}
   <details><summary>Om frekvens og videre vurdering</summary><p>«Ikke kjent» er kildens frekvenskategori. Ved ulike frekvenser må du avklare hvilken gruppe som gjelder. Hyppigheten gjelder den angitte gruppen i preparatomtalen. Den sier ikke hvor sannsynlig det er at legemidlet forklarer symptomet hos denne personen.</p>
   <p>Kontroller tidsforløp, doseendringer, andre årsaker og punkt 4.8. Bare utvalgte bivirkninger er med. Symptomer ved seponering må vurderes separat.</p>
   ${external('https://www.dmp.no/bivirkninger-og-sikkerhet/meld-bivirkninger/bivirkningsmelding-helsepersonell','DMP · meld mistenkt bivirkning')}</details></section>`;

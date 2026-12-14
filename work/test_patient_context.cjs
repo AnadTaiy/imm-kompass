@@ -302,17 +302,85 @@ check('expired document ignored',`DATA.adverseIndex.byUrl={[nob.spc]:0};DATA.adv
 check('stale preview cannot claim verification',`DATA.adverseChecks[pinned]='verified';DATA.adverseIndex.date='2001-01-01';!symptomScreen(['Svimmelhet']).hits.length`);
 check('a new preview cannot extend an old hash',`DATA.adverseIndex.date=day;DATA.adverseDates={[pinned]:'2001-01-01'};!symptomScreen(['Svimmelhet']).hits.length`);
 check('active hash confirmed',`DATA.adverseDates[pinned]=day;symptomScreen(['Svimmelhet']).hits.length===1`);
+check('local combined PDF uses the exact FEST form and only its own row',`
+ const mixTest=DATA.catalog.meds.find(m=>m.name==='Lyrica mikst oppl 20 mg/ml'&&m.spc&&!m.withdrawn);
+ const capTest=DATA.catalog.meds.find(m=>m.name==='Lyrica kaps 150 mg'&&m.spc===mixTest.spc&&!m.withdrawn);
+ const scopedTest=[mixTest.spc,mixTest.name,mixTest.form,[day,1,[[0,0,26,27]],{0:[1,27]}]];
+ const sharedTest={names:['Svimmelhet'],date:day,byUrl:{[mixTest.spc]:0},documents:[[day,3,[[0,0,10,26,27]]]],byProduct:{},candidates:true};
+ DATA.adverseIndex=sharedTest;
+ state.meds=[{...mixTest,id:'test-mix',catalogId:mixTest.id,schedule:'Fast',actualUses:{}}];
+ const mixResult=()=>symptomScreen(['Svimmelhet']);
+ sharedTest.byProduct[mixTest.id]=scopedTest;
+ const correctMix=mixResult();
+ !correctMix.hits.length&&correctMix.texts.length===1&&correctMix.texts[0].candidate===1&&correctMix.texts[0].pages.join(',')==='27'&&!correctMix.texts[0].used`);
+check('missing form evidence cannot inherit the capsule row',`
+ const noGrade=()=>!mixResult().hits.length&&mixResult().texts.every(t=>!t.candidate&&t.multiple);
+ sharedTest.byProduct={[capTest.id]:[capTest.spc,capTest.name,capTest.form,[day,1,[[0,0,10]],{0:[1,10]}]]};
+ noGrade()&&[sharedTest.byProduct[capTest.id],['other',...scopedTest.slice(1)],
+ [mixTest.spc,mixTest.name,capTest.form,scopedTest[3]],[...scopedTest.slice(0,3),['2001-01-01',...scopedTest[3].slice(1)]]]
+ .every(bad=>{sharedTest.byProduct[mixTest.id]=bad;return noGrade()})`);
+check('no form frequency when candidate mode disabled',`sharedTest.byProduct[mixTest.id]=scopedTest;sharedTest.candidates=false;noGrade()`);
+check('separate source columns, independent of selection order',`
+ const patchMed=DATA.catalog.meds.find(p=>p.name==='Bugnanto depotplaster 5 mikrog/time'&&!p.withdrawn);
+ state.meds=[{...patchMed,id:'fake',catalogId:patchMed.id,schedule:'Fast',actualUses:{}}];
+ const termsProof=[patchMed.spc,patchMed.name,patchMed.form,[['Dyspné',2,9],['tungpustethet',3,9]]];
+ const proofMap={[patchMed.id]:termsProof};
+ DATA.adverseIndex={names:['Tungpust'],date:day,candidates:true,byUrl:{[patchMed.spc]:0},
+  documents:[[day,1,[[0,2,9]],{}]],respiratoryRows:proofMap};
+ const categories=(...items)=>symptomScreen(items).texts.map(h=>h.sourceTerm+'='+h.candidate).join('|');
+ const dysp='Dyspné=2',longWord='tungpustethet=3',separate=dysp+'|'+longWord;
+ categories('dyspné')===dysp&&categories('Tungpustethet')===longWord&&
+ categories('Tungpust')===separate&&categories('Tungpustethet','Dyspné')===separate&&
+ categories('Dyspné','Tungpustethet')===separate&&adverseScreenHtml(['Tungpust']).includes('Ulike frekvenser')`);
+check('alternative word never inherits the exact frequency',`
+ termsProof[3].pop();
+ categories('Tungpustethet')==='Dyspné=0'&&categories('Dyspné')===dysp&&
+ categories('Tungpustethet','Dyspné')===dysp&&categories('Dyspné','Tungpustethet')===dysp`);
+check('unverified product, form or page cannot use another proof',`
+ [null,['wrong',...termsProof.slice(1)],[termsProof[0],'wrong',...termsProof.slice(2)],
+ [...termsProof.slice(0,2),'wrong',termsProof[3]],[...termsProof.slice(0,3),[['Dyspné',2,8]]]]
+ .every(x=>{proofMap[patchMed.id]=x;return symptomScreen(['Tungpust']).texts.every(t=>!t.candidate)})`);
+run('state.meds=[originalMed]');
 run('delete DATA.adverseChecks;delete DATA.adverseIndex;delete DATA.adverseDates;');
 check('Imovane and Nobligan use their own frequencies',`const imo=DATA.catalog.meds.find(p=>p.brand==='Imovane'&&p.spc.endsWith('07999.pdf')&&!p.withdrawn);
 state.meds.push({...imo,catalogId:imo.id,id:'imo',schedule:'Fast',actualUses:{[reporter().id]:{dose:'1'}}});
 symptomScreen(['Svimmelhet']).hits.map(h=>h.frequency).join(',')==='very,less'&&symptomScreen(['Uro']).hits.length===1&&symptomScreen(['Uro']).hits[0].frequency==='unknown'`);
 check('all controlled terms selectable',`Object.values(ADVERSE_SYMPTOMS).flat().every(r=>r[1].split('|').every(s=>PATIENT_SYMPTOMS.some(option=>option.split('|')[0]===s)))`);
+check('a single symptom groups both products in frequency order',`const grouped=adverseScreenHtml(['Svimmelhet','dizziness']);
+ (grouped.match(/<h5>Svimmelhet<\\/h5>/g)||[]).length===1&&grouped.indexOf(nob.name)<grouped.indexOf(imo.name)&&grouped.includes('Svært vanlig')&&grouped.includes('Mindre vanlig')&&grouped.includes('reaction-source')`);
+check('unconfirmed product stays labelled next to its frequency',`const confirmedImo=state.meds[1];state.meds[1]={...confirmedImo,actualUses:{}};
+ const pendingScreen=adverseScreenHtml(['Svimmelhet']);state.meds[1]=confirmedImo;
+ pendingScreen.includes(imo.name+'<small>Bruk uavklart')&&pendingScreen.includes('Mindre vanlig')`);
 check('verified symptom page links',`adverseScreenHtml(['Svimmelhet']).includes('07999.pdf#page=6')&&adverseScreenHtml(['Tretthet']).includes('08268.pdf#page=7')`);
 check('exact product required even for the same ingredient',`const savedProduct=medicineIndex.get(nob.id);medicineIndex.set(nob.id,{...nob,spc:'https://example.invalid/other.pdf'});!symptomScreen(['Svimmelhet']).hits.some(h=>h.name===nob.name)`);
 run('medicineIndex.set(nob.id,savedProduct);state.meds=[originalMed]');
 check('unverified candidate must not appear as reviewed',`DATA.adverseIndex={date:day,names:['Uro'],byUrl:{[nob.spc]:0},documents:[[day,1,[[0,6,7]]]],candidates:true};DATA.adverseChecks={[pinned]:'verified'};
- const candidateHtml=adverseScreenHtml(['Uro']);candidateHtml.includes('Maskinlest frekvens · Ikke kjent')&&!candidateHtml.includes('Mulige bivirkninger · 1 treff')`);
+ const candidateHtml=adverseScreenHtml(['Uro']);candidateHtml.includes('Maskinlest frekvens')&&candidateHtml.includes('<span>Ikke kjent</span>')&&!candidateHtml.includes('Mulige bivirkninger · 1 treff')`);
 check('multi-section result withheld',`DATA.adverseIndex.documents[0][1]=2;adverseScreenHtml(['Uro']).includes('Frekvens ikke fastslått')`);
+check('unresolved terms separate from absent and no hits',`const uncertainScreen=adverseScreenHtml(['Uro']);uncertainScreen.includes('Usikre ordtreff')&&!uncertainScreen.includes('Ingen treff i utvalget')`);
+check('an isolated word is not evidence of an adverse reaction',`
+ uncertainScreen.includes('Ordtreff viser bare at symptomet er nevnt i teksten.')&&
+ !uncertainScreen.includes('Et treff viser en mulig sammenheng.')&&
+ uncertainScreen.includes('<small>Kun ordtreff</small>')&&
+ !uncertainScreen.includes('class="reaction-frequency"')&&!uncertainScreen.includes('has-reactions')`);
+check('source category unknown remains a category',`
+ candidateHtml.includes('Ikke kjent')&&!candidateHtml.includes('Kun ordtreff')`);
+check('wrong form and valid no hit appear separately',`DATA.adverseIndex.documents[0][1]=1;
+ state.meds=[originalMed,{...originalMed,id:'other',form:'Feil form'}];
+ const split=adverseScreenHtml(['Tett nese']);split.includes('Mangler grunnlag for søk · 1')&&split.includes('Ingen treff i utvalget · 1')&&!split.includes('Usikre ordtreff')`);
+check('local source states never become a negative search or frequency',`
+ const gapProduct={...nob,spc:'https://example.invalid/unavailable.pdf'};
+ medicineIndex.set(nob.id,gapProduct);
+ state.meds=[{...originalMed,spc:gapProduct.spc}];
+ DATA.adverseIndex.unavailable={};
+ const gapOK=[[null,'lokale indeksen'],['notFound','404'],['english','Engelsk'],['leaflet','Pakningsvedlegg'],['boundary','4.9'],['review','må kontrolleres']].every(([code,text])=>{
+   DATA.adverseIndex.unavailable=code?{[gapProduct.spc]:[code,day]}:{};
+   const r=symptomScreen(['Uro']),html=adverseScreenHtml(['Uro']);
+   return r.scanned===0&&r.other.length===1&&!r.other[0].noHit&&!r.hits.length&&!r.texts.length&&html.includes(text)&&
+    !html.includes('Ingen treff i undersøkt kilde')&&!html.includes('class="reaction-frequency"')&&(code!=='notFound'||!html.includes(gapProduct.spc));
+ });
+ medicineIndex.set(nob.id,nob);state.meds=[originalMed];delete DATA.adverseIndex.unavailable;
+ gapOK`);
 check('ambiguous product does not get candidate',`state.meds=[{...originalMed,ingredients:['Annet']}];!symptomScreen(['Uro']).texts.length`);
 run('delete DATA.adverseIndex;delete DATA.adverseChecks;state.meds=[originalMed]');
 check('indication specific frequency never generalized',`const atacand=DATA.catalog.meds.find(p=>p.name==='Atacand tab 16 mg');state.meds=[{...atacand,id:'atac',catalogId:atacand.id,schedule:'Fast'}];symptomScreen(['Svimmelhet']).hits[0].frequency==='ungraded'&&adverseScreenHtml(['Svimmelhet']).includes('hjertesvikt')`);
