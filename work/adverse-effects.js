@@ -1103,6 +1103,146 @@ const records=[
     ],
     "note": "Utvalget utelater bivirkninger som i kilden bare er knyttet til intravenøs administrasjon.",
     "contexts": []
+  },
+  {
+    "atc": "G03AC09",
+    "source": "Cerazette tab 75 mikrog",
+    "url": "https://produktinformasjon.legemiddelsok.no/preparatomtaler/2002-01079.pdf",
+    "checked": "2026-12-14",
+    "sha256": "6c28de3c304983b25d926d81d2ef81a916aa0f969ac41ecf6fb95e5c748afc60",
+    "pages": [
+      7
+    ],
+    "forms": [
+      "Tablett, filmdrasjert"
+    ],
+    "ingredients": [
+      "Desogestrel"
+    ],
+    "very": [],
+    "common": [
+      "Hodepine"
+    ],
+    "note": "Mindre vanlige – Oppkast, Tretthet.",
+    "contexts": [],
+    "targets": {
+      "https://produktinformasjon.legemiddelsok.no/preparatomtaler/2002-01079.pdf": "Cerazette tab 75 mikrog"
+    }
+  },
+  {
+    "atc": "G03AD02",
+    "source": "Femke tab 30 mg",
+    "url": "https://produktinformasjon.legemiddelsok.no/preparatomtaler/17-11925.pdf",
+    "checked": "2026-12-14",
+    "sha256": "9b3232e6e87524ba0c9fc0a53a2b7860baf5039d5069ea1ea538478ea0f6b57f",
+    "pages": [
+      5
+    ],
+    "forms": [
+      "Tablett, filmdrasjert"
+    ],
+    "ingredients": [
+      "Ulipristal"
+    ],
+    "very": [],
+    "common": [],
+    "note": "Mindre vanlige – Synsforstyrrelser.",
+    "contexts": [],
+    "targets": {
+      "https://produktinformasjon.legemiddelsok.no/preparatomtaler/17-11925.pdf": "Femke tab 30 mg"
+    }
+  },
+  {
+    "atc": "G03AC09",
+    "source": "Vinelle tab 75 mikrog",
+    "url": "https://produktinformasjon.legemiddelsok.no/preparatomtaler/13-9798.pdf",
+    "checked": "2026-12-14",
+    "sha256": "ac2235dfd10a47ef8c50b3ffcc98152fc57686b3428f11f0ea9347362a68cff5",
+    "pages": [
+      7
+    ],
+    "forms": [
+      "Tablett"
+    ],
+    "ingredients": [
+      "Desogestrel"
+    ],
+    "very": [],
+    "common": [
+      "Hodepine"
+    ],
+    "note": "Mindre vanlige – Oppkast.",
+    "contexts": [],
+    "targets": {
+      "https://produktinformasjon.legemiddelsok.no/preparatomtaler/13-9798.pdf": "Vinelle tab 75 mikrog"
+    }
+  },
+  {
+    "atc": "N05AX08",
+    "source": "Risperidone Grindeks tab 0,5 mg",
+    "url": "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-14532.pdf",
+    "checked": "2026-12-14",
+    "sha256": "3e087029ee7985b46b18cbd12ba90a2e65a50ce3b6c7f9f62c2ac73eeab81b91",
+    "pages": [
+      13
+    ],
+    "forms": [
+      "Tablett, filmdrasjert"
+    ],
+    "ingredients": [
+      "Risperidon"
+    ],
+    "very": [],
+    "common": [
+      "Urininkontinens"
+    ],
+    "note": "",
+    "contexts": [],
+    "targets": {
+      "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-14532.pdf": "Risperidone Grindeks tab 0,5 mg",
+      "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-14533.pdf": "Risperidone Grindeks tab 1 mg",
+      "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-14534.pdf": "Risperidone Grindeks tab 2 mg",
+      "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-14535.pdf": "Risperidone Grindeks tab 3 mg",
+      "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-14536.pdf": "Risperidone Grindeks tab 4 mg"
+    }
+  },
+  {
+    "atc": "N02AE01",
+    "source": "Bugnanto depotplaster 5 mikrog/time",
+    "url": "https://produktinformasjon.legemiddelsok.no/preparatomtaler/13-9922.pdf",
+    "checked": "2026-12-14",
+    "sha256": "3005c779258311d7c82a689213263e09fe1656a922c5b7f7b05abd35243463a7",
+    "pages": [
+      9
+    ],
+    "forms": [
+      "Depotplaster"
+    ],
+    "ingredients": [
+      "Buprenorfin"
+    ],
+    "very": [],
+    "common": [
+      "Dyspné"
+    ],
+    "note": "Mindre vanlige – tungpustethet.",
+    "contexts": [],
+    "targets": {
+      "https://produktinformasjon.legemiddelsok.no/preparatomtaler/13-9922.pdf": "Bugnanto depotplaster 5 mikrog/time",
+      "https://produktinformasjon.legemiddelsok.no/preparatomtaler/13-9923.pdf": "Bugnanto depotplaster 10 mikrog/time",
+      "https://produktinformasjon.legemiddelsok.no/preparatomtaler/13-9924.pdf": "Bugnanto depotplaster 20 mikrog/time",
+      "https://produktinformasjon.legemiddelsok.no/preparatomtaler/17-11835.pdf": "Bugnanto depotplaster 15 mikrog/time"
+    },
+    "respiratoryTerms": [
+      [
+        "Dyspné",
+        "common"
+      ],
+      [
+        "tungpustethet",
+        "less"
+      ]
+    ]
   }
 ];
 const norm=s=>String(s||'').normalize('NFKC').trim().toLocaleLowerCase('nb');
@@ -1110,7 +1250,10 @@ const composition=xs=>Array.isArray(xs)?xs.map(norm).sort().join('|'):'';
 function find(product){
  if(!product||!product.atc||!product.form||!composition(product.ingredients))return null;
  const candidates=records.filter(r=>r.atc===product.atc&&r.forms.some(f=>norm(f)===norm(product.form))&&composition(r.ingredients)===composition(product.ingredients));
- const r=candidates.find(r=>r.url===product.spc)||candidates[0];
+ // A shared SPC can have several FEST addresses. Only previously checked pairs qualify.
+ const pinned=candidates.find(r=>r.targets&&product.spc&&product.name&&Object.hasOwn(r.targets,product.spc)&&r.targets[product.spc]===product.name);
+ if(pinned)return {...pinned,exact:true,url:product.spc,source:product.name};
+ const r=candidates.find(r=>!r.targets&&r.url===product.spc)||candidates.find(r=>!r.targets);
  return r?{...r,exact:r.url===product.spc}:null;
 }
 const api={records,find};root.IMMAdverse=api;

@@ -18,6 +18,11 @@ const ADVERSE_TERMS={
  'Smaksforstyrrelser':['dysgeusi'],'Langsom puls':['bradykardi'],'Rask puls':['takykardi'],'Svimmelhet ved oppreisning':['ortostatisk svimmelhet']
 };
 const ADVERSE_SYMPTOMS={
+ '6c28de3c3049':[["common", "Hodepine"], ["less", "Oppkast|Tretthet"]],
+ '9b3232e6e875':[["less", "Synsforstyrrelser"]],
+ 'ac2235dfd10a':[["common", "Hodepine"], ["less", "Oppkast"]],
+ '3e087029ee79':[["common", "Urininkontinens"]],
+ '3005c7792583':[["ungraded", "Tungpust", "Ulike frekvenser for de to kildeordene."]],
  '892658678e88':[['very','Ødem'],['common','Hodepine|Svimmelhet|Hjertebank|Kvalme|Magesmerter|Tretthet'],['common','Hevelse i beina','','Ankelhevelse']],
  '614739aeb7b5':[['very','Dehydrering']],
  '50a10f091198':[['common','Døsighet|Tretthet|Hodepine|Kvalme|Diaré']],
@@ -90,9 +95,9 @@ function unavailableAdverseSource(index,product,name){
  return {name,url,link:'Åpne kilde',reason:code?'Kilden må kontrolleres før søk.':'Kilden mangler i den lokale indeksen. Kontroller punkt 4.8 manuelt.'};
 }
 
-// Only the local index names exact, separately checked source terms.
+// Preserve distinct source terms even when the user selects a broader symptom.
 function respiratorySelection(items){
- if(!DATA.adverseIndex?.respiratoryRows)return null;
+ if(DATA.adverseIndex&&!DATA.adverseIndex.respiratoryRows)return null;
  const keys=new Set(items.map(symptomKey));
  const broad=['tungpust','dyspnea','dyspnoea'].some(k=>keys.has(k));
  return {dyspnea:broad||keys.has('dyspne'),long:broad||keys.has('tungpustethet')};
@@ -160,7 +165,7 @@ function symptomScreen(items){
     if(!selected.has(symptom)||!pages.length)continue;
     const breathing=respiratory&&symptom==='Tungpust';
     const longOnly=breathing&&!respiratory.dyspnea;
-    if(!longOnly&&usable&&ADVERSE_SYMPTOMS[source.sha256.slice(0,12)]?.some(rule=>rule[1].split('|').includes(symptom)))continue;
+    if(usable&&(!longOnly||source.respiratoryTerms)&&ADVERSE_SYMPTOMS[source.sha256.slice(0,12)]?.some(rule=>rule[1].split('|').includes(symptom)))continue;
     const detail=doc[1]===1&&(!source||usable)&&index.candidates===true&&doc[3]?.[id];
     if(!longOnly&&Array.isArray(detail)&&Number.isInteger(detail[0])&&detail[0]>=0&&detail[0]<=6&&pages.includes(detail[1])){
      const [candidate,page,condition,extra]=detail;
@@ -198,6 +203,13 @@ function symptomScreen(items){
   const before=result.hits.length;
   for(const [frequency,terms,condition,related] of rules){
    for(const symptom of terms.split('|'))if(selected.has(symptom)){
+    if(symptom==='Tungpust'&&respiratory&&source.respiratoryTerms){
+     for(const [sourceTerm,grade] of source.respiratoryTerms){
+      if(symptomKey(sourceTerm)==='dyspne'?respiratory.dyspnea:respiratory.long)
+       result.hits.push({symptom,sourceTerm,frequency:grade,different:true,source,name,used,product,page:source.pages[0]});
+     }
+     continue;
+    }
     if(symptom==='Tungpust'&&respiratory&&!respiratory.dyspnea)continue;
     const entry=doc&&adverseFresh(doc[0])&&doc[1]===1&&doc[2].find(([id])=>index.names[id]===symptom);
     const proof=entry&&doc!==base&&doc[3]?.[entry[0]];
@@ -260,7 +272,7 @@ function adverseScreenHtml(items){
   rows.map(o=>'<li><strong>'+esc(o.name)+'</strong> · '+esc(o.reason)+(o.url?' '+external(o.url,o.link||'Preparatomtale'):'')+'</li>').join('')+'</ul></details>':'';
  return `<section class="symptom-screen${found.length?' has-reactions':''}" aria-label="Mulige bivirkninger">
   <h4>Bivirkningssøk</h4>
-  <p class="smalltext">Voksne · ${DATA.adverseIndex?'Punkt 4.8 søkt for '+r.scanned+' av '+r.count+' legemidler.':r.covered+' av '+r.count+' legemidler har et kildeutvalg. Avgrenset til 39 preparatomtaler kontrollert mot kildefilene 13.12.2026.'}
+  <p class="smalltext">Voksne · ${DATA.adverseIndex?'Punkt 4.8 søkt for '+r.scanned+' av '+r.count+' legemidler.':r.covered+' av '+r.count+' legemidler har et kildeutvalg. Avgrenset til 44 preparatomtaler med utvalgte symptomer.'}
    ${unresolved.length?'Ordtreff viser bare at symptomet er nevnt i teksten. ':found.length||withdrawal.length?'Et treff viser en mulig sammenheng. ':''}Manglende treff utelukker ikke bivirkning.</p>
   ${found.length||withdrawal.length?'<p class="smalltext">Åpne preparatraden for kilde og forbehold.</p>':''}
   ${reactionGroups(r.selected,found)}

@@ -282,8 +282,26 @@ run(`state=blank();state.profile.age='65';
  const nob=DATA.catalog.meds.find(m=>m.name==='Nobligan kaps 50 mg');
  const originalMed={...nob,catalogId:nob.id,id:'m1',schedule:'Fast',actualUses:{[reporter().id]:{dose:'1'}}};
  state.meds=[{...originalMed}];`);
-check('public selection strictly curated',`adverseScreenHtml(['Svimmelhet']).includes('39 preparatomtaler')&&!adverseScreenHtml(['Svimmelhet']).includes('Maskinlest frekvens')`);
-check('reviewed identifiers',`window.IMMAdverse.records.length===39&&window.IMMAdverse.records.every(s=>ADVERSE_SYMPTOMS[s.sha256.slice(0,12)])`);
+check('public selection strictly curated',`adverseScreenHtml(['Svimmelhet']).includes('44 preparatomtaler')&&!adverseScreenHtml(['Svimmelhet']).includes('Maskinlest frekvens')`);
+check('reviewed identifiers',`window.IMMAdverse.records.length===44&&window.IMMAdverse.records.every(s=>ADVERSE_SYMPTOMS[s.sha256.slice(0,12)])`);
+check('pinned symptoms, exact page and product',`(()=>{
+ const previous=state.meds;
+ const screen=(name,items)=>{
+  const p=DATA.catalog.meds.find(m=>m.name===name&&!m.withdrawn);
+  state.meds=[{...p,catalogId:p.id,id:'pin',schedule:'Fast'}];
+  return symptomScreen(items).hits.map(h=>[h.sourceTerm||h.symptom,h.frequency,h.page,h.source.url===p.spc].join('/')).join(',');
+ };
+ try{
+  for(const strength of ['0,5','1','2','3','4'])
+   if(screen('Risperidone Grindeks tab '+strength+' mg',['Urininkontinens','Fall'])!=='Urininkontinens/common/13/true')return false;
+  const b='Bugnanto depotplaster 5 mikrog/time',one='Dyspné/common/9/true',two='tungpustethet/less/9/true';
+  return screen(b,['Tungpust'])===one+','+two&&screen(b,['Dyspné'])===one&&screen(b,['Tungpustethet'])===two&&
+   !screen('Bugnanto depotplaster 30 mikrog/time',['Tungpustethet'])&&
+   screen('Cerazette tab 75 mikrog',['Hodepine'])==='Hodepine/common/7/true'&&
+   screen('Vinelle tab 75 mikrog',['Oppkast'])==='Oppkast/less/7/true'&&
+   screen('Femke tab 30 mg',['Synsforstyrrelser'])==='Synsforstyrrelser/less/5/true';
+ }finally{state.meds=previous}
+})()`);
 check('symptom matching and ranking',`symptomScreen(['Tretthet','dizziness','Svimmelhet','Uro']).hits.map(h=>h.frequency).join(',')==='very,common'`);
 check('confirmed current use',`symptomScreen(['Svimmelhet']).hits[0].used`);
 check('no free text negation',`!symptomScreen(['ikke svimmel']).hits.length`);
@@ -322,6 +340,8 @@ check('missing form evidence cannot inherit the capsule row',`
 check('no form frequency when candidate mode disabled',`sharedTest.byProduct[mixTest.id]=scopedTest;sharedTest.candidates=false;noGrade()`);
 check('separate source columns, independent of selection order',`
  const patchMed=DATA.catalog.meds.find(p=>p.name==='Bugnanto depotplaster 5 mikrog/time'&&!p.withdrawn);
+ const realPatchUrl=patchMed.spc;
+ patchMed.spc='https://example.org/synthetic-two-terms.pdf';
  state.meds=[{...patchMed,id:'fake',catalogId:patchMed.id,schedule:'Fast',actualUses:{}}];
  const termsProof=[patchMed.spc,patchMed.name,patchMed.form,[['Dyspné',2,9],['tungpustethet',3,9]]];
  const proofMap={[patchMed.id]:termsProof};
@@ -340,7 +360,7 @@ check('unverified product, form or page cannot use another proof',`
  [null,['wrong',...termsProof.slice(1)],[termsProof[0],'wrong',...termsProof.slice(2)],
  [...termsProof.slice(0,2),'wrong',termsProof[3]],[...termsProof.slice(0,3),[['Dyspné',2,8]]]]
  .every(x=>{proofMap[patchMed.id]=x;return symptomScreen(['Tungpust']).texts.every(t=>!t.candidate)})`);
-run('state.meds=[originalMed]');
+run('patchMed.spc=realPatchUrl;state.meds=[originalMed]');
 run('delete DATA.adverseChecks;delete DATA.adverseIndex;delete DATA.adverseDates;');
 check('Imovane and Nobligan use their own frequencies',`const imo=DATA.catalog.meds.find(p=>p.brand==='Imovane'&&p.spc.endsWith('07999.pdf')&&!p.withdrawn);
 state.meds.push({...imo,catalogId:imo.id,id:'imo',schedule:'Fast',actualUses:{[reporter().id]:{dose:'1'}}});

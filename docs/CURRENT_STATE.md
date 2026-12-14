@@ -1,3 +1,9 @@
+# Symptomer og legemidler · 14.12.2026
+
+Nettvisningen grupperer treff per symptom. Hvert preparat har egen kategori, bruksstatus, kilde og forbehold. Utvalget omfatter 44 dokumentversjoner, inkludert fem nye med eksplisitt kobling til 12 FEST-oppføringer. Se `work/adverse-sources.md`. Ufullstendig dekning, ingen årsaksbestemmelse. Maskinlest frekvensindeks er fortsatt adskilt fra Pages.
+
+Pause etter tabeller med to overliggende overskrifter. Lokal testindeks har 657 av 5 615 oppføringer med minst én kategori. Ved gjenopptak må lokal utviklingsgren sammenholdes med denne utgaven før videre arbeid.
+
 # Symptomer og legemidler · 13.12.2026
 
 Pasientoversikten sammenholder registrerte symptomer med identifiserte FEST-preparater hos voksne. Nettvisningen bruker det eksisterende utvalget på 39 preparatomtaler. Uavklart bruk vises separat. Det finnes ingen automatisk overføring av maskinleste frekvenser til Pages.

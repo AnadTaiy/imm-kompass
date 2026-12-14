@@ -92,6 +92,16 @@ check('acitretin does not broaden to balanitis',!hits('D05BB02','G01AF02','Candi
 // Frequency facts remain tied to their reviewed SPC, adult context and formulation.
 const ADR=require('./adverse-effects.js');
 for(const r of ADR.records){
+ if(r.targets){
+  check('pinned document',r.checked==='2026-12-14'&&r.targets[r.url]===r.source&&/^[a-f0-9]{64}$/.test(r.sha256)&&r.pages.length===1);
+  for(const [spc,name] of Object.entries(r.targets)){
+   const p={spc,name,form:r.forms[0],ingredients:r.ingredients,atc:r.atc};
+   check(name+' verified source',ADR.find(p)?.exact&&ADR.find(p).url===spc&&ADR.find(p).sha256===r.sha256);
+   for(const other of [{form:'Mikstur'},{atc:''},{ingredients:[]},{spc:'https://example.org/other.pdf'},{name:name+' depot'}])
+    check(name+' reject mismatched product',!ADR.find({...p,...other})?.exact);
+  }
+  continue;
+ }
  check(r.atc+' traceable source',/^https:\/\/(produktinformasjon.legemiddelsok.no|www.ema.europa.eu)\//.test(r.url)&&/^[a-f0-9]{64}$/.test(r.sha256)&&r.checked==='2026-11-03'&&r.pages.length>0);
  check(r.atc+' exact product resolves',ADR.find({atc:r.atc,form:r.forms[0],ingredients:r.ingredients,spc:r.url})?.exact===true);
  check(r.atc+' alternate brand labelled',ADR.find({atc:r.atc,form:r.forms[0],ingredients:r.ingredients,spc:'https://example.org/other.pdf'})?.exact===false);
@@ -99,7 +109,7 @@ for(const r of ADR.records){
  check(r.atc+' composition required',ADR.find({atc:r.atc,form:r.forms[0],spc:r.url})===null);
 }
 const record=atc=>ADR.records.find(r=>r.atc===atc);
-check('39 reviewed SPCs',ADR.records.length===39);
+check('39 original + 5 pinned SPCs',ADR.records.length===44&&ADR.records.filter(r=>r.targets).length===5);
 check('statin frequencies are not class inferred',record('C10AA01').common.length===0&&record('C10AA05').common.some(s=>s.includes('Muskelsmerter')));
 check('pantoprazole not given omeprazole frequencies',record('A02BC02').common.length===1&&!record('A02BC02').common[0].includes('Hodepine'));
 check('oxazepam conflicting source frequency disclosed',!record('N05BA04').common.length&&record('N05BA04').note.includes('10–15 %'));

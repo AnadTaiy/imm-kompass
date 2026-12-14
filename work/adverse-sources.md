@@ -77,3 +77,15 @@ De 39 kontrollsummene stemte med hentede kildefiler. Samtlige 253 valgte symptom
 - `spc_index.py` finner ord i avgrenset punkt 4.8 foran 4.9 og lagrer sidetall. Den lokale prototypen viser 3 973 maskinleste kandidater i 625 dokumenter med 85 søkbare symptombegreper. De vises ikke på nett. Et ord kan gjelde en annen populasjon, formulering eller seponering. Ingen automatisk behandling eller årsaksfastsettelse. Kontroller pasientgruppe, bruk, indikasjon og fotnoter. Oppslag avgrenset til voksne med kjent alder og identifisert FEST-preparat.
 - I `coverage.json` betyr available antall unike dokumenter med avgrenset punkt 4.8, linked antall unike lenker og medicines antall tilknyttede legemiddeloppføringer. reviewed gjelder bare kontroll av dokumenthash for de 39 eksisterende kildeutvalgene. Fullstendig klinisk dekning kan ikke utledes av disse tallene.
 - Kjør `python work/test_spc.py` og `node work/test_patient_context.cjs`. Test blant annet svimmelhet ved [Nobligan](https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-08268.pdf#page=6) og [Imovane](https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07999.pdf#page=6), uten bruk, ved feil form og uten alder. Bruk alltid fiktive data.
+
+## Nytt utvalg 14.12.2026
+
+Fem dokumentversjoner i tillegg til de opprinnelige 39. Utvalget gjelder voksne og bare de oppførte symptomene. Eksakt FEST-navn, kildeadresse, legemiddelform, ATC og sammensetning kreves. Flere styrker i samme dokument hadde identisk SHA-256 ved kontrollen. Hver godkjent adresse og hvert navn står under `targets`. Kildeutvalget er et øyeblikksbilde. Ved endret dokument må hver adresse kontrolleres på nytt. Maskinleseren leverer ingen frekvenser til nettversjonen.
+
+| Kilde i punkt 4.8 | Utvalg |
+|---|---|
+| [Cerazette 75 mikrog, s. 7](https://produktinformasjon.legemiddelsok.no/preparatomtaler/2002-01079.pdf#page=7) | Hodepine vanlig. Oppkast og tretthet mindre vanlige. |
+| [Vinelle 75 mikrog, s. 7](https://produktinformasjon.legemiddelsok.no/preparatomtaler/13-9798.pdf#page=7) | Hodepine vanlig. Oppkast mindre vanlig. |
+| [Femke 30 mg, s. 5](https://produktinformasjon.legemiddelsok.no/preparatomtaler/17-11925.pdf#page=5) | Synsforstyrrelser mindre vanlige. |
+| [Risperidone Grindeks, filmdrasjerte tabletter 0,5, 1, 2, 3 og 4 mg, s. 13](https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-14532.pdf#page=13) | Urininkontinens vanlig. Begge overskriftene og frekvensene gjentas på samme side. |
+| [Bugnanto depotplaster 5, 10, 15 og 20 mikrog/time, s. 9](https://produktinformasjon.legemiddelsok.no/preparatomtaler/13-9922.pdf#page=9) | Dyspné vanlig og tungpustethet mindre vanlig. Vis hver kildeterm separat ved søk på tungpust. 30 mikrog/time har en annen omtale. |

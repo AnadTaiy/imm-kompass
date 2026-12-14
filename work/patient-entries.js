@@ -24,7 +24,7 @@ function patientEntryMatches(key,value){
   return q.split(/\s+/).every(w=>terms.includes(w));
  });
  if(q)matches.sort((a,b)=>Number(norm(b).startsWith(q))-Number(norm(a).startsWith(q)));
- if(key==='symptoms'&&DATA.adverseIndex?.respiratoryRows&&q.length>=3){
+ if(key==='symptoms'&&(!DATA.adverseIndex||DATA.adverseIndex.respiratoryRows)&&q.length>=3){
   for(const term of ['Dyspné','Tungpustethet'])if(norm(term).startsWith(q)&&!'tungpust'.startsWith(q))add(term);
  }
  for(const x of matches)add(x.split('|')[0]);
