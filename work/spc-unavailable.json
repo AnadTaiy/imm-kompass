@@ -1,0 +1,134 @@
+{
+  "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07416.pdf": {
+    "archived": false,
+    "edition": "bdeeffe07731f29c3576b336ac46d54b0b3a4174f52a9b93362befd8a1d03e39",
+    "reason": "Pakningsvedlegg, mangler preparatomtale",
+    "unsafe": false
+  },
+  "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07617.pdf": {
+    "archived": false,
+    "edition": "bdeeffe07731f29c3576b336ac46d54b0b3a4174f52a9b93362befd8a1d03e39",
+    "reason": "Pakningsvedlegg, mangler preparatomtale",
+    "unsafe": false
+  },
+  "https://produktinformasjon.legemiddelsok.no/preparatomtaler/05-3857.pdf": {
+    "archived": false,
+    "edition": "64da23f95d8e8732cf94526c5fc57ca232a74e0233f451ff7264c4f44a884bc9",
+    "reason": "Engelskspråklig dokument",
+    "unsafe": false
+  },
+  "https://www.ema.europa.eu/no/documents/product-information/advate-epar-product-information_no.pdf": {
+    "archived": false,
+    "edition": "be826d6eabe208555310ceebe8200757fb8b1417cfa5d0d19cc7c887756adfb1",
+    "reason": "Dokumentkontrollen er ikke bestått",
+    "unsafe": true
+  },
+  "https://www.ema.europa.eu/no/documents/product-information/adynovi-epar-product-information_no.pdf": {
+    "archived": false,
+    "edition": "ce14dfe612dfbfec8f32243ebc3d191a1f3c0d2618f7dadbc85175356975af76",
+    "reason": "Dokumentkontrollen er ikke bestått",
+    "unsafe": true
+  },
+  "https://www.ema.europa.eu/no/documents/product-information/aerius-epar-product-information_no.pdf": {
+    "archived": false,
+    "edition": "aaa8b301f97f2e8c63189a3d0f3f0923152cc8b2d2f293cdc5f21bf0a0eacffd",
+    "reason": "Dokumentkontrollen er ikke bestått",
+    "unsafe": true
+  },
+  "https://www.ema.europa.eu/no/documents/product-information/axumin-epar-product-information_no.pdf": {
+    "archived": false,
+    "edition": "7497d28b097238a1cf0f0193b57f4de51351ee7d19b1b0c62f651c49e748537a",
+    "reason": "Dokumentkontrollen er ikke bestått",
+    "unsafe": true
+  },
+  "https://www.ema.europa.eu/no/documents/product-information/cimzia-epar-product-information_no.pdf": {
+    "archived": false,
+    "edition": "5e295d4a211b1b36989b235b9d7a841dc90c6b2ad277b40f329cbd405261a412",
+    "reason": "Uavklart registreringsgrunnlag",
+    "unsafe": false
+  },
+  "https://www.ema.europa.eu/no/documents/product-information/comtess-epar-product-information_no.pdf": {
+    "archived": true,
+    "edition": "4a76d3607a1e962d8cb3f286aa7b0e9056eac92f5520d5269635a40f66e4bd66",
+    "reason": "Kun avregistrerte oppføringer i FEST-grunnlaget",
+    "unsafe": false
+  },
+  "https://www.ema.europa.eu/no/documents/product-information/epidyolex-epar-product-information_no.pdf": {
+    "archived": false,
+    "edition": "a7581949043f2eb1302b4b8597aba7674995d5e16633cb54237a1e7d891a2efa",
+    "reason": "Dokumentkontrollen er ikke bestått",
+    "unsafe": true
+  },
+  "https://www.ema.europa.eu/no/documents/product-information/eurneffy-epar-product-information_no.pdf": {
+    "archived": false,
+    "edition": "48a63672931362101395e5aff2996911d1c9d741be7ebc4fc491e06bd20cb333",
+    "reason": "Uavklart registreringsgrunnlag",
+    "unsafe": false
+  },
+  "https://www.ema.europa.eu/no/documents/product-information/fluad-epar-product-information_no.pdf": {
+    "archived": false,
+    "edition": "d2dc583269ece01a93cb57992bd93201f425305a1ca9b1e84e9f1e907eb749b9",
+    "reason": "Dokumentkontrollen er ikke bestått",
+    "unsafe": true
+  },
+  "https://www.ema.europa.eu/no/documents/product-information/ghryvelin-epar-product-information_no.pdf": {
+    "archived": true,
+    "edition": "c5c10b286c3987b4b69672e7270ad96af9f90019c8159b2dd10042aaf7fbc03b",
+    "reason": "Kun avregistrerte oppføringer i FEST-grunnlaget",
+    "unsafe": false
+  },
+  "https://www.ema.europa.eu/no/documents/product-information/idelvion-epar-product-information_no.pdf": {
+    "archived": false,
+    "edition": "5588d570be43552f5be3bef7a50a8f0abb5fe4b3a1b849a9010a2a8b20d9c869",
+    "reason": "Dokumentkontrollen er ikke bestått",
+    "unsafe": true
+  },
+  "https://www.ema.europa.eu/no/documents/product-information/irbesartan-zentiva-epar-product-information_no.pdf": {
+    "archived": false,
+    "edition": "016d8a804616c3d477c9e20361ff16b892f51acf729555d64e2d9411a60e022f",
+    "reason": "Uavklart ATC-kode",
+    "unsafe": false
+  },
+  "https://www.ema.europa.eu/no/documents/product-information/mavenclad-epar-product-information_no.pdf": {
+    "archived": false,
+    "edition": "d87dc23b24d3b336ce8eff8c7e126acb3d3dfac055bd49902b1fed64f7451d4b",
+    "reason": "Uavklart produktidentitet",
+    "unsafe": false
+  },
+  "https://www.ema.europa.eu/no/documents/product-information/pedmarqsi-epar-product-information_no.pdf": {
+    "archived": false,
+    "edition": "c5489d613d886228ceb5af3e3c940031e9f8cb9dacf9f9b00c98f2ed2673491c",
+    "reason": "Dokumentkontrollen er ikke bestått",
+    "unsafe": true
+  },
+  "https://www.ema.europa.eu/no/documents/product-information/suboxone-epar-product-information_no.pdf": {
+    "archived": false,
+    "edition": "db39cbdd5469f39867af303eb075a9089862a9ee6073d866ea5547a4f0af79cd",
+    "reason": "Ulik status i kildene",
+    "unsafe": false
+  },
+  "https://www.ema.europa.eu/no/documents/product-information/tavneos-epar-product-information_no.pdf": {
+    "archived": true,
+    "edition": "b54ab188ab7ea30589fee65908c2ba0d7be47efce04e8fd61c2083fa166580cd",
+    "reason": "Kun avregistrerte oppføringer i FEST-grunnlaget",
+    "unsafe": false
+  },
+  "https://www.ema.europa.eu/no/documents/product-information/vanflyta-epar-product-information_no.pdf": {
+    "archived": false,
+    "edition": "7beed689ede47761411aa48295e16e09faeeeeeb53133370e945aac135c43d4f",
+    "reason": "Uavklart registreringsgrunnlag",
+    "unsafe": false
+  },
+  "https://www.ema.europa.eu/no/documents/product-information/xenpozyme-epar-product-information_no.pdf": {
+    "archived": false,
+    "edition": "02c6db39801f8e995e72ae8f7bcac60297325209b154a99443903861604fa0df",
+    "reason": "Dokumentkontrollen er ikke bestått",
+    "unsafe": true
+  },
+  "https://www.ema.europa.eu/no/documents/product-information/xyrem-epar-product-information_no.pdf": {
+    "archived": true,
+    "edition": "8336c1e072ed5011fc2a17d5012ceb1b92a3d30a726795da1eef20399820a754",
+    "reason": "Kun avregistrerte oppføringer i FEST-grunnlaget",
+    "unsafe": false
+  }
+}

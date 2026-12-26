@@ -228,13 +228,20 @@ function spcPageMatches(value,filter,all,issuer=''){
    if(variant===query)hit.exact.push(id%stride);
   }
  }
- const rows=[];
+ const rows=[],skipped=[];
  let total=0,links=0;
  const ids=all?order:[...eligible.keys()].map(d=>byDoc.get(d));
  for(const i of ids){
   const d=documents[i];
   if(issuer&&issuer!==(d.ema?'ema':'dmp')||name&&!names[i].includes(name))continue;
-  if(d.linkOnly){links++;if(query)continue;}
+  if(d.archived&&!name)continue;
+  if(d.linkOnly){
+   links++;
+   if(query){
+    if(name&&skipped.length<spcPageSize)skipped.push(d);
+    continue;
+   }
+  }
   const hit=byPage.get(i);
   const meds=eligible?.get(d);
   // Several products may share an EPAR. Restrict every term, alias, link
@@ -257,7 +264,7 @@ function spcPageMatches(value,filter,all,issuer=''){
    terms:hit?[...hit.terms]:[],exact:hit?.exact||[],name:meds?[...new Set(meds.map(m=>m.name))].join(' / '):d.title});
  }
  if(!all)rows.sort((a,b)=>a.name.localeCompare(b.name,'nb'));
- return {rows,total,links};
+ return {rows,total,links,skipped};
 }
 function spcResultHtml(value,filter,all,offset,issuer='',gradedOnly=false){
  const query=value.trim();
@@ -266,9 +273,10 @@ function spcResultHtml(value,filter,all,offset,issuer='',gradedOnly=false){
  if(spcLoading)return '<p class="smalltext muted">Henter dokumentlisten …</p>';
  if(!DATA.spcPages?.words||!DATA.spcPages.documents?.length)
   return '<p>Dokumentsøket kunne ikke lastes. <button type="button" data-spc-retry>Prøv igjen</button></p>';
- const {rows:matches,total,links}=spcPageMatches(query,all?filter:'',all,all?issuer:'');
+ const {rows:matches,total,links,skipped}=spcPageMatches(query,all?filter:'',all,all?issuer:'');
  const graded=[];
  if(query)for(const hit of matches){
+  if(!all&&hit.d.table?.lookupOnly)continue;
   if(!hit.exact.length||(!hit.d.table&&!Object.hasOwn(spcTables,hit.d.sha256)))continue;
   hit.detail=spcExtract(hit.d,hit.exact,query);
   const prose=spcTables[hit.d.sha256]?.prose;
@@ -286,22 +294,26 @@ function spcResultHtml(value,filter,all,offset,issuer='',gradedOnly=false){
  const end=Math.min(start+spcPageSize,rows.length);
  const unit=!all&&matches.some(h=>h.d.bindings)?'oppslag':total===1?'dokument':'dokumenter';
  const count=(query?rows.length+' av ':'')+total+' '+unit;
- const hint=!total&&links?'Det mangler sikre sidehenvisninger. Åpne originalen.':
+ const hint=!total&&links?'Punkt 4.8 er ikke søkt i. Det mangler sikre sidehenvisninger.':
   !total?'Ingen dokumenter med dette navnet eller nummeret.':
-  !query?'Åpne den norske preparatomtalen hos EMA eller DMP. Flere adresser kan vise til samme PDF.':
+  !query?'Se dokumentstatus før du åpner kilden hos EMA eller DMP. Flere adresser kan vise til samme PDF.':
   'Frekvensen gjelder gruppen og vilkårene i kilden. Bare utvalgte treff med nøyaktig søkeord har frekvens. Ord kan gjelde andre preparater eller grupper. Flere lenker kan vise til samme PDF. Manglende treff utelukker ingen bivirkning.';
  const body=rows.slice(start,end).map(({d,i,pages,name,terms,exact,meds,detail=''})=>{
   const url=spcOriginal(d);
-  const anchors=pages.length?pages.map(page=>external(url+'#page='+page,'Side '+page+' ↗')).join(''):external(url,'Åpne original ↗');
+  const anchors=d.unsafe?'':pages.length?pages.map(page=>external(url+'#page='+page,'Side '+page+' ↗')).join(''):external(url,d.reason?'Se kilde ↗':'Åpne original ↗');
   const label=d.ema?'EMA '+d.ema:'DMP';
-  const what=d.changed?'Versjonsavvik · kun lenke':d.linkOnly?'Kun lenke':d.checked?'Fil kontrollert '+d.checked:d.table?'Fil kontrollert '+d.table.date:'Norsk PDF';
+  const what=d.changed?'Versjonsavvik · kun lenke':d.linkOnly?(d.reason||'Kun lenke'):d.checked?'Fil kontrollert '+d.checked:d.table?'Fil kontrollert '+d.table.date:'Norsk PDF';
   const words=terms.length?(terms.length===1&&!terms[0].includes(' ')?' · «'+esc(terms[0])+'»':' · '+terms.map(t=>esc(t.split(' ').join(' + '))).join(' / ')):'';
   const action=meds?.length===1&&exact.length&&spcCanDraft(query)?'<button type="button" class="small" data-spc-draft="'+i+'" data-spc-med="'+esc(meds[0].id)+'">Vurder i LRP</button>':'';
   const use=meds?.some(m=>!currentMedicineProduct(m))?' · Bruk uavklart':'';
   return '<li><div><strong>'+esc(name)+'</strong><span>'+esc(label)+' · '+esc(what)+words+use+'</span>'+detail+'</div><div class="spc-pages">'+anchors+action+'</div></li>';
  }).join('');
  const pager=rows.length>spcPageSize?'<div class="spc-pager"><button type="button" data-spc-offset="'+(start-spcPageSize)+'" '+(start?'':'disabled')+'>Forrige</button><span>'+(start+1)+'–'+end+' av '+rows.length+'</span><button type="button" data-spc-offset="'+end+'" '+(end<rows.length?'':'disabled')+'>Neste</button></div>':'';
- const omitted=links&&query?'<p class="smalltext muted">'+links+' '+linkUnit+' uten sikre sidetall er utelatt fra ordsøket.</p>':'';
+ const reasons=skipped.map(d=>'<li><div><strong>'+esc(d.title)+'</strong><span>'+
+  esc(d.changed?'Versjonsavvik':d.reason||'Mangler sikre sidetall')+'</span></div>'+
+  (d.unsafe?'':'<div class="spc-pages">'+external(spcOriginal(d),'Se kilde ↗')+'</div>')+'</li>').join('');
+ const omitted=links&&query?'<p class="smalltext muted">'+links+' '+linkUnit+' uten sikre sidetall er utelatt fra ordsøket.</p>'+
+  (reasons?'<details'+(!total?' open':'')+'><summary>Ikke søkt i punkt 4.8'+(links>skipped.length?' · viser '+skipped.length+' av '+links:'')+'</summary><ul>'+reasons+'</ul></details>':''):'';
  return '<section class="spc-refs" aria-label="Sidetreff i preparatomtaler"><h3 tabindex="-1">'+
   (query?'Ordtreff i punkt 4.8':'Norske preparatomtaler')+' · '+count+'</h3><p class="smalltext muted">'+hint+'</p>'+
   controls+empty+(body?'<ul>'+body+'</ul>':'')+pager+omitted+

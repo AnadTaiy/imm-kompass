@@ -67,6 +67,7 @@ assert.deepEqual(new Set(onDisk.map(name => 'assets/' + name)), files, 'Stale SP
 
 const expected = new Map(), urls = new Set(), blocked = new Set();
 const tables = JSON.parse(read('work/spc-rows.json'));
+const exclusions = new Map(Object.entries(JSON.parse(read('work/spc-unavailable.json'))));
 const bound = new Set();
 let rowCount = 0;
 const conflicts = JSON.parse(read('work/spc-conflicts.json'));
@@ -83,6 +84,18 @@ for (const file of ['spc-pages.json', 'spc-ema.json.gz', 'spc-dmp.json.gz']) {
     else assert(Number.isInteger(d.page) && Number.isInteger(d.last) && 1 <= d.page && d.page <= d.last && d.last < 512, url);
     const built = docs[offset + i], target = { ...d };
     delete target.receipt;
+    if (exclusions.has(url)) {
+      const {edition, reason, archived, unsafe} = exclusions.get(url);
+      assert.equal(d.sha256,edition);
+      assert(d.linkOnly && reason && typeof archived==='boolean' && typeof unsafe==='boolean');
+      Object.assign(target,{reason, archived, unsafe});
+      exclusions.delete(url);
+    }
+    if (d.ema==='21985' && d.slug==='pemetrexed-accord-epar-product-information') {
+      assert.match(d.title,/Kun 25 mg\/ml konsentrat til infusjonsvæske, oppløsning\. Pulverformene er utelatt/);
+      assert.deepEqual([d.page,d.last],[8,11]);
+      assert(!built.catalog && !built.catalogs && !built.bindings && !built.table);
+    }
     if (conflicts[url] === d.sha256) {
       assert.equal(built.changed, true, url);
       blocked.add(url);
@@ -104,6 +117,11 @@ for (const file of ['spc-pages.json', 'spc-ema.json.gz', 'spc-dmp.json.gz']) {
       if (!built.linkOnly) {
         target.table = {edition:d.sha256,origin:url,date:built.checked > checked ? built.checked : checked,
           rows:table.rows,note:table.note};
+        if (table.lookupOnly) {
+          assert.equal(table.lookupOnly,true);
+          assert(table.note.trim());
+          target.table.lookupOnly=true;
+        }
         if (table.lines) target.table.lines = table.lines;
         const terms = new Set(table.rows.map(r=>r[0]));
         const spans = table.sections || [[d.page,d.last]];
@@ -134,6 +152,7 @@ for (const file of ['spc-pages.json', 'spc-ema.json.gz', 'spc-dmp.json.gz']) {
   }
   offset += source.documents.length;
 }
+assert.equal(exclusions.size,0);
 assert.equal(bound.size,Object.values(tables).reduce((n,t)=>n+Object.keys(t.urls).length,0));
 assert.equal(docs.length, offset);
 assert.deepEqual(blocked, new Set(Object.keys(conflicts)), 'Stale or unaccounted conflict');

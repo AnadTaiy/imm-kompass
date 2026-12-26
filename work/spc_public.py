@@ -14,7 +14,7 @@ from spc_versions import inspect_index, fetch_index, previous_record
 ROOT = Path(__file__).resolve().parent
 INDEXES = {
     'spc-pages.json': '1e02dc08bf1a8513c2a90d4a251c62e3ac043b6f46a0a771055156472b92ff8c',
-    'spc-ema.json.gz': '89ec47b289a21d13ec97b98687548b0a04c66c2b783e3a7a30e7d1aa650b7643',
+    'spc-ema.json.gz': 'd82f0a5e2b91c726978fc69012a69b3bdacb90d48453c73dc8d39af1afa6177b',
     'spc-dmp.json.gz': 'da2a37f8d5323e1cb84ff528a40a6a1201a1b2e6cd95acc62ddf97572dac0b4e'
 }
 
@@ -137,7 +137,7 @@ def pack(values):
     return base64.b64encode(output).decode('ascii')
 
 
-TABLE_HASH = '42674919c8c7fb20eca83c229c7c0d3d6a68e429b3ea732b1e70df85146005ad'
+TABLE_HASH = '84b20c6bc3e3d36806d33b91afdd7c5a7ddfafe303b34ab121d5e4194150e695'
 CATEGORIES = {'Svært vanlige','Vanlige','Mindre vanlige','Sjeldne','Svært sjeldne','Ikke kjent'}
 
 
@@ -196,6 +196,10 @@ def attach_tables(docs, index, tables):
                     raise ValueError('Missing independent page match for table')
             d['table'] = dict(edition=sha, origin=url, date=max(date,d.get('checked',date)),
                               note=table['note'], rows=rows)
+            if table.get('lookupOnly'):
+                if table['lookupOnly'] is not True or not table['note'].strip():
+                    raise ValueError('Missing source limitation')
+                d['table']['lookupOnly'] = True
             if table.get('lines'):
                 d['table']['lines'] = table['lines']
 
@@ -203,6 +207,18 @@ def attach_tables(docs, index, tables):
 def concordance(sync=False):
     parts = list(sources())
     docs = [d for part in parts for d in part['documents']]
+    raw = (ROOT/'spc-unavailable.json').read_bytes()
+    if hashlib.sha256(raw).hexdigest() != '13d1bd9cd687d498227160e31e4c62dce35daf90d7e473e7a8cc8f5aaef66070':
+        raise ValueError('Confirm document status before replacing exclusions')
+    held = json.loads(raw)
+    for d in docs:
+        item = held.pop(official(d), None)
+        if item:
+            if item.pop('edition') != d['sha256'] or not d.get('linkOnly'):
+                raise ValueError('Recheck excluded document')
+            d.update(item)
+    if held:
+        raise ValueError('Unmatched exclusion')
     locks = version_check(docs,sync)
     index = defaultdict(list)
     offset = 0

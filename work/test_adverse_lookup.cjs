@@ -182,7 +182,7 @@ console.log('PASS: symptom overview, exact source wording, age gate, manual LRP 
 
 // Use a real attested row, freeze its observation date and mutate the guards individually.
 const tableData=JSON.parse(read('spc-rows.json'));
-const [edition,table]=Object.entries(tableData).find(([,t])=>t.note&&t.rows.some(([word])=>word==='kvalme'));
+const [edition,table]=Object.entries(tableData).find(([,t])=>t.note&&Object.keys(t.urls)[0].includes('legemiddelsok.no')&&t.rows.some(([word])=>word==='kvalme'));
 const [origin,date]=Object.entries(table.urls)[0];
 const [key,pg,category,soc]=table.rows.find(([word])=>word==='kvalme');
 context.testRow={url:origin,sha256:edition,page:pg,last:pg,
