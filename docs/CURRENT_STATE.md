@@ -2,9 +2,9 @@
 
 Bivirkningssøket er under utprøving. Ny gjennomgang er tom. Åtte kalibreringsprofiler er flyttet til kalkulatortesten. Pasientfeltene bruker feltveiledning uten foreslåtte målinger eller legemiddellister. Verken søk eller klikk på en kilde endrer legemiddellisten. «Vurder i LRP» åpner et redigerbart skjema med kilde for ett preparat, med eksplisitt lagring.
 
-Ved bygging av utvalget var 3 945 av 4 157 norske SPC-adresser søkbare. 686 er fra EMA og 3 259 fra DMP. Flere adresser kan gjelde samme PDF. De øvrige 212 har bare dokumentlenke, inkludert 27 med motstridende dokumentversjoner. Mot katalogen med 8 970 legemidler samsvarte 3 839 FEST-koblinger, hvorav 3 808 til søkbare dokumenter. Nye avvik kan redusere disse tallene. Søk i dokumenter må skilles fra kildeutvalget på 44 preparatomtaler og de utvalgte tabellradene for Veklury, Obizur og Xydalba. Se [kildegrunnlag](../work/adverse-sources.md).
+4 106 av 4 157 adresser gir ord- og sidetreff i 3 172 forskjellige norske PDF-er. Av de 212 tidligere åpne adressene ble 145 fra EMA og 16 fra DMP avklart for dette formålet. 36 fra EMA og 15 fra DMP har fortsatt bare dokumentlenke, hvorav 20 med versjonsavvik. 4 479 FEST-poster samsvarte med katalogutgaven med 8 970 legemidler, 4 464 av dem med sidetreff. Nye kontrollresultater og katalogendringer kan redusere disse tallene.
 
-Utvidelsen er kontrollert med bygg, gjenlesing av 1 498 564 sidehenvisninger, nettlesertester og frakoblet oppslag. Det er ikke en klinisk validering. Behold varselet. Neste faglige arbeid er å avklare versjonsavvik og sammenholde flere tabellrader, forbehold og fotnoter med gjeldende originaler. Ingen automatisk frekvens fra ordindeksen. Køen i den private laben er pauset.
+Byggkontrollen gjenleste 1 604 509 sidehenvisninger. Flerspråklige og sammensatte dokumenter krever særlig kontroll av preparat, versjon og virkeområde. Nye treff i legemiddellisten er avgrenset per FEST-post. Behold varselet og kontroller kontekst og fotnoter i originalen før faglig bruk. Frekvens skal aldri utledes av et ordtreff. Køen i laben er pauset.
 
 Fjord er standard ved første besøk. Under Verktøy kan brukeren velge Klassisk. Menylinjen veksler mellom det opprinnelige mørke temaet og sist valgte lyse tema.
 

@@ -49,6 +49,16 @@ def _records(raw):
     return data['records']
 
 
+def previous_record(raw, url, sha, date):
+    """Check a known historical conflict against an archived observation."""
+    try:
+        row = _records(raw).get(url)
+        return (isinstance(row, dict) and row.get('sha256') == sha and row.get('date') == date
+                and row.get('attempt', date) == date)
+    except (ValueError, EOFError, OSError, RecursionError, zlib.error):
+        return False
+
+
 def inspect_index(raw, pins, today=None, withdrawn=()):
     """Return (blocked URLs, {URL: {checked, sha256}}) for exact URL pins.
 

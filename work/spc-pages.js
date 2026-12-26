@@ -24,7 +24,7 @@ function requestSpcPages(){
    else if(kind==='words')for(const [term,value] of chunk)words[term]=value;
    else return;
   }
-  if(documents.length&&Object.keys(words).length)DATA.spcPages={documents,words,stride:256};
+  if(documents.length&&Object.keys(words).length)DATA.spcPages={documents,words,stride:512};
  }).catch(()=>{spcLoadFailed=true}).finally(()=>{
   delete window.IMM_SPC_SHARDS;
   spcLoading=false;
@@ -114,13 +114,19 @@ function spcDirectory(docs){
  const byId=new Map(),byDoc=new Map(),order=[],names=[],sorter=new Intl.Collator('nb');
  for(const [i,d] of docs.entries()){
   const products=d.catalogs||(d.catalog?[d.catalog]:[]);
+  const sections=d.bindings||[];
+  for(const [fields,first,last] of sections){
+   const id=fields[0];
+   const valid=Number.isInteger(first)&&Number.isInteger(last)&&d.page<=first&&first<=last&&last<=d.last;
+   byId.set(id,byId.has(id)||!valid||d.linkOnly?null:{d,fields,first,last});
+  }
   for(const fields of products){
    const id=fields[0];
    byId.set(id,byId.has(id)?null:{d,fields});
   }
   byDoc.set(d,i);
   order.push(i);
-  names.push(norm([d.title,d.ema||d.url?.split('/').pop(),...products.map(p=>p[1])].join(' ')));
+  names.push(norm([d.title,d.ema||d.url?.split('/').pop(),...products.map(p=>p[1]),...sections.map(([p])=>p[1])].join(' ')));
  }
  order.sort((a,b)=>sorter.compare(docs[a].title,docs[b].title));
  const data={byId,byDoc,order,names,decoded:new Map()};
@@ -175,7 +181,7 @@ function spcDecode(term){
 }
 function spcPageMatches(value,filter,all,issuer=''){
  const {documents, stride=100}=DATA.spcPages;
- const {byDoc,order,names}=spcDirectory(documents);
+ const {byId,byDoc,order,names}=spcDirectory(documents);
  const query=value.normalize('NFC').toLocaleLowerCase('nb-NO').trim().replace(/\s+/g,' ');
  const name=norm(filter).trim();
  const eligible=all?null:spcListSources(documents);
@@ -192,6 +198,11 @@ function spcPageMatches(value,filter,all,issuer=''){
    if(!byPage.has(i))byPage.set(i,{pages:new Set(),terms:new Set(),exact:[]});
    const hit=byPage.get(i);
    hit.pages.add(id%stride);hit.terms.add(variant);
+   if(!all&&documents[i].bindings){
+    if(!hit.byTerm)hit.byTerm=new Map();
+    if(!hit.byTerm.has(variant))hit.byTerm.set(variant,[]);
+    hit.byTerm.get(variant).push(id%stride);
+   }
    if(variant===query)hit.exact.push(id%stride);
   }
  }
@@ -202,10 +213,24 @@ function spcPageMatches(value,filter,all,issuer=''){
   const d=documents[i];
   if(issuer&&issuer!==(d.ema?'ema':'dmp')||name&&!names[i].includes(name))continue;
   if(d.linkOnly){links++;if(query)continue;}
-  total++;
   const hit=byPage.get(i);
-  if(query&&!hit)continue;
   const meds=eligible?.get(d);
+  // Several products may share an EPAR. Restrict every term, alias, link
+  // and draft to the exact 4.8 interval of the selected FEST product.
+  if(meds&&d.bindings){
+   for(const med of meds){
+    const {first,last}=byId.get(med.catalogId);
+    const within=p=>first<=p&&p<=last;
+    total++;
+    const pages=query?[...(hit?.pages||[])].filter(within).sort((a,b)=>a-b):[first];
+    if(!pages.length)continue;
+    const terms=[...(hit?.byTerm||[])].filter(([,list])=>list.some(within)).map(([term])=>term);
+    rows.push({d,i,meds:[med],name:med.name,pages,terms,exact:hit?.exact.filter(within)||[]});
+   }
+   continue;
+  }
+  total++;
+  if(query&&!hit)continue;
   rows.push({d,i,meds,pages:hit?[...hit.pages].sort((a,b)=>a-b):d.page?[d.page]:[],
    terms:hit?[...hit.terms]:[],exact:hit?.exact||[],name:meds?[...new Set(meds.map(m=>m.name))].join(' / '):d.title});
  }
@@ -274,7 +299,7 @@ function spcDraft(button){
  if(!panel||!DATA.spcPages||panel.querySelector('[data-spc-scope="list"]').getAttribute('aria-pressed')!=='true')return;
  const term=panel.querySelector('[data-adverse-query]').value.trim();
  if(!spcCanDraft(term))return;
- const row=spcPageMatches(term,'',false).rows.find(r=>r.i===Number(button.dataset.spcDraft));
+ const row=spcPageMatches(term,'',false).rows.find(r=>r.i===Number(button.dataset.spcDraft)&&r.meds?.[0]?.id===button.dataset.spcMed);
  if(!row||row.meds?.length!==1||row.meds[0].id!==button.dataset.spcMed||!row.exact.length)return;
  if(drafts['lrp:']){toast('Du har allerede en åpen LRP-kladd. Fullfør eller forkast den først.');return;}
  const {name,d,meds:[med],exact}=row;

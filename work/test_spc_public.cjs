@@ -18,10 +18,10 @@ function decode(text) {
     delta += (byte & 127) * factor;
     if (byte & 128) {
       factor *= 128;
-      assert(factor <= docs.length * 256, 'Overlong delta');
+      assert(factor <= docs.length * 512, 'Overlong delta');
     } else {
       value += delta;
-      assert(byte > 0 && value < docs.length * 256, 'Invalid or noncanonical delta');
+      assert(byte > 0 && value < docs.length * 512, 'Invalid or noncanonical delta');
       result.push(value);
       delta = 0;
       factor = 1;
@@ -77,8 +77,9 @@ for (const file of ['spc-pages.json', 'spc-ema.json.gz', 'spc-dmp.json.gz']) {
     urls.add(url);
     assert.match(d.sha256, /^[a-f0-9]{64}$/);
     if (d.linkOnly) assert(!('page' in d || 'last' in d), url);
-    else assert(Number.isInteger(d.page) && Number.isInteger(d.last) && 1 <= d.page && d.page <= d.last && d.last < 256, url);
+    else assert(Number.isInteger(d.page) && Number.isInteger(d.last) && 1 <= d.page && d.page <= d.last && d.last < 512, url);
     const built = docs[offset + i], target = { ...d };
+    delete target.receipt;
     if (conflicts[url] === d.sha256) {
       assert.equal(built.changed, true, url);
       blocked.add(url);
@@ -86,6 +87,7 @@ for (const file of ['spc-pages.json', 'spc-ema.json.gz', 'spc-dmp.json.gz']) {
     // A sync can add locks or a newer successful check to an unchanged edition.
     if (built.changed) {
       Object.assign(target, { changed:true, linkOnly:true });
+      delete target.bindings;
       delete target.page;
       delete target.last;
     } else if (built.checked) {
@@ -101,7 +103,7 @@ for (const file of ['spc-pages.json', 'spc-ema.json.gz', 'spc-dmp.json.gz']) {
       assert(Number.isInteger(i) && d && !d.linkOnly && Number.isInteger(page) && d.page <= page && page <= d.last, term);
       if (docs[offset+i].changed) { omitted++; continue; }
       if (!expected.has(term)) expected.set(term, []);
-      expected.get(term).push((offset+i)*256 + page);
+      expected.get(term).push((offset+i)*512 + page);
       references++;
     }
   }

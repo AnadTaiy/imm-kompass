@@ -1,5 +1,6 @@
 """Static, anonymous page concordance. No new PDF or patient-driven lookups."""
 import base64
+import datetime as dt
 import gzip
 import hashlib
 import json
@@ -8,13 +9,13 @@ from collections import defaultdict
 from pathlib import Path
 
 from adverse_sync import ALLOWED, reviewed
-from spc_versions import inspect_index, fetch_index
+from spc_versions import inspect_index, fetch_index, previous_record
 
 ROOT = Path(__file__).resolve().parent
 INDEXES = {
     'spc-pages.json': '1e02dc08bf1a8513c2a90d4a251c62e3ac043b6f46a0a771055156472b92ff8c',
-    'spc-ema.json.gz': '7159feec1715c4a46c046391ff842555c2922c02588942efd5c81fe8a7cdb433',
-    'spc-dmp.json.gz': '9d92f12f72e1a9d5e20011b79f61936ba8d3833edfd17149db5ebed772913024'
+    'spc-ema.json.gz': 'e42f0cffe822ebbb173e7e2465589bf49a6b75a908c4b7e8b69788c590c0ed5a',
+    'spc-dmp.json.gz': 'da2a37f8d5323e1cb84ff528a40a6a1201a1b2e6cd95acc62ddf97572dac0b4e'
 }
 
 
@@ -26,6 +27,7 @@ def official(d):
 
 def sources():
     seen = set()
+    ids = set()
     for name, pin in INDEXES.items():
         raw = (ROOT/name).read_bytes()
         if name.endswith('.gz'):
@@ -38,10 +40,28 @@ def sources():
             if not ALLOWED.fullmatch(url) or url in seen or not re.fullmatch('[0-9a-f]{64}',d['sha256']):
                 raise ValueError('Invalid or duplicate source')
             seen.add(url)
+            catalogs = d.get('catalogs', [d['catalog']] if 'catalog' in d else [])
+            if 'bindings' in d:
+                if catalogs or d.get('linkOnly') or not d.get('ema'):
+                    raise ValueError('Incompatible sections')
+                intervals = {}
+                for fields, page, last, ordinal in d['bindings']:
+                    if (not all(type(k) is int for k in (page, last, ordinal)) or ordinal < 1
+                            or not d['page'] <= page <= last <= d['last']
+                            or intervals.setdefault(ordinal, (page,last)) != (page,last)):
+                        raise ValueError('Invalid product section')
+                    catalogs.append(fields)
+                spans = [intervals[k] for k in sorted(intervals)]
+                if any(a[1] >= b[0] for a,b in zip(spans,spans[1:])):
+                    raise ValueError('Overlapping product sections')
+            for fields in catalogs:
+                if len(fields) != 5 or not fields[0] or fields[0] in ids:
+                    raise ValueError('Ambiguous product')
+                ids.add(fields[0])
             if d.get('linkOnly'):
                 if 'page' in d or 'last' in d:
                     raise ValueError('Unverified page')
-            elif not (1 <= d['page'] <= d['last'] < 256):
+            elif not (1 <= d['page'] <= d['last'] < 512):
                 raise ValueError('Page outside encoding range')
         yield source
 
@@ -55,7 +75,6 @@ def version_check(docs, sync):
         conflicts.update(json.loads(lock.read_text(encoding='utf8')))
     reviewed_pins = {p['url']:(p['sha256'],p['checked']) for p in reviewed()}
     pins = {official(d):(d['sha256'],'2026-12-26') for d in docs}
-    blocked = {url for url,(sha,_) in pins.items() if conflicts.get(url)==sha}
     previous = {url for url,(sha,_) in reviewed_pins.items() if conflicts.get(url)==sha}
     raw = None
     if sync:
@@ -63,17 +82,35 @@ def version_check(docs, sync):
             raw = fetch_index()
         except (OSError, ValueError):
             print('SPC maintenance archive unavailable. Keeping source locks.')
+    # The original cache stored only the local hash. Reconcile a historical
+    # conflict once, only against the exact older record behind that conflict.
+    for d in docs:
+        if 'receipt' not in d:
+            continue
+        url = official(d)
+        old_date, old_sha, received = d['receipt']
+        if not dt.date.fromisoformat(old_date) < dt.date.fromisoformat(received):
+            raise ValueError('Invalid receipt order')
+        pins[url] = (d['sha256'], received)
+        if (conflicts.get(url) == d['sha256'] and 'receiptSchema' not in conflicts
+                and previous_record(raw, url, old_sha, old_date)):
+            del conflicts[url]
+    blocked = {url for url,(sha,_) in pins.items() if conflicts.get(url)==sha}
     blocked, matches = inspect_index(raw,pins,withdrawn=blocked)
     previous, _ = inspect_index(raw,reviewed_pins,withdrawn=previous)
     if sync:
         lock.parent.mkdir(exist_ok=True)
+        if raw is not None and any('receipt' in d for d in docs):
+            conflicts['receiptSchema'] = 1
         conflicts.update({url:pins[url][0] for url in blocked})
         conflicts.update({url:reviewed_pins[url][0] for url in previous})
         lock.write_text(json.dumps(conflicts,sort_keys=True),encoding='utf8')
     for d in docs:
         url = official(d)
+        d.pop('receipt',None)
         if url in blocked:
             d.update(linkOnly=True, changed=True)
+            d.pop('bindings',None)
             d.pop('page',None)
             d.pop('last',None)
         elif url in matches:
@@ -115,10 +152,10 @@ def concordance(sync=False):
                     continue
                 if d.get('linkOnly') or not d['page'] <= p <= d['last']:
                     raise ValueError('Out-of-scope pointer')
-                index[term].append((i+offset)*256+p)
+                index[term].append((i+offset)*512+p)
         offset += len(part['documents'])
     words = {k:pack(sorted(v)) for k,v in sorted(index.items())}
-    return {'documents':docs,'words':words,'stride':256},locks
+    return {'documents':docs,'words':words,'stride':512},locks
 
 
 def shards(data):
