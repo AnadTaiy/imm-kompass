@@ -1625,6 +1625,22 @@
    "https://www.ema.europa.eu/no/documents/product-information/besremi-epar-product-information_no.pdf": "2026-12-16"
   }
  },
+ "0e6be238c11a8cd933bb9a950e7b9e0f2324037184777a4a6465410c042ce52c": {
+  "lookupOnly": true,
+  "note": "Kilden oppgir «Ikke kjent». Nyere klinisk dokumentasjon om hyppighet mangler. Forekomsten kan variere med indikasjon.",
+  "rows": [
+   [
+    "sialoadenitt",
+    10,
+    "Ikke kjent",
+    "Gastrointestinale sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-05080.pdf": "2026-12-20",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07259.pdf": "2026-12-25"
+  }
+ },
  "0e88c83754f61ae67ec0691e95acaf688e7ea3ae87aa50967326a9950ce8cd6f": {
   "note": "",
   "rows": [
@@ -2147,6 +2163,27 @@
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-13947.pdf": "2026-12-19",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-13948.pdf": "2026-12-13"
+  }
+ },
+ "110f0a1c0343ebce12c28dd74b37475878ae38c0015f74c5438c2f4fedf1e8b3": {
+  "lookupOnly": true,
+  "note": "Xalcom. Tabell 1 gjelder kliniske utprøvninger av kombinasjonen. Bivirkninger omtalt separat for enkeltstoffene er utelatt.",
+  "rows": [
+   [
+    "konjunktivitt",
+    6,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "tåkesyn",
+    6,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/2001-02209.pdf": "2026-12-13"
   }
  },
  "113b4bd5ccb353d901ddbcfe03343bb717c439c8b8463e07f4a441dc38e3b8b3": {
@@ -3648,6 +3685,27 @@
    "https://www.ema.europa.eu/no/documents/product-information/galvus-epar-product-information_no.pdf": "2026-12-20"
   }
  },
+ "1dc07cc934bd34884ef850df1681b55c2a2fd0522df0abb6d104598480cee0ba": {
+  "lookupOnly": true,
+  "note": "Kilden oppgir «Ikke kjent» i hovedtabellen. Moderne klinisk dokumentasjon om hyppighet mangler. Forekomsten kan variere med dose og andre behandlinger. Egen barnetabell er utelatt.",
+  "rows": [
+   [
+    "amenoré",
+    4,
+    "Ikke kjent",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ],
+   [
+    "azoospermia",
+    4,
+    "Ikke kjent",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-03971.pdf": "2026-12-13"
+  }
+ },
  "1dc7659f3413a24fb5748792402f8b685db74e5460bf6e54470d904f91abe713": {
   "lines": [
    "artralgi",
@@ -5137,6 +5195,21 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/17-11815.pdf": "2026-12-20"
+  }
+ },
+ "2b31eeca9a4318583c816ba885ca755d2ce3ef5cd6d7073e9f5daf6ff4f8f520": {
+  "lookupOnly": true,
+  "note": "Rapportert etter markedsføring av kombinasjonen losartan og hydroklortiazid. Kategorien gjelder kombinasjonen samlet.",
+  "rows": [
+   [
+    "hepatitt",
+    9,
+    "Sjeldne",
+    "Sykdommer i lever og galleveier"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/09-6987.pdf": "2026-12-13"
   }
  },
  "2b4e79b7750d599b8e5a8ba4a64f0d3e549d6ed0387109d1d488b744bbe0122b": {
@@ -6662,6 +6735,23 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/07-5434.pdf": "2026-12-18"
+  }
+ },
+ "3460a8cb50660a28be8579f14e2e0908c2d2021e5f36e00608d42e57f50343fb": {
+  "lookupOnly": true,
+  "note": "Rapportert etter markedsføring av kombinasjonen losartan og hydroklortiazid. Raden gjelder kombinasjonen samlet.",
+  "rows": [
+   [
+    "hepatitt",
+    10,
+    "Sjeldne",
+    "sykdommer i lever og galleveier"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/24-16675.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/24-16676.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/24-16677.pdf": "2026-12-13"
   }
  },
  "355b9c3935806bda5994d5bb4f71b75675aaee62706043657b4024b0d6eef44c": {
@@ -11247,6 +11337,23 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1995-02231.pdf": "2026-12-13"
   }
  },
+ "5b27cb2c02c929c6e8f251e38621bee56ea1c1807179aa2c953a63ff882424d9": {
+  "lookupOnly": true,
+  "note": "Rapportert etter markedsføring av kombinasjonen losartan og hydroklortiazid. Kategorien gjelder kombinasjonen samlet.",
+  "rows": [
+   [
+    "hepatitt",
+    9,
+    "Sjeldne",
+    "Sykdommer i lever og galleveier"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/05-3601.pdf": "2026-12-23",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1996-01305.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1998-05073.pdf": "2026-12-13"
+  }
+ },
  "5b56d490373da4a1ebceab367038c7ab967517fe13a21143e9505445118b3c27": {
   "lines": [
    "dyspné",
@@ -12829,6 +12936,27 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/2000-02395.pdf": "2026-12-13"
+  }
+ },
+ "64b4648320ed878aa5563efb955b2755974292dce9aa58cf1ed889e74b41834c": {
+  "lookupOnly": true,
+  "note": "Colpermin. Tabellen omfatter studier, spontanrapporter og litteratur. «Ikke kjent» står i den aktuelle raden. Omtalen av overfølsomhet for mentol er separat.",
+  "rows": [
+   [
+    "diaré",
+    3,
+    "Ikke kjent",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "dysuri",
+    3,
+    "Ikke kjent",
+    "Sykdommer i nyre og urinveier"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/11-8273.pdf": "2026-12-13"
   }
  },
  "651c887674b5bbdba748c789c1b2a2e7cd9f38e83bef2f4a6e9035a405e96973": {
@@ -22569,6 +22697,73 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/08-5613.pdf": "2026-12-13"
   }
  },
+ "b1b4399250bd53c05d66346cb32fc24c3ecee1732435935b2f50223f6f1f10f2": {
+  "lines": [
+   "anemi",
+   "asteni",
+   "frysninger",
+   "infeksjon",
+   "leukopeni",
+   "nøytropeni",
+   "pyreksi",
+   "trombocytopeni"
+  ],
+  "lookupOnly": true,
+  "note": "Doksorubicinbehandling. Hyppigheten påvirkes av dose og administrasjonshastighet. Bare «svært vanlige» er gjengitt. Intervallene for to andre kategorier overlapper i kilden.",
+  "rows": [
+   [
+    "infeksjon",
+    12,
+    "Svært vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "leukopeni",
+    12,
+    "Svært vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "nøytropeni",
+    12,
+    "Svært vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "anemi",
+    12,
+    "Svært vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "trombocytopeni",
+    12,
+    "Svært vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "pyreksi",
+    13,
+    "Svært vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "asteni",
+    13,
+    "Svært vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "frysninger",
+    13,
+    "Svært vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/08-6316.pdf": "2026-12-19"
+  }
+ },
  "b275ee2729dd59f43d76b95dc01e30efd18a745d5a7c014f0a1bf66732ae1bc7": {
   "lookupOnly": true,
   "note": "Tabell 2 gjelder kliniske studier med 256 tidligere behandlede pasienter, inkludert 108 barn under 12 år.",
@@ -23087,6 +23282,59 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/25-16942.pdf": "2026-12-13"
+  }
+ },
+ "b4e0cb9586d8231328a5450ac15fd30d41406703e9a533af83c36a082c859306": {
+  "lines": [
+   "angioødem",
+   "munntørrhet",
+   "seboré",
+   "søvnapné",
+   "tinnitus",
+   "urtikaria"
+  ],
+  "lookupOnly": true,
+  "note": "Natriumoksybat. Kun reaksjoner som preparatomtalen uttrykkelig angir med ukjent hyppighet. Ingen egen frekvens for en bestemt pasientgruppe. Et annet frekvensintervall er uklart i kilden.",
+  "rows": [
+   [
+    "tinnitus",
+    7,
+    "Ikke kjent",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "søvnapné",
+    7,
+    "Ikke kjent",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "munntørrhet",
+    7,
+    "Ikke kjent",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "urtikaria",
+    7,
+    "Ikke kjent",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "angioødem",
+    7,
+    "Ikke kjent",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "seboré",
+    7,
+    "Ikke kjent",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/18-12473.pdf": "2026-12-21"
   }
  },
  "b515da143baa8cc5053c86ecf2fd2168279092014eeb4a22a8f88316178e4bfc": {
@@ -25212,6 +25460,63 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-05934.pdf": "2026-12-13"
+  }
+ },
+ "c5000cf81cb484b6a18c7f5733085e4ac31a4d0a18fbc9ff13076edd0f9798fc": {
+  "lookupOnly": true,
+  "note": "Bare tabell 1 fra studier med Cortiment (N=255), mer enn ett rapportert tilfelle. Samlet forekomst av uønskede hendelser ved 9 mg/dag var sammenlignbar med placebo. Ingen data for barn.",
+  "rows": [
+   [
+    "influensa",
+    5,
+    "Mindre vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "leukocytose",
+    5,
+    "Mindre vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "hodepine",
+    5,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "svimmelhet",
+    5,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "flatulens",
+    5,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "akne",
+    5,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "myalgi",
+    5,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "fatigue",
+    5,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/14-10060.pdf": "2026-12-13"
   }
  },
  "c53d516da1acb5b07503c01bf2a746d76d5d1429b5d85d55d754a2d2efe8be87": {
@@ -30878,6 +31183,21 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07556.pdf": "2026-12-18"
   }
  },
+ "e92247af4d6f4e531e62646e6a53c7297e837970c64236369129bb74ef59b795": {
+  "lookupOnly": true,
+  "note": "Rectogesic 4 mg/g rektalsalve. Gjelder kliniske studier. Kilden angir «Mindre vanlige» med grensene >1/1000 og <1/100. Bivirkningene er vanligvis doserelaterte.",
+  "rows": [
+   [
+    "takykardi",
+    4,
+    "Mindre vanlige",
+    "Hjerte- og karsykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/05-3710.pdf": "2026-12-19"
+  }
+ },
  "e93adf5fc6500bae8356e8d356aa88f857a1399a01cd4de8a4070efaa4f4ea49": {
   "note": "Studier ved godkjent indikasjon, både placebokontrollerte og ukontrollerte. Datagrunnlag per 31. august 2005.",
   "rows": [
@@ -32883,6 +33203,21 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07895.pdf": "2026-12-22"
+  }
+ },
+ "fdcd5e4f28451b226a312acc1e2427d0c9d99e9f457b28168a40c7eb90a1e074": {
+  "lookupOnly": true,
+  "note": "Flutikason Teva nesespray. Raden for glaukom bygger på spontanrapporter etter langtidsbruk.",
+  "rows": [
+   [
+    "glaukom",
+    5,
+    "Svært sjeldne",
+    "Øyesykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/18-12325.pdf": "2026-12-13"
   }
  },
  "fdfc56c8db3c7108758a62303c0e3b1006f7905b33a7d7fc9f475324614ea696": {

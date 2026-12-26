@@ -169,3 +169,9 @@ Utvalget utover de tre pilotene omfatter 2689 ordkoblinger i 423 PDF-er. Dette g
 Tre norske EMA-filer ga dokumenttreff etter kontroll av preparat, norsk lenke, tillatelsesnummer og punkt 4.8 mot publiserte registre og originalene. Avvik i søknadsnummer vises ved oppslag. Cimzia har to adskilte avsnitt, EURneffy har endret navn og for Vanflyta avviker også EPAR-henvisningen. De 14 oppslagene er begrenset til konkrete sider i «Alle SPC-er». Ingen frekvens, treff fra pasientlisten eller LRP-kladd.
 
 4 132 av 4 157 adresser har søkbare sider. 25 mangler sikre sidetreff, hvorav seks med versjonsavvik, ni i karantene og ti med andre uavklarte forhold. Et dokumenttreff er ikke en faglig godkjenning.
+
+## Nye dokumentoppslag og kildeord · 26.12.2026
+
+Ny gjennomgang av 174 dokumenter ga 34 ord med uttrykkelig kategori i 12 PDF-er. Av disse har 11 «Ikke kjent» i kilden. De nye kategoriene vises kun under «Alle SPC-er». For kombinasjonstablettene med losartan og hydroklortiazid er bare den avgrensede raden for hepatitt etter markedsføring brukt, i tre utgaver. Rader om enkeltstoffene er utelatt. To andre utgaver har overlappende grenseverdier og er holdt utenfor. En delt celle i pentamidintabellen ga heller ingen ny kategori. Ingen nye koblinger mot pasientlisten.
+
+To av 25 adresser fikk til sammen 1 180 ord- og sidehenvisninger etter kontroll av norsk utgave og avsnittsgrenser. Irbesartan Zentiva har tre adskilte styrker og Mavenclad én. Ulike ATC-koder i preparatomtalen og EU-registeret vises ved treff. Ingen frekvenser, automatiske produktkoblinger eller utfylling av LRP fra disse to dokumentene. Seks versjonsavvik forblir sperret, fem av dem trenger nyere kontroll av norsk EMA-fil. Testvarselet gjelder fortsatt.

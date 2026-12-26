@@ -103,6 +103,14 @@ for (const file of ['spc-pages.json', 'spc-ema.json.gz', 'spc-dmp.json.gz']) {
         assert(span.length===2 && span.every(Number.isInteger) && end<span[0] && span[0]<=span[1]);
         end=span[1];
       }
+      if (d.ema==='36249') {
+        assert.deepEqual(d.spans,[[6,8],[18,20],[30,32]]);
+        assert.match(d.manualNote,/75 mg.*150 mg.*300 mg.*C09CA04.*C09DA04/);
+      }
+      if (d.ema==='21324') {
+        assert.deepEqual(d.spans,[[9,11]]);
+        assert.match(d.manualNote,/10 mg.*L04AA40.*L01BB04/);
+      }
       if (d.title==='Cimzia') assert.deepEqual(d.spans,[[10,14],[43,47]]);
     }
     if (d.conflictNote) assert(built.changed && built.linkOnly && !built.table && !built.page);
@@ -178,7 +186,7 @@ for (const file of ['spc-pages.json', 'spc-ema.json.gz', 'spc-dmp.json.gz']) {
 assert.equal(exclusions.size,0);
 assert.equal(bound.size,Object.values(tables).reduce((n,t)=>n+Object.keys(t.urls).length,0));
 assert.equal(docs.length, offset);
-assert.equal(manual.size,14);
+assert.equal(manual.size,16);
 assert.equal(replaced.size,11);
 assert.equal(blocked.size,6);
 assert.deepEqual(new Set([...blocked,...replaced]), new Set(Object.keys(conflicts)), 'Stale or unaccounted conflict');

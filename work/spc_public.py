@@ -14,7 +14,7 @@ from spc_versions import inspect_index, fetch_index, previous_record
 ROOT = Path(__file__).resolve().parent
 INDEXES = {
     'spc-pages.json': '1e02dc08bf1a8513c2a90d4a251c62e3ac043b6f46a0a771055156472b92ff8c',
-    'spc-ema.json.gz': '75006b80e7264eb9c8e4bb0d6da5bce44b08ede99c7fdc9f0a30a3750528f8f0',
+    'spc-ema.json.gz': 'ed2b38dabb9d8e0ff0790a415d85ed1746847c8b5021af5161afdc2bf992d592',
     'spc-dmp.json.gz': '65ac1da4bb66391881d15991f0d8bcde5169ce6218a9f7de43669ec50be6494e'
 }
 
@@ -172,7 +172,7 @@ def pack(values):
     return base64.b64encode(output).decode('ascii')
 
 
-TABLE_HASH = '684f110f8dc15f6783ae82f52f9c9cc34b19fbb3c6c5a0478bfe384d46b3bfff'
+TABLE_HASH = 'de533939b1f0852a7f82ebc28a755eda66a12e787301ef24f7e5ad550f991c54'
 CATEGORIES = {'Svært vanlige','Vanlige','Mindre vanlige','Sjeldne','Svært sjeldne','Ikke kjent'}
 
 
@@ -245,7 +245,7 @@ def concordance(sync=False):
     parts = list(sources())
     docs = [d for part in parts for d in part['documents']]
     raw = (ROOT/'spc-unavailable.json').read_bytes()
-    if hashlib.sha256(raw).hexdigest() != 'd75aef2e9e1d811ec30887f36f4207d8477f173692f45646f47da6e2c4e7afca':
+    if hashlib.sha256(raw).hexdigest() != 'ad66800495f7b8c5543ccc18cf0fe2b816f10634aae5d59774170c46b01b4b8e':
         raise ValueError('Confirm document status before replacing exclusions')
     held = json.loads(raw)
     for d in docs:

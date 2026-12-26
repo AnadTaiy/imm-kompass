@@ -71,18 +71,6 @@
     "reason": "PDF-en ga lesefeil. Filen er sperret.",
     "unsafe": true
   },
-  "https://www.ema.europa.eu/no/documents/product-information/irbesartan-zentiva-epar-product-information_no.pdf": {
-    "archived": false,
-    "edition": "016d8a804616c3d477c9e20361ff16b892f51acf729555d64e2d9411a60e022f",
-    "reason": "ATC-koden i EU-registeret avviker fra preparatomtalen, EMA og FEST.",
-    "unsafe": false
-  },
-  "https://www.ema.europa.eu/no/documents/product-information/mavenclad-epar-product-information_no.pdf": {
-    "archived": false,
-    "edition": "d87dc23b24d3b336ce8eff8c7e126acb3d3dfac055bd49902b1fed64f7451d4b",
-    "reason": "Ulik skrivemåte for EU-nummer i dokumentet og ulike ATC-koder i registrene.",
-    "unsafe": false
-  },
   "https://www.ema.europa.eu/no/documents/product-information/pedmarqsi-epar-product-information_no.pdf": {
     "archived": false,
     "edition": "c5489d613d886228ceb5af3e3c940031e9f8cb9dacf9f9b00c98f2ed2673491c",
