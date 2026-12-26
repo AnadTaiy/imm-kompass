@@ -39,7 +39,7 @@ document.addEventListener('focusin',e=>{
 
 
 // Only offer named search terms. An arbitrary PDF token may include a footnote.
-const spcSuggestions='Sinusbradykardi Overfølsomhet Anafylaksi Allergi Urtikaria Utslett Kvalme Angioødem Erytem Hudutslett Hodepine Hypotensjon Hypertensjon Takykardi Bradykardi Dyspné Pruritus Myalgi Artralgi Pyreksi Feber Anemi Nøytropeni Leukopeni Trombocytopeni Pneumoni Parestesi Hypoglykemi Hyperglykemi Infeksjon Synkope Somnolens Døsighet Diaré Legemiddelreaksjon Palpitasjoner Alopesi Alopeci Allergisk Skjelving Tremor Obstipasjon Oppkast Insomni Fatigue Ødem Blødning Leverskade Svimmelhet Arytmi Nyresvikt Ubehag Rødme Magesmerter Muskelkramper Kramper Dysgeusi Hjertebank Munntørrhet Hodeubehag Hjertesvikt Epistakse Trøtthet Smerter Hypokalemi Hyperkalemi Forvirring Angst Depresjon Forstoppelse Betennelse Fotosensitivitet Tinnitus Svette Asteni Dyspepsi Svakhet Synsforstyrrelser Trombose Pankreatitt Hypersensitivitet Hypoksi Bronkospasme'.split(' ');
+const spcSuggestions='Sinusbradykardi Overfølsomhet Anafylaksi Allergi Urtikaria Utslett Kvalme Angioødem Erytem Hudutslett Hodepine Hypotensjon Hypertensjon Takykardi Bradykardi Dyspné Pruritus Myalgi Artralgi Pyreksi Feber Anemi Nøytropeni Leukopeni Trombocytopeni Pneumoni Parestesi Hypoglykemi Hyperglykemi Infeksjon Synkope Somnolens Døsighet Diaré Legemiddelreaksjon Palpitasjoner Alopesi Alopeci Allergisk Skjelving Tremor Obstipasjon Oppkast Insomni Fatigue Ødem Blødning Leverskade Svimmelhet Arytmi Nyresvikt Ubehag Rødme Magesmerter Muskelkramper Kramper Dysgeusi Hjertebank Munntørrhet Hodeubehag Hjertesvikt Epistakse Trøtthet Smerter Hypokalemi Hyperkalemi Forvirring Angst Depresjon Forstoppelse Betennelse Fotosensitivitet Tinnitus Svette Asteni Dyspepsi Svakhet Synsforstyrrelser Trombose Pankreatitt Hypersensitivitet Hypoksi Bronkospasme Abdominalsmerter Blåmerker Brekninger Brystsmerter Dehydrering Dysfagi Ekkymose Eksem Flatulens Hallusinasjoner Hematuri Hjerteinfarkt Hoste Hyperhidrose Hørselstap Konstipasjon Migrene Nesetetthet Oppblåsthet Pollakisuri Rastløshet Ryggsmerter Smaksforstyrrelser Svetting Søvnighet Søvnløshet Søvnvansker Tretthet Tåkesyn Tørste Urinretensjon Uro Vektreduksjon Vektøkning'.split(' ');
 let spcNames;
 function spcSuggest(term){
  if(!term)return [];
@@ -84,7 +84,21 @@ const spcTables={
   ]
  }
 };
+// A literal category describes the source table only. Search aliases,
+// other pages and old or changed editions receive no category.
+function spcTableRow(d,pages,key){
+ const t=d.table;
+ if(!t||d.linkOnly||d.changed||t.edition!==d.sha256||!t.origin||t.origin!==spcOriginal(d)||
+    !adverseFresh(t.date)||DATA.spcBlocked?.includes(d.sha256)||
+    (Object.hasOwn(DATA.adverseChecks||{},d.sha256)&&DATA.adverseChecks[d.sha256]!=='verified'))return '';
+ const row=t.rows.find(([word,pg])=>word===key&&pages.includes(pg)&&pg>=d.page&&pg<=d.last);
+ if(!row)return '';
+ const [,page,grade,system]=row;
+ return '<div class="spc-context"><b>'+esc(grade)+'</b> · Tabell i punkt 4.8 · Side '+page+
+  '<span>'+esc(system)+'</span>'+(t.note?'<p>'+esc(t.note)+'</p>':'')+'</div>';
+}
 function spcExtract(d,pages,term){
+ if(d.table)return spcTableRow(d,pages,term.trim().normalize('NFC').toLowerCase());
  const source=spcTables[d.sha256];
  if(!Object.hasOwn(spcTables,d.sha256)||source.ema!==d.ema||source.slug!==d.slug||d.linkOnly||DATA.spcBlocked?.includes(d.sha256)||(DATA.adverseChecks&&DATA.adverseChecks[d.sha256]!=='verified'))return '';
  const key=term.trim().normalize('NFC').toLowerCase();
@@ -153,11 +167,15 @@ function spcListSources(docs){
 // Keep the exact source term so a category is never assigned to an alias.
 const spcVariants=[
  ['diaré','diare'],['tungpust','dyspné','dyspne'],['kløe','pruritus'],
- ['elveblest','urtikaria'],['hudutslett','utslett'],['hjertebank','palpitasjoner'],
+ ['elveblest','urtikaria','urticaria'],['hudutslett','utslett'],['hjertebank','palpitasjoner'],
  ['forstoppelse','obstipasjon','konstipasjon'],['tretthet','trøtthet'],
  ['døsighet','somnolens','søvnighet'],['hårtap','alopesi','alopeci'],
  ['feber','pyreksi'],['muskelsmerter','myalgi'],['leddsmerter','artralgi'],
  ['skjelving','tremor'],['neseblod','epistakse'],['besvimelse','synkope'],
+ ['overfølsomhet','hypersensitivitet'],['blåmerker','ekkymose'],
+ ['magesmerter','abdominalsmerter'],['blod i urinen','hematuri'],
+ ['lavt blodsukker','hypoglykemi'],['høyt blodsukker','hyperglykemi'],
+ ['langsom puls','bradykardi'],['rask puls','takykardi'],
  ['smaksforstyrrelser','dysgeusi'],['søvnløshet','insomni']
 ];
 function spcDecode(term){
@@ -237,30 +255,42 @@ function spcPageMatches(value,filter,all,issuer=''){
  if(!all)rows.sort((a,b)=>a.name.localeCompare(b.name,'nb'));
  return {rows,total,links};
 }
-function spcResultHtml(value,filter,all,offset,issuer=''){
+function spcResultHtml(value,filter,all,offset,issuer='',gradedOnly=false){
  const query=value.trim();
  if(!all&&(!query||!state.meds.length))return '';
  requestSpcPages();
  if(spcLoading)return '<p class="smalltext muted">Henter dokumentlisten …</p>';
  if(!DATA.spcPages?.words||!DATA.spcPages.documents?.length)
   return '<p>Dokumentsøket kunne ikke lastes. <button type="button" data-spc-retry>Prøv igjen</button></p>';
- const {rows,total,links}=spcPageMatches(query,all?filter:'',all,all?issuer:'');
+ const {rows:matches,total,links}=spcPageMatches(query,all?filter:'',all,all?issuer:'');
+ const graded=[];
+ if(query)for(const hit of matches){
+  if(!hit.exact.length||(!hit.d.table&&!Object.hasOwn(spcTables,hit.d.sha256)))continue;
+  hit.detail=spcExtract(hit.d,hit.exact,query);
+  const prose=spcTables[hit.d.sha256]?.prose;
+  if(hit.detail&&!prose?.includes(query.normalize('NFC').toLowerCase()))graded.push(hit);
+ }
+ const only=gradedOnly&&!!query&&all;
+ const rows=only?graded:matches;
+ const controls=all&&query&&(graded.length||only)?'<div class="spc-mode" role="group" aria-label="Filtrer ordtreff">'+
+  '<button type="button" data-spc-grade="all" aria-pressed="'+!only+'">Alle treff ('+matches.length+')</button>'+
+  '<button type="button" data-spc-grade="graded" aria-pressed="'+only+'">Med frekvens ('+graded.length+')</button></div>':'';
+ const empty=only&&!graded.length?'<p>Ingen treff med dokumentert frekvens i utvalget. Velg «Alle treff» for å se andre kildehenvisninger.</p>':'';
  if(!all&&!total&&!links)return '';
  const linkUnit=links===1?'lenke':'lenker';
  const start=Math.min(offset,Math.max(0,Math.floor((rows.length-1)/spcPageSize)*spcPageSize));
  const end=Math.min(start+spcPageSize,rows.length);
- const unit=total===1?'dokument':'dokumenter';
+ const unit=!all&&matches.some(h=>h.d.bindings)?'oppslag':total===1?'dokument':'dokumenter';
  const count=(query?rows.length+' av ':'')+total+' '+unit;
  const hint=!total&&links?'Det mangler sikre sidehenvisninger. Åpne originalen.':
   !total?'Ingen dokumenter med dette navnet eller nummeret.':
   !query?'Åpne den norske preparatomtalen hos EMA eller DMP. Flere adresser kan vise til samme PDF.':
-  'Frekvens vises bare for utvalgte tabellrader. Ord kan gjelde andre preparater eller grupper. Flere lenker kan vise til samme PDF. Manglende treff utelukker ingen bivirkning.';
- const body=rows.slice(start,end).map(({d,i,pages,name,terms,exact,meds})=>{
+  'Frekvensen gjelder tabellens gruppe og vilkår. Bare utvalgte rader med nøyaktig søkeord har frekvens. Ord kan gjelde andre preparater eller grupper. Flere lenker kan vise til samme PDF. Manglende treff utelukker ingen bivirkning.';
+ const body=rows.slice(start,end).map(({d,i,pages,name,terms,exact,meds,detail=''})=>{
   const url=spcOriginal(d);
   const anchors=pages.length?pages.map(page=>external(url+'#page='+page,'Side '+page+' ↗')).join(''):external(url,'Åpne original ↗');
-  const detail=query?spcExtract(d,exact,query):'';
   const label=d.ema?'EMA '+d.ema:'DMP';
-  const what=d.changed?'Versjonsavvik · kun lenke':d.linkOnly?'Kun lenke':d.checked?'Fil kontrollert '+d.checked:'Norsk PDF';
+  const what=d.changed?'Versjonsavvik · kun lenke':d.linkOnly?'Kun lenke':d.checked?'Fil kontrollert '+d.checked:d.table?'Fil kontrollert '+d.table.date:'Norsk PDF';
   const words=terms.length?(terms.length===1&&!terms[0].includes(' ')?' · «'+esc(terms[0])+'»':' · '+terms.map(t=>esc(t.split(' ').join(' + '))).join(' / ')):'';
   const action=meds?.length===1&&exact.length&&spcCanDraft(query)?'<button type="button" class="small" data-spc-draft="'+i+'" data-spc-med="'+esc(meds[0].id)+'">Vurder i LRP</button>':'';
   const use=meds?.some(m=>!currentMedicineProduct(m))?' · Bruk uavklart':'';
@@ -270,7 +300,7 @@ function spcResultHtml(value,filter,all,offset,issuer=''){
  const omitted=links&&query?'<p class="smalltext muted">'+links+' '+linkUnit+' uten sikre sidetall er utelatt fra ordsøket.</p>':'';
  return '<section class="spc-refs" aria-label="Sidetreff i preparatomtaler"><h3 tabindex="-1">'+
   (query?'Ordtreff i punkt 4.8':'Norske preparatomtaler')+' · '+count+'</h3><p class="smalltext muted">'+hint+'</p>'+
-  (body?'<ul>'+body+'</ul>':'')+pager+omitted+
+  controls+empty+(body?'<ul>'+body+'</ul>':'')+pager+omitted+
   '<p class="smalltext muted">Indeks fra 26.12.2026. Kontroller preparat, styrke, form og side i originalen. Dokumentet kan være endret.</p></section>';
 }
 

@@ -4,7 +4,7 @@ from pathlib import Path
 from urllib.request import urlopen,Request
 ROOT=Path(__file__).resolve().parent;W=ROOT/'work';OUT=ROOT/'outputs';SITE=ROOT/'site'
 sys.path.insert(0,str(W))
-from spc_public import concordance,shards
+from spc_public import concordance,shards,catalog_review
 from sync_engine import sync_once,read_json,write_json,run_checks,node_executable,process_options
 FILES=json.loads((W/'app-files.json').read_text(encoding='utf-8'))
 STATE=['catalog/fest.zip','catalog/icd.xlsx','catalog/icpc.xlsx','catalog/catalog.json','catalog/download_sources.json','catalog/refresh-meta.json','sync-status.json','sync-cache.json','sync-cache/icd.html','sync-cache/icpc.html']
@@ -139,6 +139,9 @@ def main():
   cache_copy(W,ROOT/'.state')
  run_checks(W)
  data=current_data();html=monolith(data,pages);asset_paths=[]
+ review=catalog_review(pages['documents'],data['catalog']['meds'])
+ write_json(OUT/'spc-kontroll.json',review)
+ print('SPC / FEST', {k:len(v) for k,v in review.items()})
  page.write_text(html,encoding='utf-8')
  def asset(label,content,suffix='js'):
   if suffix=='js' and len(content.encode('utf-8'))>MAX_SCRIPT_BYTES:raise ValueError(f'Script too large: {label}')

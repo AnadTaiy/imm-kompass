@@ -6,6 +6,7 @@ import unittest
 from unittest.mock import patch
 
 import spc_versions as versions
+from spc_public import attach_tables, catalog_review
 
 URL = 'https://www.ema.europa.eu/no/documents/product-information/fixture_no.pdf'
 HASH = 'a' * 64
@@ -67,6 +68,39 @@ class VersionChecks(unittest.TestCase):
     def test_duplicate_key(self):
         raw = gzip.decompress(pack({URL:ROW})).replace(b'"schema": 1', b'"schema": 1, "schema": 1')
         self.assertEqual(versions.inspect_index(gzip.compress(raw), PINS, TODAY), (set(), {}))
+
+    def test_receipt_is_specific_to_date_hash_and_address(self):
+        blob = pack({URL: ROW})
+        self.assertTrue(versions.previous_record(blob, URL, HASH, ROW['date']))
+        for url,sha,date in [(URL+'x', HASH, ROW['date']), (URL, 'e'*64, ROW['date']),
+                             (URL, HASH, '2026-01-13')]:
+            self.assertFalse(versions.previous_record(blob, url, sha, date))
+        self.assertFalse(versions.previous_record(blob[:-1], URL, HASH, ROW['date']))
+
+    def test_catalog_change_report(self):
+        fields = ['ID','A','F','ATC',['C','D']]
+        doc = dict(url=URL,bindings=[[fields,2,3,1]])
+        m = dict(id='ID',name='A',form='F',atc='ATC',ingredients=['D','C'],spc=URL)
+        self.assertFalse(any(catalog_review([doc],[m]).values()))
+        self.assertEqual(catalog_review([doc],[])['missingIds'],['ID'])
+        self.assertEqual(catalog_review([doc],[dict(m,withdrawn=True)])['withdrawn'],['ID'])
+        other = URL.replace('fixture','another')
+        diff = catalog_review([doc],[dict(m,spc=other)])
+        self.assertEqual(diff['unseenUrls'],[other])
+        self.assertEqual(diff['mismatched'],['ID'])
+
+    def test_source_table_bound_to_word_page_and_edition(self):
+        doc = dict(url=URL,sha256=HASH,page=2,last=5)
+        table = {HASH:dict(urls={URL:ROW['date']},rows=[['ord',3,'Vanlige','S']],note='')}
+        for field in ['linkOnly','changed']:
+            blocked = {**doc,field:True}
+            attach_tables([blocked],{},table)
+            self.assertNotIn('table',blocked)
+        for wrong,index in [(dict(doc,sha256='7'*64),{'ord':[3]}),(doc,{'ord':[2]}),(doc,{'ord':[515]})]:
+            with self.assertRaises(ValueError):
+                attach_tables([wrong],index,table)
+        attach_tables([doc],{'ord':[3]},table)
+        self.assertEqual(doc['table']['edition'],HASH)
 
     def test_no_network_during_comparison(self):
         with patch.object(versions.urllib.request, 'build_opener') as opener:

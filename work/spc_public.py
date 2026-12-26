@@ -14,7 +14,7 @@ from spc_versions import inspect_index, fetch_index, previous_record
 ROOT = Path(__file__).resolve().parent
 INDEXES = {
     'spc-pages.json': '1e02dc08bf1a8513c2a90d4a251c62e3ac043b6f46a0a771055156472b92ff8c',
-    'spc-ema.json.gz': 'e42f0cffe822ebbb173e7e2465589bf49a6b75a908c4b7e8b69788c590c0ed5a',
+    'spc-ema.json.gz': '409ca0c06e9596931948e112d0f0eb226ffa06c8edc8c38c9ec6b5d2547421bc',
     'spc-dmp.json.gz': 'da2a37f8d5323e1cb84ff528a40a6a1201a1b2e6cd95acc62ddf97572dac0b4e'
 }
 
@@ -134,6 +134,35 @@ def pack(values):
     return base64.b64encode(output).decode('ascii')
 
 
+TABLE_HASH = 'ec0e5756400b583b2ff3096bda3ec2665e3e048248be0ca288cbcda6803f90ea'
+CATEGORIES = {'Svært vanlige','Vanlige','Mindre vanlige','Sjeldne','Svært sjeldne','Ikke kjent'}
+
+
+def attach_tables(docs, index, tables):
+    # Public projections have no patient flags, severity or extracted prose.
+    # Replacing the document or losing the word/page can never carry a grade.
+    positions = {official(d):i for i,d in enumerate(docs)}
+    for sha, table in tables.items():
+        rows = table['rows']
+        if (not table['urls'] or not rows or not isinstance(table['note'], str)
+                or len({r[0] for r in rows}) != len(rows)):
+            raise ValueError('Ambiguous or incomplete source table')
+        for url, date in table['urls'].items():
+            i = positions[url]
+            d = docs[i]
+            if sha != d['sha256'] or dt.date.fromisoformat(date).isoformat() != date:
+                raise ValueError('Recheck edition before using table')
+            if d.get('linkOnly') or d.get('changed'):
+                continue
+            for term, page, category, system in rows:
+                if (category not in CATEGORIES or type(page) is not int or not system
+                        or not d['page'] <= page <= d['last']
+                        or i*512 + page not in index.get(term, ())):
+                    raise ValueError('Missing independent page match for table')
+            d['table'] = dict(edition=sha, origin=url, date=max(date,d.get('checked',date)),
+                              note=table['note'], rows=rows)
+
+
 def concordance(sync=False):
     parts = list(sources())
     docs = [d for part in parts for d in part['documents']]
@@ -154,6 +183,10 @@ def concordance(sync=False):
                     raise ValueError('Out-of-scope pointer')
                 index[term].append((i+offset)*512+p)
         offset += len(part['documents'])
+    raw = (ROOT/'spc-rows.json').read_bytes()
+    if hashlib.sha256(raw).hexdigest() != TABLE_HASH:
+        raise ValueError('Confirm table checks and context before changing rows')
+    attach_tables(docs, index, json.loads(raw))
     words = {k:pack(sorted(v)) for k,v in sorted(index.items())}
     return {'documents':docs,'words':words,'stride':512},locks
 
@@ -173,3 +206,27 @@ def shards(data):
             chunk.append(row)
         if chunk:
             yield key, chunk
+
+
+def catalog_review(docs, medicines):
+    """Build-only differences. Never create a binding based on a name match."""
+    catalog = {m['id']:m for m in medicines}
+    urls = {official(d) for d in docs}
+    result = {key:[] for key in ('unseenUrls','missingIds','withdrawn','mismatched','linkOnly','changed')}
+    result['unseenUrls'] = sorted({m['spc'] for m in medicines if m.get('spc')
+                                  and not m.get('withdrawn') and ALLOWED.fullmatch(m['spc'])} - urls)
+    for d in docs:
+        url = official(d)
+        if d.get('linkOnly'):
+            result['changed' if d.get('changed') else 'linkOnly'].append(url)
+        fields = d.get('catalogs', [d['catalog']] if 'catalog' in d else [])
+        for ident,name,form,atc,ingredients in [*fields, *(b[0] for b in d.get('bindings',()))]:
+            m = catalog.get(ident)
+            if not m:
+                result['missingIds'].append(ident)
+            elif m.get('withdrawn'):
+                result['withdrawn'].append(ident)
+            elif ((m.get('spc'), m['name'], m.get('form'), m.get('atc')) != (url,name,form,atc)
+                  or sorted(m.get('ingredients') or []) != sorted(ingredients)):
+                result['mismatched'].append(ident)
+    return result

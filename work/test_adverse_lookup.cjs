@@ -179,3 +179,24 @@ run("delete drafts['lrp:'];state.profile.age='14';spcDraft(draftButton)");
 assert.equal(run("call"),null);
 assert.equal(run("spcRegistered()"),'');
 console.log('PASS: symptom overview, exact source wording, age gate, manual LRP draft and existing draft protection.');
+
+// Use a real attested row, freeze its observation date and mutate the guards individually.
+const tableData=JSON.parse(read('spc-rows.json'));
+const [edition,table]=Object.entries(tableData).find(([,t])=>t.note&&t.rows.some(([word])=>word==='kvalme'));
+const [origin,date]=Object.entries(table.urls)[0];
+const [key,pg,category,soc]=table.rows.find(([word])=>word==='kvalme');
+context.testRow={url:origin,sha256:edition,page:pg,last:pg,
+ table:{edition,origin,date,rows:table.rows,note:table.note}};
+context.testPage=pg;
+run("Date.now=()=>Date.parse(testRow.table.date+'T01:00:00Z')");
+const cell=run("spcExtract(testRow,[testPage],'Kvalme')");
+for(const expectedText of [category,soc,table.note,'Side '+pg])assert(cell.includes(expectedText));
+for(const patch of ["url:'https://example.invalid/'","changed:true","linkOnly:true","sha256:'0'","last:0",
+ "table:{...testRow.table,date:'2000-01-01'}","table:{...testRow.table,date:'invalid'}"]){
+ assert.equal(run("spcExtract({...testRow,"+patch+"},[testPage],'Kvalme')"),'');
+}
+assert.equal(run("spcExtract(testRow,[testPage+1],'Kvalme')"),'');
+assert.equal(run("spcExtract(testRow,[testPage],'nausea')"),'');
+assert.equal(run("spcExtract(testRow,[testPage],'kvalme og oppkast')"),'');
+assert.equal(run("DATA.spcBlocked=[testRow.sha256];spcExtract(testRow,[testPage],'Kvalme')"),'');
+console.log('PASS: literal SPC category, source context, exact word and source version guards.');

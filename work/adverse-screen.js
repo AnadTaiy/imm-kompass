@@ -332,6 +332,7 @@ function refreshAdverseLookup(panel,offset=0,updateSymptoms=false){
  const input=panel.querySelector('[data-adverse-query]');
  const filter=panel.querySelector('[data-spc-name]');
  const all=panel.querySelector('[data-spc-scope="all"]').getAttribute('aria-pressed')==='true';
+ if(!input.value.trim())delete panel.dataset.grades;
  const {suggest,result}=adverseLookupView(input.value,all);
  filter.hidden=!all;
  const issuer=panel.querySelector('[data-spc-issuer]');
@@ -347,7 +348,7 @@ function refreshAdverseLookup(panel,offset=0,updateSymptoms=false){
  // Do not replace the focused option when the page index finishes loading.
  const options=panel.querySelector('#adverse-options');
  if(options.innerHTML!==suggest)options.innerHTML=suggest;
- const refs=spcResultHtml(input.value,filter.value,all,offset,issuer.value);
+ const refs=spcResultHtml(input.value,filter.value,all,offset,issuer.value,panel.dataset.grades==='graded');
  const extra=refs&&result.startsWith('<p class="smalltext muted">')?'':result;
  const other=refs&&extra.includes('class="symptom-screen')&&!extra.includes('has-reactions');
  panel.querySelector('#adverse-result').innerHTML=refs+(other?'<details class="spc-other"><summary>Se også de 44 kildeutvalgene</summary>'+extra+'</details>':extra);
@@ -356,7 +357,7 @@ document.addEventListener('input',e=>{
  if(e.target.matches?.('[data-adverse-query],[data-spc-name],[data-spc-issuer]'))refreshAdverseLookup(e.target.closest('[data-adverse-lookup]'));
 });
 document.addEventListener('click',e=>{
- const button=e.target.closest('[data-adverse-term],[data-adverse-clear],[data-spc-scope],[data-spc-offset],[data-spc-retry]');
+ const button=e.target.closest('[data-adverse-term],[data-adverse-clear],[data-spc-scope],[data-spc-offset],[data-spc-grade],[data-spc-retry]');
  if(!button)return;
  const panel=button.closest('[data-adverse-lookup]'),input=panel.querySelector('[data-adverse-query]');
  if(button.hasAttribute('data-spc-retry')){spcLoadFailed=false;refreshAdverseLookup(panel);return;}
@@ -365,6 +366,13 @@ document.addEventListener('click',e=>{
   panel.querySelector('.spc-refs h3')?.focus();
   return;
  }
+ if(button.dataset.spcGrade){
+  panel.dataset.grades=button.dataset.spcGrade;
+  refreshAdverseLookup(panel);
+  panel.querySelector('[data-spc-grade][aria-pressed="true"]')?.focus();
+  return;
+ }
+ delete panel.dataset.grades;
  if(button.dataset.spcScope){
   for(const b of panel.querySelectorAll('[data-spc-scope]'))b.setAttribute('aria-pressed',String(button===b));
   refreshAdverseLookup(panel);

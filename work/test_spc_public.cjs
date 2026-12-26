@@ -66,6 +66,9 @@ const onDisk = readdirSync(path.join(root, 'site/assets')).filter(f => /^spc-.*\
 assert.deepEqual(new Set(onDisk.map(name => 'assets/' + name)), files, 'Stale SPC asset');
 
 const expected = new Map(), urls = new Set(), blocked = new Set();
+const tables = JSON.parse(read('work/spc-rows.json'));
+const bound = new Set();
+let rowCount = 0;
 const conflicts = JSON.parse(read('work/spc-conflicts.json'));
 let offset = 0, omitted = 0, references = 0;
 for (const file of ['spc-pages.json', 'spc-ema.json.gz', 'spc-dmp.json.gz']) {
@@ -95,6 +98,20 @@ for (const file of ['spc-pages.json', 'spc-ema.json.gz', 'spc-dmp.json.gz']) {
       assert.equal(new Date(built.checked).toISOString().slice(0,10), built.checked);
       target.checked = built.checked;
     }
+    const table = tables[d.sha256], checked = table?.urls[url];
+    if (checked) {
+      bound.add(url);
+      if (!built.linkOnly) {
+        target.table = {edition:d.sha256,origin:url,date:built.checked > checked ? built.checked : checked,
+          rows:table.rows,note:table.note};
+        assert.equal(new Set(table.rows.map(r=>r[0])).size, table.rows.length);
+        for (const [term, pg, grade, soc] of table.rows) {
+          assert(['Svært vanlige','Vanlige','Mindre vanlige','Sjeldne','Svært sjeldne','Ikke kjent'].includes(grade));
+          assert(soc && source.words[term].some(([j,p])=>i===j && pg===p));
+          rowCount++;
+        }
+      }
+    }
     assert.deepEqual(built, target, url);
   }
   for (const [term, refs] of Object.entries(source.words)) {
@@ -109,6 +126,7 @@ for (const file of ['spc-pages.json', 'spc-ema.json.gz', 'spc-dmp.json.gz']) {
   }
   offset += source.documents.length;
 }
+assert.equal(bound.size,Object.values(tables).reduce((n,t)=>n+Object.keys(t.urls).length,0));
 assert.equal(docs.length, offset);
 assert.deepEqual(blocked, new Set(Object.keys(conflicts)), 'Stale or unaccounted conflict');
 assert.equal(words.size, expected.size);
@@ -117,4 +135,4 @@ for (const [term, refs] of expected) {
   assert.deepEqual(decode(words.get(term)), refs.sort((a,b) => a-b), term);
 }
 console.log({files:files.size, docs:docs.length, linkOnly:docs.filter(d=>d.linkOnly).length,
-  changed:docs.filter(d=>d.changed).length, terms:words.size, references, omitted});
+  changed:docs.filter(d=>d.changed).length, terms:words.size, rowCount, references, omitted});
