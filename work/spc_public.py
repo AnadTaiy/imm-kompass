@@ -208,7 +208,7 @@ def concordance(sync=False):
     parts = list(sources())
     docs = [d for part in parts for d in part['documents']]
     raw = (ROOT/'spc-unavailable.json').read_bytes()
-    if hashlib.sha256(raw).hexdigest() != '13d1bd9cd687d498227160e31e4c62dce35daf90d7e473e7a8cc8f5aaef66070':
+    if hashlib.sha256(raw).hexdigest() != '6a213d2e84de721540151d0c861ec401c80480b005b61a5f9dc6009c3e13ba75':
         raise ValueError('Confirm document status before replacing exclusions')
     held = json.loads(raw)
     for d in docs:

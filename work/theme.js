@@ -4,10 +4,11 @@
  const key='imm-theme-v1';
  const root=document.documentElement;
  const paletteKey=key+'-palette';
- let palette='fjord', dark=false;
+ const lightPalette=value=>value==='fjord'||value==='clinic'?value:'classic';
+ let palette='classic', dark=false;
  function apply(){
    root.dataset.palette=palette;
-   root.dataset.theme=dark?'dark':palette==='fjord'?'fjord':'light';
+   root.dataset.theme=dark?'dark':palette==='classic'?'light':palette;
  }
  function restore(){
    // Keep the existing mode key compatible with older builds.
@@ -15,8 +16,7 @@
      const mode=localStorage.getItem(key);
      const saved=localStorage.getItem(paletteKey);
      dark=mode==='dark';
-     palette=saved==='fjord'||saved==='classic'?saved:
-       mode==='light'||dark?'classic':'fjord';
+     palette=lightPalette(saved);
    }catch{} // A blocked store must not prevent an in-memory change.
    apply();
  }
@@ -40,11 +40,11 @@
      toggle.querySelector('span').textContent=dark?'Lys':'Mørk';
      toggle.title='Bytt til '+target+' modus';
      toggle.setAttribute('aria-label',toggle.title);
-     if(menu)menu.querySelector('.palette-picker strong').textContent=dark?'Farger i lys modus':'Fargetema';
+     if(menu)menu.querySelector('.palette-picker').setAttribute('aria-label',dark?'Velg tema for lys modus':'Fargetema');
      for(const b of choices)b.setAttribute('aria-pressed',String(b.dataset.paletteChoice===palette));
    }
    function change(nextPalette,nextDark){
-     palette=nextPalette==='classic'?'classic':'fjord';
+     palette=lightPalette(nextPalette);
      dark=nextDark;
      apply();
      paint();

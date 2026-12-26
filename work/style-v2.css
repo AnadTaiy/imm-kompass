@@ -584,7 +584,17 @@ button[data-case-overview][data-signal=review]{background:var(--amber);color:var
 .symptom-screen summary{cursor:pointer;font-weight:600;color:var(--link);font-size:14px;line-height:1.55}
 .symptom-screen p{margin:4px 0}
 
-/* Fjord is the default palette. Mode and palette are independent. */
+/* Classic uses the original :root colours. All light themes share dark mode. */
+:root[data-theme=clinic]{
+ color-scheme:light;--bg:#f5f6fc;--surface:#fff;--input:#fff;--soft:#eef1fb;
+ --ink:#182449;--muted:#505e7b;--line:#cdd5ea;--control:#7986a6;
+ --accent:#34499a;--accent-text:#fff;--accent-soft:#e4eafd;--link:#263f96;--hover:#edf1ff;
+ --amber:#fff2d6;--amber-ink:#754100;--red:#a31b39;--error-bg:#fff0f3;
+ accent-color:var(--accent)
+}
+:root[data-theme=clinic] .app-header{background:var(--surface);border-bottom-color:var(--line)}
+:root[data-theme=clinic] .app-header .brand{color:#192e69}
+:root[data-theme=clinic] .workflow-nav button.active{color:var(--link);border-bottom-color:var(--accent)}
 :root[data-theme=fjord]{
  color-scheme:light;--bg:#edf5f8;--surface:#fff;--input:#fcfeff;--soft:#e6f1f5;
  --ink:#163447;--muted:#476474;--line:#c2d8e1;--control:#738e9c;
@@ -614,12 +624,17 @@ button[data-case-overview][data-signal=review]{background:var(--amber);color:var
  #theme-toggle svg{transition:color .2s,transform .22s}
  #theme-toggle:active svg{transform:scale(.84)}
 }
-.palette-picker{display:grid;grid-template-columns:1fr 1fr;gap:5px;padding:5px}
-.palette-picker strong{grid-column:1/-1;padding:0 4px 2px;font-size:13px;color:var(--muted)}
-.tools-popover .palette-picker button{padding:8px 6px;justify-content:center;gap:6px;min-height:40px;line-height:1.4;font-size:13px;white-space:nowrap}
-.palette-picker button::before{content:"";box-sizing:border-box;width:18px;height:18px;border:1px solid #597c87;border-radius:50%;background:linear-gradient(125deg,#066773 50%,#d6eff0 50%)}
-.palette-picker [data-palette-choice=classic]::before{background:linear-gradient(125deg,#465036 50%,#f8f7f3 50%);border-color:#808772}
+.palette-picker{display:grid;grid-template-columns:1.1fr .86fr 1fr;align-items:center;gap:3px;padding:1px 0}
+.palette-picker span{display:none;grid-column:1/-1;color:var(--muted);padding:0 6px;font-size:12px}
+:root[data-theme=dark] .palette-picker span{display:block}
+#tools-menu .tools-popover hr{margin:3px auto}
+#tools-menu .tools-popover a.button{padding-inline:10px;font-size:13px}
+.tools-popover .palette-picker button{padding:4px 2px;justify-content:center;gap:5px;min-height:32px;line-height:1.3;font-size:12px;border-radius:6px;white-space:nowrap}
+.palette-picker button::before{content:"";flex:none;box-sizing:border-box;width:12px;height:12px;border-radius:50%;background:linear-gradient(125deg,#066773 52%,#d6eff0 52%);box-shadow:inset 0 0 0 1px #12314f38}
+.palette-picker [data-palette-choice=classic]::before{background:linear-gradient(125deg,#465036 52%,#f3f2e9 52%)}
+.palette-picker [data-palette-choice=clinic]::before{background:linear-gradient(125deg,#34499a 52%,#d9e1ff 52%)}
 .tools-popover .palette-picker button[aria-pressed=true]{background:var(--accent-soft);color:var(--link);border-color:var(--link);font-weight:650}
+@media(pointer:coarse){.tools-popover .palette-picker button{min-height:36px}}
 #tools-menu .tools-popover{width:min(274px,calc(100vw - 32px));min-width:0;max-height:70vh;max-height:70dvh;overflow:auto}
 @media(max-width:620px){
  #tools-menu .tools-popover{right:auto;left:0}
