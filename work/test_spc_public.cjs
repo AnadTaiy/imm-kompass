@@ -162,7 +162,12 @@ for (const file of ['spc-pages.json', 'spc-ema.json.gz', 'spc-dmp.json.gz']) {
           for(const [lo,hi] of spans)assert.equal(rows.filter(r=>lo<=r[1] && r[1]<=hi).length,1);
         }
         for (const [term, pg, grade, soc] of table.rows) {
-          assert(['Svært vanlige','Vanlige','Mindre vanlige','Sjeldne','Svært sjeldne','Ikke kjent'].includes(grade));
+          if (grade==='Ukjent frekvens') {
+            assert(table.lookupOnly && table.note.includes('«Ukjent frekvens»'));
+            assert.equal(built.table.rows.find(r=>r[0]===term)?.[2],grade);
+          } else {
+            assert(['Svært vanlige','Vanlige','Mindre vanlige','Sjeldne','Svært sjeldne','Ikke kjent'].includes(grade));
+          }
           assert(soc && source.words[term].some(([j,p])=>i===j && pg===p));
           rowCount++;
         }

@@ -4,7 +4,9 @@ Bivirkningssøket er under utprøving. Ny gjennomgang er tom. Åtte kalibrerings
 
 4 134 av 4 157 adresser har sidetreff, til sammen 1 615 697 sidehenvisninger. De 16 særskilt avgrensede dokumentene kan bare søkes opp i «Alle SPC-er». Irbesartan Zentiva og Mavenclad har synlige forbehold om ATC-koder. Av de 23 uten sidetreff har seks motstridende versjoner, ni er i karantene og åtte har andre kildeavvik. Fem EMA-filer trenger ny versjonskontroll. Køen i laben er pauset.
 
-4 119 koblinger mellom kildeord og kategori i 782 PDF-er utover de tre pilotene. Bruk «Med frekvens» under «Alle SPC-er». Siste gjennomgang av 174 dokumenter ga 34 nye koblinger fra 12 PDF-er, utelukkende for dokumentoppslag med synlige forbehold. I 162 dokumenter ble ingen nye kategorier lagt til. Ved flere avsnitt kreves kontroll av hvert avsnitt før samme ord kan få frekvens. Søket mangler full dekning og klinisk godkjenning. Behold varselet.
+4 170 koblinger mellom kildeord og kategori i 798 PDF-er utover de tre pilotene. Siste kontroll av 162 dokumenter ga 51 nye koblinger fra 16 PDF-er under «Alle SPC-er». Kildene oppgir 15 graderte frekvenser, 30 «Ikke kjent» og 6 «Ukjent frekvens». Ingen ny automatisk pasientkobling. I 146 dokumenter er det fortsatt ingen ny kategori, inkludert to tidligere utgaver. Ved flere avsnitt kreves kontroll av hvert avsnitt før samme ord kan få frekvens.
+
+Fire FEST-filer ga ingen ny entydig adresse for de 23. Kontroller de fem EMA-utgavene mot nye daterte kontrollsummer. Suboxone krever eksakt nasjonal pakningskobling, og Terclara har motstridende MT-nummer. Ingen lenker til de ni sperrede PDF-ene. Søket mangler full dekning og klinisk godkjenning. Behold varselet.
 
 Klassisk er standard ved første besøk. Nederst i Verktøy kan brukeren velge Klassisk, Fjord eller Klinikk. Lagrede valg beholdes. Menylinjen veksler mellom det opprinnelige mørke temaet og sist valgte lyse tema.
 

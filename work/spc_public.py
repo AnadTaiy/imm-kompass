@@ -172,7 +172,7 @@ def pack(values):
     return base64.b64encode(output).decode('ascii')
 
 
-TABLE_HASH = 'de533939b1f0852a7f82ebc28a755eda66a12e787301ef24f7e5ad550f991c54'
+TABLE_HASH = '20ba0ca4348ad340ade6ca9a2ede61e27a7e62a789bf1ae0c4a7e5a10dd3dc10'
 CATEGORIES = {'Svært vanlige','Vanlige','Mindre vanlige','Sjeldne','Svært sjeldne','Ikke kjent'}
 
 
@@ -227,7 +227,10 @@ def attach_tables(docs, index, tables):
                             or any(hi < row[1] <= spans[seq-1][1] for row in rows)):
                         raise ValueError('Section and product disagree')
             for term, page, category, system in rows:
-                if (category not in CATEGORIES or type(page) is not int or not system
+                # Preserve this literal source label, never infer it from missing data.
+                literal_unknown = (category == 'Ukjent frekvens' and table.get('lookupOnly') is True
+                                   and '«Ukjent frekvens»' in table['note'])
+                if ((category not in CATEGORIES and not literal_unknown) or type(page) is not int or not system
                         or not d['page'] <= page <= d['last']
                         or i*512 + page not in index.get(term, ())):
                     raise ValueError('Missing independent page match for table')
@@ -245,7 +248,7 @@ def concordance(sync=False):
     parts = list(sources())
     docs = [d for part in parts for d in part['documents']]
     raw = (ROOT/'spc-unavailable.json').read_bytes()
-    if hashlib.sha256(raw).hexdigest() != 'ad66800495f7b8c5543ccc18cf0fe2b816f10634aae5d59774170c46b01b4b8e':
+    if hashlib.sha256(raw).hexdigest() != 'c7bc2f76627d13b0e14759f2ab0374825bdc4c48ea2ca9be12416e93264afa7a':
         raise ValueError('Confirm document status before replacing exclusions')
     held = json.loads(raw)
     for d in docs:

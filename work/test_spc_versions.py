@@ -102,6 +102,18 @@ class VersionChecks(unittest.TestCase):
         attach_tables([doc],{'ord':[3]},table)
         self.assertEqual(doc['table']['edition'],HASH)
 
+    def test_literal_unknown_requires_source_note_and_document_scope(self):
+        doc = dict(url=URL,sha256=HASH,page=2,last=5)
+        table = dict(urls={URL:ROW['date']}, rows=[['ord',3,'Ukjent frekvens','S']],
+                     note='Tabellen oppgir «Ukjent frekvens».', lookupOnly=True)
+        for patch in [dict(lookupOnly=False), dict(note='Mangler data'),
+                      dict(rows=[['ord',3,'Uavklart','S']])]:
+            with self.assertRaises(ValueError):
+                attach_tables([doc.copy()],{'ord':[3]},{HASH:{**table,**patch}})
+        attach_tables([doc],{'ord':[3]},{HASH:table})
+        self.assertTrue(doc['table']['lookupOnly'])
+        self.assertEqual(doc['table']['rows'][0][2],'Ukjent frekvens')
+
     def test_multi_section_requires_all_and_agreement(self):
         r = ['ord',3,'Vanlige','S']
         r2 = ['ord',13,'Vanlige','S']

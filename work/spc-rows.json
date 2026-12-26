@@ -8149,6 +8149,22 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/10-7571.pdf": "2026-12-24"
   }
  },
+ "3ea1fbcb5cb83ef91c3346c4ff5a73abcf62a9830aef8a0ecd0b320158a66cf6": {
+  "lookupOnly": true,
+  "note": "Airflusal Forspiro. Frekvensen er fra kliniske studier uten justering for placebo. Fotnote 1 oppgir «Vanlig rapportert for placebo». Fotnote 3 viser til en treårig KOLS-studie.",
+  "rows": [
+   [
+    "kontusjoner",
+    11,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/13-9437.pdf": "2026-12-23",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/13-9438.pdf": "2026-12-23"
+  }
+ },
  "3ed14de8c0d8f98d7426e5256ba20c091ac8c6b80116cde595c8a9b3bdc892f5": {
   "note": "Rapportert etter markedsføring hos pasienter behandlet med glukose 50 mg/ml.",
   "rows": [
@@ -9696,6 +9712,23 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/10-7568.pdf": "2026-12-26"
   }
  },
+ "4ae554f2382fbe77be9ee23dcf9ee3592da6892042c2a8b015828c69d657fd7d": {
+  "lookupOnly": true,
+  "note": "Salmex. Frekvensen er fra kliniske studier uten justering for placebo. Fotnote 1 oppgir «Vanlig rapportert for placebo». Fotnote 3 viser til en treårig KOLS-studie.",
+  "rows": [
+   [
+    "kontusjon",
+    9,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/15-10998.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/15-10999.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/15-11000.pdf": "2026-12-13"
+  }
+ },
  "4af392088d8b7e2f3c37d32955e3caa6e104534d5dda39d9542429c0c9851aca": {
   "lookupOnly": true,
   "note": "Gjelder rapporter etter markedsføring av Azzalure.",
@@ -10022,6 +10055,27 @@
   ],
   "urls": {
    "https://www.ema.europa.eu/no/documents/product-information/temozolomide-accord-epar-product-information_no.pdf": "2026-12-14"
+  }
+ },
+ "4d1b13b8349842f29e49bca476c2ad6950b4f197757f19a02333fc0e79bc345f": {
+  "lookupOnly": true,
+  "note": "Zinacef 250 mg. Kategoriene er estimater og forekomsten kan variere med indikasjon. Kolonneoverskrifter på side 6. «Ikke kjent» står i tabellen.",
+  "rows": [
+   [
+    "leukopeni",
+    6,
+    "Mindre vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "trombocytopeni",
+    6,
+    "Ikke kjent",
+    "Sykdommer i blod og lymfatiske organer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06664.pdf": "2026-12-13"
   }
  },
  "4d228bae73f8ff5dca4dd600d70db5977adbcb3f8ce6d9cbfb3636ff81e1593d": {
@@ -11256,6 +11310,27 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-14555.pdf": "2026-12-13"
+  }
+ },
+ "58e31fd02a1b7f03c648c76721b3d1f79f31ffa84245a7e7d47890bdbe48f42f": {
+  "lookupOnly": true,
+  "note": "Pamorelin 3,75 mg. Bare tabellen for menn med lokalavansert eller metastaserende hormonavhengig prostatakreft. Mulig sammenheng med triptorelin. Årsakssammenheng er ofte vanskelig å vurdere.",
+  "rows": [
+   [
+    "nasofaryngitt",
+    6,
+    "Sjeldne",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "trombocytose",
+    6,
+    "Mindre vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/06-4035.pdf": "2026-12-13"
   }
  },
  "5a0416091ef17d210009a9f4c7a628774a64da05f75a701d43a9a7e79d7ff9b6": {
@@ -13623,6 +13698,21 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/11-8225.pdf": "2026-12-24"
   }
  },
+ "697c43e575f8dcc8809bf82c9ab78a77a961b7d632b597fd494c038a863e16fd": {
+  "lookupOnly": true,
+  "note": "Aimovig. Tabell 1 omfatter de 12 uker lange placebokontrollerte periodene og tiden etter markedsføring. «Ikke kjent» står ved alopesi. Ingen egen kategori per dose.",
+  "rows": [
+   [
+    "alopesi",
+    5,
+    "Ikke kjent",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/aimovig-epar-product-information_no.pdf": "2026-12-18"
+  }
+ },
  "6985119a7de76fde5a830ed398f2a8983bfc3b774314f338f25d400f5644a937": {
   "lines": [
    "feber"
@@ -13678,6 +13768,27 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/15-10955.pdf": "2026-12-13"
+  }
+ },
+ "6b202435baa63e30919aa3098f8c7693c10e7e1b0c9c835797c9e4ef2fbb6f26": {
+  "lookupOnly": true,
+  "note": "Zinacef 750 mg. Kategoriene er estimater og forekomsten kan variere med indikasjon. Kolonneoverskrifter på side 6. «Ikke kjent» står i tabellen.",
+  "rows": [
+   [
+    "leukopeni",
+    6,
+    "Mindre vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "trombocytopeni",
+    6,
+    "Ikke kjent",
+    "Sykdommer i blod og lymfatiske organer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/11-8521.pdf": "2026-12-13"
   }
  },
  "6b655f661c7a362470fc0869b6bcc0a9a78d07f407d6082d3c6aba428e035b3b": {
@@ -15177,6 +15288,23 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/11-8811.pdf": "2026-12-25"
   }
  },
+ "7656b1d0fe7e1aa6bec066072901902e7d527c4a8256b48ed72dff22038873a6": {
+  "lookupOnly": true,
+  "note": "Oksykodon og nalokson. Bare ved smertebehandling. Avsnittet om restless legs-syndrom og egen oversikt for oksykodon er utelatt. Ingen egen kategori per styrke.",
+  "rows": [
+   [
+    "tannlidelse",
+    11,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/08-5981.pdf": "2026-12-23",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/08-6097.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/08-6098.pdf": "2026-12-13"
+  }
+ },
  "76808962d75d236402dc6ab03c893a3c1411fa0e2775c55596899716c2d50404": {
   "lines": [
    "pruritus",
@@ -15694,6 +15822,27 @@
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/12-9042.pdf": "2026-12-19",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/12-9043.pdf": "2026-12-13"
+  }
+ },
+ "7a1a40c5792f5a2431b045546708d2090d20ace83b357debee066af7a39bd6a8": {
+  "lookupOnly": true,
+  "note": "Bramitob. Kun første tabell på side 5 fra fire kontrollerte og én ukontrollert studie med 565 behandlede pasienter. Annen nebulisert tobramycin og rapporter etter markedsføring er utelatt.",
+  "rows": [
+   [
+    "knatrelyder",
+    5,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "glossitt",
+    5,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-13963.pdf": "2026-12-21"
   }
  },
  "7a30f36c6980d0324308a04298bc35c17c10f21e9f568e188c160ab33414ed29": {
@@ -22413,6 +22562,138 @@
    "https://www.ema.europa.eu/no/documents/product-information/enjaymo-epar-product-information_no.pdf": "2026-12-26"
   }
  },
+ "ad6d0db176fb61a96232b99e9737ed7482e24de3c6c2cb05ae8ccab14576f6ca": {
+  "lookupOnly": true,
+  "note": "Solu-Medrol. Tabellen oppgir «Ikke kjent». Forekomsten avhenger av dosering og behandlingstid. Bivirkninger ved langvarig glukokortikoidbehandling er ifølge kilden meget sjeldne ved kortvarig parenteral behandling. Tabellen angir ingen egen frekvens for disse treffene ved korttidsbehandling.",
+  "rows": [
+   [
+    "levkocytose",
+    11,
+    "Ikke kjent",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "chorioretinopati",
+    12,
+    "Ikke kjent",
+    "Øyesykdommer"
+   ],
+   [
+    "glaukom",
+    12,
+    "Ikke kjent",
+    "Øyesykdommer"
+   ],
+   [
+    "eksoftalmus",
+    12,
+    "Ikke kjent",
+    "Øyesykdommer"
+   ],
+   [
+    "vertigo",
+    12,
+    "Ikke kjent",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "menstruasjonsforstyrrelser",
+    13,
+    "Ikke kjent",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ],
+   [
+    "utmattelse",
+    13,
+    "Ikke kjent",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "utilpasshet",
+    13,
+    "Ikke kjent",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "seneruptur",
+    13,
+    "Ikke kjent",
+    "Skader og forgiftninger"
+   ],
+   [
+    "hikke",
+    12,
+    "Ikke kjent",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "tarmperforasjon",
+    12,
+    "Ikke kjent",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "mageblødning",
+    12,
+    "Ikke kjent",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "diaré",
+    12,
+    "Ikke kjent",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "dyspepsi",
+    12,
+    "Ikke kjent",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "kvalme",
+    12,
+    "Ikke kjent",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "myalgi",
+    12,
+    "Ikke kjent",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "myopati",
+    12,
+    "Ikke kjent",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "muskelatrofi",
+    12,
+    "Ikke kjent",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "osteonekrose",
+    12,
+    "Ikke kjent",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "artralgi",
+    12,
+    "Ikke kjent",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-05796.pdf": "2026-12-21",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/06-4065.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/06-4066.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/06-4067.pdf": "2026-12-13"
+  }
+ },
  "ad9a94da0e7a4761ef9b52434248f6c6b2f883443ec127e066f719e163833921": {
   "lookupOnly": true,
   "note": "Trimetoprim. Kategoriene står i tabellen. Omtalen av de vanligste plagene ved normale doser er separat.",
@@ -24269,6 +24550,22 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-15006.pdf": "2026-12-21"
   }
  },
+ "badd2e9b492392bfed80f10b7a6e20dfd3051d56946743da2ffa80f813d22152": {
+  "lookupOnly": true,
+  "note": "Certican. Tabell 5 gjelder spontanrapporter og litteratur etter markedsføring. Frekvensen kan ikke beregnes sikkert fra frivillige rapporter fra en gruppe av ukjent størrelse.",
+  "rows": [
+   [
+    "jernmangel",
+    12,
+    "Ikke kjent",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/03-2079.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/03-2080.pdf": "2026-12-20"
+  }
+ },
  "bb21df9a45a18fcf32c72f8ca8d5df66d9e048a35e354c5bd26eb00da1d35a22": {
   "lines": [
    "bradykardi",
@@ -25462,6 +25759,21 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-05934.pdf": "2026-12-13"
   }
  },
+ "c438c00c68bc57fa1b0f0c1aa8484f2e6be23f210777c08b11538ee00103992d": {
+  "lookupOnly": true,
+  "note": "Zinacef. Kilden oppgir «Ikke kjent» for trombocytopeni. Hyppighet kan variere med indikasjon. Frekvensinndelingen er anslått, og rapporteringshyppighet etter markedsføring er ikke det samme som faktisk forekomst.",
+  "rows": [
+   [
+    "trombocytopeni",
+    6,
+    "Ikke kjent",
+    "Sykdommer i blod og lymfatiske organer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/11-8522.pdf": "2026-12-13"
+  }
+ },
  "c5000cf81cb484b6a18c7f5733085e4ac31a4d0a18fbc9ff13076edd0f9798fc": {
   "lookupOnly": true,
   "note": "Bare tabell 1 fra studier med Cortiment (N=255), mer enn ett rapportert tilfelle. Samlet forekomst av uønskede hendelser ved 9 mg/dag var sammenlignbar med placebo. Ingen data for barn.",
@@ -25596,6 +25908,21 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13362.pdf": "2026-12-19"
+  }
+ },
+ "c62511a000c3b300657ab6cc858bd63531f1ce5e740086af52d7849ad33a6489": {
+  "lookupOnly": true,
+  "note": "Tezspire. Hypersensitivitet (inkludert anafylaktisk reaksjon). Tabell 1 omfatter 52-ukersstudier ved alvorlig astma og CRSwNP samt erfaringer etter markedsføring. Ingen egen kategori per indikasjon.",
+  "rows": [
+   [
+    "hypersensitivitet",
+    6,
+    "Ikke kjent",
+    "Forstyrrelser i immunsystemet"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/tezspire-epar-product-information_no.pdf": "2026-12-23"
   }
  },
  "c63a7fa6f72ceca1975f3fa3834cb5c20ba592dd86ab8186fd07bdefae96574e": {
@@ -27388,6 +27715,51 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/15-10695.pdf": "2026-12-13"
   }
  },
+ "d2d4988b6cd05d575e77c5d1685d416a53723871c5716a69959df3b73cc11084": {
+  "lookupOnly": true,
+  "note": "Cosylan. Tabellen oppgir «Ukjent frekvens». Preparatomtalen sier at moderne klinisk dokumentasjon for å bedømme hyppighet mangler.",
+  "rows": [
+   [
+    "hallusinasjoner",
+    4,
+    "Ukjent frekvens",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "tretthet",
+    4,
+    "Ukjent frekvens",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "døsighet",
+    4,
+    "Ukjent frekvens",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "eksantem",
+    4,
+    "Ukjent frekvens",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "urticaria",
+    4,
+    "Ukjent frekvens",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "urinretensjon",
+    4,
+    "Ukjent frekvens",
+    "Sykdommer i nyre og urinveier"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-00187.pdf": "2026-12-26"
+  }
+ },
  "d2dd518d753e217d2bb649bb6427e6737fd675cbd48b0ac4a70e07cfe4a92d5b": {
   "lines": [
    "kvalme",
@@ -28339,6 +28711,27 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/17-11705.pdf": "2026-12-20"
+  }
+ },
+ "d8802d6d2b12aeb21b1c5f49da6cb31d0f648c2691929111a64842c90debd113": {
+  "lookupOnly": true,
+  "note": "Pentamidin. Gjelder bare parenteral administrasjon. Inhalasjonsbehandling har en egen tabell.",
+  "rows": [
+   [
+    "leverendringer",
+    6,
+    "Vanlige",
+    "Sykdommer i lever og galleveier"
+   ],
+   [
+    "azotemi",
+    6,
+    "Svært vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/23-15249.pdf": "2026-12-20"
   }
  },
  "d98c37e6e4aeba4f1bd6ae5e8fe265de829c75616eae4db3cde5f22d6896e781": {
@@ -31325,6 +31718,39 @@
    "https://www.ema.europa.eu/no/documents/product-information/balversa-epar-product-information_no.pdf": "2026-12-16"
   }
  },
+ "eb9d4b3410d8a20e859a93294552d77c4632bb298114dda007754d84cea4b613": {
+  "lookupOnly": true,
+  "note": "Mirena. Tabell 3 bygger på samlede rådata for antikonsepsjon og idiopatisk menoragi eller kraftige menstruasjonsblødninger (5 091 kvinner, 12 101 kvinneår). Ingen separat kategori per indikasjon. Studien om beskyttelse mot endometriehyperplasi er omtalt særskilt med fotnoteunntak.",
+  "rows": [
+   [
+    "hodepine",
+    11,
+    "Svært vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "migrene",
+    11,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "kvalme",
+    11,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "vektøkning",
+    12,
+    "Vanlige",
+    "Undersøkelser"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07935.pdf": "2026-12-21"
+  }
+ },
  "ebee7ef5c4c98bc1c27c65d378977d39afcd9093d59d3b35f952a8ad90aabd67": {
   "lookupOnly": true,
   "note": "Tabellen bygger på kliniske studier med Kelzyn hos 1 953 kvinner.",
@@ -32714,6 +33140,39 @@
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/06-4631.pdf": "2026-12-21",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/06-4632.pdf": "2026-12-23"
+  }
+ },
+ "f986693ff014e2d276912697d89ce594d04ebf7fdc1d8c814afc2e16b0ccb246": {
+  "lookupOnly": true,
+  "note": "Puri-Nethol. Kilden oppgir «Ikke kjent». Moderne data for å fastslå hyppigheten nøyaktig mangler. Forekomsten kan variere med dose og kombinasjon med andre behandlinger.",
+  "rows": [
+   [
+    "stomatitt",
+    10,
+    "Ikke kjent",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "cheilitt",
+    10,
+    "Ikke kjent",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "slimhinnebetennelse",
+    10,
+    "Ikke kjent",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "fotosensitivitet",
+    10,
+    "Ikke kjent",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-03973.pdf": "2026-12-21"
   }
  },
  "f9a9622d248b368d942372e9264d8a267b4194fb145ae16a2014f84999cb683e": {

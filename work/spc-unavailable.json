@@ -50,13 +50,13 @@
   "https://www.ema.europa.eu/no/documents/product-information/epidyolex-epar-product-information_no.pdf": {
     "archived": false,
     "edition": "a7581949043f2eb1302b4b8597aba7674995d5e16633cb54237a1e7d891a2efa",
-    "reason": "PDF-kontrollen varslet mulig avkorting. Filen er sperret.",
+    "reason": "Filstørrelsen avviker fra lengden som er oppgitt i PDF-en. Filen er sperret.",
     "unsafe": true
   },
   "https://www.ema.europa.eu/no/documents/product-information/fluad-epar-product-information_no.pdf": {
     "archived": false,
     "edition": "d2dc583269ece01a93cb57992bd93201f425305a1ca9b1e84e9f1e907eb749b9",
-    "reason": "PDF-kontrollen varslet mulig avkorting. Filen er sperret.",
+    "reason": "Filstørrelsen avviker fra lengden som er oppgitt i PDF-en. Filen er sperret.",
     "unsafe": true
   },
   "https://www.ema.europa.eu/no/documents/product-information/ghryvelin-epar-product-information_no.pdf": {
@@ -80,7 +80,7 @@
   "https://www.ema.europa.eu/no/documents/product-information/suboxone-epar-product-information_no.pdf": {
     "archived": false,
     "edition": "db39cbdd5469f39867af303eb075a9089862a9ee6073d866ea5547a4f0af79cd",
-    "reason": "EU og EMA angir trukket, men FEST mangler avregistreringsdato for denne pakningen.",
+    "reason": "EMA-dokumentet gjelder en trukket tillatelse. Koblingen til den norske pakningen med 28 sublingvaltabletter (varenummer 173150) er uavklart.",
     "unsafe": false
   },
   "https://www.ema.europa.eu/no/documents/product-information/tavneos-epar-product-information_no.pdf": {

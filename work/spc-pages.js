@@ -240,7 +240,7 @@ function spcPageMatches(value,filter,all,issuer=''){
   if(d.linkOnly){
    links++;
    if(query){
-    if(name&&skipped.length<spcPageSize)skipped.push(d);
+    if((name||!all)&&skipped.length<spcPageSize)skipped.push(d);
     continue;
    }
   }
@@ -267,6 +267,12 @@ function spcPageMatches(value,filter,all,issuer=''){
  }
  if(!all)rows.sort((a,b)=>a.name.localeCompare(b.name,'nb'));
  return {rows,total,links,skipped};
+}
+function spcUnavailableReason(d){
+ if(d.changed)return d.conflictNote||(d.ema
+  ?'Versjonsavvik. Den norske EMA-filen må kontrolleres på nytt før det kan søkes i punkt 4.8.'
+  :'Versjonsavvik · kun lenke');
+ return d.reason||'Mangler sikre sidetall';
 }
 function spcResultHtml(value,filter,all,offset,issuer='',gradedOnly=false){
  const query=value.trim();
@@ -303,7 +309,7 @@ function spcResultHtml(value,filter,all,offset,issuer='',gradedOnly=false){
   const url=spcOriginal(d);
   const anchors=d.unsafe?'':pages.length?pages.map(page=>external(url+'#page='+page,'Side '+page+' ↗')).join(''):external(url,d.reason?'Se kilde ↗':'Åpne original ↗');
   const label=d.ema?'EMA '+d.ema:'DMP';
-  const what=d.changed?(d.conflictNote||'Versjonsavvik · kun lenke'):d.linkOnly?(d.reason||'Kun lenke'):d.checked?'Fil kontrollert '+d.checked:d.table?'Fil kontrollert '+d.table.date:'Norsk PDF';
+  const what=d.changed||d.linkOnly?spcUnavailableReason(d):d.checked?'Fil kontrollert '+d.checked:d.table?'Fil kontrollert '+d.table.date:'Norsk PDF';
   const words=terms.length?(terms.length===1&&!terms[0].includes(' ')?' · «'+esc(terms[0])+'»':' · '+terms.map(t=>esc(t.split(' ').join(' + '))).join(' / ')):'';
   const action=meds?.length===1&&exact.length&&spcCanDraft(query)?'<button type="button" class="small" data-spc-draft="'+i+'" data-spc-med="'+esc(meds[0].id)+'">Vurder i LRP</button>':'';
   const use=meds?.some(m=>!currentMedicineProduct(m))?' · Bruk uavklart':'';
@@ -311,7 +317,7 @@ function spcResultHtml(value,filter,all,offset,issuer='',gradedOnly=false){
  }).join('');
  const pager=rows.length>spcPageSize?'<div class="spc-pager"><button type="button" data-spc-offset="'+(start-spcPageSize)+'" '+(start?'':'disabled')+'>Forrige</button><span>'+(start+1)+'–'+end+' av '+rows.length+'</span><button type="button" data-spc-offset="'+end+'" '+(end<rows.length?'':'disabled')+'>Neste</button></div>':'';
  const reasons=skipped.map(d=>'<li><div><strong>'+esc(d.title)+'</strong><span>'+
-  esc(d.changed?(d.conflictNote||'Versjonsavvik'):d.reason||'Mangler sikre sidetall')+'</span></div>'+
+  esc(spcUnavailableReason(d))+'</span></div>'+
   (d.unsafe?'':'<div class="spc-pages">'+external(spcOriginal(d),'Se kilde ↗')+'</div>')+'</li>').join('');
  const omitted=links&&query?'<p class="smalltext muted">'+links+' '+linkUnit+' uten sikre sidetall er utelatt fra ordsøket.</p>'+
   (reasons?'<details'+(!total?' open':'')+'><summary>Ikke søkt i punkt 4.8'+(links>skipped.length?' · viser '+skipped.length+' av '+links:'')+'</summary><ul>'+reasons+'</ul></details>':''):'';
