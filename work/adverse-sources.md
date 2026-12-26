@@ -155,3 +155,9 @@ Utvalget utover de tre pilotene omfatter 2689 ordkoblinger i 423 PDF-er. Dette g
 311 av dokumentene ga 1 285 nye koblinger, deriblant 138 med uttrykkelig «Ikke kjent». 210 ga ingen nye kategorier. Totalt har 734 PDF-er utover pilotene 3 974 koblinger og 6 005 kombinasjoner av ord, adresse og side. For 360 av disse PDF-ene kreves eksplisitt søk i alle preparatomtaler for å se kategorien.
 
 39 adresser står fortsatt uten sidetreff. 17 har versjonsavvik, 9 er i karantene og 13 har avvik i register, kilde, språk, produktkobling eller dokumenttype. Lik fil på en annen adresse gir ingen godkjenning. En utgaveendring krever ny kontroll mot riktig norsk preparatomtale, produkttilknytning og avsnitt. Ingen ny klinisk godkjenning.
+
+## Avgrenset kontroll av 210 dokumenter · 26.12.2026
+
+176 dokumenter ble på nytt vurdert mot overskrifter, pasientgrupper, indikasjoner, behandlinger og fotnoter. For de 34 andre ble også ord som ikke fantes i det første ordutvalget kontrollert mot dokumentets sideindeks, originaltekst og plassering i tre lesere. Et treff må være entydig også i hele punkt 4.8. Eksempelvis gjelder tabell 2 i Relfydess bare den angitte behandlingen av glabellalinjer. Ord som står i flere tabeller får ingen frekvens her.
+
+36 dokumenter ga 111 nye ordkoblinger, hvorav 15 med kategorien «Ikke kjent» uttrykkelig angitt. Der andre kategorier har et utydelig intervall, kreves entydig definisjon av den aktuelle kategorien og et synlig forbehold. Ingen beregning eller retting av kildens intervaller. De 174 øvrige ga ingen nye kategorier. Totalt 4 085 ordkoblinger i 770 PDF-er utover de tre pilotene, med 6 195 kombinasjoner av ord, side og adresse. De 396 dokumentene med særskilte begrensninger viser kategorien bare i «Alle SPC-er».
