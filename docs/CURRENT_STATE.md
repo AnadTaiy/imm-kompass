@@ -4,7 +4,7 @@ Bivirkningssøket er under utprøving. Ny gjennomgang er tom. Åtte kalibrerings
 
 4 118 av 4 157 adresser har sidetreff. Seks tidligere avvik er avklart for dokumentoppslag. Pemetrexed Accord er avgrenset til 25 mg/ml konsentrat på side 8–11. Av 39 uten sidetreff har 17 motstridende versjoner og fire kun avregistrerte FEST-oppføringer i grunnlaget. Kontroll av innhold og utgave kreves ved endring.
 
-2 689 koblinger mellom kildeord og kategori i 423 PDF-er utover de tre pilotene. 1 609 687 sidehenvisninger. Under «Alle SPC-er» kan treff avgrenses med «Med frekvens». Flere avsnitt krever kontroll i hvert avsnitt før samme ord kan få frekvens. Neste arbeid er avstemming av de resterende kildeavvikene og kontroll av flere tabell- og listeformater. Søket er under utprøving og mangler full dekning og klinisk godkjenning. Behold varselet. Køen i laben er pauset.
+3 974 koblinger mellom kildeord og kategori i 734 PDF-er utover de tre pilotene. 1 609 687 sidehenvisninger. Under «Alle SPC-er» kan treff avgrenses med «Med frekvens». Flere avsnitt krever kontroll i hvert avsnitt før samme ord kan få frekvens. Gjennomgang av 521 dokumenter ga 1 285 nye koblinger fra 311 dokumenter, kun i «Alle SPC-er» med synlige forbehold. 210 ga ingen nye kategorier. Alle 39 adresseavvik er undersøkt. De krever fremdeles ny dokumentasjon før sidetreff. Søket er under utprøving og mangler full dekning og klinisk godkjenning. Behold varselet. Køen i laben er pauset.
 
 Klassisk er standard ved første besøk. Nederst i Verktøy kan brukeren velge Klassisk, Fjord eller Klinikk. Lagrede valg beholdes. Menylinjen veksler mellom det opprinnelige mørke temaet og sist valgte lyse tema.
 
