@@ -198,6 +198,13 @@ for(const patch of ["url:'https://example.invalid/'","changed:true","linkOnly:tr
 assert.equal(run("spcExtract(testRow,[testPage+1],'Kvalme')"),'');
 assert.equal(run("spcExtract(testRow,[testPage],'nausea')"),'');
 assert.equal(run("spcExtract(testRow,[testPage],'kvalme og oppkast')"),'');
+// Scope-limited results require an explicit document search and a visible qualification.
+run("testRow.table.lookupOnly=true");
+assert.equal(run("spcExtract(testRow,[testPage],'Kvalme')"),'');
+assert.equal(run("spcExtract(testRow,[testPage],'Kvalme',false)"),'');
+assert.equal(run("spcExtract(testRow,[testPage],'Kvalme',true)"),cell);
+assert.equal(run("spcExtract({...testRow,table:{...testRow.table,note:''}},[testPage],'Kvalme',true)"),'');
+run("delete testRow.table.lookupOnly");
 assert.equal(run("DATA.spcBlocked=[testRow.sha256];spcExtract(testRow,[testPage],'Kvalme')"),'');
 console.log('PASS: literal SPC category, source context, exact word and source version guards.');
 

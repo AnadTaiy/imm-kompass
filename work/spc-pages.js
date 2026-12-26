@@ -86,9 +86,9 @@ const spcTables={
 };
 // Literal categories describe the matching source statement. Search aliases,
 // other pages and old or changed editions receive no category.
-function spcTableRow(d,pages,key){
+function spcTableRow(d,pages,key,all=false){
  const t=d.table;
- if(!t||d.linkOnly||d.changed||t.edition!==d.sha256||!t.origin||t.origin!==spcOriginal(d)||
+ if(!t||(t.lookupOnly&&(all!==true||!t.note?.trim()))||d.linkOnly||d.changed||t.edition!==d.sha256||!t.origin||t.origin!==spcOriginal(d)||
     !adverseFresh(t.date)||DATA.spcBlocked?.includes(d.sha256)||
     (Object.hasOwn(DATA.adverseChecks||{},d.sha256)&&DATA.adverseChecks[d.sha256]!=='verified'))return '';
  const matches=t.rows.filter(([word,pg])=>word===key&&pages.includes(pg)&&pg>=d.page&&pg<=d.last);
@@ -101,8 +101,8 @@ function spcTableRow(d,pages,key){
  return '<div class="spc-context"><b>'+esc(grade)+'</b> · '+location+' · Side '+where+
   '<span>'+esc(system)+'</span>'+(t.note?'<p>'+esc(t.note)+'</p>':'')+'</div>';
 }
-function spcExtract(d,pages,term){
- if(d.table)return spcTableRow(d,pages,term.trim().normalize('NFC').toLowerCase());
+function spcExtract(d,pages,term,all=false){
+ if(d.table)return spcTableRow(d,pages,term.trim().normalize('NFC').toLowerCase(),all);
  const source=spcTables[d.sha256];
  if(!Object.hasOwn(spcTables,d.sha256)||source.ema!==d.ema||source.slug!==d.slug||d.linkOnly||DATA.spcBlocked?.includes(d.sha256)||(DATA.adverseChecks&&DATA.adverseChecks[d.sha256]!=='verified'))return '';
  const key=term.trim().normalize('NFC').toLowerCase();
@@ -276,9 +276,8 @@ function spcResultHtml(value,filter,all,offset,issuer='',gradedOnly=false){
  const {rows:matches,total,links,skipped}=spcPageMatches(query,all?filter:'',all,all?issuer:'');
  const graded=[];
  if(query)for(const hit of matches){
-  if(!all&&hit.d.table?.lookupOnly)continue;
   if(!hit.exact.length||(!hit.d.table&&!Object.hasOwn(spcTables,hit.d.sha256)))continue;
-  hit.detail=spcExtract(hit.d,hit.exact,query);
+  hit.detail=spcExtract(hit.d,hit.exact,query,all);
   const prose=spcTables[hit.d.sha256]?.prose;
   if(hit.detail&&!prose?.includes(query.normalize('NFC').toLowerCase()))graded.push(hit);
  }
