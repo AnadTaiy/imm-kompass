@@ -161,3 +161,11 @@ Utvalget utover de tre pilotene omfatter 2689 ordkoblinger i 423 PDF-er. Dette g
 176 dokumenter ble på nytt vurdert mot overskrifter, pasientgrupper, indikasjoner, behandlinger og fotnoter. For de 34 andre ble også ord som ikke fantes i det første ordutvalget kontrollert mot dokumentets sideindeks, originaltekst og plassering i tre lesere. Et treff må være entydig også i hele punkt 4.8. Eksempelvis gjelder tabell 2 i Relfydess bare den angitte behandlingen av glabellalinjer. Ord som står i flere tabeller får ingen frekvens her.
 
 36 dokumenter ga 111 nye ordkoblinger, hvorav 15 med kategorien «Ikke kjent» uttrykkelig angitt. Der andre kategorier har et utydelig intervall, kreves entydig definisjon av den aktuelle kategorien og et synlig forbehold. Ingen beregning eller retting av kildens intervaller. De 174 øvrige ga ingen nye kategorier. Totalt 4 085 ordkoblinger i 770 PDF-er utover de tre pilotene, med 6 195 kombinasjoner av ord, side og adresse. De 396 dokumentene med særskilte begrensninger viser kategorien bare i «Alle SPC-er».
+
+## Oppfølging av 39 adresser · 26.12.2026
+
+11 nye DMP-utgaver har egne sidetreff bygget fra de nye filene. De gamle kontrollsummene i spc-conflicts.json er fortsatt sperret. Hendelser på samme adresse skal ikke overskrive den historiske sperren. For Melatonin Teva er ulik skrivemåte av ATC-kode synlig ved treff. Terclara er fortsatt utelatt på grunn av motstridende tillatelsesnummer.
+
+Tre norske EMA-filer ga dokumenttreff etter kontroll av preparat, norsk lenke, tillatelsesnummer og punkt 4.8 mot publiserte registre og originalene. Avvik i søknadsnummer vises ved oppslag. Cimzia har to adskilte avsnitt, EURneffy har endret navn og for Vanflyta avviker også EPAR-henvisningen. De 14 oppslagene er begrenset til konkrete sider i «Alle SPC-er». Ingen frekvens, treff fra pasientlisten eller LRP-kladd.
+
+4 132 av 4 157 adresser har søkbare sider. 25 mangler sikre sidetreff, hvorav seks med versjonsavvik, ni i karantene og ti med andre uavklarte forhold. Et dokumenttreff er ikke en faglig godkjenning.

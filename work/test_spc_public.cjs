@@ -71,6 +71,7 @@ const exclusions = new Map(Object.entries(JSON.parse(read('work/spc-unavailable.
 const bound = new Set();
 let rowCount = 0;
 const conflicts = JSON.parse(read('work/spc-conflicts.json'));
+const replaced = new Set(), manual = new Set();
 let offset = 0, omitted = 0, references = 0;
 for (const file of ['spc-pages.json', 'spc-ema.json.gz', 'spc-dmp.json.gz']) {
   const bytes = read('work/' + file);
@@ -84,6 +85,27 @@ for (const file of ['spc-pages.json', 'spc-ema.json.gz', 'spc-dmp.json.gz']) {
     else assert(Number.isInteger(d.page) && Number.isInteger(d.last) && 1 <= d.page && d.page <= d.last && d.last < 512, url);
     const built = docs[offset + i], target = { ...d };
     delete target.receipt;
+    if ('replaces' in d) {
+      assert(d.manualNote && !d.ema && d.replaces && !d.receipt);
+      assert.equal(d.replaces,conflicts[url],url);
+      assert.notEqual(d.replaces,d.sha256,url);
+      replaced.add(url);
+      delete target.replaces;
+    }
+    if (d.manualNote || d.spans) {
+      manual.add(url);
+      assert(d.manualNote.trim() && !d.linkOnly && !built.bindings && !built.table);
+      assert(d.ema ? !d.catalog && !d.catalogs : replaced.has(url));
+      assert.equal(d.spans[0][0],d.page);
+      assert.equal(d.spans.at(-1)[1],d.last);
+      let end=0;
+      for (const span of d.spans) {
+        assert(span.length===2 && span.every(Number.isInteger) && end<span[0] && span[0]<=span[1]);
+        end=span[1];
+      }
+      if (d.title==='Cimzia') assert.deepEqual(d.spans,[[10,14],[43,47]]);
+    }
+    if (d.conflictNote) assert(built.changed && built.linkOnly && !built.table && !built.page);
     if (exclusions.has(url)) {
       const {edition, reason, archived, unsafe} = exclusions.get(url);
       assert.equal(d.sha256,edition);
@@ -144,6 +166,7 @@ for (const file of ['spc-pages.json', 'spc-ema.json.gz', 'spc-dmp.json.gz']) {
     for (const [i, page] of refs) {
       const d = source.documents[i];
       assert(Number.isInteger(i) && d && !d.linkOnly && Number.isInteger(page) && d.page <= page && page <= d.last, term);
+      if (d.manualNote) assert(d.spans.some(([lo,hi])=>lo<=page && page<=hi),term);
       if (docs[offset+i].changed) { omitted++; continue; }
       if (!expected.has(term)) expected.set(term, []);
       expected.get(term).push((offset+i)*512 + page);
@@ -155,7 +178,10 @@ for (const file of ['spc-pages.json', 'spc-ema.json.gz', 'spc-dmp.json.gz']) {
 assert.equal(exclusions.size,0);
 assert.equal(bound.size,Object.values(tables).reduce((n,t)=>n+Object.keys(t.urls).length,0));
 assert.equal(docs.length, offset);
-assert.deepEqual(blocked, new Set(Object.keys(conflicts)), 'Stale or unaccounted conflict');
+assert.equal(manual.size,14);
+assert.equal(replaced.size,11);
+assert.equal(blocked.size,6);
+assert.deepEqual(new Set([...blocked,...replaced]), new Set(Object.keys(conflicts)), 'Stale or unaccounted conflict');
 assert.equal(words.size, expected.size);
 for (const [term, refs] of expected) {
   assert(words.has(term), 'Missing term ' + term);

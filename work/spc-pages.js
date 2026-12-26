@@ -88,7 +88,7 @@ const spcTables={
 // other pages and old or changed editions receive no category.
 function spcTableRow(d,pages,key,all=false){
  const t=d.table;
- if(!t||(t.lookupOnly&&(all!==true||!t.note?.trim()))||d.linkOnly||d.changed||t.edition!==d.sha256||!t.origin||t.origin!==spcOriginal(d)||
+ if(d.manualNote||!t||(t.lookupOnly&&(all!==true||!t.note?.trim()))||d.linkOnly||d.changed||t.edition!==d.sha256||!t.origin||t.origin!==spcOriginal(d)||
     !adverseFresh(t.date)||DATA.spcBlocked?.includes(d.sha256)||
     (Object.hasOwn(DATA.adverseChecks||{},d.sha256)&&DATA.adverseChecks[d.sha256]!=='verified'))return '';
  const matches=t.rows.filter(([word,pg])=>word===key&&pages.includes(pg)&&pg>=d.page&&pg<=d.last);
@@ -102,6 +102,7 @@ function spcTableRow(d,pages,key,all=false){
   '<span>'+esc(system)+'</span>'+(t.note?'<p>'+esc(t.note)+'</p>':'')+'</div>';
 }
 function spcExtract(d,pages,term,all=false){
+ if(d.manualNote)return '';
  if(d.table)return spcTableRow(d,pages,term.trim().normalize('NFC').toLowerCase(),all);
  const source=spcTables[d.sha256];
  if(!Object.hasOwn(spcTables,d.sha256)||source.ema!==d.ema||source.slug!==d.slug||d.linkOnly||DATA.spcBlocked?.includes(d.sha256)||(DATA.adverseChecks&&DATA.adverseChecks[d.sha256]!=='verified'))return '';
@@ -215,7 +216,7 @@ function spcPageMatches(value,filter,all,issuer=''){
   const required=lists.slice(1).map(hits=>new Set(hits));
   for(const id of lists[0]){
    const i=Math.floor(id/stride);
-   if(!all&&!eligible.has(documents[i]))continue;
+   if(!all&&(documents[i].manualNote||!eligible.has(documents[i])))continue;
    if(!required.every(other=>other.has(id)))continue;
    if(!byPage.has(i))byPage.set(i,{pages:new Set(),terms:new Set(),exact:[]});
    const hit=byPage.get(i);
@@ -235,6 +236,7 @@ function spcPageMatches(value,filter,all,issuer=''){
   const d=documents[i];
   if(issuer&&issuer!==(d.ema?'ema':'dmp')||name&&!names[i].includes(name))continue;
   if(d.archived&&!name)continue;
+  if(!all&&d.manualNote){links++;continue;}
   if(d.linkOnly){
    links++;
    if(query){
@@ -301,15 +303,15 @@ function spcResultHtml(value,filter,all,offset,issuer='',gradedOnly=false){
   const url=spcOriginal(d);
   const anchors=d.unsafe?'':pages.length?pages.map(page=>external(url+'#page='+page,'Side '+page+' ↗')).join(''):external(url,d.reason?'Se kilde ↗':'Åpne original ↗');
   const label=d.ema?'EMA '+d.ema:'DMP';
-  const what=d.changed?'Versjonsavvik · kun lenke':d.linkOnly?(d.reason||'Kun lenke'):d.checked?'Fil kontrollert '+d.checked:d.table?'Fil kontrollert '+d.table.date:'Norsk PDF';
+  const what=d.changed?(d.conflictNote||'Versjonsavvik · kun lenke'):d.linkOnly?(d.reason||'Kun lenke'):d.checked?'Fil kontrollert '+d.checked:d.table?'Fil kontrollert '+d.table.date:'Norsk PDF';
   const words=terms.length?(terms.length===1&&!terms[0].includes(' ')?' · «'+esc(terms[0])+'»':' · '+terms.map(t=>esc(t.split(' ').join(' + '))).join(' / ')):'';
   const action=meds?.length===1&&exact.length&&spcCanDraft(query)?'<button type="button" class="small" data-spc-draft="'+i+'" data-spc-med="'+esc(meds[0].id)+'">Vurder i LRP</button>':'';
   const use=meds?.some(m=>!currentMedicineProduct(m))?' · Bruk uavklart':'';
-  return '<li><div><strong>'+esc(name)+'</strong><span>'+esc(label)+' · '+esc(what)+words+use+'</span>'+detail+'</div><div class="spc-pages">'+anchors+action+'</div></li>';
+  return '<li><div><strong>'+esc(name)+'</strong><span>'+esc(label)+' · '+esc(what)+words+use+'</span>'+(!d.linkOnly&&d.manualNote?'<span>'+esc(d.manualNote)+'</span>':'')+detail+'</div><div class="spc-pages">'+anchors+action+'</div></li>';
  }).join('');
  const pager=rows.length>spcPageSize?'<div class="spc-pager"><button type="button" data-spc-offset="'+(start-spcPageSize)+'" '+(start?'':'disabled')+'>Forrige</button><span>'+(start+1)+'–'+end+' av '+rows.length+'</span><button type="button" data-spc-offset="'+end+'" '+(end<rows.length?'':'disabled')+'>Neste</button></div>':'';
  const reasons=skipped.map(d=>'<li><div><strong>'+esc(d.title)+'</strong><span>'+
-  esc(d.changed?'Versjonsavvik':d.reason||'Mangler sikre sidetall')+'</span></div>'+
+  esc(d.changed?(d.conflictNote||'Versjonsavvik'):d.reason||'Mangler sikre sidetall')+'</span></div>'+
   (d.unsafe?'':'<div class="spc-pages">'+external(spcOriginal(d),'Se kilde ↗')+'</div>')+'</li>').join('');
  const omitted=links&&query?'<p class="smalltext muted">'+links+' '+linkUnit+' uten sikre sidetall er utelatt fra ordsøket.</p>'+
   (reasons?'<details'+(!total?' open':'')+'><summary>Ikke søkt i punkt 4.8'+(links>skipped.length?' · viser '+skipped.length+' av '+links:'')+'</summary><ul>'+reasons+'</ul></details>':''):'';
@@ -345,7 +347,7 @@ function spcDraft(button){
  const term=panel.querySelector('[data-adverse-query]').value.trim();
  if(!spcCanDraft(term))return;
  const row=spcPageMatches(term,'',false).rows.find(r=>r.i===Number(button.dataset.spcDraft)&&r.meds?.[0]?.id===button.dataset.spcMed);
- if(!row||row.meds?.length!==1||row.meds[0].id!==button.dataset.spcMed||!row.exact.length)return;
+ if(!row||row.d.manualNote||row.meds?.length!==1||row.meds[0].id!==button.dataset.spcMed||!row.exact.length)return;
  if(drafts['lrp:']){toast('Du har allerede en åpen LRP-kladd. Fullfør eller forkast den først.');return;}
  const {name,d,meds:[med],exact}=row;
  const source='Norsk SPC 4.8 · '+name+' · side '+exact.join(', ')+'\n'+spcOriginal(d)+'#page='+exact[0]+'\nSHA-256 '+d.sha256;

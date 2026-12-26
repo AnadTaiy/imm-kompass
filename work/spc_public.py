@@ -14,8 +14,8 @@ from spc_versions import inspect_index, fetch_index, previous_record
 ROOT = Path(__file__).resolve().parent
 INDEXES = {
     'spc-pages.json': '1e02dc08bf1a8513c2a90d4a251c62e3ac043b6f46a0a771055156472b92ff8c',
-    'spc-ema.json.gz': 'd82f0a5e2b91c726978fc69012a69b3bdacb90d48453c73dc8d39af1afa6177b',
-    'spc-dmp.json.gz': 'da2a37f8d5323e1cb84ff528a40a6a1201a1b2e6cd95acc62ddf97572dac0b4e'
+    'spc-ema.json.gz': '75006b80e7264eb9c8e4bb0d6da5bce44b08ede99c7fdc9f0a30a3750528f8f0',
+    'spc-dmp.json.gz': '65ac1da4bb66391881d15991f0d8bcde5169ce6218a9f7de43669ec50be6494e'
 }
 
 
@@ -23,6 +23,28 @@ def official(d):
     if 'url' in d:
         return d['url']
     return 'https://www.ema.europa.eu/no/documents/product-information/'+d['slug']+'_no.pdf'
+
+
+def document_scope(d):
+    # Some source addresses support literal page references only. In
+    # particular, the gap between two 4.8 sections is never searchable.
+    if not any(k in d for k in ('manualNote', 'spans', 'replaces')):
+        return
+    spans = d.get('spans')
+    if (not isinstance(d.get('manualNote'), str) or not d['manualNote'].strip()
+            or not isinstance(spans, list) or not spans
+            or any(k in d for k in ('bindings', 'receipt', 'table', 'linkOnly'))
+            or (d.get('ema') and any(k in d for k in ('catalog', 'catalogs', 'replaces')))
+            or (not d.get('ema') and not d.get('replaces'))):
+        raise ValueError('Invalid document-only scope')
+    end = 0
+    for span in spans:
+        if (not isinstance(span, list) or len(span) != 2
+                or not all(type(p) is int for p in span) or not end < span[0] <= span[1] < 512):
+            raise ValueError('Invalid document-only section')
+        end = span[1]
+    if d.get('page') != spans[0][0] or d.get('last') != end:
+        raise ValueError('Wrong document-only boundaries')
 
 
 def sources():
@@ -40,6 +62,7 @@ def sources():
             if not ALLOWED.fullmatch(url) or url in seen or not re.fullmatch('[0-9a-f]{64}',d['sha256']):
                 raise ValueError('Invalid or duplicate source')
             seen.add(url)
+            document_scope(d)
             catalogs = d.get('catalogs', [d['catalog']] if 'catalog' in d else [])
             if 'bindings' in d:
                 if catalogs or d.get('linkOnly') or not d.get('ema'):
@@ -71,6 +94,18 @@ def version_check(docs, sync):
     # never upgrades an edition. Persist conflicting URL+hash pairs across builds.
     lock = ROOT.parent/'.state/spc-blocked.json'
     conflicts = json.loads((ROOT/'spc-conflicts.json').read_text(encoding='utf8'))
+    # Preserve the original lock even if a later build has detected a
+    # second conflicting hash for the same address.
+    frozen = set()
+    for d in docs:
+        url = official(d)
+        if conflicts.get(url) == d['sha256']:
+            frozen.add(url)
+        if 'replaces' in d:
+            prior = d.pop('replaces')
+            if (not prior or conflicts.get(url) != prior or prior == d['sha256']
+                    or not d.get('manualNote') or 'ema' in d):
+                raise ValueError('Wrong predecessor for replacement edition')
     if sync and lock.exists():
         conflicts.update(json.loads(lock.read_text(encoding='utf8')))
     reviewed_pins = {p['url']:(p['sha256'],p['checked']) for p in reviewed()}
@@ -98,7 +133,7 @@ def version_check(docs, sync):
         if (conflicts.get(url) == d['sha256'] and conflicts.get('receiptSchema',0) < batch
                 and previous_record(raw, url, old_sha, old_date)):
             del conflicts[url]
-    blocked = {url for url,(sha,_) in pins.items() if conflicts.get(url)==sha}
+    blocked = frozen | {url for url,(sha,_) in pins.items() if conflicts.get(url)==sha}
     blocked, matches = inspect_index(raw,pins,withdrawn=blocked)
     previous, _ = inspect_index(raw,reviewed_pins,withdrawn=previous)
     if sync:
@@ -179,6 +214,8 @@ def attach_tables(docs, index, tables):
             d = docs[i]
             if sha != d['sha256'] or dt.date.fromisoformat(date).isoformat() != date:
                 raise ValueError('Recheck edition before using table')
+            if d.get('manualNote'):
+                raise ValueError('Document-only source cannot carry a frequency')
             if d.get('linkOnly') or d.get('changed'):
                 continue
             spans = table.get('sections', [])
@@ -208,7 +245,7 @@ def concordance(sync=False):
     parts = list(sources())
     docs = [d for part in parts for d in part['documents']]
     raw = (ROOT/'spc-unavailable.json').read_bytes()
-    if hashlib.sha256(raw).hexdigest() != '6a213d2e84de721540151d0c861ec401c80480b005b61a5f9dc6009c3e13ba75':
+    if hashlib.sha256(raw).hexdigest() != 'd75aef2e9e1d811ec30887f36f4207d8477f173692f45646f47da6e2c4e7afca':
         raise ValueError('Confirm document status before replacing exclusions')
     held = json.loads(raw)
     for d in docs:
@@ -232,6 +269,8 @@ def concordance(sync=False):
                 d = part['documents'][i]
                 if d.get('changed'):
                     continue
+                if d.get('manualNote') and not any(lo <= p <= hi for lo, hi in d['spans']):
+                    raise ValueError('Pointer outside verified sections')
                 if d.get('linkOnly') or not d['page'] <= p <= d['last']:
                     raise ValueError('Out-of-scope pointer')
                 index[term].append((i+offset)*512+p)

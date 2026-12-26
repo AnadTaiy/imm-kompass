@@ -41,12 +41,6 @@
     "reason": "PDF-en ga lesefeil. Filen er sperret.",
     "unsafe": true
   },
-  "https://www.ema.europa.eu/no/documents/product-information/cimzia-epar-product-information_no.pdf": {
-    "archived": false,
-    "edition": "5e295d4a211b1b36989b235b9d7a841dc90c6b2ad277b40f329cbd405261a412",
-    "reason": "EMA knytter dokumentet til en avslått søknad. Godkjent søknad har annet nummer.",
-    "unsafe": false
-  },
   "https://www.ema.europa.eu/no/documents/product-information/comtess-epar-product-information_no.pdf": {
     "archived": true,
     "edition": "4a76d3607a1e962d8cb3f286aa7b0e9056eac92f5520d5269635a40f66e4bd66",
@@ -58,12 +52,6 @@
     "edition": "a7581949043f2eb1302b4b8597aba7674995d5e16633cb54237a1e7d891a2efa",
     "reason": "PDF-kontrollen varslet mulig avkorting. Filen er sperret.",
     "unsafe": true
-  },
-  "https://www.ema.europa.eu/no/documents/product-information/eurneffy-epar-product-information_no.pdf": {
-    "archived": false,
-    "edition": "48a63672931362101395e5aff2996911d1c9d741be7ebc4fc491e06bd20cb333",
-    "reason": "EMA knytter dokumentet til en trukket søknad. Godkjent søknad har annet nummer.",
-    "unsafe": false
   },
   "https://www.ema.europa.eu/no/documents/product-information/fluad-epar-product-information_no.pdf": {
     "archived": false,
@@ -111,12 +99,6 @@
     "archived": true,
     "edition": "b54ab188ab7ea30589fee65908c2ba0d7be47efce04e8fd61c2083fa166580cd",
     "reason": "Pakningen har avregistreringsdato i FEST-grunnlaget 04.08.2026.",
-    "unsafe": false
-  },
-  "https://www.ema.europa.eu/no/documents/product-information/vanflyta-epar-product-information_no.pdf": {
-    "archived": false,
-    "edition": "7beed689ede47761411aa48295e16e09faeeeeeb53133370e945aac135c43d4f",
-    "reason": "EMA knytter dokumentet til en avslått søknad. Godkjent søknad har annet nummer.",
     "unsafe": false
   },
   "https://www.ema.europa.eu/no/documents/product-information/xenpozyme-epar-product-information_no.pdf": {
