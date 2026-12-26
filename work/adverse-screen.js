@@ -153,6 +153,7 @@ function symptomScreen(items){
   const used=!!currentMedicineProduct(m);
   const match=reviewedAdverse(m);
   const source=match?.exact?match:null;
+  if(source&&DATA.spcBlocked?.includes(source.sha256)){skip('Preparatomtalen er endret. Kontroller den gjeldende originalen.');continue;}
   const validDate=!DATA.adverseDates||adverseFresh(DATA.adverseDates[source?.sha256]);
   const usable=source?.exact&&validDate&&(!DATA.adverseChecks||DATA.adverseChecks[source.sha256]==='verified');
   if(index&&!adverseFresh(index.date)){skip('Indeksen må oppdateres før nytt oppslag.');continue;}
@@ -288,7 +289,7 @@ function refreshAdverseScreen(){
  const node=document.querySelector('[data-adverse-screen]');
  if(node)node.innerHTML=adverseScreenHtml(patientEntryItems('symptoms'));
  const panel=document.querySelector('[data-adverse-lookup]');
- if(panel)refreshAdverseLookup(panel);
+ if(panel)refreshAdverseLookup(panel,0,true);
 }
 
 // This query belongs to the visible panel only. Never write it to the review,
@@ -313,35 +314,46 @@ function adverseLookupPanel(){
    <p class="smalltext muted" id="adverse-hint">Søk i legemiddellisten for voksne. Søket registreres ikke som et symptom.</p>
    <div class="spc-mode" role="group" aria-label="Søkeområde">
     <button type="button" data-spc-scope="list" aria-pressed="true">I listen</button>
-    <button type="button" data-spc-scope="all" aria-pressed="false">Alle SPC-er (228)</button>
+    <button type="button" data-spc-scope="all" aria-pressed="false">Alle SPC-er</button>
    </div></div>
    <div class="adverse-query">
     <div><input type="search" data-adverse-query aria-label="Søk etter symptom eller ord" aria-describedby="adverse-hint" aria-controls="adverse-options adverse-result" placeholder="Skriv et symptom eller ord" maxlength="80" autocomplete="off" spellcheck="false">
     <button type="button" class="small" data-adverse-clear disabled>Tøm</button></div>
     <div id="adverse-options" role="group" aria-label="Søkeforslag" aria-live="polite">${suggest}</div>
-    <input type="search" data-spc-name hidden aria-label="Filtrer på dokumentnavn eller EMA-nummer" placeholder="Filtrer på navn eller EMA-nummer" maxlength="80" autocomplete="off" spellcheck="false">
+    <div data-spc-filters hidden><select data-spc-issuer aria-label="Utgiver"><option value="">Alle kilder</option><option value="ema">EMA</option><option value="dmp">DMP</option></select>
+    <input type="search" data-spc-name hidden aria-label="Filtrer på preparatnavn eller dokumentnummer" placeholder="Filtrer på navn eller nummer" maxlength="80" autocomplete="off" spellcheck="false"></div>
    </div>
+   <div data-spc-registered>${spcRegistered()}</div>
    <div id="adverse-result" aria-live="polite">${result}</div>
   </div>
  </section>`;
 }
-function refreshAdverseLookup(panel,offset=0){
+function refreshAdverseLookup(panel,offset=0,updateSymptoms=false){
  const input=panel.querySelector('[data-adverse-query]');
  const filter=panel.querySelector('[data-spc-name]');
  const all=panel.querySelector('[data-spc-scope="all"]').getAttribute('aria-pressed')==='true';
  const {suggest,result}=adverseLookupView(input.value,all);
  filter.hidden=!all;
- panel.querySelector('#adverse-hint').textContent=all?'Søk etter hele ord i punkt 4.8. Flere ord må stå på samme side.':'Søk i legemiddellisten for voksne. Søket registreres ikke som et symptom.';
- panel.querySelector('[data-adverse-clear]').disabled=!input.value&&(!all||!filter.value);
+ const issuer=panel.querySelector('[data-spc-issuer]');
+ panel.querySelector('[data-spc-filters]').hidden=!all;
+ const registered=panel.querySelector('[data-spc-registered]');
+ registered.hidden=all;
+ if(updateSymptoms){
+  const registeredHtml=spcRegistered();
+  if(registered.innerHTML!==registeredHtml)registered.innerHTML=registeredHtml;
+ }
+ panel.querySelector('#adverse-hint').textContent=all?'Søk etter hele ord i punkt 4.8. Synonymer vises med kildeord. Flere ord må stå på samme side.':'Søk i legemiddellisten for voksne. Søket registreres ikke som et symptom.';
+ panel.querySelector('[data-adverse-clear]').disabled=!input.value&&(!all||!filter.value&&!issuer.value);
  // Do not replace the focused option when the page index finishes loading.
  const options=panel.querySelector('#adverse-options');
  if(options.innerHTML!==suggest)options.innerHTML=suggest;
- const refs=spcResultHtml(input.value,filter.value,all,offset);
+ const refs=spcResultHtml(input.value,filter.value,all,offset,issuer.value);
  const extra=refs&&result.startsWith('<p class="smalltext muted">')?'':result;
- panel.querySelector('#adverse-result').innerHTML=refs+extra;
+ const other=refs&&extra.includes('class="symptom-screen')&&!extra.includes('has-reactions');
+ panel.querySelector('#adverse-result').innerHTML=refs+(other?'<details class="spc-other"><summary>Se også de 44 kildeutvalgene</summary>'+extra+'</details>':extra);
 }
 document.addEventListener('input',e=>{
- if(e.target.matches?.('[data-adverse-query],[data-spc-name]'))refreshAdverseLookup(e.target.closest('[data-adverse-lookup]'));
+ if(e.target.matches?.('[data-adverse-query],[data-spc-name],[data-spc-issuer]'))refreshAdverseLookup(e.target.closest('[data-adverse-lookup]'));
 });
 document.addEventListener('click',e=>{
  const button=e.target.closest('[data-adverse-term],[data-adverse-clear],[data-spc-scope],[data-spc-offset],[data-spc-retry]');
@@ -359,7 +371,7 @@ document.addEventListener('click',e=>{
   return;
  }
  input.value=button.dataset.adverseTerm||'';
- if(!input.value)panel.querySelector('[data-spc-name]').value='';
+ if(!input.value){panel.querySelector('[data-spc-name]').value='';panel.querySelector('[data-spc-issuer]').value='';}
  refreshAdverseLookup(panel);
  input.focus({preventScroll:true});
 });
@@ -375,7 +387,7 @@ document.addEventListener('keydown',e=>{
   }
   return;
  }
- if(!e.target.matches?.('[data-adverse-query],[data-spc-name]'))return;
+ if(!e.target.matches?.('[data-adverse-query],[data-spc-name],[data-spc-issuer]'))return;
  const panel=e.target.closest('[data-adverse-lookup]');
  if(e.key==='Escape'){
   e.preventDefault();e.target.value='';refreshAdverseLookup(panel);

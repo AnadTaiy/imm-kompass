@@ -112,7 +112,7 @@ function batchRowHtml(row,i){
 }
 function showBatchMedicines(){
  modal('Lim inn legemidler',
-  '<div class="modalbody"><label class="field">Legemiddelnavn eller virkestoff<textarea id="batch-names" rows="4" autocomplete="off" spellcheck="false" placeholder="Eliquis, metformin Paracet" aria-describedby="batch-help"></textarea></label>'+
+  '<div class="modalbody"><label class="field">Legemiddelnavn eller virkestoff<textarea id="batch-names" rows="4" autocomplete="off" spellcheck="false" placeholder="Skriv eller lim inn legemiddelnavn" aria-describedby="batch-help"></textarea></label>'+
   '<p id="batch-help" class="smalltext">Skill navn med komma, mellomrom eller linjeskift. Utelat personopplysninger. Bare virkestoff og eventuell ATC-kode registreres. Velg preparat og dose senere for mer presise varsler. Faktisk bruk er uavklart.</p>'+
   '<p id="batch-status" role="status"></p><div id="batch-results"></div></div>',
   '<div class="modalfoot"><button data-action="close-modal">Avbryt</button><button class="primary" id="batch-add" disabled>Legg til</button></div>');

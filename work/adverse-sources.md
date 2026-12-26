@@ -98,7 +98,7 @@ Utgangspunktet er én avgrensning av 4.8 per dokument. De lagrede fysiske linjen
 
 «Alle SPC-er» viser dokumentutvalget uavhengig av legemiddellisten. «I listen» krever voksen alder og samsvar med den aktive katalogens FEST-ID, adresse, navn, form, ATC og virkestoffer. Katalogen fra nettbygget 26.12.2026 ga samsvar på alle 228 oppføringer, inkludert Ebvallo, Fingolimod Mylan og det presiserte FEST-navnet for Peyona. En eldre katalog uten disse oppføringene eller med avvikende navn gir ingen kobling for det berørte produktet. Lenken viser til dokumentet fra FEST. Den beviser ingen kobling mellom et ord og en bestemt formulering eller pasient. Ingen av sidehenvisningene går til kliniske regler, journal eller frekvenskategorier.
 
-Ved oppdatering må endrede dokumenter og lenker kontrolleres på nytt. Kontroller kildeutgavene og sidehenvisningene før ny kontrollsum i `build_site.py`. Kjør ordinært bygg, `node work/test_adverse_lookup.cjs` og nettleserkontroll av lenker og varsel. Den vanlige FEST-synken oppdaterer ikke sideindeksen.
+Ved oppdatering må endrede dokumenter og lenker kontrolleres på nytt. Kontroller kildeutgavene og sidehenvisningene før ny kontrollsum i `spc_public.py`. Kjør ordinært bygg, `node work/test_adverse_lookup.cjs` og nettleserkontroll av lenker og varsel. Den vanlige FEST-synken oppdaterer ikke sideindeksen.
 
 ## Tre preparater i dokumentoppslaget · 26.12.2026
 
@@ -109,3 +109,11 @@ Norske EMA-originaler, kontroll av rader, kolonner og forbehold mot det sidebase
 - [Xydalba 500 mg](https://www.ema.europa.eu/no/documents/product-information/xydalba-epar-product-information_no.pdf#page=6) har tabell 1 på side 6. Prosenter fra studiene på side 5 er utelatt. Klasseomtale gir ingen kategori.
 
 Teknisk kontroll er ikke faglig godkjenning. Dokumentene kan endres på samme adresse. Ved endring må tabellrad, gruppe, forbehold og fotnote kontrolleres på nytt.
+
+## Utvidet dokumentliste og versjonsavvik · 26.12.2026
+
+I tillegg til de 228 første adressepostene inneholder spc-ema.json.gz 639 EMA-adresser og spc-dmp.json.gz 3 290 DMP-adresser. Det er indekser med hele ord, sidetall og kildemetadata. Ingen PDF-er eller pasientdata følger med. For EMA med flere avsnitt brukes ord på konkrete sider. Et ord på en side i et slikt dokument kan gjelde en annen styrke. Dokumenttreff uten entydig kobling vises bare i «Alle SPC-er». DMP-adresser kan dele en original eller ha flere tilknyttede FEST-poster. Sammenholdet i pasientoversikten krever fortsatt samsvar for hver enkelt post. Evista, Janumet, Nerlynx og Onglyza er ikke tilført som produktkoblinger.
+
+Ved første utvidelse ble 27 adresseposter med ulike kontrollsummer i lokal samling og vedlikeholdsindeks begrenset til lenke. En forskjell avgjør ikke hvilken versjon som er riktig. Øvrige avgrensningsproblemer gir også bare lenke. Ved nye avvik kontrolleres gjeldende original på samme adresse, preparat og versjon, start og slutt på punkt 4.8, form og eventuelle parallelle avsnitt før ny indeks. Den daglige vedlikeholdsjobben er uendret. Bygg med synk bruker dens eksisterende fil med kontrollsummer, uten å laste ned SPC-er. Dekningen er ufullstendig. Fravær av et varsel dokumenterer ikke at utgaven fortsatt er gjeldende.
+
+Søk på synonymer oppgir kildeordet. Ordene i flerordssøk må stå på samme side uten krav om samme rad. Frekvens og fotnoter fra de tre tabellutvalgene krever et eksakt søk med rett side og versjon. Ingen fritekst tolkes som en årsak eller som automatisk registrering av symptomer. Sjekk originalen før eventuell faglig bruk.

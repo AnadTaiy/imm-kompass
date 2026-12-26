@@ -1,9 +1,10 @@
 """Build only public reference data. Reviews and browser storage are never inputs."""
-import hashlib,json,re,shutil,sys,os,argparse,subprocess
+import base64,hashlib,json,re,shutil,sys,os,argparse,subprocess
 from pathlib import Path
 from urllib.request import urlopen,Request
 ROOT=Path(__file__).resolve().parent;W=ROOT/'work';OUT=ROOT/'outputs';SITE=ROOT/'site'
 sys.path.insert(0,str(W))
+from spc_public import concordance,shards
 from sync_engine import sync_once,read_json,write_json,run_checks,node_executable,process_options
 FILES=json.loads((W/'app-files.json').read_text(encoding='utf-8'))
 STATE=['catalog/fest.zip','catalog/icd.xlsx','catalog/icpc.xlsx','catalog/catalog.json','catalog/download_sources.json','catalog/refresh-meta.json','sync-status.json','sync-cache.json','sync-cache/icd.html','sync-cache/icpc.html']
@@ -88,20 +89,17 @@ def build_data():
 def template(name):
  # The main page, offline build and about page share theme initialization before first paint.
  return (W/name).read_text(encoding='utf-8').replace('/*THEME*/',(W/'theme.js').read_text(encoding='utf-8'))
-def spc_pages():
- # An isolated page concordance. Do not mix it into the FEST or clinical sync payload.
- payload=(W/'spc-pages.json').read_bytes()
- if hashlib.sha256(payload).hexdigest()!='1e02dc08bf1a8513c2a90d4a251c62e3ac043b6f46a0a771055156472b92ff8c':
-  raise ValueError('Unexpected SPC page index. Recheck the source references before updating the digest.')
- # Pack document and page into one small integer. Check the whole range first.
- data=json.loads(payload)
- if any(doc['last']>=100 for doc in data['documents']):raise ValueError('SPC page number needs a wider encoding')
- data['words']={term:[i*100+p for i,p in refs] for term,refs in data['words'].items()}
- return "DATA.spcPages=JSON.parse('"+js_json_text(data)+"');"
-def monolith(data):
+def spc_scripts(data,asset):
+ files=[]
+ for i,part in enumerate(shards(data)):
+  code="window.IMM_SPC_SHARDS["+str(i)+"]=JSON.parse('"+js_json_text(part)+"');"
+  integrity='sha256-'+base64.b64encode(hashlib.sha256(code.encode()).digest()).decode('ascii')
+  files.append([asset('spc-pages',code),integrity])
+ return files
+def monolith(data,pages):
  html=template('index.template.html').replace('/*LOGO_INTRO*/',(W/'logo-intro.js').read_text(encoding='utf-8'))
  html=re.sub(r'<style>.*?</style>',lambda m:'<style>'+(W/'style-v2.css').read_text(encoding='utf-8')+'</style>',html,count=1,flags=re.S)
- return html.replace('/*DATA*/','const DATA='+compact(data)+';').replace('/*APP*/',spc_pages()+'\n'+'\n'.join((W/f).read_text(encoding='utf-8') for f in FILES))
+ return html.replace('/*DATA*/','const DATA='+compact(data)+';').replace('/*APP*/',"DATA.spcPages=JSON.parse('"+js_json_text(pages)+"');\n"+'\n'.join((W/f).read_text(encoding='utf-8') for f in FILES))
 def cache_copy(source,destination):
  for name in STATE:
   p=source/name
@@ -126,7 +124,13 @@ def main():
  # Derive product IDs from the active catalog and rules from this commit even on a no-change sync.
  if refresh_product_ids:
   subprocess.run([sys.executable,str(W/'clinical-rules.py')],check=True,timeout=90,**process_options())
- page=OUT/'index.html';page.write_text(monolith(build_data()),encoding='utf-8')
+ pages,locked=concordance(args.sync)
+ def current_data():
+  data=build_data()
+  data.pop('calibration',None)
+  data['spcBlocked']=locked
+  return data
+ page=OUT/'index.html';page.write_text(monolith(current_data(),pages),encoding='utf-8')
  if args.sync:
   try:
    sync_once(W,page,read_json(W/'sync-status.json',{}))
@@ -134,7 +138,8 @@ def main():
    status=read_json(W/'sync-status.json',{});status.update(phase='error',error=type(error).__name__+': '+str(error)[:200]);write_json(W/'sync-status.json',status)
   cache_copy(W,ROOT/'.state')
  run_checks(W)
- data=build_data();html=monolith(data);asset_paths=[]
+ data=current_data();html=monolith(data,pages);asset_paths=[]
+ page.write_text(html,encoding='utf-8')
  def asset(label,content,suffix='js'):
   if suffix=='js' and len(content.encode('utf-8'))>MAX_SCRIPT_BYTES:raise ValueError(f'Script too large: {label}')
   name=f'{label}-{hashlib.sha256(content.encode()).hexdigest()[:20]}.{suffix}';(SITE/'assets'/name).write_text(content,encoding='utf-8');asset_paths.append(name);return 'assets/'+name
@@ -143,7 +148,7 @@ def main():
  for key,rows in parts.items():
   chunks=interaction_scripts(rows) if key=="interactions" else catalog_scripts(key,rows)
   for i,chunk in enumerate(chunks,1):scripts.append(asset(f'{key}-{i:02d}',chunk))
- spc_asset=asset('spc-pages',spc_pages())
+ spc_asset=spc_scripts(pages,asset)
  code=catalog_guard(parts)+'\n'.join((W/f).read_text(encoding='utf-8') for f in FILES)
  app=asset('app',code);style=asset('style',(W/'style-v2.css').read_text(encoding='utf-8'),'css')
  pdf_assets={key:asset(key,(W/name).read_text(encoding='utf-8')) for key,name in [('pdf','pdf-lib.min.js'),('fontkit','fontkit.umd.min.js')]}
@@ -173,6 +178,11 @@ def main():
  shutil.copytree(ROOT/'public',SITE,dirs_exist_ok=True)
  (SITE/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+url+path+'</loc></url>' for path in ['', 'om-meg.html'])+'</urlset>',encoding='utf-8')
  assert 'base64' not in compact(data.get('documents',[]))
+ # Repeated builds must not retain a previous auto-generated, hashed payload.
+ for file in (SITE/'assets').iterdir():
+  if file.name not in asset_paths and re.fullmatch(r'(?:app|style|grunnlag|spc-pages|meds-\d+|diagnoses-\d+|interactions-\d+|fontkit|pdf|visits|export-font)-[a-f0-9]{20}\.(?:js|css|ttf)',file.name):
+   file.unlink()
+ subprocess.run([sys.executable,'-B',str(W/'test_spc_versions.py')],check=True,timeout=30,**process_options())
  subprocess.run([node_executable(),str(ROOT/'test_web_build.cjs')],check=True,encoding='utf-8',timeout=60,**process_options())
  print(json.dumps({'revision':revision,'assets':asset_paths,'status':status.get('phase'),'bytes':sum(p.stat().st_size for p in SITE.rglob('*') if p.is_file())}))
 if __name__=='__main__':main()

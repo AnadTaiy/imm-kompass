@@ -1,29 +1,45 @@
-// The page index supports navigation to an official PDF, never clinical decisions.
-// No query or list data is added to an outgoing link or a saved review.
-// This fixed, same-origin file contains no patient data. Load once on interaction.
+// On demand only. Every search loads the same immutable resources, never a
+// term, identifier or medicine-specific URL. Reject incomplete/changed sets.
 let spcLoading=false,spcLoadFailed=false;
 function requestSpcPages(){
- if(DATA.spcPages||spcLoading||spcLoadFailed||!window.IMM_SPC_PAGES)return;
- if(!/^assets\/spc-pages-[a-f0-9]{20}\.js$/.test(window.IMM_SPC_PAGES))return;
+ const files=window.IMM_SPC_PAGES;
+ if(DATA.spcPages||spcLoading||spcLoadFailed||!files)return;
+ if(!Array.isArray(files)||!files.length||files.some(([path,digest])=>
+  !/^assets\/spc-pages-[a-f0-9]{20}\.js$/.test(path)||!/^sha256-[A-Za-z0-9+/]{43}=$/.test(digest)))return;
  spcLoading=true;
- const script=document.createElement('script');
- script.src=window.IMM_SPC_PAGES;
- script.referrerPolicy='no-referrer';
- script.onload=script.onerror=()=>{
-  script.remove();
+ const parts=window.IMM_SPC_SHARDS=[];
+ const tasks=files.map(([path,digest])=>new Promise(resolve=>{
+  const script=document.createElement('script');
+  script.src=path;
+  script.integrity=digest;
+  script.referrerPolicy='no-referrer';
+  script.onload=script.onerror=e=>{script.remove();resolve(e.type==='load')};
+  document.head.appendChild(script);
+ }));
+ Promise.all(tasks).then(ok=>{
+  if(!ok.every(Boolean)||parts.length!==files.length)return;
+  const documents=[],words=Object.create(null);
+  for(const [kind,chunk] of parts){
+   if(kind==='documents')documents.push(...chunk);
+   else if(kind==='words')for(const [term,value] of chunk)words[term]=value;
+   else return;
+  }
+  if(documents.length&&Object.keys(words).length)DATA.spcPages={documents,words,stride:256};
+ }).catch(()=>{spcLoadFailed=true}).finally(()=>{
+  delete window.IMM_SPC_SHARDS;
   spcLoading=false;
   spcLoadFailed=!DATA.spcPages;
   const panel=document.querySelector('[data-adverse-lookup]');
-  if(panel)refreshAdverseLookup(panel);
- };
- document.head.appendChild(script);
+  if(panel)refreshAdverseLookup(panel,0,true);
+ });
 }
 document.addEventListener('focusin',e=>{
  if(e.target.matches?.('[data-adverse-query]'))requestSpcPages();
 });
 
+
 // Only offer named search terms. An arbitrary PDF token may include a footnote.
-const spcSuggestions='Anafylaksi Allergi Urtikaria Utslett Kvalme Angioødem Erytem Hudutslett Hodepine Hypotensjon Hypertensjon Takykardi Bradykardi Dyspné Pruritus Myalgi Artralgi Pyreksi Feber Anemi Nøytropeni Leukopeni Trombocytopeni Pneumoni Parestesi Hypoglykemi Hyperglykemi Infeksjon Synkope Somnolens Døsighet Diaré Legemiddelreaksjon Palpitasjoner Alopesi Alopeci Allergisk Skjelving Tremor Obstipasjon Oppkast Insomni Fatigue Ødem Blødning Leverskade Svimmelhet Arytmi Nyresvikt Ubehag Rødme Magesmerter Muskelkramper Kramper Dysgeusi Hjertebank Munntørrhet Hodeubehag Hjertesvikt Epistakse Trøtthet Smerter Hypokalemi Hyperkalemi Forvirring Angst Depresjon Forstoppelse Betennelse Fotosensitivitet Tinnitus Svette Asteni Dyspepsi Svakhet Synsforstyrrelser Trombose Pankreatitt Hypersensitivitet Hypoksi Bronkospasme'.split(' ');
+const spcSuggestions='Sinusbradykardi Overfølsomhet Anafylaksi Allergi Urtikaria Utslett Kvalme Angioødem Erytem Hudutslett Hodepine Hypotensjon Hypertensjon Takykardi Bradykardi Dyspné Pruritus Myalgi Artralgi Pyreksi Feber Anemi Nøytropeni Leukopeni Trombocytopeni Pneumoni Parestesi Hypoglykemi Hyperglykemi Infeksjon Synkope Somnolens Døsighet Diaré Legemiddelreaksjon Palpitasjoner Alopesi Alopeci Allergisk Skjelving Tremor Obstipasjon Oppkast Insomni Fatigue Ødem Blødning Leverskade Svimmelhet Arytmi Nyresvikt Ubehag Rødme Magesmerter Muskelkramper Kramper Dysgeusi Hjertebank Munntørrhet Hodeubehag Hjertesvikt Epistakse Trøtthet Smerter Hypokalemi Hyperkalemi Forvirring Angst Depresjon Forstoppelse Betennelse Fotosensitivitet Tinnitus Svette Asteni Dyspepsi Svakhet Synsforstyrrelser Trombose Pankreatitt Hypersensitivitet Hypoksi Bronkospasme'.split(' ');
 let spcNames;
 function spcSuggest(term){
  if(!term)return [];
@@ -70,7 +86,7 @@ const spcTables={
 };
 function spcExtract(d,pages,term){
  const source=spcTables[d.sha256];
- if(!source||source.ema!==d.ema||source.slug!==d.slug||d.linkOnly||DATA.adverseChecks?.[d.sha256]==='changed')return '';
+ if(!Object.hasOwn(spcTables,d.sha256)||source.ema!==d.ema||source.slug!==d.slug||d.linkOnly||DATA.spcBlocked?.includes(d.sha256)||(DATA.adverseChecks&&DATA.adverseChecks[d.sha256]!=='verified'))return '';
  const key=term.trim().normalize('NFC').toLowerCase();
  if(source.prose?.includes(key)&&pages.includes(6)){
   return '<div class="spc-context"><b>Omtale uten egen frekvens</b> · Side 6<p>Mulig symptom ved overfølsomhet eller allergisk reaksjon. Reaksjonen kan utvikle seg til alvorlig anafylaksi med sjokk. Se også punkt 4.4.</p></div>';
@@ -84,84 +100,190 @@ function spcExtract(d,pages,term){
 
 const spcPageSize=8;
 function spcOriginal(d){
- return /^[a-z0-9-]+$/.test(d.slug)?'https://www.ema.europa.eu/no/documents/product-information/'+d.slug+'_no.pdf':'';
+ if(d.url)return /^https:\/\/produktinformasjon\.legemiddelsok\.no\/preparatomtaler\/[0-9-]+\.pdf$/.test(d.url)?d.url:'';
+ return d.slug&&/^[a-z0-9-]+$/.test(d.slug)?'https://www.ema.europa.eu/no/documents/product-information/'+d.slug+'_no.pdf':'';
 }
 function spcUseActive(m){
  const dose=String(actualUse(m).dose||'').trim();
  return window.IMMLrpSignals.active({...m,actualDose:dose})&&!/^(?:ikke i bruk|ikke tatt|ikke startet|pause|tar ikke|bruker ikke lenger|avventer|0+(?:[,.]0+)?(?:\s*\+\s*0+)*|0+(?:[,.]0+)?\s*[x×]\s*\d+)$/i.test(dose);
 }
+
+const spcMaps=new WeakMap();
+function spcDirectory(docs){
+ if(spcMaps.has(docs))return spcMaps.get(docs);
+ const byId=new Map(),byDoc=new Map(),order=[],names=[],sorter=new Intl.Collator('nb');
+ for(const [i,d] of docs.entries()){
+  const products=d.catalogs||(d.catalog?[d.catalog]:[]);
+  for(const fields of products){
+   const id=fields[0];
+   byId.set(id,byId.has(id)?null:{d,fields});
+  }
+  byDoc.set(d,i);
+  order.push(i);
+  names.push(norm([d.title,d.ema||d.url?.split('/').pop(),...products.map(p=>p[1])].join(' ')));
+ }
+ order.sort((a,b)=>sorter.compare(docs[a].title,docs[b].title));
+ const data={byId,byDoc,order,names,decoded:new Map()};
+ spcMaps.set(docs,data);
+ return data;
+}
 function spcListSources(docs){
  const age=String(state.profile.age??'').trim(),matches=new Map();
  if(!/^\d{1,3}$/.test(age)||+age<18||+age>120)return matches;
- const byId=new Map(docs.filter(d=>d.catalog).map(d=>[d.catalog[0],d]));
+ const {byId}=spcDirectory(docs);
  const parts=v=>(Array.isArray(v)?v:String(v||'').split('\n')).map(s=>String(s).trim()).filter(Boolean).sort().join('|');
  for(const m of state.meds){
-  const d=byId.get(m.catalogId),p=medicineIndex.get(m.catalogId);
-  if(!d||!p||p.withdrawn||!spcUseActive(m))continue;
-  const [id,name,form,atc,ingredients]=d.catalog;
-  if(p.spc!==spcOriginal(d)||p.id!==id||(m.spc&&m.spc!==p.spc))continue;
+  const mapped=byId.get(m.catalogId),p=medicineIndex.get(m.catalogId);
+  if(!mapped||!p||p.withdrawn||!spcUseActive(m))continue;
+  const {d,fields:[id,name,form,atc,ingredients]}=mapped;
+  if(!p.spc||p.spc!==spcOriginal(d)||p.id!==id||(m.spc&&m.spc!==p.spc))continue;
   if([p,m].some(x=>x.name!==name||x.form!==form||x.atc!==atc||parts(x.ingredients)!==parts(ingredients)))continue;
-  matches.set(d,name);
+  if(!matches.has(d))matches.set(d,[]);
+  matches.get(d).push(m);
  }
  return matches;
 }
-function spcPageMatches(value,filter,all){
- const {documents,words}=DATA.spcPages,byPage=new Map();
- const query=value.normalize('NFC').toLocaleLowerCase('nb-NO').trim();
- const terms=[...new Set(query.split(/\s+/))];
- const lists=query?terms.map(t=>Object.hasOwn(words,t)?words[t]:[]):[];
+// Search alternative spelling or a named synonym only for a complete term.
+// Keep the exact source term so a category is never assigned to an alias.
+const spcVariants=[
+ ['diaré','diare'],['tungpust','dyspné','dyspne'],['kløe','pruritus'],
+ ['elveblest','urtikaria'],['hudutslett','utslett'],['hjertebank','palpitasjoner'],
+ ['forstoppelse','obstipasjon','konstipasjon'],['tretthet','trøtthet'],
+ ['døsighet','somnolens','søvnighet'],['hårtap','alopesi','alopeci'],
+ ['feber','pyreksi'],['muskelsmerter','myalgi'],['leddsmerter','artralgi'],
+ ['skjelving','tremor'],['neseblod','epistakse'],['besvimelse','synkope'],
+ ['smaksforstyrrelser','dysgeusi'],['søvnløshet','insomni']
+];
+function spcDecode(term){
+ const {words,documents}=DATA.spcPages;
+ if(!Object.hasOwn(words,term))return [];
+ const value=words[term];
+ if(Array.isArray(value))return value;
+ const {decoded}=spcDirectory(documents);
+ if(decoded.has(term))return decoded.get(term);
+ let id=0,n=0,bits=0;
+ const bytes=atob(value),hits=[];
+ for(let i=0;i<bytes.length;i++){
+  const b=bytes.charCodeAt(i);
+  n|=(b&127)<<bits;
+  if(b&128){bits+=7;continue;}
+  id+=n;hits.push(id);n=0;bits=0;
+ }
+ if(decoded.size>=64)decoded.delete(decoded.keys().next().value);
+ decoded.set(term,hits);
+ return hits;
+}
+function spcPageMatches(value,filter,all,issuer=''){
+ const {documents, stride=100}=DATA.spcPages;
+ const {byDoc,order,names}=spcDirectory(documents);
+ const query=value.normalize('NFC').toLocaleLowerCase('nb-NO').trim().replace(/\s+/g,' ');
  const name=norm(filter).trim();
- if(lists.length){
-  // The words must appear on the same page. Their order and relation are unknown.
-  const [first,...rest]=lists.sort((a,b)=>a.length-b.length);
-  const required=rest.map(hits=>new Set(hits));
-  for(const id of first){
+ const eligible=all?null:spcListSources(documents);
+ const translated=new Map([['nausea','kvalme'],['dizziness','svimmelhet'],['headache','hodepine']]);
+ const byPage=new Map(),variants=spcVariants.find(group=>group.includes(query))||[translated.get(query)||query];
+ if(query)for(const variant of variants){
+  const lists=[...new Set(variant.split(' '))].map(spcDecode).sort((a,b)=>a.length-b.length);
+  if(!lists[0].length)continue;
+  const required=lists.slice(1).map(hits=>new Set(hits));
+  for(const id of lists[0]){
+   const i=Math.floor(id/stride);
+   if(!all&&!eligible.has(documents[i]))continue;
    if(!required.every(other=>other.has(id)))continue;
-   const i=Math.floor(id/100),p=id%100;
-   if(!byPage.has(i))byPage.set(i,[]);
-   byPage.get(i).push(p);
+   if(!byPage.has(i))byPage.set(i,{pages:new Set(),terms:new Set(),exact:[]});
+   const hit=byPage.get(i);
+   hit.pages.add(id%stride);hit.terms.add(variant);
+   if(variant===query)hit.exact.push(id%stride);
   }
  }
- const eligible=all?null:spcListSources(documents);
  const rows=[];
- let total=0;
- for(const [i,d] of documents.entries()){
-  if(!all&&!eligible.has(d))continue;
-  if(name&&!norm(d.title+' '+d.ema).includes(name))continue;
+ let total=0,links=0;
+ const ids=all?order:[...eligible.keys()].map(d=>byDoc.get(d));
+ for(const i of ids){
+  const d=documents[i];
+  if(issuer&&issuer!==(d.ema?'ema':'dmp')||name&&!names[i].includes(name))continue;
+  if(d.linkOnly){links++;if(query)continue;}
   total++;
-  if(query&&!byPage.has(i))continue;
-  rows.push({d,pages:byPage.get(i)||[d.page],name:eligible?.get(d)||d.title});
+  const hit=byPage.get(i);
+  if(query&&!hit)continue;
+  const meds=eligible?.get(d);
+  rows.push({d,i,meds,pages:hit?[...hit.pages].sort((a,b)=>a-b):d.page?[d.page]:[],
+   terms:hit?[...hit.terms]:[],exact:hit?.exact||[],name:meds?[...new Set(meds.map(m=>m.name))].join(' / '):d.title});
  }
- rows.sort((a,b)=>a.name.localeCompare(b.name,'nb'));
- return {rows,total};
+ if(!all)rows.sort((a,b)=>a.name.localeCompare(b.name,'nb'));
+ return {rows,total,links};
 }
-function spcResultHtml(value,filter,all,offset){
+function spcResultHtml(value,filter,all,offset,issuer=''){
  const query=value.trim();
  if(!all&&(!query||!state.meds.length))return '';
  requestSpcPages();
  if(spcLoading)return '<p class="smalltext muted">Henter dokumentlisten …</p>';
- if(!DATA.spcPages?.words||DATA.spcPages.documents?.length!==228)
+ if(!DATA.spcPages?.words||!DATA.spcPages.documents?.length)
   return '<p>Dokumentsøket kunne ikke lastes. <button type="button" data-spc-retry>Prøv igjen</button></p>';
- const {rows,total}=spcPageMatches(query,all?filter:'',all);
- if(!all&&!total)return '';
+ const {rows,total,links}=spcPageMatches(query,all?filter:'',all,all?issuer:'');
+ if(!all&&!total&&!links)return '';
+ const linkUnit=links===1?'lenke':'lenker';
  const start=Math.min(offset,Math.max(0,Math.floor((rows.length-1)/spcPageSize)*spcPageSize));
  const end=Math.min(start+spcPageSize,rows.length);
  const unit=total===1?'dokument':'dokumenter';
  const count=(query?rows.length+' av ':'')+total+' '+unit;
- const hint=!total?'Ingen dokumenter med dette navnet eller nummeret.':
-  !query?'Åpne punkt 4.8 i den norske preparatomtalen hos EMA.':
-  'Frekvens vises bare for utvalgte tabellrader. Ordtreff alene sier ingenting om årsak. Kontroller originalen. Manglende treff utelukker ingen bivirkning.';
- const body=rows.slice(start,end).map(({d,pages,name})=>{
+ const hint=!total&&links?'Det mangler sikre sidehenvisninger. Åpne originalen.':
+  !total?'Ingen dokumenter med dette navnet eller nummeret.':
+  !query?'Åpne den norske preparatomtalen hos EMA eller DMP. Flere adresser kan vise til samme PDF.':
+  'Frekvens vises bare for utvalgte tabellrader. Ord kan gjelde andre preparater eller grupper. Flere lenker kan vise til samme PDF. Manglende treff utelukker ingen bivirkning.';
+ const body=rows.slice(start,end).map(({d,i,pages,name,terms,exact,meds})=>{
   const url=spcOriginal(d);
-  const links=pages.map(page=>external(url+'#page='+page,'Side '+page+' ↗')).join('');
-  const detail=query?spcExtract(d,pages,query):'';
-  return `<li><div><strong>${esc(name)}</strong><span>EMA ${esc(d.ema)} · Norsk PDF</span>${detail}</div><div class="spc-pages">${links}</div></li>`;
+  const anchors=pages.length?pages.map(page=>external(url+'#page='+page,'Side '+page+' ↗')).join(''):external(url,'Åpne original ↗');
+  const detail=query?spcExtract(d,exact,query):'';
+  const label=d.ema?'EMA '+d.ema:'DMP';
+  const what=d.changed?'Versjonsavvik · kun lenke':d.linkOnly?'Kun lenke':d.checked?'Fil kontrollert '+d.checked:'Norsk PDF';
+  const words=terms.length?(terms.length===1&&!terms[0].includes(' ')?' · «'+esc(terms[0])+'»':' · '+terms.map(t=>esc(t.split(' ').join(' + '))).join(' / ')):'';
+  const action=meds?.length===1&&exact.length&&spcCanDraft(query)?'<button type="button" class="small" data-spc-draft="'+i+'" data-spc-med="'+esc(meds[0].id)+'">Vurder i LRP</button>':'';
+  const use=meds?.some(m=>!currentMedicineProduct(m))?' · Bruk uavklart':'';
+  return '<li><div><strong>'+esc(name)+'</strong><span>'+esc(label)+' · '+esc(what)+words+use+'</span>'+detail+'</div><div class="spc-pages">'+anchors+action+'</div></li>';
  }).join('');
- const pager=rows.length>spcPageSize?`<div class="spc-pager"><button type="button" data-spc-offset="${start-spcPageSize}" ${start?'':'disabled'}>Forrige</button><span>${start+1}–${end} av ${rows.length}</span><button type="button" data-spc-offset="${end}" ${end<rows.length?'':'disabled'}>Neste</button></div>`:'';
- return `<section class="spc-refs" aria-label="Sidetreff i preparatomtaler">
-  <h3 tabindex="-1">${query?'Ordtreff i punkt 4.8':'Norske preparatomtaler'} · ${count}</h3>
-  <p class="smalltext muted">${hint}</p>
-  ${body?'<ul>'+body+'</ul>':''}${pager}
-  <p class="smalltext muted">Indeks fra 26.12.2026. EMA kan ha oppdatert dokumentene og sidetallene.</p>
- </section>`;
+ const pager=rows.length>spcPageSize?'<div class="spc-pager"><button type="button" data-spc-offset="'+(start-spcPageSize)+'" '+(start?'':'disabled')+'>Forrige</button><span>'+(start+1)+'–'+end+' av '+rows.length+'</span><button type="button" data-spc-offset="'+end+'" '+(end<rows.length?'':'disabled')+'>Neste</button></div>':'';
+ const omitted=links&&query?'<p class="smalltext muted">'+links+' '+linkUnit+' uten sikre sidetall er utelatt fra ordsøket.</p>':'';
+ return '<section class="spc-refs" aria-label="Sidetreff i preparatomtaler"><h3 tabindex="-1">'+
+  (query?'Ordtreff i punkt 4.8':'Norske preparatomtaler')+' · '+count+'</h3><p class="smalltext muted">'+hint+'</p>'+
+  (body?'<ul>'+body+'</ul>':'')+pager+omitted+
+  '<p class="smalltext muted">Indeks fra 26.12.2026. Kontroller preparat, styrke, form og side i originalen. Dokumentet kan være endret.</p></section>';
 }
+
+function spcCanDraft(term){
+ const key=term.trim().toLowerCase();
+ return [...PATIENT_SYMPTOMS.map(x=>x.split('|')[0]),...spcSuggestions].some(t=>t.toLowerCase()===key);
+}
+// Registered symptoms are hints for a local lookup. Free text is never
+// interpreted as a diagnosis, saved again or sent to the source.
+function spcRegistered(){
+ if(!state.meds.length)return '';
+ const original=patientEntryItems('symptoms');
+ if(!original.length)return '';
+ const items=[...new Set(original.filter(spcCanDraft))];
+ if(!items.length)return '';
+ const age=String(state.profile.age||'').trim();
+ if(!/^\d{1,3}$/.test(age)||+age<18||+age>120)return '';
+ return '<strong>Registrerte symptomer</strong>'+items.map(term=>{
+  const matches=DATA.spcPages?spcPageMatches(term,'',false):null;
+  const count=matches?.total?matches.rows.length:null;
+  return '<button class="small" type="button" data-adverse-term="'+esc(term)+'">'+esc(term)+(count===null?'':' · '+count+' med ordtreff')+'</button>';
+ }).join('');
+}
+function spcDraft(button){
+ const panel=button.closest('[data-adverse-lookup]');
+ if(!panel||!DATA.spcPages||panel.querySelector('[data-spc-scope="list"]').getAttribute('aria-pressed')!=='true')return;
+ const term=panel.querySelector('[data-adverse-query]').value.trim();
+ if(!spcCanDraft(term))return;
+ const row=spcPageMatches(term,'',false).rows.find(r=>r.i===Number(button.dataset.spcDraft));
+ if(!row||row.meds?.length!==1||row.meds[0].id!==button.dataset.spcMed||!row.exact.length)return;
+ if(drafts['lrp:']){toast('Du har allerede en åpen LRP-kladd. Fullfør eller forkast den først.');return;}
+ const {name,d,meds:[med],exact}=row;
+ const source='Norsk SPC 4.8 · '+name+' · side '+exact.join(', ')+'\n'+spcOriginal(d)+'#page='+exact[0]+'\nSHA-256 '+d.sha256;
+ const values={title:'Vurder '+term.toLowerCase()+' ved bruk av '+name,medIds:[med.id],
+  evidence:'Ordtreff i punkt 4.8. Kontroller sammenheng, forbehold og faktisk bruk. Årsak er ikke fastslått.'};
+ lrpModal('',1,source,name,values);
+}
+document.addEventListener('click',e=>{
+ const button=e.target.closest?.('[data-spc-draft]');
+ if(button)spcDraft(button);
+});

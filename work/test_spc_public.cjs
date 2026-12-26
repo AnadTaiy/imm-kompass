@@ -1,0 +1,118 @@
+'use strict';
+// Compare every published pointer to the raw indexes without executing the app.
+// Run after building: node work/test_spc_public.cjs [project-root]
+const assert = require('node:assert/strict');
+const { createHash } = require('node:crypto');
+const { readFileSync, readdirSync } = require('node:fs');
+const path = require('node:path');
+const { gunzipSync } = require('node:zlib');
+const root = path.resolve(process.argv[2] || path.join(__dirname, '..'));
+const read = name => readFileSync(path.join(root, name));
+
+function decode(text) {
+  const bytes = Buffer.from(text, 'base64');
+  assert.equal(bytes.toString('base64'), text, 'Invalid base64');
+  const result = [];
+  let value = 0, delta = 0, factor = 1;
+  for (const byte of bytes) {
+    delta += (byte & 127) * factor;
+    if (byte & 128) {
+      factor *= 128;
+      assert(factor <= docs.length * 256, 'Overlong delta');
+    } else {
+      value += delta;
+      assert(byte > 0 && value < docs.length * 256, 'Invalid or noncanonical delta');
+      result.push(value);
+      delta = 0;
+      factor = 1;
+    }
+  }
+  assert.equal(factor, 1, 'Incomplete delta');
+  return result;
+}
+
+const html = read('site/index.html').toString('utf8');
+const entries = [...html.matchAll(/window\.IMM_SPC_PAGES\s*=\s*(\[[^;]+\]);/g)];
+assert.equal(entries.length, 1, 'Expected one SPC manifest');
+const manifest = JSON.parse(entries[0][1]);
+const files = new Set(), docs = [], words = new Map();
+for (const [i, row] of manifest.entries()) {
+  assert.equal(row.length, 2);
+  const [file, integrity] = row;
+  assert.match(file, /^assets\/spc-pages-[a-f0-9]{20}\.js$/);
+  assert(!files.has(file), file);
+  files.add(file);
+  const bytes = read('site/' + file);
+  const sha = createHash('sha256').update(bytes).digest();
+  assert.equal(file, 'assets/spc-pages-' + sha.toString('hex').slice(0,20) + '.js');
+  assert.equal(integrity, 'sha256-' + sha.toString('base64'), file);
+  const script = bytes.toString('utf8');
+  const prefix = "window.IMM_SPC_SHARDS[" + i + "]=JSON.parse('";
+  assert(script.startsWith(prefix) && script.endsWith("');"), file);
+  const [type, chunk] = JSON.parse(script.slice(prefix.length, -3).replace(/\\(['\\])/g, '$1'));
+  assert(Array.isArray(chunk) && chunk.length, file);
+  if (type === 'documents') {
+    assert.equal(words.size, 0, file);
+    docs.push(...chunk);
+  } else {
+    assert.equal(type, 'words');
+    for (const [term, encoded] of chunk) {
+      assert(!words.has(term), 'Duplicate term ' + term);
+      words.set(term, encoded);
+    }
+  }
+}
+const onDisk = readdirSync(path.join(root, 'site/assets')).filter(f => /^spc-.*\.js$/.test(f));
+assert.deepEqual(new Set(onDisk.map(name => 'assets/' + name)), files, 'Stale SPC asset');
+
+const expected = new Map(), urls = new Set(), blocked = new Set();
+const conflicts = JSON.parse(read('work/spc-conflicts.json'));
+let offset = 0, omitted = 0, references = 0;
+for (const file of ['spc-pages.json', 'spc-ema.json.gz', 'spc-dmp.json.gz']) {
+  const bytes = read('work/' + file);
+  const source = JSON.parse(file.endsWith('.gz') ? gunzipSync(bytes) : bytes);
+  for (const [i, d] of source.documents.entries()) {
+    const url = d.url || 'https://www.ema.europa.eu/no/documents/product-information/' + d.slug + '_no.pdf';
+    assert(!urls.has(url) && !d.changed, url);
+    urls.add(url);
+    assert.match(d.sha256, /^[a-f0-9]{64}$/);
+    if (d.linkOnly) assert(!('page' in d || 'last' in d), url);
+    else assert(Number.isInteger(d.page) && Number.isInteger(d.last) && 1 <= d.page && d.page <= d.last && d.last < 256, url);
+    const built = docs[offset + i], target = { ...d };
+    if (conflicts[url] === d.sha256) {
+      assert.equal(built.changed, true, url);
+      blocked.add(url);
+    }
+    // A sync can add locks or a newer successful check to an unchanged edition.
+    if (built.changed) {
+      Object.assign(target, { changed:true, linkOnly:true });
+      delete target.page;
+      delete target.last;
+    } else if (built.checked) {
+      assert.match(built.checked, /^\d{4}-\d\d-\d\d$/);
+      assert.equal(new Date(built.checked).toISOString().slice(0,10), built.checked);
+      target.checked = built.checked;
+    }
+    assert.deepEqual(built, target, url);
+  }
+  for (const [term, refs] of Object.entries(source.words)) {
+    for (const [i, page] of refs) {
+      const d = source.documents[i];
+      assert(Number.isInteger(i) && d && !d.linkOnly && Number.isInteger(page) && d.page <= page && page <= d.last, term);
+      if (docs[offset+i].changed) { omitted++; continue; }
+      if (!expected.has(term)) expected.set(term, []);
+      expected.get(term).push((offset+i)*256 + page);
+      references++;
+    }
+  }
+  offset += source.documents.length;
+}
+assert.equal(docs.length, offset);
+assert.deepEqual(blocked, new Set(Object.keys(conflicts)), 'Stale or unaccounted conflict');
+assert.equal(words.size, expected.size);
+for (const [term, refs] of expected) {
+  assert(words.has(term), 'Missing term ' + term);
+  assert.deepEqual(decode(words.get(term)), refs.sort((a,b) => a-b), term);
+}
+console.log({files:files.size, docs:docs.length, linkOnly:docs.filter(d=>d.linkOnly).length,
+  changed:docs.filter(d=>d.changed).length, terms:words.size, references, omitted});

@@ -680,3 +680,14 @@ button[data-case-overview][data-signal=review]{background:var(--amber);color:var
 .spc-context b{color:var(--link)}
 .spc-context p{margin:3px 0 0;max-width:68ch}
 .spc-refs li>div:first-child{flex:1 1 240px;min-width:0}
+
+.adverse-query [data-spc-filters]{margin-top:10px;display:grid;grid-template-columns:auto minmax(0,1fr)}
+[data-spc-filters] select{font-size:16px;width:auto;min-height:42px}
+.adverse-query [data-spc-filters][hidden],[data-spc-registered][hidden],[data-spc-registered]:empty{display:none}
+[data-spc-registered]{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:14px}
+[data-spc-registered] button{color:var(--link);min-height:38px}
+.spc-other{margin-top:14px}
+.spc-other>summary{font-size:14px;color:var(--link)}
+.spc-pages{align-items:center}
+.spc-pages button{min-height:38px}
+@media(max-width:500px){.adverse-query [data-spc-filters]{grid-template-columns:minmax(0,1fr)}}

@@ -1,14 +1,12 @@
-# Bivirkningssøk i pasientoversikten · 26.12.2026
+# Pasientoversikt og kilder · 26.12.2026
 
-Varselet om utprøving står. Utvalgte frekvensrader er knyttet til eksakt PDF og side for Veklury, Obizur og Xydalba. Omtale ved overfølsomhet i Obizur får ingen egen frekvens. Søket åpner tomt. De åtte kalibreringsprofilene for nyrefunksjon finnes nå bare i kalkulatortesten. Bygget tester at nye gjennomganger er tomme og avviser uvedkommende filer og kjente testmarkører. Neste arbeid gjelder flere dokumenthenvisninger, oppdatering av versjoner og arbeidsflyten til LRP. Se [kildegrunnlag](../work/adverse-sources.md).
+Bivirkningssøket er under utprøving. Ny gjennomgang er tom. Åtte kalibreringsprofiler er flyttet til kalkulatortesten. Pasientfeltene bruker feltveiledning uten foreslåtte målinger eller legemiddellister. Verken søk eller klikk på en kilde endrer legemiddellisten. «Vurder i LRP» åpner et redigerbart skjema med kilde for ett preparat, med eksplisitt lagring.
 
-# Utprøving av bivirkningssøk i pasientoversikten · 26.12.2026
+Ved bygging av utvalget var 3 945 av 4 157 norske SPC-adresser søkbare. 686 er fra EMA og 3 259 fra DMP. Flere adresser kan gjelde samme PDF. De øvrige 212 har bare dokumentlenke, inkludert 27 med motstridende dokumentversjoner. Mot katalogen med 8 970 legemidler samsvarte 3 839 FEST-koblinger, hvorav 3 808 til søkbare dokumenter. Nye avvik kan redusere disse tallene. Søk i dokumenter må skilles fra kildeutvalget på 44 preparatomtaler og de utvalgte tabellradene for Veklury, Obizur og Xydalba. Se [kildegrunnlag](../work/adverse-sources.md).
 
-Bruk samme app og samme pasientoversikt for videre utvikling. Varselet øverst gjelder bivirkningssøket. Søkeforslagene er lokale. Dokumentindeksen hentes ved første bruk. De 44 eksisterende kildeutvalgene er uendret. I tillegg er 228 norske EMA-dokumenter søkbare på ord og sidenummer i punkt 4.8. Treff dokumenterer bare tekstforekomst. Indeksen tilordner ingen frekvens og registrerer ingen symptomer. Ved kontroll mot den publiserte katalogen med 8 970 legemidler hadde alle 228 en samsvarende katalogoppføring og lenke. Senere avvik i FEST lar dokumentet stå i dokumentlisten uten kobling til pasientens liste. Se [kildegrunnlag](../work/adverse-sources.md).
+Utvidelsen er kontrollert med bygg, gjenlesing av 1 498 564 sidehenvisninger, nettlesertester og frakoblet oppslag. Det er ikke en klinisk validering. Behold varselet. Neste faglige arbeid er å avklare versjonsavvik og sammenholde flere tabellrader, forbehold og fotnoter med gjeldende originaler. Ingen automatisk frekvens fra ordindeksen. Køen i den private laben er pauset.
 
-Fjord er standard ved første besøk. Under Verktøy kan brukeren velge Klassisk. Menylinjen veksler mellom det opprinnelige mørke temaet og sist valgte lyse tema. Nettleseren husker valget når lokal lagring er tilgjengelig.
-
-Ordinært bygg uten synk, kontroll av 87 718 sidehenvisninger, lagring, gjenåpning, temabytte og søk i Chromium, Firefox og WebKit er testet med fiktive opplysninger. Kontroller videre på fysiske enheter og mot oppdaterte originaler. Behold varselet til dokumentdekning, oppdateringsrutiner, preparatkoblinger, bruksvilkår og faglig kontroll er avklart for tiltenkt bruk.
+Fjord er standard ved første besøk. Under Verktøy kan brukeren velge Klassisk. Menylinjen veksler mellom det opprinnelige mørke temaet og sist valgte lyse tema.
 
 # Symptomer og legemidler · 14.12.2026
 
