@@ -200,3 +200,16 @@ assert.equal(run("spcExtract(testRow,[testPage],'nausea')"),'');
 assert.equal(run("spcExtract(testRow,[testPage],'kvalme og oppkast')"),'');
 assert.equal(run("DATA.spcBlocked=[testRow.sha256];spcExtract(testRow,[testPage],'Kvalme')"),'');
 console.log('PASS: literal SPC category, source context, exact word and source version guards.');
+
+// Multi-section results must show only pages in the selected product's scope.
+const [multiSha,multi]=Object.entries(tableData).find(([,t])=>t.sections?.length>1);
+const [multiUrl,multiDate]=Object.entries(multi.urls)[0], termPair=multi.rows.filter(r=>r[0]===multi.rows[0][0]);
+context.multiDoc={slug:multiUrl.split('/').pop().slice(0,-7),sha256:multiSha,page:multi.sections[0][0],last:multi.sections.at(-1)[1],
+ table:{edition:multiSha,origin:multiUrl,date:multiDate,rows:multi.rows,note:multi.note}};
+context.multiTerm=termPair[0][0];context.multiPages=termPair.map(r=>r[1]);
+run("Date.now=()=>Date.parse(multiDoc.table.date+'T03:00:00Z');DATA.spcBlocked=[]");
+const onePage=run("spcExtract(multiDoc,multiPages.slice(1,2),multiTerm)");
+assert(onePage.includes('Side '+termPair[1][1]+'<'));
+assert(!onePage.includes('Side '+termPair[0][1]+'<'));
+assert(run("spcExtract(multiDoc,multiPages,multiTerm)").includes('Side '+context.multiPages.join(', ')));
+assert.equal(run("multiDoc.table.rows=multiDoc.table.rows.map(r=>r[1]===multiPages[1]?[...r.slice(0,3),'other']:r);spcExtract(multiDoc,multiPages,multiTerm)"),'');

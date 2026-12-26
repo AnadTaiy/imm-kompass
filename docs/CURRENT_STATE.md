@@ -2,9 +2,9 @@
 
 Bivirkningssøket er under utprøving. Ny gjennomgang er tom. Åtte kalibreringsprofiler er flyttet til kalkulatortesten. Pasientfeltene bruker feltveiledning uten foreslåtte målinger eller legemiddellister. Verken søk eller klikk på en kilde endrer legemiddellisten. «Vurder i LRP» åpner et redigerbart skjema med kilde for ett preparat, med eksplisitt lagring.
 
-4 112 av 4 157 adresser gir ord- og sidetreff i 3 178 forskjellige norske PDF-er. Av 212 tidligere åpne adresser er 151 fra EMA og 16 fra DMP avklart for dokumentoppslag. 30 fra EMA og 15 fra DMP har bare dokumentlenke, hvorav 20 med motstridende versjoner. 4 621 FEST-koblinger samsvarte med referansekatalogen på 8 970 legemidler. 4 606 av dem har sidetreff. Bygget skriver avvik og nye adresser separat til outputs/spc-kontroll.json. Endret katalog eller kilde kan redusere dekningen.
+4 116 av 4 157 norske adresser har sidetreff. Fire tidligere avvik er avklart for dokumentoppslag. 17 av 41 adresser uten sidetreff har motstridende versjoner. Kontroll av innhold, ikke bare dato på en fil, kreves ved endring.
 
-«Med frekvens» i «Alle SPC-er» avgrenser ordtreffene til kategorier med eksakt kildeord. Treff i listen følger riktig produkt og avsnitt. Det nye utvalget har 493 koblinger mellom ord og frekvens fra 345 celler i 72 PDF-er, i tillegg til de tre tabellpilotene. Byggegrunnlaget inneholder 1 607 103 sidehenvisninger. Klassifiseringen er ufullstendig og under utprøving. Behold varselet. Neste arbeid er faglig kontroll av utvalget og ny original ved uavklart versjon. Ingen automatisk frekvens fra et ordtreff. Køen i laben er pauset.
+842 koblinger mellom kildeord og kategori i 164 PDF-er utover de tre pilotene. 1 609 077 sidehenvisninger. Under «Alle SPC-er» kan treff avgrenses med «Med frekvens». Flere avsnitt krever kontroll i hvert avsnitt før samme ord kan få frekvens. Neste arbeid er avstemming av de resterende kildeavvikene og kontroll av flere tabell- og listeformater. Søket er under utprøving og mangler full dekning og klinisk godkjenning. Behold varselet. Køen i laben er pauset.
 
 Fjord er standard ved første besøk. Under Verktøy kan brukeren velge Klassisk. Menylinjen veksler mellom det opprinnelige mørke temaet og sist valgte lyse tema.
 

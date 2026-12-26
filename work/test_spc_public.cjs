@@ -104,7 +104,15 @@ for (const file of ['spc-pages.json', 'spc-ema.json.gz', 'spc-dmp.json.gz']) {
       if (!built.linkOnly) {
         target.table = {edition:d.sha256,origin:url,date:built.checked > checked ? built.checked : checked,
           rows:table.rows,note:table.note};
-        assert.equal(new Set(table.rows.map(r=>r[0])).size, table.rows.length);
+        if (table.lines) target.table.lines = table.lines;
+        const terms = new Set(table.rows.map(r=>r[0]));
+        const spans = table.sections || [[d.page,d.last]];
+        assert.equal(terms.size*spans.length,table.rows.length);
+        for (const term of terms) {
+          const rows = table.rows.filter(r=>r[0]===term);
+          assert.equal(new Set(rows.map(r=>JSON.stringify(r.slice(2)))).size,1);
+          for(const [lo,hi] of spans)assert.equal(rows.filter(r=>lo<=r[1] && r[1]<=hi).length,1);
+        }
         for (const [term, pg, grade, soc] of table.rows) {
           assert(['Svært vanlige','Vanlige','Mindre vanlige','Sjeldne','Svært sjeldne','Ikke kjent'].includes(grade));
           assert(soc && source.words[term].some(([j,p])=>i===j && pg===p));

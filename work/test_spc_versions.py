@@ -6,7 +6,7 @@ import unittest
 from unittest.mock import patch
 
 import spc_versions as versions
-from spc_public import attach_tables, catalog_review
+from spc_public import attach_tables, catalog_review, validate_rows
 
 URL = 'https://www.ema.europa.eu/no/documents/product-information/fixture_no.pdf'
 HASH = 'a' * 64
@@ -101,6 +101,21 @@ class VersionChecks(unittest.TestCase):
                 attach_tables([wrong],index,table)
         attach_tables([doc],{'ord':[3]},table)
         self.assertEqual(doc['table']['edition'],HASH)
+
+    def test_multi_section_requires_all_and_agreement(self):
+        r = ['ord',3,'Vanlige','S']
+        r2 = ['ord',13,'Vanlige','S']
+        data = dict(urls={URL:ROW['date']},rows=[r,r2],note='Gruppe',sections=[[2,4],[12,16]])
+        validate_rows(data)
+        for patch in [dict(rows=[r]), dict(rows=[r,r]), dict(sections=[]),
+                      dict(sections=[[2,4],[4,16]]), dict(note=''),
+                      dict(rows=[r,['ord',13,'Sjeldne','S']]),
+                      dict(rows=[r,['ord',13,'Vanlige','T']])]:
+            with self.assertRaises(ValueError):
+                validate_rows({**data,**patch})
+        wrong = dict(url=URL,sha256=HASH,page=2,last=16,bindings=[[[],12,12,2]])
+        with self.assertRaises(ValueError):
+            attach_tables([wrong],{'ord':[3,13]},{HASH:data})
 
     def test_no_network_during_comparison(self):
         with patch.object(versions.urllib.request, 'build_opener') as opener:

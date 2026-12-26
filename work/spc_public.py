@@ -14,7 +14,7 @@ from spc_versions import inspect_index, fetch_index, previous_record
 ROOT = Path(__file__).resolve().parent
 INDEXES = {
     'spc-pages.json': '1e02dc08bf1a8513c2a90d4a251c62e3ac043b6f46a0a771055156472b92ff8c',
-    'spc-ema.json.gz': '409ca0c06e9596931948e112d0f0eb226ffa06c8edc8c38c9ec6b5d2547421bc',
+    'spc-ema.json.gz': '89ec47b289a21d13ec97b98687548b0a04c66c2b783e3a7a30e7d1aa650b7643',
     'spc-dmp.json.gz': 'da2a37f8d5323e1cb84ff528a40a6a1201a1b2e6cd95acc62ddf97572dac0b4e'
 }
 
@@ -92,7 +92,10 @@ def version_check(docs, sync):
         if not dt.date.fromisoformat(old_date) < dt.date.fromisoformat(received):
             raise ValueError('Invalid receipt order')
         pins[url] = (d['sha256'], received)
-        if (conflicts.get(url) == d['sha256'] and 'receiptSchema' not in conflicts
+        # Migration 1 covered DMP only. Never release a later conflict
+        # on any URL whose original receipt has already been considered.
+        batch = 2 if 'ema' in d else 1
+        if (conflicts.get(url) == d['sha256'] and conflicts.get('receiptSchema',0) < batch
                 and previous_record(raw, url, old_sha, old_date)):
             del conflicts[url]
     blocked = {url for url,(sha,_) in pins.items() if conflicts.get(url)==sha}
@@ -101,7 +104,7 @@ def version_check(docs, sync):
     if sync:
         lock.parent.mkdir(exist_ok=True)
         if raw is not None and any('receipt' in d for d in docs):
-            conflicts['receiptSchema'] = 1
+            conflicts['receiptSchema'] = 2
         conflicts.update({url:pins[url][0] for url in blocked})
         conflicts.update({url:reviewed_pins[url][0] for url in previous})
         lock.write_text(json.dumps(conflicts,sort_keys=True),encoding='utf8')
@@ -134,8 +137,34 @@ def pack(values):
     return base64.b64encode(output).decode('ascii')
 
 
-TABLE_HASH = 'ec0e5756400b583b2ff3096bda3ec2665e3e048248be0ca288cbcda6803f90ea'
+TABLE_HASH = '42674919c8c7fb20eca83c229c7c0d3d6a68e429b3ea732b1e70df85146005ad'
 CATEGORIES = {'Svært vanlige','Vanlige','Mindre vanlige','Sjeldne','Svært sjeldne','Ikke kjent'}
+
+
+def validate_rows(table):
+    """A repeated word needs one identical, independent row in every section."""
+    rows = table['rows']
+    spans = table.get('sections', [])
+    if (not table['urls'] or not rows or not isinstance(table['note'], str)
+            or len(set(table.get('lines', []))) != len(table.get('lines', []))
+            or not set(table.get('lines', [])).issubset({r[0] for r in rows})):
+        raise ValueError('Incomplete source evidence')
+    if not spans:
+        if len({r[0] for r in rows}) != len(rows):
+            raise ValueError('Ambiguous source table')
+        return
+    if (len(spans) < 2 or not table['note'] or table.get('lines')
+            or any(type(a) is not int or type(b) is not int or not 1 <= a <= b < 512 for a,b in spans)
+            or any(left[1] >= right[0] for left,right in zip(spans, spans[1:]))):
+        raise ValueError('Invalid section boundaries')
+    terms = {r[0] for r in rows}
+    if len(rows) != len(terms)*len(spans):
+        raise ValueError('Incomplete section coverage')
+    for word in terms:
+        selected = [r for r in rows if r[0] == word]
+        if (len({tuple(r[2:]) for r in selected}) != 1
+                or any(sum(a <= r[1] <= b for r in selected) != 1 for a,b in spans)):
+            raise ValueError('Conflicting frequencies or duplicate sections')
 
 
 def attach_tables(docs, index, tables):
@@ -144,9 +173,7 @@ def attach_tables(docs, index, tables):
     positions = {official(d):i for i,d in enumerate(docs)}
     for sha, table in tables.items():
         rows = table['rows']
-        if (not table['urls'] or not rows or not isinstance(table['note'], str)
-                or len({r[0] for r in rows}) != len(rows)):
-            raise ValueError('Ambiguous or incomplete source table')
+        validate_rows(table)
         for url, date in table['urls'].items():
             i = positions[url]
             d = docs[i]
@@ -154,6 +181,14 @@ def attach_tables(docs, index, tables):
                 raise ValueError('Recheck edition before using table')
             if d.get('linkOnly') or d.get('changed'):
                 continue
+            spans = table.get('sections', [])
+            if spans:
+                if spans[0][0] != d['page'] or spans[-1][1] != d['last']:
+                    raise ValueError('Wrong section extent')
+                for _, lo, hi, seq in d.get('bindings', ()):
+                    if (not 1 <= seq <= len(spans) or spans[seq-1][0] != lo or hi > spans[seq-1][1]
+                            or any(hi < row[1] <= spans[seq-1][1] for row in rows)):
+                        raise ValueError('Section and product disagree')
             for term, page, category, system in rows:
                 if (category not in CATEGORIES or type(page) is not int or not system
                         or not d['page'] <= page <= d['last']
@@ -161,6 +196,8 @@ def attach_tables(docs, index, tables):
                     raise ValueError('Missing independent page match for table')
             d['table'] = dict(edition=sha, origin=url, date=max(date,d.get('checked',date)),
                               note=table['note'], rows=rows)
+            if table.get('lines'):
+                d['table']['lines'] = table['lines']
 
 
 def concordance(sync=False):

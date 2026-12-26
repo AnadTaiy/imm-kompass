@@ -84,17 +84,21 @@ const spcTables={
   ]
  }
 };
-// A literal category describes the source table only. Search aliases,
+// Literal categories describe the matching source statement. Search aliases,
 // other pages and old or changed editions receive no category.
 function spcTableRow(d,pages,key){
  const t=d.table;
  if(!t||d.linkOnly||d.changed||t.edition!==d.sha256||!t.origin||t.origin!==spcOriginal(d)||
     !adverseFresh(t.date)||DATA.spcBlocked?.includes(d.sha256)||
     (Object.hasOwn(DATA.adverseChecks||{},d.sha256)&&DATA.adverseChecks[d.sha256]!=='verified'))return '';
- const row=t.rows.find(([word,pg])=>word===key&&pages.includes(pg)&&pg>=d.page&&pg<=d.last);
+ const matches=t.rows.filter(([word,pg])=>word===key&&pages.includes(pg)&&pg>=d.page&&pg<=d.last);
+ const row=matches[0];
  if(!row)return '';
- const [,page,grade,system]=row;
- return '<div class="spc-context"><b>'+esc(grade)+'</b> · Tabell i punkt 4.8 · Side '+page+
+ const [,,grade,system]=row;
+ if(matches.some(r=>r[2]!==grade||r[3]!==system))return '';
+ const location=t.lines?.includes(key)?'Punkt 4.8':'Tabell i punkt 4.8';
+ const where=matches.map(r=>r[1]).join(', ');
+ return '<div class="spc-context"><b>'+esc(grade)+'</b> · '+location+' · Side '+where+
   '<span>'+esc(system)+'</span>'+(t.note?'<p>'+esc(t.note)+'</p>':'')+'</div>';
 }
 function spcExtract(d,pages,term){
@@ -285,7 +289,7 @@ function spcResultHtml(value,filter,all,offset,issuer='',gradedOnly=false){
  const hint=!total&&links?'Det mangler sikre sidehenvisninger. Åpne originalen.':
   !total?'Ingen dokumenter med dette navnet eller nummeret.':
   !query?'Åpne den norske preparatomtalen hos EMA eller DMP. Flere adresser kan vise til samme PDF.':
-  'Frekvensen gjelder tabellens gruppe og vilkår. Bare utvalgte rader med nøyaktig søkeord har frekvens. Ord kan gjelde andre preparater eller grupper. Flere lenker kan vise til samme PDF. Manglende treff utelukker ingen bivirkning.';
+  'Frekvensen gjelder gruppen og vilkårene i kilden. Bare utvalgte treff med nøyaktig søkeord har frekvens. Ord kan gjelde andre preparater eller grupper. Flere lenker kan vise til samme PDF. Manglende treff utelukker ingen bivirkning.';
  const body=rows.slice(start,end).map(({d,i,pages,name,terms,exact,meds,detail=''})=>{
   const url=spcOriginal(d);
   const anchors=pages.length?pages.map(page=>external(url+'#page='+page,'Side '+page+' ↗')).join(''):external(url,'Åpne original ↗');
