@@ -42,7 +42,8 @@ function patientBackground(){
 }
 function renderLms(){
  const p=state.profile;
- return heading('Pasientoversikt','Fra pasientopplysninger til prioriterte LRP')+
+ return `<aside class="spc-notice" role="note">${icon('warning')}<div><strong>Bivirkningssøket er under utprøving.</strong> Ordtreff alene bekrefter ingen bivirkning. Kontroller punkt 4.8 i originalen før du bruker opplysningene.</div></aside>`+
+ heading('Pasientoversikt','Fra pasientopplysninger til prioriterte LRP')+
  `<section class="panel"><div class="panelbody formgrid three">${field('Pasientnummer','profile.patientNumber','text','Bruk et fiktivt løpenummer, ikke journal- eller fødselsnummer.',{maxlength:6,inputmode:'numeric'})}${field('Alder (år)','profile.age','decimal')}${field('Kjønn','profile.sex','select','',{options:[['','Ikke valgt'],['female','Kvinne'],['male','Mann']]})}${pregnancyField()}</div></section>`+
  adverseLookupPanel()+
  panelDetails('Pasientgrunnlag',patientBackground(),'Diagnoser, målinger, symptomer og prøvesvar.')+

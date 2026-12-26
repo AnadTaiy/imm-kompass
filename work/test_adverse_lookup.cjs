@@ -51,3 +51,68 @@ run("state.meds[0].form=sourceDrug.form;DATA.adverseChecks={[reviewedAdverse(sta
 assert.match(view('Svimmelhet').result,/Ny fagkontroll kreves/);
 assert.doesNotMatch(view('Svimmelhet').result,/reaction-frequency/);
 console.log('PASS: independent symptom lookup, exact source, existing exclusions and unchanged review.');
+
+// An unordered word/page index links to official documents, independently of clinical rules.
+const spc=JSON.parse(read('spc-pages.json'));
+const docs=spc.documents;
+DATA.spcPages=spc;
+assert.equal(docs.length,228);
+for(const field of ['slug','sha256','ema'])assert.equal(new Set(docs.map(d=>d[field])).size,228);
+for(const d of docs){
+ assert.match(d.slug,/^[a-z0-9-]+$/);
+ assert.match(d.sha256,/^[0-9a-f]{64}$/);
+ assert.match(d.ema,/^\d+$/);
+ assert(Number.isInteger(d.page)&&d.page>0&&Number.isInteger(d.last)&&d.last>=d.page);
+ assert(Object.keys(d).every(k=>['title','slug','ema','page','last','sha256','catalog'].includes(k)));
+}
+const covered=new Set();
+for(const [word,refs] of Object.entries(spc.words)){
+ assert(/^\p{L}{2,55}$/u.test(word)&&word===word.toLowerCase());
+ const seen=new Set();
+ for(const [id,page] of refs){
+  assert(Number.isInteger(id)&&docs[id]&&Number.isInteger(page)&&page>=docs[id].page&&page<=docs[id].last);
+  const pair=id+'/'+page;
+  assert(!seen.has(pair));seen.add(pair);covered.add(id);
+ }
+}
+assert.equal(covered.size,228);
+for(const [term,refs] of Object.entries(spc.words))spc.words[term]=refs.map(([i,p])=>i*100+p);
+for(const [q,label] of [['kva','Kvalme'],['urt','Urtikaria'],['anafy','Anafylaksi'],['svim','Svimmelhet'],['dia','Diaré'],['dysp','Dyspné']]){
+ assert.match(view(q).suggest,new RegExp('data-adverse-term="'+label+'"'));
+ assert.match(run('adverseLookupView('+JSON.stringify(q)+',true).suggest'),new RegExp('data-adverse-term="'+label+'"'));
+}
+assert.equal(view('Urtikaria').suggest,'');
+assert.equal(view('<img src=x>').suggest,'');
+const matches=(q,f='',all=true)=>JSON.parse(run('JSON.stringify(spcPageMatches('+[q,f,all].map(v=>JSON.stringify(v)).join(',')+'))'));
+assert.equal(matches('').rows.length,228);
+for(const [term,n] of [['kvalme',170],['SVIMMELHET',119],['Hodepine',176]])assert.equal(matches(term).rows.length,n);
+for(const bad of ['constructor','__proto__','<img src=x>','ukjenttestord','kvalm','kvalme ukjenttestord'])assert.equal(matches(bad,'Veklury').rows.length,0);
+assert.equal(matches('kvalme hodepine','Veklury').rows[0].pages.join(),'7');
+assert.equal(matches('KVALME','48229').rows[0].d.title,'Veklury');
+assert.equal(matches('Kvalme','Obizur').rows[0].pages.join(),'6');
+assert.equal(matches('Kvalme','Xydalba').rows[0].pages.join(),'5,6');
+assert.deepEqual(docs.filter(d=>!d.catalog).map(d=>d.title).sort(),['Ebvallo','Fingolimod Mylan']);
+run("state=blank();state.profile.age='65';const spcMeds=DATA.spcPages.documents.filter(d=>['Veklury','Obizur','Xydalba'].includes(d.title)).map(d=>medicineIndex.get(d.catalog[0]));state.meds=spcMeds.map((m,i)=>({...m,catalogId:m.id,id:'fiction'+i,schedule:'Fast'}))");
+// A new checkout still contains the pre-upgrade catalogue without EMA links.
+// First prove it produces no matches. Supply the three URL fixtures only in this
+// isolated VM. On a normal build the test always exercises the actual FEST URLs.
+if(!DATA.catalog.meta.parserVersion){
+ assert.equal(matches('kvalme','',false).rows.length,0);
+ run("for(const m of spcMeds){if(m.spc)throw Error('Unexpected seed URL');m.spc='https://www.ema.europa.eu/no/documents/product-information/'+m.name.split(' ')[0].toLowerCase()+'-epar-product-information_no.pdf'}");
+}
+const stamp=run('JSON.stringify([state,drafts])');
+const refs=run("spcResultHtml('Kvalme','',false,0)");
+assert.match(refs,/3 av 3 dokumenter/);
+assert.match(refs,/veklury-epar-product-information_no\.pdf#page=7/);
+assert.match(refs,/noopener noreferrer/);
+assert.doesNotMatch(refs,/reaction-frequency|Svært vanlig|[?]q=|HOLD|karantene|Fagkontroll/i);
+assert.equal(run('JSON.stringify([state,drafts])'),stamp);
+for(const change of ["m.status='Pausert'","m.form='Feil'","m.name='Feil'","m.atc='X'","m.spc='https://example.invalid/'","m.ingredients=['Q']","m.catalogId='X'","m.actualUses={patient:{dose:'ikke tatt'}}"]){
+ run("state.meds=JSON.parse("+JSON.stringify(stamp)+")[0].meds;for(const m of state.meds){"+change+"}");
+ assert.equal(matches('kvalme','',false).rows.length,0,change);
+}
+run("state.meds=JSON.parse("+JSON.stringify(stamp)+")[0].meds;state.profile.age='17'");
+assert.equal(matches('kvalme','',false).rows.length,0);
+assert.equal(matches('kvalme').rows.length,170);
+assert.equal(run("spcResultHtml('<img src=x>','',true,0)").includes('<img'),false);
+console.log('PASS: 228 EMA documents, exact page links, list boundaries, complete pointer validation and no clinical imports.');

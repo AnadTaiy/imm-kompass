@@ -88,10 +88,20 @@ def build_data():
 def template(name):
  # The main page, offline build and about page share theme initialization before first paint.
  return (W/name).read_text(encoding='utf-8').replace('/*THEME*/',(W/'theme.js').read_text(encoding='utf-8'))
+def spc_pages():
+ # An isolated page concordance. Do not mix it into the FEST or clinical sync payload.
+ payload=(W/'spc-pages.json').read_bytes()
+ if hashlib.sha256(payload).hexdigest()!='7b91386606813c62beb23b1872ea037aff27607785a4893416125afd3d07664b':
+  raise ValueError('Unexpected SPC page index. Recheck the source references before updating the digest.')
+ # Pack document and page into one small integer. Check the whole range first.
+ data=json.loads(payload)
+ if any(doc['last']>=100 for doc in data['documents']):raise ValueError('SPC page number needs a wider encoding')
+ data['words']={term:[i*100+p for i,p in refs] for term,refs in data['words'].items()}
+ return "DATA.spcPages=JSON.parse('"+js_json_text(data)+"');"
 def monolith(data):
  html=template('index.template.html').replace('/*LOGO_INTRO*/',(W/'logo-intro.js').read_text(encoding='utf-8'))
  html=re.sub(r'<style>.*?</style>',lambda m:'<style>'+(W/'style-v2.css').read_text(encoding='utf-8')+'</style>',html,count=1,flags=re.S)
- return html.replace('/*DATA*/','const DATA='+compact(data)+';').replace('/*APP*/','\n'.join((W/f).read_text(encoding='utf-8') for f in FILES))
+ return html.replace('/*DATA*/','const DATA='+compact(data)+';').replace('/*APP*/',spc_pages()+'\n'+'\n'.join((W/f).read_text(encoding='utf-8') for f in FILES))
 def cache_copy(source,destination):
  for name in STATE:
   p=source/name
@@ -133,6 +143,7 @@ def main():
  for key,rows in parts.items():
   chunks=interaction_scripts(rows) if key=="interactions" else catalog_scripts(key,rows)
   for i,chunk in enumerate(chunks,1):scripts.append(asset(f'{key}-{i:02d}',chunk))
+ spc_asset=asset('spc-pages',spc_pages())
  code=catalog_guard(parts)+'\n'.join((W/f).read_text(encoding='utf-8') for f in FILES)
  app=asset('app',code);style=asset('style',(W/'style-v2.css').read_text(encoding='utf-8'),'css')
  pdf_assets={key:asset(key,(W/name).read_text(encoding='utf-8')) for key,name in [('pdf','pdf-lib.min.js'),('fontkit','fontkit.umd.min.js')]}
@@ -143,7 +154,7 @@ def main():
  stats_tags=('<meta name="imm-stats-site" content="'+stats+'"><script defer src="'+counter+'"></script>') if stats else ''
  stats_privacy=('<p>En enkel besøksteller hos GoatCounter brukes til samlet besøksstatistikk. Bare appens faste sideadresse og navn sendes; innhold, søk og valg fra gjennomgangene inngår ikke. Tjenesten mottar tekniske tilkoblingsopplysninger for å telle besøk. Statistikkoversikten krever innlogging. <a href="https://www.goatcounter.com/help/privacy" target="_blank" rel="noopener noreferrer">GoatCounters personverninformasjon</a>.</p>') if stats else ''
  revision=hashlib.sha256('|'.join(asset_paths+[stats,(W/'theme.js').read_text(encoding='utf-8')]).encode()).hexdigest()[:24]
- html=re.sub(r'<script>\s*const DATA=.*?</script>\s*<script>.*?</script>\s*</body>',lambda m:'<script>window.IMM_WEB_VERSION='+json.dumps(revision)+';window.IMM_PDF_ASSETS='+compact(pdf_assets)+';</script>\n'+'\n'.join('<script defer src="'+p+'"></script>' for p in scripts+[app])+'\n</body>',html,flags=re.S)
+ html=re.sub(r'<script>\s*const DATA=.*?</script>\s*<script>.*?</script>\s*</body>',lambda m:'<script>window.IMM_WEB_VERSION='+json.dumps(revision)+';window.IMM_SPC_PAGES='+json.dumps(spc_asset)+';window.IMM_PDF_ASSETS='+compact(pdf_assets)+';</script>\n'+'\n'.join('<script defer src="'+p+'"></script>' for p in scripts+[app])+'\n</body>',html,flags=re.S)
  html=re.sub(r'<style>.*?</style>',lambda m:'<link rel="stylesheet" href="'+style+'">',html,count=1,flags=re.S)
  url='https://anadtaiy.github.io/imm-kompass/'
  html=html.replace('<title>IMM Kompass · Klinisk farmasi</title>','<title>IMM Kompass – Mohanad Taiy | Klinisk farmasi</title>')

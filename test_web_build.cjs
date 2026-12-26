@@ -35,6 +35,16 @@ for (const [i, file] of scripts.entries()) {
   const script = new vm.Script(buffer.toString('utf8'), {filename: file});
   if (i < scripts.length - 1) script.runInContext(context, {timeout: 10000});
 }
+const lazy = html.match(/window\.IMM_SPC_PAGES="(assets\/spc-pages-[0-9a-f]{20}\.js)"/);
+assert(lazy && !scripts.includes(lazy[1]));
+assert.equal(vm.runInContext('DATA.spcPages', context), undefined);
+const payload = fs.readFileSync(path.join(site,lazy[1]));
+assert(payload.length < 750000);
+new vm.Script(payload.toString('utf8')).runInContext(context);
+const pages = JSON.parse(vm.runInContext('JSON.stringify(DATA.spcPages)', context));
+for(const [term,ids] of Object.entries(pages.words))pages.words[term]=ids.map(id=>[Math.floor(id/100),id%100]);
+assert.equal(pages.documents.length, 228);
+assert.deepEqual(pages, JSON.parse(fs.readFileSync(path.join(__dirname, 'work/spc-pages.json'), 'utf8')));
 const actual = JSON.parse(vm.runInContext('JSON.stringify(DATA.catalog)', context));
 const expected = JSON.parse(fs.readFileSync(path.join(__dirname, 'work/catalog/catalog.json'), 'utf8'));
 assert.deepEqual(actual, expected, 'Published catalog must match source, including every record, field and order');

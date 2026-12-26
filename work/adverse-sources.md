@@ -89,3 +89,13 @@ Fem dokumentversjoner i tillegg til de opprinnelige 39. Utvalget gjelder voksne 
 | [Femke 30 mg, s. 5](https://produktinformasjon.legemiddelsok.no/preparatomtaler/17-11925.pdf#page=5) | Synsforstyrrelser mindre vanlige. |
 | [Risperidone Grindeks, filmdrasjerte tabletter 0,5, 1, 2, 3 og 4 mg, s. 13](https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-14532.pdf#page=13) | Urininkontinens vanlig. Begge overskriftene og frekvensene gjentas på samme side. |
 | [Bugnanto depotplaster 5, 10, 15 og 20 mikrog/time, s. 9](https://produktinformasjon.legemiddelsok.no/preparatomtaler/13-9922.pdf#page=9) | Dyspné vanlig og tungpustethet mindre vanlig. Vis hver kildeterm separat ved søk på tungpust. 30 mikrog/time har en annen omtale. |
+
+## Søk i norske EMA-dokumenter · 26.12.2026
+
+`spc-pages.json` er en indeks til 228 norske produktinformasjoner. For hver utgave beholdes dokumentnavn, EMA-nummer, filnavn uten språksuffiks, SHA-256 og sidetall. Datoen gjelder indeksen. Originalene kan senere bli erstattet på samme adresse. Kontroller punkt 4.8, preparat, form og styrke i den gjeldende originalen.
+
+Utgangspunktet er én avgrensning av 4.8 per dokument. De lagrede fysiske linjene ble kontrollert mot egne og sidens kontrollsummer. Første og siste side ble sammenholdt med overskriftene 4.8 og 4.9 lest med Poppler. En sidehenvisning krever det samme hele ordet i linjegrunnlaget, i den avgrensede teksten fra Poppler og i tekst med synlige tegnegenskaper fra MuPDF. Det finnes ingen garanti for komplett gjengivelse, synlighet i alle PDF-visere eller korrekt tabelltolkning. Delte ord, symboler, språkvarianter og avvik i originaler kan gi mangler. Den alfabetiske indeksen lagrer sidetall, uten rekkefølge, setninger eller tabeller. Flere søkeord må forekomme på samme side. Søket kan også treffe forbehold, studier, andre aldersgrupper eller rapporteringsavsnitt.
+
+«Alle SPC-er» viser dokumentutvalget uavhengig av legemiddellisten. «I listen» krever voksen alder og samsvar med den aktive katalogens FEST-ID, adresse, navn, form, ATC og virkestoffer. Ebvallo og Fingolimod Mylan er kun i dokumentutvalget. Lenken viser til dokumentet fra FEST. Den beviser ingen kobling mellom et ord og en bestemt formulering eller pasient. Ingen av sidehenvisningene går til kliniske regler, journal eller frekvenskategorier.
+
+Ved oppdatering må endrede dokumenter og lenker kontrolleres på nytt. Kontroller kildeutgavene og sidehenvisningene før ny kontrollsum i `build_site.py`. Kjør ordinært bygg, `node work/test_adverse_lookup.cjs` og nettleserkontroll av lenker og varsel. Den vanlige FEST-synken oppdaterer ikke sideindeksen.

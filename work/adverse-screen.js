@@ -133,8 +133,7 @@ function symptomScreen(items){
  if(!selected.size)return result;
  if(!activeAdverseSources)activeAdverseSources=new Set(DATA.catalog.meds.filter(p=>!p.withdrawn&&p.spc).map(p=>p.spc));
  for(const m of state.meds){
-  const dose=String(actualUse(m).dose||'').trim();
-  if(!window.IMMLrpSignals.active({...m,actualDose:dose})||/^(?:ikke i bruk|ikke tatt|ikke startet|pause|tar ikke|bruker ikke lenger|avventer|0+(?:[,.]0+)?(?:\s*\+\s*0+)*|0+(?:[,.]0+)?\s*[x×]\s*\d+)$/i.test(dose))continue;
+  if(!spcUseActive(m))continue;
   const product=medicineIndex.get(m.catalogId);
   const name=m.name||'Ukjent legemiddel';
   const skip=(reason,noHit=false)=>result.other.push({name,reason,noHit,url:product?.spc});
@@ -294,17 +293,16 @@ function refreshAdverseScreen(){
 
 // This query belongs to the visible panel only. Never write it to the review,
 // turn a suggestion into a registered symptom or bypass the existing checks.
-function adverseLookupView(value){
+function adverseLookupView(value,all=false){
  const term=value.trim();
- const options=term?patientEntryMatches('symptoms',term):['Kvalme','Svimmelhet','Hodepine'];
- const exact=options.some(s=>symptomKey(s)===symptomKey(term));
- const suggest=exact?'':options.slice(0,5).map(s=>
+ const suggest=spcSuggest(term).map(s=>
   `<button type="button" class="small" data-adverse-term="${esc(s)}">${esc(s)}</button>`
  ).join('');
  const message=text=>'<p class="smalltext muted">'+text+'</p>';
+ if(all)return {suggest,result:''};
  let result='';
  if(!state.meds.length)result=message('Legg til et legemiddel fra katalogen for å søke i listen.');
- else if(term)result=adverseScreenHtml([term],true)||message(suggest?'Velg et forslag eller skriv hele symptomet.':'Ukjent søkeord. Prøv et annet symptom. Manglende treff utelukker ikke bivirkning.');
+ else if(term)result=adverseScreenHtml([term],true)||message(suggest?'Velg et forslag eller skriv hele symptomet.':'Ingen treff i symptomlisten. Manglende treff utelukker ikke bivirkning.');
  return {suggest,result};
 }
 function adverseLookupPanel(){
@@ -312,40 +310,75 @@ function adverseLookupPanel(){
  return `<section class="panel sectiongap adverse-lookup" data-adverse-lookup aria-labelledby="adverse-title">
   <div class="panelbody">
    <div><h2 id="adverse-title">Bivirkningssøk</h2>
-   <p class="smalltext muted" id="adverse-hint">Søk i legemiddellisten for voksne. Søket registreres ikke som et symptom.</p></div>
+   <p class="smalltext muted" id="adverse-hint">Søk i legemiddellisten for voksne. Søket registreres ikke som et symptom.</p>
+   <div class="spc-mode" role="group" aria-label="Søkeområde">
+    <button type="button" data-spc-scope="list" aria-pressed="true">I listen</button>
+    <button type="button" data-spc-scope="all" aria-pressed="false">Alle SPC-er (228)</button>
+   </div></div>
    <div class="adverse-query">
-    <div><input type="search" data-adverse-query aria-label="Søk etter symptom i legemiddellisten" aria-describedby="adverse-hint" aria-controls="adverse-options adverse-result" placeholder="Skriv ett symptom" maxlength="80" autocomplete="off" spellcheck="false">
+    <div><input type="search" data-adverse-query aria-label="Søk etter symptom eller ord" aria-describedby="adverse-hint" aria-controls="adverse-options adverse-result" placeholder="Skriv et symptom eller ord" maxlength="80" autocomplete="off" spellcheck="false">
     <button type="button" class="small" data-adverse-clear disabled>Tøm</button></div>
-    <div id="adverse-options" role="group" aria-label="Symptomforslag">${suggest}</div>
+    <div id="adverse-options" role="group" aria-label="Søkeforslag" aria-live="polite">${suggest}</div>
+    <input type="search" data-spc-name hidden aria-label="Filtrer på dokumentnavn eller EMA-nummer" placeholder="Filtrer på navn eller EMA-nummer" maxlength="80" autocomplete="off" spellcheck="false">
    </div>
    <div id="adverse-result" aria-live="polite">${result}</div>
   </div>
  </section>`;
 }
-function refreshAdverseLookup(panel){
+function refreshAdverseLookup(panel,offset=0){
  const input=panel.querySelector('[data-adverse-query]');
- const {suggest,result}=adverseLookupView(input.value);
- panel.querySelector('[data-adverse-clear]').disabled=!input.value;
- panel.querySelector('#adverse-options').innerHTML=suggest;
- panel.querySelector('#adverse-result').innerHTML=result;
+ const filter=panel.querySelector('[data-spc-name]');
+ const all=panel.querySelector('[data-spc-scope="all"]').getAttribute('aria-pressed')==='true';
+ const {suggest,result}=adverseLookupView(input.value,all);
+ filter.hidden=!all;
+ panel.querySelector('#adverse-hint').textContent=all?'Søk etter hele ord i punkt 4.8. Flere ord må stå på samme side.':'Søk i legemiddellisten for voksne. Søket registreres ikke som et symptom.';
+ panel.querySelector('[data-adverse-clear]').disabled=!input.value&&(!all||!filter.value);
+ // Do not replace the focused option when the page index finishes loading.
+ const options=panel.querySelector('#adverse-options');
+ if(options.innerHTML!==suggest)options.innerHTML=suggest;
+ const refs=spcResultHtml(input.value,filter.value,all,offset);
+ panel.querySelector('#adverse-result').innerHTML=refs+result;
 }
 document.addEventListener('input',e=>{
- if(e.target.matches?.('[data-adverse-query]'))refreshAdverseLookup(e.target.closest('[data-adverse-lookup]'));
+ if(e.target.matches?.('[data-adverse-query],[data-spc-name]'))refreshAdverseLookup(e.target.closest('[data-adverse-lookup]'));
 });
 document.addEventListener('click',e=>{
- const button=e.target.closest('[data-adverse-term],[data-adverse-clear]');
+ const button=e.target.closest('[data-adverse-term],[data-adverse-clear],[data-spc-scope],[data-spc-offset],[data-spc-retry]');
  if(!button)return;
  const panel=button.closest('[data-adverse-lookup]'),input=panel.querySelector('[data-adverse-query]');
+ if(button.hasAttribute('data-spc-retry')){spcLoadFailed=false;refreshAdverseLookup(panel);return;}
+ if(button.hasAttribute('data-spc-offset')){
+  refreshAdverseLookup(panel,Number(button.dataset.spcOffset));
+  panel.querySelector('.spc-refs h3')?.focus();
+  return;
+ }
+ if(button.dataset.spcScope){
+  for(const b of panel.querySelectorAll('[data-spc-scope]'))b.setAttribute('aria-pressed',String(button===b));
+  refreshAdverseLookup(panel);
+  return;
+ }
  input.value=button.dataset.adverseTerm||'';
+ if(!input.value)panel.querySelector('[data-spc-name]').value='';
  refreshAdverseLookup(panel);
  input.focus({preventScroll:true});
 });
 document.addEventListener('keydown',e=>{
- if(e.isComposing||!e.target.matches?.('[data-adverse-query]'))return;
+ if(e.isComposing)return;
+ const option=e.target.closest?.('[data-adverse-term]');
+ if(option){
+  const input=option.closest('[data-adverse-lookup]').querySelector('[data-adverse-query]');
+  if(['ArrowUp','ArrowDown','Escape'].includes(e.key)){
+   e.preventDefault();
+   const next=e.key==='ArrowUp'?option.previousElementSibling:e.key==='ArrowDown'?option.nextElementSibling||option:null;
+   (next||input).focus();
+  }
+  return;
+ }
+ if(!e.target.matches?.('[data-adverse-query],[data-spc-name]'))return;
  const panel=e.target.closest('[data-adverse-lookup]');
  if(e.key==='Escape'){
   e.preventDefault();e.target.value='';refreshAdverseLookup(panel);
- }else if(e.key==='ArrowDown'){
+ }else if(e.key==='ArrowDown'&&e.target.matches('[data-adverse-query]')){
   const first=panel.querySelector('[data-adverse-term]');
   if(first){e.preventDefault();first.focus();}
  }

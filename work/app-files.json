@@ -61,6 +61,7 @@
   "medicine-batch.js",
   "cascade-policy.js",
   "adverse-effects.js",
+  "spc-pages.js",
   "adverse-screen.js",
   "cascade-ui.js",
   "sadman-policy.js",
