@@ -91,7 +91,18 @@ assert.equal(matches('kvalme hodepine','Veklury').rows[0].pages.join(),'7');
 assert.equal(matches('KVALME','48229').rows[0].d.title,'Veklury');
 assert.equal(matches('Kvalme','Obizur').rows[0].pages.join(),'6');
 assert.equal(matches('Kvalme','Xydalba').rows[0].pages.join(),'5,6');
-assert.deepEqual(docs.filter(d=>!d.catalog).map(d=>d.title).sort(),['Ebvallo','Fingolimod Mylan']);
+assert(docs.every(d=>d.catalog?.length===5&&d.catalog.every(Boolean)));
+assert.equal(new Set(docs.map(d=>d.catalog[0])).size,228);
+for(const d of docs){
+ const [id,name,form,atc,ingredients]=d.catalog;
+ const current=run('medicineIndex.get('+JSON.stringify(id)+')');
+ const url='https://www.ema.europa.eu/no/documents/product-information/'+d.slug+'_no.pdf';
+ const expected=current&&!current.withdrawn&&current.spc===url&&current.name===name&&current.form===form&&current.atc===atc&&
+   [...current.ingredients].sort().join('|')===[...ingredients].sort().join('|');
+ context.fixtureMed={id:'example',catalogId:id,name,form,atc,ingredients,spc:url,schedule:'Fast'};
+ const size=run("state.profile.age='65';state.meds=[fixtureMed];spcListSources(DATA.spcPages.documents).size");
+ assert.equal(size,expected?1:0,d.title);
+}
 run("state=blank();state.profile.age='65';const spcMeds=DATA.spcPages.documents.filter(d=>['Veklury','Obizur','Xydalba'].includes(d.title)).map(d=>medicineIndex.get(d.catalog[0]));state.meds=spcMeds.map((m,i)=>({...m,catalogId:m.id,id:'fiction'+i,schedule:'Fast'}))");
 // A new checkout still contains the pre-upgrade catalogue without EMA links.
 // First prove it produces no matches. Supply the three URL fixtures only in this

@@ -91,7 +91,7 @@ def template(name):
 def spc_pages():
  # An isolated page concordance. Do not mix it into the FEST or clinical sync payload.
  payload=(W/'spc-pages.json').read_bytes()
- if hashlib.sha256(payload).hexdigest()!='7b91386606813c62beb23b1872ea037aff27607785a4893416125afd3d07664b':
+ if hashlib.sha256(payload).hexdigest()!='1e02dc08bf1a8513c2a90d4a251c62e3ac043b6f46a0a771055156472b92ff8c':
   raise ValueError('Unexpected SPC page index. Recheck the source references before updating the digest.')
  # Pack document and page into one small integer. Check the whole range first.
  data=json.loads(payload)

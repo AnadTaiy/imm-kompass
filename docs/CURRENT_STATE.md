@@ -1,6 +1,6 @@
 # Utprøving av bivirkningssøk i pasientoversikten · 26.12.2026
 
-Bruk samme app og samme pasientoversikt for videre utvikling. Varselet øverst gjelder bivirkningssøket. Søkeforslagene er lokale. Dokumentindeksen hentes ved første bruk. De 44 eksisterende kildeutvalgene er uendret. I tillegg er 228 norske EMA-dokumenter søkbare på ord og sidenummer i punkt 4.8. Treff dokumenterer bare tekstforekomst. Indeksen tilordner ingen frekvens og registrerer ingen symptomer. To dokumenter uten entydig oppføring i byggkatalogen finnes bare i dokumentlisten. Se [kildegrunnlag](../work/adverse-sources.md).
+Bruk samme app og samme pasientoversikt for videre utvikling. Varselet øverst gjelder bivirkningssøket. Søkeforslagene er lokale. Dokumentindeksen hentes ved første bruk. De 44 eksisterende kildeutvalgene er uendret. I tillegg er 228 norske EMA-dokumenter søkbare på ord og sidenummer i punkt 4.8. Treff dokumenterer bare tekstforekomst. Indeksen tilordner ingen frekvens og registrerer ingen symptomer. Ved kontroll mot den publiserte katalogen med 8 970 legemidler hadde alle 228 en samsvarende katalogoppføring og lenke. Senere avvik i FEST lar dokumentet stå i dokumentlisten uten kobling til pasientens liste. Se [kildegrunnlag](../work/adverse-sources.md).
 
 Fjord er standard ved første besøk. Under Verktøy kan brukeren velge Klassisk. Menylinjen veksler mellom det opprinnelige mørke temaet og sist valgte lyse tema. Nettleseren husker valget når lokal lagring er tilgjengelig.
 
