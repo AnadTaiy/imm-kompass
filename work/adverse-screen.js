@@ -253,14 +253,14 @@ function reactionGroups(selected,entries,wordOnly=false){
  }).join('');
 }
 
-function adverseScreenHtml(items){
+function adverseScreenHtml(items,lookup=false){
  // The public screen has only the existing reviewed selection. Extra data are local.
  if(!items.length||!state.meds.length)return '';
  if(DATA.adverseIndex&&!DATA.adverseChecks)return '<p class="hint">Bivirkningsindeksen mangler kildekontroll.</p>';
  const r=symptomScreen(items);
  if(r.outside)return '<p class="hint">Bivirkningssøk for voksne · '+(r.ageMissing?'Registrer alder for å se mulige sammenhenger.':'Alderen er utenfor det vurderte området (18–120 år).')+'</p>';
  const manual=r.manual.length?'<p class="hint">Ikke tolket automatisk: '+r.manual.map(esc).join(' · ')+'. Velg et symptom fra listen.</p>':'';
- if(!r.selected.size)return manual;
+ if(!r.selected.size)return lookup?'':manual;
  if(!r.count)return '<p class="hint">Ingen aktuelle legemidler å sammenligne med.</p>'+manual;
  const graded=r.texts.filter(h=>h.candidate);
  const withdrawal=r.texts.filter(h=>h.qualified&&!h.candidate);
@@ -271,7 +271,7 @@ function adverseScreenHtml(items){
  const otherGroup=(title,rows)=>rows.length?'<details><summary>'+title+' · '+rows.length+'</summary><ul>'+
   rows.map(o=>'<li><strong>'+esc(o.name)+'</strong> · '+esc(o.reason)+(o.url?' '+external(o.url,o.link||'Preparatomtale'):'')+'</li>').join('')+'</ul></details>':'';
  return `<section class="symptom-screen${found.length?' has-reactions':''}" aria-label="Mulige bivirkninger">
-  <h4>Bivirkningssøk</h4>
+  <h4>${lookup?'Oppslag i legemiddellisten':'Bivirkningssøk'}</h4>
   <p class="smalltext">Voksne · ${DATA.adverseIndex?'Punkt 4.8 søkt for '+r.scanned+' av '+r.count+' legemidler.':r.covered+' av '+r.count+' legemidler har et kildeutvalg. Avgrenset til 44 preparatomtaler med utvalgte symptomer.'}
    ${unresolved.length?'Ordtreff viser bare at symptomet er nevnt i teksten. ':found.length||withdrawal.length?'Et treff viser en mulig sammenheng. ':''}Manglende treff utelukker ikke bivirkning.</p>
   ${found.length||withdrawal.length?'<p class="smalltext">Åpne preparatraden for kilde og forbehold.</p>':''}
@@ -288,4 +288,65 @@ function adverseScreenHtml(items){
 function refreshAdverseScreen(){
  const node=document.querySelector('[data-adverse-screen]');
  if(node)node.innerHTML=adverseScreenHtml(patientEntryItems('symptoms'));
+ const panel=document.querySelector('[data-adverse-lookup]');
+ if(panel)refreshAdverseLookup(panel);
 }
+
+// This query belongs to the visible panel only. Never write it to the review,
+// turn a suggestion into a registered symptom or bypass the existing checks.
+function adverseLookupView(value){
+ const term=value.trim();
+ const options=term?patientEntryMatches('symptoms',term):['Kvalme','Svimmelhet','Hodepine'];
+ const exact=options.some(s=>symptomKey(s)===symptomKey(term));
+ const suggest=exact?'':options.slice(0,5).map(s=>
+  `<button type="button" class="small" data-adverse-term="${esc(s)}">${esc(s)}</button>`
+ ).join('');
+ const message=text=>'<p class="smalltext muted">'+text+'</p>';
+ let result='';
+ if(!state.meds.length)result=message('Legg til et legemiddel fra katalogen for å søke i listen.');
+ else if(term)result=adverseScreenHtml([term],true)||message(suggest?'Velg et forslag eller skriv hele symptomet.':'Ukjent søkeord. Prøv et annet symptom. Manglende treff utelukker ikke bivirkning.');
+ return {suggest,result};
+}
+function adverseLookupPanel(){
+ const {suggest,result}=adverseLookupView('');
+ return `<section class="panel sectiongap adverse-lookup" data-adverse-lookup aria-labelledby="adverse-title">
+  <div class="panelbody">
+   <div><h2 id="adverse-title">Bivirkningssøk</h2>
+   <p class="smalltext muted" id="adverse-hint">Søk i legemiddellisten for voksne. Søket registreres ikke som et symptom.</p></div>
+   <div class="adverse-query">
+    <div><input type="search" data-adverse-query aria-label="Søk etter symptom i legemiddellisten" aria-describedby="adverse-hint" aria-controls="adverse-options adverse-result" placeholder="Skriv ett symptom" maxlength="80" autocomplete="off" spellcheck="false">
+    <button type="button" class="small" data-adverse-clear disabled>Tøm</button></div>
+    <div id="adverse-options" role="group" aria-label="Symptomforslag">${suggest}</div>
+   </div>
+   <div id="adverse-result" aria-live="polite">${result}</div>
+  </div>
+ </section>`;
+}
+function refreshAdverseLookup(panel){
+ const input=panel.querySelector('[data-adverse-query]');
+ const {suggest,result}=adverseLookupView(input.value);
+ panel.querySelector('[data-adverse-clear]').disabled=!input.value;
+ panel.querySelector('#adverse-options').innerHTML=suggest;
+ panel.querySelector('#adverse-result').innerHTML=result;
+}
+document.addEventListener('input',e=>{
+ if(e.target.matches?.('[data-adverse-query]'))refreshAdverseLookup(e.target.closest('[data-adverse-lookup]'));
+});
+document.addEventListener('click',e=>{
+ const button=e.target.closest('[data-adverse-term],[data-adverse-clear]');
+ if(!button)return;
+ const panel=button.closest('[data-adverse-lookup]'),input=panel.querySelector('[data-adverse-query]');
+ input.value=button.dataset.adverseTerm||'';
+ refreshAdverseLookup(panel);
+ input.focus({preventScroll:true});
+});
+document.addEventListener('keydown',e=>{
+ if(e.isComposing||!e.target.matches?.('[data-adverse-query]'))return;
+ const panel=e.target.closest('[data-adverse-lookup]');
+ if(e.key==='Escape'){
+  e.preventDefault();e.target.value='';refreshAdverseLookup(panel);
+ }else if(e.key==='ArrowDown'){
+  const first=panel.querySelector('[data-adverse-term]');
+  if(first){e.preventDefault();first.focus();}
+ }
+});

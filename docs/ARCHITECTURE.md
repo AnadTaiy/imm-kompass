@@ -31,7 +31,7 @@ Alle filnavn i tabellen er under `work/` hvis ikke annet er angitt. Kjør `node 
 
 | Oppgave | Start i | Tester / kildenotat |
 |---|---|---|
-| Menyer, skjema og tema | `app.js`, `workflow.js`, `index.template.html`, `style-v2.css` | `test_v3.cjs`, `test_view_state.cjs` + nettleser |
+| Menyer, skjema og tema | `app.js`, `workflow.js`, `theme.js`, `index.template.html`, `about.template.html`, `style-v2.css` | `test_theme.cjs`, `test_v3.cjs`, `test_view_state.cjs` + nettleser |
 | Samstemming, doseringskoder, kildeavvik | `lms-v3.js`, `dosage.js` | `test_v3.cjs` |
 | Indikasjons-/diagnoseforslag | `catalog-ui.js`, `patient-context.js`, `indication-evidence.js`, `catalog/build_catalog.py`, `diagnosis_catalog.py`, `refresh_diagnoses.py` | `test_indications.cjs`, `test_diagnosis_catalog.py`; [indikasjonsgrunnlag](../work/indication-sources.md), [diagnosekilder](../work/diagnosis-sources.md) |
 | Fagkildesøk, rangering, filtre, ytelse | `catalog-ui.js`, `source-lookup.js`, `source-metadata.js`, `source-context.js`; relevante poster i `data.json` | [Versjon 2](SEARCH_V2.md), `test_source_search.cjs`, `test_filters.cjs`, `test_natural_sources.cjs`, `test_privacy_sources.cjs`; [prioritering/kildekontroll](../work/source-ranking-sources.md) |
@@ -43,7 +43,7 @@ Alle filnavn i tabellen er under `work/` hvis ikke annet er angitt. Kjør `node 
 | STOPP/START, eldre, CHA₂DS₂-VA | `stopp-context.js`, `criteria-policy.js`, `patient-context.js`, `older-ui.js`; aktuelle `*-nb.json` | `test_stopp_context.cjs`, `test_patient_context.cjs`; [STOPP-detaljer](../README.md) |
 | Interaksjonsbokser og forbindelseslinjer | `interactions.js`, `lms-v3.js`, `style-v2.css` | `test_interaction_layout.cjs`, `test_v3.cjs` + nettleser |
 | Nettvedlikehold av ordindeks | `.github/workflows/spc-index.yml`, `work/spc_online.py`, datagren `spc-index-data` | Egen jobb uten Pages. Se [vedlikehold](../work/adverse-sources.md) |
-| Symptomer og bivirkninger | `patient-entries.js`, `adverse-screen.js`, `adverse-effects.js` | `test_patient_context.cjs`, [kilder](../work/adverse-sources.md) |
+| Symptomer og bivirkninger | `patient-entries.js`, `adverse-screen.js`, `adverse-effects.js` | `test_patient_context.cjs`, `test_adverse_lookup.cjs`, [kilder](../work/adverse-sources.md) |
 | Kaskade/bivirkninger | `cascade-policy.js`, `cascade-ui.js`, `adverse-effects.js` | `test_cascades.cjs`; [kaskader](../work/cascade-sources.md), [bivirkninger](../work/adverse-sources.md) |
 | SADMAN | `sadman-policy.js`, `sadman-ui.js` | `test_sadman.cjs`; [kilder](../work/sadman-sources.md) |
 | Dobbeltbehandling, prøvesvar, legemiddel–sykdom | `lrp-signals.js`, `lrp-signals-ui.js` | `test_lrp_signals.cjs`; [kilder](../work/lrp-signals-sources.md) |
@@ -111,6 +111,8 @@ treatment-review.js registrerer undergrupper, kilder, målefelt og kombinasjoner
 treatment-overviews-data.js inneholder de åtte første temaene og kildemetadata. treatment-mental.js, treatment-pain.js, treatment-digestive.js og treatment-ckd.js registrerer sju nye temaer, målegrupper, valg og situasjonsavhengige råd før diagnosis-measurements.js lastes. treatment-overviews.js viser oppslag via Fagkilder og Hjelp. measurementTopicMatches kontrollerer utvalgte flertydige ICPC-betegnelser mot aktiv katalog ved både målinger og oppslag. treatment-ckd.js gjenbruker renalCategory i clinical-ui.js. Ved pasientdiagnosen åpner treatment-context.js en avgrenset oversikt fra registrerte koder, profil og situasjonsvalg. Pasientoppslag undersøker listen. Generelle oppslag er uavhengige av pasientdata.
 
 treatment-cardiac.js og treatment-airways.js definerer nye målegrupper og situasjonsavhengige oppslag. ADDITIONAL_TOPICS i diagnosis-measurements.js kobler disse til kodeverk og fellesfelt. Hvilepuls deler clinicalFacts.pulse med STOPP. CHA₂DS₂-VA bruker den eksisterende bekreftelsen i patient-context.js.
+
+Modus og lyst tema har hver sin nøkkel i nettleseren. Bygget setter inn `theme.js` før første visning av appen og Om-siden. `imm-theme-v1` beholder verdiene `dark` og `light`. `imm-theme-v1-palette` velger `fjord` eller `classic`. Tidligere lagret modus uten palett beholder det opprinnelige utseendet. Det midlertidige oppslaget i pasientoversikten bruker `adverseScreenHtml` og de eksisterende avgrensningene. Søkeordet finnes bare i det åpne søkefeltet.
 
 patient-entries.js tilbyr lokale søk og manuell registrering for innleggelsesårsak, CAVE og symptomer. En linje per oppføring i eksisterende profilstrenger. workflow.js samler pasientgrunnlaget i tre deler. diagnosis-measurements.js deler felt og notat mellom diagnoser. state-migration.js leser nye profilfelt og kontrollerer valg ved import. blood-pressure.js gjenbruker målinger og enheter. treatment-targets.js tar hensyn til aktivt forebyggingsformål ved kontroll av LDL-mål og bekreftelse. Se test_treatment_overviews.cjs, test_patient_context.cjs og work/treatment-overviews-sources.md.
 

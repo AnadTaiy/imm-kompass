@@ -85,8 +85,11 @@ def catalog_guard(parts):
 """
 def build_data():
  data=read_json(W/'data.json');data['natural']=read_json(W/'natural-products.json');data['documents']=[];data['older']['translations']={**read_json(W/'start-nb.json'),**read_json(W/'stopp-nb.json')};data['older']['translationNotes']=read_json(W/'stopp-notes-nb.json');data['older']['parameters']=read_json(W/'criteria-parameters.json');data['catalog']=read_json(W/'catalog/catalog.json');data['clinical']=read_json(W/'clinical-rules.json');return data
+def template(name):
+ # The main page, offline build and about page share theme initialization before first paint.
+ return (W/name).read_text(encoding='utf-8').replace('/*THEME*/',(W/'theme.js').read_text(encoding='utf-8'))
 def monolith(data):
- html=(W/'index.template.html').read_text(encoding='utf-8').replace('/*LOGO_INTRO*/',(W/'logo-intro.js').read_text(encoding='utf-8'))
+ html=template('index.template.html').replace('/*LOGO_INTRO*/',(W/'logo-intro.js').read_text(encoding='utf-8'))
  html=re.sub(r'<style>.*?</style>',lambda m:'<style>'+(W/'style-v2.css').read_text(encoding='utf-8')+'</style>',html,count=1,flags=re.S)
  return html.replace('/*DATA*/','const DATA='+compact(data)+';').replace('/*APP*/','\n'.join((W/f).read_text(encoding='utf-8') for f in FILES))
 def cache_copy(source,destination):
@@ -139,7 +142,7 @@ def main():
  counter=asset('visits',(W/'visit-counter.js').read_text(encoding='utf-8')) if stats else ''
  stats_tags=('<meta name="imm-stats-site" content="'+stats+'"><script defer src="'+counter+'"></script>') if stats else ''
  stats_privacy=('<p>En enkel besøksteller hos GoatCounter brukes til samlet besøksstatistikk. Bare appens faste sideadresse og navn sendes; innhold, søk og valg fra gjennomgangene inngår ikke. Tjenesten mottar tekniske tilkoblingsopplysninger for å telle besøk. Statistikkoversikten krever innlogging. <a href="https://www.goatcounter.com/help/privacy" target="_blank" rel="noopener noreferrer">GoatCounters personverninformasjon</a>.</p>') if stats else ''
- revision=hashlib.sha256('|'.join(asset_paths+[stats]).encode()).hexdigest()[:24]
+ revision=hashlib.sha256('|'.join(asset_paths+[stats,(W/'theme.js').read_text(encoding='utf-8')]).encode()).hexdigest()[:24]
  html=re.sub(r'<script>\s*const DATA=.*?</script>\s*<script>.*?</script>\s*</body>',lambda m:'<script>window.IMM_WEB_VERSION='+json.dumps(revision)+';window.IMM_PDF_ASSETS='+compact(pdf_assets)+';</script>\n'+'\n'.join('<script defer src="'+p+'"></script>' for p in scripts+[app])+'\n</body>',html,flags=re.S)
  html=re.sub(r'<style>.*?</style>',lambda m:'<link rel="stylesheet" href="'+style+'">',html,count=1,flags=re.S)
  url='https://anadtaiy.github.io/imm-kompass/'
@@ -152,7 +155,7 @@ def main():
  html=html.replace('</head>',stats_tags+'</head>')
  (SITE/'index.html').write_text(html,encoding='utf-8');(SITE/'.nojekyll').touch()
  status=read_json(W/'sync-status.json',{'phase':'waiting'});status.update(service='IMM-Kompass-sync',revision=revision);write_json(SITE/'version.json',status)
- about=(W/'about.template.html').read_text(encoding='utf-8').replace('/*STYLE*/',style)
+ about=template('about.template.html').replace('/*STYLE*/',style)
  about=about.replace('<!--FAVICON-->',re.search(r'<link\b[^>]*rel=["\']icon["\'][^>]*>',html)[0])
  about=about.replace('</head>',stats_tags+'</head>').replace('<!--VISIT_PRIVACY-->',stats_privacy)
  (SITE/'om-meg.html').write_text(about,encoding='utf-8')

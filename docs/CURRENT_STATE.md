@@ -1,3 +1,11 @@
+# Lyst tema og bivirkningssøk i pasientoversikten · 26.12.2026
+
+Fjord er standard ved første besøk. Verktøy lar brukeren velge Fjord eller Klassisk. Knappen i menylinjen veksler mellom det opprinnelige mørke temaet og sist valgte lyse tema. Nettleseren husker valget når lokal lagring er tilgjengelig.
+
+Bivirkningssøket i pasientoversikten bruker den eksisterende vurderingen for voksne og de samme 44 dokumentversjonene. Søk registrerer ingen symptomer og endrer ingen lagrede gjennomganger. Ingen nye kilder eller kliniske regler.
+
+Ordinært bygg uten synk og tester av tema, søk, lagring og gjenåpning besto. Begge lyse temaer ble kontrollert gjennom mørk modus og ny innlasting i Chromium, Firefox og WebKit. Neste kontroll er på fysiske enheter før eventuell utrulling.
+
 # Symptomer og legemidler · 14.12.2026
 
 Nettvisningen grupperer treff per symptom. Hvert preparat har egen kategori, bruksstatus, kilde og forbehold. Utvalget omfatter 44 dokumentversjoner, inkludert fem nye med eksplisitt kobling til 12 FEST-oppføringer. Se `work/adverse-sources.md`. Ufullstendig dekning, ingen årsaksbestemmelse. Maskinlest frekvensindeks er fortsatt adskilt fra Pages.

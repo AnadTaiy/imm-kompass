@@ -10,7 +10,6 @@ function render(options={}){
  else if(renalDraft?.owner!==state)startRenalDraft();
  cancelSourceSearch();
  const viewPlan=prepareWorkRender(options);
- applyTheme(document.documentElement.dataset.theme||'light');
  $('#workflow-nav').innerHTML=workflowNav();
  const views={sessions:renderSessions,workspace:renderWorkspace,library:renderLibrary,renal:renderRenal,lrp:()=>renderWorkspace(),discharge:renderDischarge,sources:renderSources,codes:renderCodes};
  $('#main').innerHTML=(!resourceOnly&&['workspace','journal'].includes(page)?workStatusHtml():'')+(!resourceOnly&&page!=='sessions'?renderDrafts():'')+(views[page]||renderWorkspace)();
@@ -45,6 +44,7 @@ function renderLms(){
  const p=state.profile;
  return heading('Pasientoversikt','Fra pasientopplysninger til prioriterte LRP')+
  `<section class="panel"><div class="panelbody formgrid three">${field('Pasientnummer','profile.patientNumber','text','Bruk et fiktivt løpenummer, ikke journal- eller fødselsnummer.',{maxlength:6,inputmode:'numeric'})}${field('Alder (år)','profile.age','decimal')}${field('Kjønn','profile.sex','select','',{options:[['','Ikke valgt'],['female','Kvinne'],['male','Mann']]})}${pregnancyField()}</div></section>`+
+ adverseLookupPanel()+
  panelDetails('Pasientgrunnlag',patientBackground(),'Diagnoser, målinger, symptomer og prøvesvar.')+
  `<details class="panel sectiongap" data-ui-key="reconciliation-sources" ${quickRegistration()?'':'open'}><summary class="panelhead"><h2>Kilder og legemiddelsamstemming</h2>${icon('chevronDown')}</summary><div class="panelbody source-list"><button class="small" data-action="add-source">${icon('plus')}Legg til kilde</button>${sourceRows()}${reporterChoice()}${state.lms.sources?`<div class="notice info">Tidligere kildenotat: ${esc(state.lms.sources)}</div>`:''}</div></details>`+
  `<section class="panel sectiongap"><div class="panelhead"><div><h2>Legemiddelliste</h2><p class="smalltext muted">Registrer preparat, dose og doseringsgrunnlag. Utvidet samstemming viser alle kildene.</p></div><div class="actions"><button data-action="substance-preview">${icon('copy')}Virkestoffliste</button><button data-action="paste-medicines">Lim inn liste</button><button class="primary" data-action="add-med" title="Legg til legemiddel · Shift + L · Mac: ⇧L eller ⌥L (Option + L)" aria-keyshortcuts="Shift+L Alt+L">${icon('plus')}Legg til legemiddel</button></div></div><div data-renal-review-note>${renalReviewNotice()}</div><div data-palliative-review>${palliativeReviewNotice()}</div><div data-bp-notice>${bpNotice()}</div><div data-target-notices>${treatmentTargetNotices()}</div><div data-bmi-notices>${bmiNotices()}</div><div id="med-comparison">${medTable()}</div></section>`+

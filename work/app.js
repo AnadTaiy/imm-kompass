@@ -1,10 +1,5 @@
 'use strict';
 const $=s=>document.querySelector(s);
-function applyTheme(theme){
- document.documentElement.dataset.theme=theme;
- const button=$('#theme-toggle');
- if(button){button.textContent=theme==='dark'?'☀ Lys':'☾ Mørk';button.setAttribute('aria-pressed',String(theme==='dark'));button.setAttribute('aria-label',theme==='dark'?'Bytt til lys modus':'Bytt til mørk modus');}
-}
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const norm=v=>String(v??'').toLocaleLowerCase('nb').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ø/g,'o').replace(/æ/g,'ae');
 const uid=()=>globalThis.crypto?.randomUUID?.()||`${Date.now()}-${Math.random().toString(16).slice(2)}`;
@@ -294,10 +289,6 @@ document.addEventListener('click',async e=>{
  if(a==='jump-work-status'){jumpWorkStatus(t.dataset.kind);return;}
  if(await workflowAction(a,t))return;
  if(sessionAction(a,t))return;
- if(a==='theme'){
-  const theme=document.documentElement.dataset.theme==='dark'?'light':'dark';applyTheme(theme);
-  try{localStorage.setItem('imm-theme-v1',theme);}catch{}
- }
  if(a.startsWith('journal-')){await journalAction(a,t);return;}
  if(a==='route')route(t.dataset.page);
 

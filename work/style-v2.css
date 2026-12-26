@@ -583,3 +583,69 @@ button[data-case-overview][data-signal=review]{background:var(--amber);color:var
 .symptom-screen details{margin-top:8px}
 .symptom-screen summary{cursor:pointer;font-weight:600;color:var(--link);font-size:14px;line-height:1.55}
 .symptom-screen p{margin:4px 0}
+
+/* Fjord is the default palette. Mode and palette are independent. */
+:root[data-theme=fjord]{
+ color-scheme:light;--bg:#edf5f8;--surface:#fff;--input:#fcfeff;--soft:#e6f1f5;
+ --ink:#163447;--muted:#476474;--line:#c2d8e1;--control:#738e9c;
+ --accent:#066773;--accent-text:#fff;--accent-soft:#d6eff0;--link:#075e70;--hover:#e7f5f6;
+ --amber:#fff1d2;--amber-ink:#744303;--red:#a02237;--error-bg:#fff0f2;
+ accent-color:var(--accent)
+}
+:root[data-theme=fjord] .app-header{background:var(--surface)}
+:root[data-theme=fjord] .app-header .brand{color:#163f5b}
+:root[data-theme=fjord] .workflow-nav button.active{color:var(--link);border-bottom-color:var(--accent)}
+.header-inner #theme-toggle{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;white-space:nowrap;font-weight:600}
+#theme-toggle svg{flex:none;overflow:visible;color:var(--link)}
+#theme-toggle .sky,#theme-toggle .disc,#theme-toggle .rays{transform-origin:12px 12px}
+#theme-toggle .sky{transform:rotate(-12deg)}
+#theme-toggle .rays{opacity:0;transform:rotate(-55deg) scale(.45)}
+#theme-toggle .stars{transform-origin:18px 8px}
+[data-theme=dark] #theme-toggle .sky{transform:rotate(0)}
+[data-theme=dark] #theme-toggle .disc{transform:scale(.65)}
+[data-theme=dark] #theme-toggle .eclipse{transform:translate(11px,-11px)}
+[data-theme=dark] #theme-toggle .rays{opacity:1;transform:rotate(0) scale(1)}
+[data-theme=dark] #theme-toggle .stars{opacity:0;transform:scale(.2)}
+@media(prefers-reduced-motion:no-preference){
+ #theme-toggle .sky,#theme-toggle .disc,#theme-toggle .eclipse{transition:transform .44s cubic-bezier(.22,.8,.25,1)}
+ #theme-toggle .rays,#theme-toggle .stars{transition:transform .38s cubic-bezier(.25,.8,.35,1.24),opacity .2s ease}
+ #theme-toggle .stars,[data-theme=dark] #theme-toggle .rays{transition-delay:.12s}
+ [data-theme=dark] #theme-toggle .stars{transition-delay:0s}
+ #theme-toggle svg{transition:color .2s,transform .22s}
+ #theme-toggle:active svg{transform:scale(.84)}
+}
+.palette-picker{display:grid;grid-template-columns:1fr 1fr;gap:5px;padding:5px}
+.palette-picker strong{grid-column:1/-1;padding:0 4px 2px;font-size:13px;color:var(--muted)}
+.tools-popover .palette-picker button{padding:8px 6px;justify-content:center;gap:6px;min-height:40px;line-height:1.4;font-size:13px;white-space:nowrap}
+.palette-picker button::before{content:"";box-sizing:border-box;width:18px;height:18px;border:1px solid #597c87;border-radius:50%;background:linear-gradient(125deg,#066773 50%,#d6eff0 50%)}
+.palette-picker [data-palette-choice=classic]::before{background:linear-gradient(125deg,#465036 50%,#f8f7f3 50%);border-color:#808772}
+.tools-popover .palette-picker button[aria-pressed=true]{background:var(--accent-soft);color:var(--link);border-color:var(--link);font-weight:650}
+#tools-menu .tools-popover{width:min(274px,calc(100vw - 32px));min-width:0;max-height:70vh;max-height:70dvh;overflow:auto}
+@media(max-width:620px){
+ #tools-menu .tools-popover{right:auto;left:0}
+ #reviews-menu .tools-popover{right:0;left:auto}
+ .header-inner .tools>summary{padding-inline:5px;gap:4px}
+ .about-nav #theme-toggle{min-width:82px}
+}
+@media(max-width:365px){#reviews-menu>summary .icon{display:none}}
+
+/* Temporary symptom lookup, with no link to the registration fields. */
+.adverse-lookup .panelbody{display:grid;grid-template-columns:minmax(200px,.8fr) minmax(0,1.25fr);align-items:start;gap:12px 28px}
+.adverse-lookup h2{margin:0 0 5px}
+.adverse-lookup #adverse-hint{margin:0;max-width:42ch;font-size:14px}
+.adverse-query{min-width:0}
+.adverse-query>div{display:flex;align-items:center;gap:7px}
+.adverse-query input{min-width:0;flex:1;font-size:16px}
+.adverse-query input,.adverse-query [data-adverse-clear]{min-height:42px}
+#adverse-options{flex-wrap:wrap}
+#adverse-options:not(:empty){margin-top:8px}
+#adverse-options button{border-radius:20px;min-height:36px;color:var(--link);padding:6px 12px;overflow-wrap:anywhere}
+#adverse-result{grid-column:1/-1;min-width:0}
+#adverse-result:empty{display:none}
+#adverse-result>p,.adverse-lookup .symptom-screen{margin:0}
+@media(max-width:760px){
+ .adverse-lookup .panelbody{grid-template-columns:minmax(0,1fr)}
+ #adverse-options button{min-height:40px}
+}
+@media(max-width:420px){#adverse-options{gap:5px}#adverse-options button{font-size:12px;padding-inline:7px}}
+@media print{.adverse-lookup{display:none}}

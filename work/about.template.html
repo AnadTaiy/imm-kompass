@@ -8,7 +8,7 @@
 <meta name="description" content="Om IMM Kompass og Mohanad Taiy: et selvstendig studentprosjekt for systematisk læring i klinisk farmasi.">
 <link rel="canonical" href="https://anadtaiy.github.io/imm-kompass/om-meg.html">
 <!--FAVICON-->
-<script>try{document.documentElement.dataset.theme=localStorage.getItem('imm-theme-v1')||'light';}catch{}</script>
+<script>/*THEME*/</script>
 <link rel="stylesheet" href="/*STYLE*/">
 <style>
 .about-page{max-width:780px;margin:0 auto;padding:48px 28px 32px;min-height:0}.about-nav{max-width:1080px}.about-nav .brand{text-decoration:none;color:var(--ink);display:flex;align-items:center;gap:12px}.about-copy h1{font-size:clamp(30px,4vw,40px);margin:0 0 24px}.about-copy h2{font-size:28px;margin:0 0 16px}.about-copy p{font-size:16px;line-height:1.7;margin:0 0 18px}.about-copy .about-kicker{font-size:12px;line-height:1.5;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}.about-person{border-top:1px solid var(--line);margin-top:36px;padding-top:32px;display:grid;grid-template-columns:96px minmax(0,1fr);gap:26px;align-items:start}.about-portrait{display:block;width:96px;height:auto;border-radius:10px;border:1px solid var(--line)}.about-copy .about-credit{font-size:13px;color:var(--muted);margin:20px 0 0}.about-storage{margin:22px 0;color:var(--muted);font-size:13px}.about-storage summary{cursor:pointer;color:var(--ink)}.about-storage p{font-size:13px;margin:10px 0 0}.about-copy .button{margin-top:4px}.about-footer{text-align:center;color:var(--muted);font-size:12px;padding:24px;border-top:1px solid var(--line);margin-top:28px}.about-nav #theme-toggle{min-width:86px}
@@ -18,7 +18,7 @@
 </head>
 <body>
 <a href="#about-main" class="screenreader">Gå til hovedinnhold</a>
-<header class="app-header"><div class="header-inner about-nav"><a class="brand" href="./" aria-label="IMM Kompass – til start"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m16 8-2 6-6 2 2-6z"/></svg>IMM Kompass</a><button id="theme-toggle" type="button" aria-pressed="false">Mørk modus</button></div></header>
+<header class="app-header"><div class="header-inner about-nav"><a class="brand" href="./" aria-label="IMM Kompass – til start"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m16 8-2 6-6 2 2-6z"/></svg>IMM Kompass</a><button id="theme-toggle" type="button" aria-label="Bytt til mørk modus">Mørk</button></div></header>
 <main id="about-main" class="about-page">
 <article class="about-copy">
 <section aria-labelledby="about-tool-title">
@@ -39,10 +39,5 @@
 </article>
 </main>
 <footer class="about-footer"><a href="./om-meg.html" aria-current="page">Mohanad Taiy</a> · 2026</footer>
-<script>
-const themeButton=document.getElementById('theme-toggle');
-function showTheme(){const dark=document.documentElement.dataset.theme==='dark';themeButton.textContent=dark?'Lys modus':'Mørk modus';themeButton.setAttribute('aria-pressed',String(dark));themeButton.setAttribute('aria-label',dark?'Bytt til lys modus':'Bytt til mørk modus');}
-themeButton.addEventListener('click',()=>{const theme=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=theme;try{localStorage.setItem('imm-theme-v1',theme);}catch{}showTheme();});showTheme();
-</script>
 </body>
 </html>
