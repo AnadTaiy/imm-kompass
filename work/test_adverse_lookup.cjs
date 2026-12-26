@@ -19,6 +19,10 @@ assert(end>0);
 run(app.slice(0,end));
 context.IMMDose=context.window.IMMDose;
 const view=q=>run('adverseLookupView('+JSON.stringify(q)+')');
+const clean=JSON.parse(run('JSON.stringify(blank())'));
+for(const key of ['meds','lrps','diagnosisList'])assert.deepEqual(clean[key],[]);
+for(const key of ['age','patientNumber','symptoms','weight','height'])assert(!clean.profile[key]);
+assert.equal(view('').suggest,'');
 run("state=blank();state.profile.symptoms='Hoste'");
 assert.match(view('Kvalme').result,/Legg til et legemiddel/);
 assert.doesNotMatch(run('adverseLookupPanel()'),/data-bind=|data-entry-input|data-action=|Hoste/);
@@ -127,3 +131,24 @@ assert.equal(matches('kvalme','',false).rows.length,0);
 assert.equal(matches('kvalme').rows.length,170);
 assert.equal(run("spcResultHtml('<img src=x>','',true,0)").includes('<img'),false);
 console.log('PASS: 228 EMA documents, exact page links, list boundaries, complete pointer validation and no clinical imports.');
+const detail=(title,term)=>{
+ const {d,pages}=matches(term,title).rows.find(r=>r.d.title===title);
+ context.row={d,pages,term};
+ return run('spcExtract(row.d,row.pages,row.term)');
+};
+assert.match(detail('Veklury','kvalme'),/Vanlige.*Tabell 7.*Side 7/);
+assert.match(detail('Veklury','sinusbradykardi'),/Ikke kjent.*etter markedsføring/);
+assert.match(detail('Xydalba','kvalme'),/Vanlige.*Tabell 1.*Side 6/);
+assert.match(detail('Xydalba','svimmelhet'),/Mindre vanlige/);
+assert.match(detail('Obizur','anamnestisk reaksjon'),/Svært vanlige/);
+assert.match(detail('Obizur','kvalme'),/uten egen frekvens.*overfølsomhet/);
+assert.doesNotMatch(detail('Obizur','hodepine'),/Ikke kjent|vanlige/i);
+assert.equal(detail('Xydalba','ototoksisitet'),'');
+detail('Veklury','kvalme');
+for(const patch of ["{...row.d,sha256:'0'.repeat(64)}","{...row.d,ema:'1'}","{...row.d,slug:'x'}","{...row.d,linkOnly:true}"]){
+ assert.equal(run("spcExtract("+patch+",row.pages,row.term)"),'');
+}
+assert.equal(run("spcExtract(row.d,[8],row.term)"),'');
+assert.equal(run("spcExtract(row.d,row.pages,'kvalme hodepine')"),'');
+assert.equal(run("DATA.adverseChecks={[row.d.sha256]:'changed'};spcExtract(row.d,row.pages,row.term)"),'');
+console.log('PASS: empty new review, exact table rows, qualifiers, negative controls and edition locks.');

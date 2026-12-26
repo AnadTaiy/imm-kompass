@@ -277,7 +277,7 @@ function adverseScreenHtml(items,lookup=false){
   ${reactionGroups(r.selected,found)}
   ${withdrawal.length?'<h4 class="reaction-withdrawal">Ved seponering</h4>'+reactionGroups(r.selected,withdrawal):''}
   ${unresolved.length?'<details><summary>Usikre ordtreff · '+unresolved.length+'</summary><p class="smalltext">Frekvens ikke fastslått. Ordet kan gjelde andre situasjoner enn vanlig bruk.</p>'+reactionGroups(r.selected,unresolved,true)+'</details>':''}
-  ${otherGroup('Mangler grunnlag for søk',missing)}
+  ${otherGroup(lookup?'Mangler grunnlag for søk i de 44 kildeutvalgene':'Mangler grunnlag for søk',missing)}
   ${otherGroup(DATA.adverseIndex?.unavailable?'Ingen treff i undersøkt kilde':'Ingen treff i utvalget',negative)}
   ${manual}
   <details><summary>Om frekvens og videre vurdering</summary><p>«Ikke kjent» er kildens frekvenskategori. Ved ulike frekvenser må du avklare hvilken gruppe som gjelder. Hyppigheten gjelder den angitte gruppen i preparatomtalen. Den sier ikke hvor sannsynlig det er at legemidlet forklarer symptomet hos denne personen.</p>
@@ -337,7 +337,8 @@ function refreshAdverseLookup(panel,offset=0){
  const options=panel.querySelector('#adverse-options');
  if(options.innerHTML!==suggest)options.innerHTML=suggest;
  const refs=spcResultHtml(input.value,filter.value,all,offset);
- panel.querySelector('#adverse-result').innerHTML=refs+result;
+ const extra=refs&&result.startsWith('<p class="smalltext muted">')?'':result;
+ panel.querySelector('#adverse-result').innerHTML=refs+extra;
 }
 document.addEventListener('input',e=>{
  if(e.target.matches?.('[data-adverse-query],[data-spc-name]'))refreshAdverseLookup(e.target.closest('[data-adverse-lookup]'));

@@ -26,7 +26,7 @@ document.addEventListener('focusin',e=>{
 const spcSuggestions='Anafylaksi Allergi Urtikaria Utslett Kvalme Angioødem Erytem Hudutslett Hodepine Hypotensjon Hypertensjon Takykardi Bradykardi Dyspné Pruritus Myalgi Artralgi Pyreksi Feber Anemi Nøytropeni Leukopeni Trombocytopeni Pneumoni Parestesi Hypoglykemi Hyperglykemi Infeksjon Synkope Somnolens Døsighet Diaré Legemiddelreaksjon Palpitasjoner Alopesi Alopeci Allergisk Skjelving Tremor Obstipasjon Oppkast Insomni Fatigue Ødem Blødning Leverskade Svimmelhet Arytmi Nyresvikt Ubehag Rødme Magesmerter Muskelkramper Kramper Dysgeusi Hjertebank Munntørrhet Hodeubehag Hjertesvikt Epistakse Trøtthet Smerter Hypokalemi Hyperkalemi Forvirring Angst Depresjon Forstoppelse Betennelse Fotosensitivitet Tinnitus Svette Asteni Dyspepsi Svakhet Synsforstyrrelser Trombose Pankreatitt Hypersensitivitet Hypoksi Bronkospasme'.split(' ');
 let spcNames;
 function spcSuggest(term){
- if(!term)return ['Kvalme','Svimmelhet','Hodepine'];
+ if(!term)return [];
  if(!spcNames)spcNames=Array.from(new Set([...PATIENT_SYMPTOMS.map(x=>x.split('|')[0]),...spcSuggestions]),name=>[name,norm(name)]);
  const key=norm(term.trim());
  const prefixes=[],lower=term.toLocaleLowerCase('nb-NO');
@@ -36,6 +36,50 @@ function spcSuggest(term){
  }
  const aliases=key.length<2?[]:patientEntryMatches('symptoms',key);
  return [...new Set([...prefixes,...aliases])].slice(0,5);
+}
+
+// Small, edition-bound extracts for navigating the source. A match in prose
+// or on another page cannot inherit a frequency from a table.
+const spcTables={
+ cd8659bbbead118800d7c4fed188ae5bc8433e414a73865c1abc1007419b9a70:{
+  ema:'48229',slug:'veklury-epar-product-information',page:7,table:'Tabell 7',
+  groups:[
+   ['Svært vanlige','forhøyede transaminaser|forlenget protrombintid'],
+   ['Vanlige','hodepine|kvalme|utslett'],
+   ['Sjeldne','overfølsomhet|infusjonsrelatert reaksjon'],
+   ['Ikke kjent','anafylaktisk reaksjon|anafylaktisk sjokk'],
+   ['Ikke kjent','sinusbradykardi','Rapportert etter markedsføring. Normaliseres vanligvis innen fire dager etter siste administrasjon av remdesivir uten ytterligere tiltak.']
+  ]
+ },
+ a67bfecb8485173af47f382423fb0cb70bbe7ff304c13f7abfe60f24dbe63043:{
+  ema:'37515',slug:'obizur-epar-product-information',page:7,table:'Bivirkningstabell',
+  groups:[
+   ['Svært vanlige','anamnestisk reaksjon','Grunnlaget er 29 vurderbare pasienter med ervervet hemofili. Se også side 6.'],
+   ['Vanlige','positiv test for hemmende antistoffer mot svinefaktor viii','Ervervet hemofili. Se også punkt 4.4 og grunnlaget på side 6.']
+  ],
+  prose:['kvalme','hodepine','urtikaria','hypotensjon','takykardi','uro','brekninger','frysninger','hetetokter']
+ },
+ '2cd2eb43a721532a137de916e674d839dde5c66f9305970f5ff2f0bdf69a84e2':{
+  ema:'22575',slug:'xydalba-epar-product-information',page:6,table:'Tabell 1',
+  groups:[
+   ['Vanlige','hodepine|kvalme|diaré'],
+   ['Mindre vanlige','nedsatt matlyst|søvnløshet|dysgeusi|svimmelhet|hoste|obstipasjon|oppkast|pruritus|urtikaria|utslett'],
+   ['Sjeldne','bronkospasme|anafylaktiske reaksjoner']
+  ]
+ }
+};
+function spcExtract(d,pages,term){
+ const source=spcTables[d.sha256];
+ if(!source||source.ema!==d.ema||source.slug!==d.slug||d.linkOnly||DATA.adverseChecks?.[d.sha256]==='changed')return '';
+ const key=term.trim().normalize('NFC').toLowerCase();
+ if(source.prose?.includes(key)&&pages.includes(6)){
+  return '<div class="spc-context"><b>Omtale uten egen frekvens</b> · Side 6<p>Mulig symptom ved overfølsomhet eller allergisk reaksjon. Reaksjonen kan utvikle seg til alvorlig anafylaksi med sjokk. Se også punkt 4.4.</p></div>';
+ }
+ if(!pages.includes(source.page))return '';
+ const group=source.groups.find(([,words])=>words.split('|').includes(key));
+ if(!group)return '';
+ const [label,,note]=group;
+ return '<div class="spc-context"><b>'+esc(label)+'</b> · '+source.table+' · Side '+source.page+(note?'<p>'+esc(note)+'</p>':'')+'</div>';
 }
 
 const spcPageSize=8;
@@ -106,11 +150,12 @@ function spcResultHtml(value,filter,all,offset){
  const count=(query?rows.length+' av ':'')+total+' '+unit;
  const hint=!total?'Ingen dokumenter med dette navnet eller nummeret.':
   !query?'Åpne punkt 4.8 i den norske preparatomtalen hos EMA.':
-  'Kontroller sammenhengen i originalen. Manglende treff utelukker ingen bivirkning.';
+  'Frekvens vises bare for utvalgte tabellrader. Ordtreff alene sier ingenting om årsak. Kontroller originalen. Manglende treff utelukker ingen bivirkning.';
  const body=rows.slice(start,end).map(({d,pages,name})=>{
   const url=spcOriginal(d);
   const links=pages.map(page=>external(url+'#page='+page,'Side '+page+' ↗')).join('');
-  return `<li><div><strong>${esc(name)}</strong><span>EMA ${esc(d.ema)} · Norsk PDF</span></div><div class="spc-pages">${links}</div></li>`;
+  const detail=query?spcExtract(d,pages,query):'';
+  return `<li><div><strong>${esc(name)}</strong><span>EMA ${esc(d.ema)} · Norsk PDF</span>${detail}</div><div class="spc-pages">${links}</div></li>`;
  }).join('');
  const pager=rows.length>spcPageSize?`<div class="spc-pager"><button type="button" data-spc-offset="${start-spcPageSize}" ${start?'':'disabled'}>Forrige</button><span>${start+1}–${end} av ${rows.length}</span><button type="button" data-spc-offset="${end}" ${end<rows.length?'':'disabled'}>Neste</button></div>`:'';
  return `<section class="spc-refs" aria-label="Sidetreff i preparatomtaler">

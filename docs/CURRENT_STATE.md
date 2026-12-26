@@ -1,3 +1,7 @@
+# Bivirkningssøk i pasientoversikten · 26.12.2026
+
+Varselet om utprøving står. Utvalgte frekvensrader er knyttet til eksakt PDF og side for Veklury, Obizur og Xydalba. Omtale ved overfølsomhet i Obizur får ingen egen frekvens. Søket åpner tomt. De åtte kalibreringsprofilene for nyrefunksjon finnes nå bare i kalkulatortesten. Bygget tester at nye gjennomganger er tomme og avviser uvedkommende filer og kjente testmarkører. Neste arbeid gjelder flere dokumenthenvisninger, oppdatering av versjoner og arbeidsflyten til LRP. Se [kildegrunnlag](../work/adverse-sources.md).
+
 # Utprøving av bivirkningssøk i pasientoversikten · 26.12.2026
 
 Bruk samme app og samme pasientoversikt for videre utvikling. Varselet øverst gjelder bivirkningssøket. Søkeforslagene er lokale. Dokumentindeksen hentes ved første bruk. De 44 eksisterende kildeutvalgene er uendret. I tillegg er 228 norske EMA-dokumenter søkbare på ord og sidenummer i punkt 4.8. Treff dokumenterer bare tekstforekomst. Indeksen tilordner ingen frekvens og registrerer ingen symptomer. Ved kontroll mot den publiserte katalogen med 8 970 legemidler hadde alle 228 en samsvarende katalogoppføring og lenke. Senere avvik i FEST lar dokumentet stå i dokumentlisten uten kobling til pasientens liste. Se [kildegrunnlag](../work/adverse-sources.md).

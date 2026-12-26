@@ -99,3 +99,13 @@ Utgangspunktet er én avgrensning av 4.8 per dokument. De lagrede fysiske linjen
 «Alle SPC-er» viser dokumentutvalget uavhengig av legemiddellisten. «I listen» krever voksen alder og samsvar med den aktive katalogens FEST-ID, adresse, navn, form, ATC og virkestoffer. Katalogen fra nettbygget 26.12.2026 ga samsvar på alle 228 oppføringer, inkludert Ebvallo, Fingolimod Mylan og det presiserte FEST-navnet for Peyona. En eldre katalog uten disse oppføringene eller med avvikende navn gir ingen kobling for det berørte produktet. Lenken viser til dokumentet fra FEST. Den beviser ingen kobling mellom et ord og en bestemt formulering eller pasient. Ingen av sidehenvisningene går til kliniske regler, journal eller frekvenskategorier.
 
 Ved oppdatering må endrede dokumenter og lenker kontrolleres på nytt. Kontroller kildeutgavene og sidehenvisningene før ny kontrollsum i `build_site.py`. Kjør ordinært bygg, `node work/test_adverse_lookup.cjs` og nettleserkontroll av lenker og varsel. Den vanlige FEST-synken oppdaterer ikke sideindeksen.
+
+## Tre preparater i dokumentoppslaget · 26.12.2026
+
+Norske EMA-originaler, kontroll av rader, kolonner og forbehold mot det sidebaserte oppslaget. Funksjonen spcExtract låser hvert utvalg til full SHA-256, dokumentnummer, adresse, kildeord og tabellside. Tabellens kategori sier ingenting om årsak hos en enkeltperson. Indeksen inneholder sidehenvisninger og gjengir ikke hele avsnittet.
+
+- [Veklury 100 mg](https://www.ema.europa.eu/no/documents/product-information/veklury-epar-product-information_no.pdf#page=7) har tabell 7 på side 7, med fotnote ved sinusbradykardi. Prosentandel for kvalme ved covid-19 overføres ikke til andre grupper.
+- [Obizur 500 E](https://www.ema.europa.eu/no/documents/product-information/obizur-epar-product-information_no.pdf#page=6) omtaler symptomer ved overfølsomhet på side 6. Bare tabellen på side 7 gir de to kategoriene i utvalget, ved ervervet hemofili.
+- [Xydalba 500 mg](https://www.ema.europa.eu/no/documents/product-information/xydalba-epar-product-information_no.pdf#page=6) har tabell 1 på side 6. Prosenter fra studiene på side 5 er utelatt. Klasseomtale gir ingen kategori.
+
+Teknisk kontroll er ikke faglig godkjenning. Dokumentene kan endres på samme adresse. Ved endring må tabellrad, gruppe, forbehold og fotnote kontrolleres på nytt.

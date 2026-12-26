@@ -55,7 +55,81 @@ equal(Math.round(c.crcl(80,'male',120/88.4,60)),37,'NHS published CG example');
 equal(c.crcl(50,'male',1,80),100,'CG hand worked');
 equal(c.crcl(50,'female',1,80),85,'CG female hand worked');
 for(const bad of ['',null,undefined,'<1','-1','NaN','Infinity','1e5']){assert.equal(c.number(bad),null);count++;}
-const cases=JSON.parse(fs.readFileSync(__dirname+'/data.json','utf8')).calibration;
+// Synthetic calibration cases belong only to the calculator tests.
+const cases=[
+  {
+    "id": "A",
+    "age": "81",
+    "sex": "female",
+    "creatinine": "105",
+    "cystatin": "1.5",
+    "weight": "55",
+    "height": "165"
+  },
+  {
+    "id": "B",
+    "age": "80",
+    "sex": "male",
+    "creatinine": "120",
+    "cystatin": "1.8",
+    "weight": "60",
+    "height": "175"
+  },
+  {
+    "id": "C",
+    "age": "55",
+    "sex": "male",
+    "creatinine": "88.4",
+    "cystatin": "0.8",
+    "weight": "80",
+    "height": "180"
+  },
+  {
+    "id": "D",
+    "age": "35",
+    "sex": "female",
+    "creatinine": "53.04",
+    "cystatin": "0.7",
+    "weight": "60",
+    "height": "165"
+  },
+  {
+    "id": "E",
+    "age": "70",
+    "sex": "female",
+    "creatinine": "176.8",
+    "cystatin": "2.5",
+    "weight": "75",
+    "height": "160"
+  },
+  {
+    "id": "F",
+    "age": "27",
+    "sex": "male",
+    "creatinine": "79.56",
+    "cystatin": "0.8",
+    "weight": "90",
+    "height": "185"
+  },
+  {
+    "id": "G",
+    "age": "27",
+    "sex": "female",
+    "creatinine": "61.88",
+    "cystatin": "0.8",
+    "weight": "65",
+    "height": "170"
+  },
+  {
+    "id": "H",
+    "age": "65",
+    "sex": "male",
+    "creatinine": "265.2",
+    "cystatin": "3",
+    "weight": "120",
+    "height": "175"
+  }
+];
 const outputs=cases.map(t=>({input:t,...c.evaluate({...base,...t})}));
 fs.writeFileSync(__dirname+'/calibration_results.json',JSON.stringify(outputs,null,2));
 console.log(`PASS: ${count} assertions; 16 published cases / 48 outcomes, 450 independent Decimal cases / 1800 outcomes, unit conversions and invalid-state checks.`);

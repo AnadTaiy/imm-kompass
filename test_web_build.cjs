@@ -61,3 +61,23 @@ for (const key of ['meds', 'diagnoses', 'interactions']) {
 const panel = {innerHTML: ''};
 assert.throws(() => vm.runInNewContext(guard, {document: {getElementById: () => panel}}), /IMM catalog incomplete/);
 console.log(`Published catalog verified: ${actual.meds.length} medicines, ${actual.diagnoses.length} diagnoses, ${actual.interactions.length} interactions; ${scripts.length} scripts under 1.5 MB.`);
+
+// Uploads include unreferenced files. Reject stale assets, fixtures and extra
+// files, and check the standalone export as well.
+const publishable=new Set(['.nojekyll','index.html','om-meg.html','sitemap.xml','version.json','assets/mohanad.png',
+ ...['pdf-lib','fontkit','export-font'].map(s=>'assets/'+s+'-LICENSE.txt'),
+ ...html.match(/assets\/[a-z0-9-]+-[a-f0-9]{20}\.(?:js|css|ttf|gz)/g)]);
+const deployed=fs.readdirSync(site,{recursive:true,withFileTypes:true}).filter(f=>!f.isDirectory())
+ .map(f=>path.relative(site,path.join(f.parentPath,f.name)).split(path.sep).join('/'));
+assert.deepEqual(new Set(deployed),publishable,'Only current app assets belong in the published directory');
+const fixtures=/\b(?:(?:demo|test|eksempel|fiktiv)[- ]?(?:pasient|preparat|medisin|person|gjennomgang)|(?:Ola|Kari) Nordmann|fixtureMed|test27|fiction\d+|example\.invalid|Fiktiv feil form|Fiktiv tablett|Uspesifisert fiktivtilstand|FIKTIV TEST|Gammelt fiktivt notat)\b/iu;
+for(const file of [...deployed,'../outputs/index.html']){
+ if(!/\.(?:js|css|html|json)$/i.test(file))continue;
+ const text=fs.readFileSync(path.join(site,file),'utf8');
+ assert(!/"calibration"\s*:/.test(text)&&!fixtures.test(text),'Unexpected fixture in '+file);
+}
+for(const key of ['calibration','patients','reviews','state','fixtures','demo','adverseIndex']){
+ assert(!vm.runInContext('Object.hasOwn(DATA,'+JSON.stringify(key)+')',context),'Unexpected public data field '+key);
+}
+require('./work/test_adverse_lookup.cjs');
+console.log('PASS: current assets only, no test scenarios, empty new review.');
