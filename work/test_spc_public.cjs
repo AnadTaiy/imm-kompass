@@ -68,6 +68,7 @@ assert.deepEqual(new Set(onDisk.map(name => 'assets/' + name)), files, 'Stale SP
 const expected = new Map(), urls = new Set(), blocked = new Set();
 const tables = JSON.parse(read('work/spc-rows.json'));
 const exclusions = new Map(Object.entries(JSON.parse(read('work/spc-unavailable.json'))));
+const reported = new Map(Object.entries(JSON.parse(read('work/spc-reported.json'))));
 const bound = new Set();
 let rowCount = 0;
 const conflicts = JSON.parse(read('work/spc-conflicts.json'));
@@ -166,7 +167,7 @@ for (const file of ['spc-pages.json', 'spc-ema.json.gz', 'spc-dmp.json.gz']) {
             assert(!d.bindings&&!table.lines&&!table.sections&&!table.pairedPages);
             assert(!Array.isArray(table.note));
             const pages=new Set(table.rows.map(row=>String(row[1])));
-            assert(pages.size>1);
+            assert(pages.size>=1);
             assert.deepEqual(new Set(Object.keys(table.note)),pages);
             const labels=Object.values(table.note).map(text=>text.trim());
             assert(labels.every(Boolean)&&new Set(labels).size===pages.size);
@@ -221,6 +222,20 @@ for (const file of ['spc-pages.json', 'spc-ema.json.gz', 'spc-dmp.json.gz']) {
         }
       }
     }
+    const observed=reported.get(d.sha256);
+    if(observed?.origin===url){
+      reported.delete(d.sha256);
+      assert(!table&&!d.manualNote&&observed.lookupOnly===true&&observed.note.trim());
+      assert(['trial','summary'].includes(observed.kind));
+      for(const [term,rates] of Object.entries(observed.values)){
+        assert.deepEqual(source.words[term].filter(([j])=>i===j).map(([,p])=>p),[observed.page]);
+        assert.equal(rates.length,observed.kind==='trial'?2:1);
+        for(const value of rates)assert.match(value,/^(?:[0-9]|[1-9][0-9]),[0-9] %$/);
+      }
+      if(!built.linkOnly){
+        target.reported={...observed,edition:d.sha256,date:built.checked>observed.date?built.checked:observed.date};
+      }
+    }
     assert.deepEqual(built, target, url);
   }
   for (const [term, refs] of Object.entries(source.words)) {
@@ -238,6 +253,7 @@ for (const file of ['spc-pages.json', 'spc-ema.json.gz', 'spc-dmp.json.gz']) {
 }
 assert.equal(exclusions.size,0);
 assert.equal(bound.size,Object.values(tables).reduce((n,t)=>n+Object.keys(t.urls).length,0));
+assert.equal(reported.size,0);
 assert.equal(docs.length, offset);
 assert.equal(manual.size,19);
 assert.equal(replaced.size,14);

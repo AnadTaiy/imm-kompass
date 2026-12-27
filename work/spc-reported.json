@@ -1,0 +1,75 @@
+{
+ "22279cf98e23077e25a73c3208f54a7876b77755a8c5bc594ce10df63854cdc8": {
+  "date": "2026-12-13",
+  "kind": "trial",
+  "lookupOnly": true,
+  "note": "Asacol 800 mg enterotabletter. Én 10-ukers studie ved mild til moderat aktiv ulcerøs kolitt. Tabellen sammenligner 140 pasienter som fikk Asacol med 141 som fikk placebo.",
+  "origin": "https://produktinformasjon.legemiddelsok.no/preparatomtaler/2001-11015.pdf",
+  "page": 5,
+  "values": {
+   "hematuri": [
+    "2,9 %",
+    "2,1 %"
+   ],
+   "hemoroider": [
+    "1,4 %",
+    "0,0 %"
+   ],
+   "hyperbilirubinemi": [
+    "1,4 %",
+    "1,4 %"
+   ],
+   "ketonuri": [
+    "2,1 %",
+    "0,7 %"
+   ],
+   "leukocytose": [
+    "1,4 %",
+    "0,0 %"
+   ],
+   "makrocytose": [
+    "1,4 %",
+    "0,0 %"
+   ],
+   "monocytopeni": [
+    "1,4 %",
+    "2,8 %"
+   ]
+  }
+ },
+ "43b11eee5d423662c0903b455d4f70e8d40dcdf8ae4e86da0b90251c5bb898e5": {
+  "date": "2026-12-24",
+  "kind": "summary",
+  "lookupOnly": true,
+  "note": "Rapportert hos pasienter som fikk Bevespi Aerosphere. I tabell 1 er hodepine og muskelspasmer knyttet til formoterol i fotnote 1 på side 7.",
+  "origin": "https://www.ema.europa.eu/no/documents/product-information/bevespi-aerosphere-epar-product-information_no.pdf",
+  "page": 6,
+  "values": {
+   "hodepine": [
+    "1,9 %"
+   ],
+   "kvalme": [
+    "1,4 %"
+   ],
+   "muskelspasmer": [
+    "1,4 %"
+   ],
+   "svimmelhet": [
+    "1,3 %"
+   ]
+  }
+ },
+ "ac263fbf05a40046d24f2519d8403eb7fda8980fb41c6aa6f85fc9e052b67ede": {
+  "date": "2026-12-18",
+  "kind": "summary",
+  "lookupOnly": true,
+  "note": "Alyftrek. Gjelder personer med cystisk fibrose fra 12 år som fikk Alyftrek. Sammendraget gir ingen egen andel per styrke. Tabell 3 omfatter flere behandlinger.",
+  "origin": "https://www.ema.europa.eu/no/documents/product-information/alyftrek-epar-product-information_no.pdf",
+  "page": 9,
+  "values": {
+   "hodepine": [
+    "15,8 %"
+   ]
+  }
+ }
+}

@@ -6,7 +6,7 @@ import unittest
 from unittest.mock import patch
 
 import spc_versions as versions
-from spc_public import attach_tables, catalog_review, validate_rows
+from spc_public import attach_reported, attach_tables, catalog_review, validate_rows
 
 URL = 'https://www.ema.europa.eu/no/documents/product-information/fixture_no.pdf'
 HASH = 'a' * 64
@@ -138,6 +138,33 @@ class VersionChecks(unittest.TestCase):
         for patch in [dict(bindings=[['id',2,6,1]]),dict(sha256='7'*64)]:
             with self.assertRaises(ValueError):
                 attach(source={**doc,**patch})
+
+    def test_reported_proportions_need_exact_context_and_comparator(self):
+        doc = dict(url=URL,sha256=HASH,page=5,last=8)
+        source = dict(origin=URL, date=ROW['date'], page=5, lookupOnly=True, kind='trial',
+                      note='Asacol 800 mg og placebo', values={'hematuri':['2,9 %','2,1 %']})
+        def attach(pages=(5,), d=doc, **patch):
+            out = d.copy()
+            attach_reported([out], {'hematuri':pages}, {HASH:{**source, **patch}})
+            return out
+        ok = attach()
+        self.assertNotIn('table',ok)
+        self.assertEqual(ok['reported']['edition'],HASH)
+        self.assertEqual(ok['reported']['values'],source['values'])
+        self.assertNotIn('reported',attach(d={**doc,'linkOnly':True}))
+        self.assertNotIn('reported',attach(d={**doc,'changed':True}))
+        for patch in [dict(lookupOnly=False), dict(note=' '), dict(kind='summary'), dict(kind='unknown'),
+                      dict(page=6), dict(values={}), dict(values={'hematuri':['2,9 %']}),
+                      dict(values={'hematuri':['Vanlige','2,1 %']}), dict(values={'hematuri':['110,4 %','0,1 %']})]:
+            with self.assertRaises(ValueError):
+                attach(**patch)
+        for pages in [[], [6], [5,6]]:
+            with self.assertRaises(ValueError):
+                attach(pages=pages)
+        for change in [dict(sha256='b'*64), dict(manualNote='1'), dict(table={'rows':[]}),
+                       dict(bindings=[['id',5,7,1]])]:
+            with self.assertRaises(ValueError):
+                attach(d={**doc,**change})
 
     def test_treatment_must_match_the_only_page_of_the_term(self):
         doc = dict(url=URL, sha256=HASH, page=12, last=29)

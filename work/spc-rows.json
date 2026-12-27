@@ -18427,6 +18427,23 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/10-8046.pdf": "2026-12-13"
   }
  },
+ "8a0ad8f1e2361907519a7353ef9df69d548002f89ebe198b0c7328590043a253": {
+  "lookupOnly": true,
+  "note": {
+   "4": "Kliniske studier av montelukast. Her vises bare kolonnen for pasienter fra 6 til 14 år (5 mg tyggetabletter). Rapportert hyppigere enn med placebo."
+  },
+  "rows": [
+   [
+    "hodepine",
+    4,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/07-4672.pdf": "2026-12-13"
+  }
+ },
  "8a1f0ba6a684da6c3f75565f41105bd84e382f40cba7b5f285fb8b25cf028286": {
   "lines": [
    "døsighet",
@@ -21993,6 +22010,23 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13674.pdf": "2026-12-13"
   }
  },
+ "a55ba607f3205f8bb62625be88c6ef3e986e29e64c7244742f6e2be6c65b307a": {
+  "lookupOnly": true,
+  "note": {
+   "4": "Kliniske studier av montelukast. Her vises bare kolonnen for pasienter fra 15 år (10 mg filmdrasjerte tabletter). Rapportert hyppigere enn med placebo."
+  },
+  "rows": [
+   [
+    "hodepine",
+    4,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1997-01192.pdf": "2026-12-25"
+  }
+ },
  "a58246d5e154b8243b03b9cc9e43094e1fa3fecb211a4c903aa4d35b6b5b638f": {
   "note": "Kilden knytter bivirkningene til dose og individuell følsomhet.",
   "rows": [
@@ -23605,6 +23639,23 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/07-5055.pdf": "2026-12-19"
+  }
+ },
+ "b28901708dfc1718c39b9c2e77a6dd301bdde83717943d85df0516583f4e6fa9": {
+  "lookupOnly": true,
+  "note": {
+   "4": "Kliniske studier av montelukast. Her vises bare kolonnen for pasienter fra 15 år (10 mg filmdrasjerte tabletter). Rapportert hyppigere enn med placebo."
+  },
+  "rows": [
+   [
+    "hodepine",
+    4,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/07-4673.pdf": "2026-12-13"
   }
  },
  "b29c1ec747be1eb5416abbfa651bad7329df20f7634a9195e274ea9673963387": {
@@ -25241,6 +25292,23 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/19-13003.pdf": "2026-12-13"
+  }
+ },
+ "bc6cf3b997fd2c9f556f031e73cf136c3de9bf4689504c61456e7417ee6bffeb": {
+  "lookupOnly": true,
+  "note": {
+   "5": "Fluarix Tetra. Kliniske studier, per dose. Samme kategori hos voksne fra 18 år og barn fra 6 til under 18 år. For de to yngre gruppene fra 6 måneder til under 6 år står det N/A, forklart som «Ikke undersøkt i denne aldersgruppen» på side 6."
+  },
+  "rows": [
+   [
+    "artralgi",
+    5,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/18-12139.pdf": "2026-12-13"
   }
  },
  "bc854db0916eeaf8f83239981f1c4e928c5cd3f9e8b3c5411ce0b09ed0e4674c": {
@@ -34466,6 +34534,23 @@
   ],
   "urls": {
    "https://www.ema.europa.eu/no/documents/product-information/efmody-epar-product-information_no.pdf": "2026-12-19"
+  }
+ },
+ "fda8242ff694e69cf776e2a95dfc6b788c55b81ca2dea650db46494db28879c6": {
+  "lookupOnly": true,
+  "note": {
+   "5": "Kliniske studier av montelukast. Her vises bare kolonnen for pasienter fra 6 til 14 år (5 mg tyggetabletter). Rapportert hyppigere enn med placebo. Frekvensen står på side 4."
+  },
+  "rows": [
+   [
+    "hodepine",
+    5,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1997-01193.pdf": "2026-12-13"
   }
  },
  "fdb543105450e69ebf0a81a38ed00a1d02b9d21ac03199bc322bbcc6699c6faa": {

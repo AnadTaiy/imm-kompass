@@ -87,10 +87,23 @@ const spcTables={
 // Literal categories describe the matching source statement. Search aliases,
 // other pages and old or changed editions receive no category.
 function spcTableRow(d,pages,key,all=false){
- const t=d.table;
+ const t=d.table||d.reported;
  if(d.manualNote||!t||(t.lookupOnly&&all!==true)||d.linkOnly||d.changed||t.edition!==d.sha256||!t.origin||t.origin!==spcOriginal(d)||
     !adverseFresh(t.date)||DATA.spcBlocked?.includes(d.sha256)||
     (Object.hasOwn(DATA.adverseChecks||{},d.sha256)&&DATA.adverseChecks[d.sha256]!=='verified'))return '';
+ if(d.reported){
+  if(d.table||all!==true||t.lookupOnly!==true||pages.length!==1||pages[0]!==t.page||
+     !Number.isInteger(t.page)||!(t.page>=d.page&&t.page<=d.last)||
+     d.bindings?.some(([,lo,hi,n])=>lo!==d.page||hi!==d.last||n!==1)||
+     typeof t.note!=='string'||!t.note.trim()||!Object.hasOwn(t.values||{},key))return '';
+  const values=t.values[key],trial=t.kind==='trial';
+  if(!Array.isArray(values)||(!trial&&t.kind!=='summary')||values.length!==(trial?2:1)||
+     !values.every(v=>typeof v==='string'&&/^(?:[0-9]|[1-9][0-9]),[0-9] %$/.test(v)))return '';
+  const result=trial?'Legemiddel <b>'+esc(values[0])+'</b> · Placebo <b>'+esc(values[1])+'</b>':
+   'Rapportert andel <b>'+esc(values[0])+'</b>';
+  return '<div class="spc-context"><p>'+esc(t.note)+'</p>'+result+
+   '<span>'+(trial?'Studie i tabell 1':'Sikkerhetsprofil')+' · Punkt 4.8 · Side '+t.page+'</span></div>';
+ }
  const matches=t.rows.filter(([word,pg])=>word===key&&pages.includes(pg)&&pg>=d.page&&pg<=d.last);
  const row=matches[0];
  if(!row)return '';
@@ -114,7 +127,7 @@ function spcTableRow(d,pages,key,all=false){
 }
 function spcExtract(d,pages,term,all=false){
  if(d.manualNote)return '';
- if(d.table)return spcTableRow(d,pages,term.trim().normalize('NFC').toLowerCase(),all);
+ if(d.table||d.reported)return spcTableRow(d,pages,term.trim().normalize('NFC').toLowerCase(),all);
  const source=spcTables[d.sha256];
  if(!Object.hasOwn(spcTables,d.sha256)||source.ema!==d.ema||source.slug!==d.slug||d.linkOnly||DATA.spcBlocked?.includes(d.sha256)||(DATA.adverseChecks&&DATA.adverseChecks[d.sha256]!=='verified'))return '';
  const key=term.trim().normalize('NFC').toLowerCase();
@@ -295,7 +308,7 @@ function spcResultHtml(value,filter,all,offset,issuer='',gradedOnly=false){
  const {rows:matches,total,links,skipped}=spcPageMatches(query,all?filter:'',all,all?issuer:'');
  const graded=[];
  if(query)for(const hit of matches){
-  if(!hit.exact.length||(!hit.d.table&&!Object.hasOwn(spcTables,hit.d.sha256)))continue;
+  if(!hit.exact.length||(!hit.d.table&&!hit.d.reported&&!Object.hasOwn(spcTables,hit.d.sha256)))continue;
   hit.detail=spcExtract(hit.d,hit.exact,query,all);
   const prose=spcTables[hit.d.sha256]?.prose;
   if(hit.detail&&!prose?.includes(query.normalize('NFC').toLowerCase()))graded.push(hit);
@@ -320,7 +333,7 @@ function spcResultHtml(value,filter,all,offset,issuer='',gradedOnly=false){
   const url=spcOriginal(d);
   const anchors=d.unsafe?'':pages.length?pages.map(page=>external(url+'#page='+page,'Side '+page+' ↗')).join(''):external(url,d.reason?'Se kilde ↗':'Åpne original ↗');
   const label=d.ema?'EMA '+d.ema:'DMP';
-  const what=d.changed||d.linkOnly?spcUnavailableReason(d):d.checked?'Fil kontrollert '+d.checked:d.table?'Fil kontrollert '+d.table.date:'Norsk PDF';
+  const what=d.changed||d.linkOnly?spcUnavailableReason(d):d.checked?'Fil kontrollert '+d.checked:(d.table||d.reported)?'Fil kontrollert '+(d.table||d.reported).date:'Norsk PDF';
   const words=terms.length?(terms.length===1&&(!terms[0].includes(' ')||(detail&&d.table))?' · «'+esc(terms[0])+'»':' · '+terms.map(t=>esc(t.split(' ').join(' + '))).join(' / ')):'';
   const action=meds?.length===1&&exact.length&&spcCanDraft(query)?'<button type="button" class="small" data-spc-draft="'+i+'" data-spc-med="'+esc(meds[0].id)+'">Vurder i LRP</button>':'';
   const use=meds?.some(m=>!currentMedicineProduct(m))?' · Bruk uavklart':'';

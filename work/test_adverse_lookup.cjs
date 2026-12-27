@@ -247,3 +247,32 @@ assert.equal(run("multiDoc.table.rows=multiDoc.table.rows.map(r=>r[1]===multiPag
  assert.match(t.note[21],/prednison eller prednisolon og ADT .STAMPEDE/);
  console.log('PASS: exact source page and indication required for each regimen.');
 }
+
+{
+ const sources=JSON.parse(read('spc-reported.json'));
+ for(const [edition,s]of Object.entries(sources)){
+  const d=s.origin.includes('legemiddelsok.no')?{url:s.origin}:{slug:s.origin.split('/').pop().slice(0,-7)};
+  context.prop={...d,sha256:edition,page:s.page,last:s.page,reported:{...s,edition}};
+  context.propPage=s.page;
+  run("Date.now=()=>Date.parse(prop.reported.date+'T01:00:00Z');DATA.spcBlocked=[]");
+  for(const [word,values]of Object.entries(s.values)){
+   context.propTerm=word;
+   const shown=run("spcExtract(prop,[propPage],propTerm,true)");
+   assert(shown.includes(s.note)&&values.every(v=>shown.includes('<b>'+v+'</b>')));
+   assert(!/Vanlige|Sjeldne|Ikke kjent/.test(shown));
+   assert.equal(run("spcExtract(prop,[propPage],propTerm,false)"),'');
+   assert.equal(run("spcExtract(prop,[propPage,propPage+1],propTerm,true)"),'');
+   assert.equal(run("spcExtract(prop,[propPage],propTerm+'s',true)"),'');
+   for(const patch of ['lookupOnly:false',"date:'2000-01-01'","note:''","origin:''","kind:'invalid'","values:{}",
+      "values:{[propTerm]:['1.0']}","values:{[propTerm]:['Vanlige']}"]){
+    assert.equal(run("spcExtract({...prop,reported:{...prop.reported,"+patch+"}},[propPage],propTerm,true)"),'');
+   }
+   for(const patch of ["changed:true","linkOnly:true","sha256:'x'","table:{}","manualNote:'x'"]){
+    assert.equal(run("spcExtract({...prop,"+patch+"},[propPage],propTerm,true)"),'');
+   }
+   if(word==='hematuri')assert(shown.includes('Legemiddel <b>2,9 %</b> · Placebo <b>2,1 %</b>'));
+   if(word==='monocytopeni')assert(shown.includes('Legemiddel <b>1,4 %</b> · Placebo <b>2,8 %</b>'));
+  }
+ }
+ console.log('PASS: group-specific reported proportions, placebo order, no clinical grade and no list transfer.');
+}

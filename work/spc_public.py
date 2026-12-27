@@ -172,8 +172,42 @@ def pack(values):
     return base64.b64encode(output).decode('ascii')
 
 
-TABLE_HASH = '0cef9872b6ea4369afa0ea8b95190bcfad7b9bc46e37d8712f1e6a9f97141d5f'
+TABLE_HASH = '12225da6dbf1f3f9e5b9095178ff38e41f3ae8e9c57860a02f5222d7eabc186d'
 CATEGORIES = {'Svært vanlige','Vanlige','Mindre vanlige','Sjeldne','Svært sjeldne','Ikke kjent'}
+
+
+REPORTED_HASH = '484ca1bf6efa269713406c9f24d8f50a9e209cd6a522c0537154a3ea55ab3807'
+
+
+def attach_reported(docs, index, sources):
+    """Preserve observed proportions separately from categorical frequencies."""
+    positions = {official(d): i for i, d in enumerate(docs)}
+    for sha, source in sources.items():
+        i = positions[source['origin']]
+        doc = docs[i]
+        page, kind = source['page'], source['kind']
+        date = source['date']
+        if (doc['sha256'] != sha or source.get('lookupOnly') is not True
+                or kind not in ('trial', 'summary') or not source['values']
+                or not isinstance(source['note'], str) or not source['note'].strip()
+                or not isinstance(source['values'], dict) or type(page) is not int
+                or dt.date.fromisoformat(date).isoformat() != date
+                or doc.get('manualNote') or doc.get('table')):
+            raise ValueError('Invalid source for observed proportions')
+        if doc.get('linkOnly') or doc.get('changed'):
+            continue
+        if (not doc['page'] <= page <= doc['last']
+                or any((lo, hi, seq) != (doc['page'], doc['last'], 1)
+                       for _, lo, hi, seq in doc.get('bindings', ()))):
+            raise ValueError('Observed proportions require a single source section')
+        for term, values in source['values'].items():
+            pages = [p % 512 for p in index.get(term, ()) if p // 512 == i]
+            if (not term.isalpha() or term != term.lower() or pages != [page]
+                    or not isinstance(values, list) or len(values) != (2 if kind == 'trial' else 1)
+                    or any(not isinstance(v, str) or not re.fullmatch(r'(?:[0-9]|[1-9][0-9]),[0-9] %', v)
+                           for v in values)):
+                raise ValueError('Invalid observed value, comparison or page')
+        doc['reported'] = dict(source, edition=sha, date=max(date, doc.get('checked', date)))
 
 
 def validate_rows(table):
@@ -184,7 +218,7 @@ def validate_rows(table):
     if isinstance(note, dict):
         # Each page must identify exactly one treatment. Never fall back to
         # another page or to the name of the medicine.
-        if (table.get('lookupOnly') is not True or len(note) < 2
+        if (table.get('lookupOnly') is not True or not note
                 or set(note) != {str(row[1]) for row in rows}
                 or any(not isinstance(text, str) or not text.strip() for text in note.values())
                 or len({text.strip() for text in note.values()}) != len(note)
@@ -347,6 +381,10 @@ def concordance(sync=False):
     if hashlib.sha256(raw).hexdigest() != TABLE_HASH:
         raise ValueError('Confirm table checks and context before changing rows')
     attach_tables(docs, index, json.loads(raw))
+    raw = (ROOT/'spc-reported.json').read_bytes()
+    if hashlib.sha256(raw).hexdigest() != REPORTED_HASH:
+        raise ValueError('Confirm reported proportions and comparators before changing values')
+    attach_reported(docs, index, json.loads(raw))
     words = {k:pack(sorted(v)) for k,v in sorted(index.items())}
     return {'documents':docs,'words':words,'stride':512},locks
 
