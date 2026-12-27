@@ -207,3 +207,9 @@ Bimtim har ett uttrykk med fotnote 1 for endose. Den står på side 5 med forkla
 Første studietabell i Singulair og Montelukast Teva for 5 og 10 mg angir hodepine i to adskilte kolonner. Begge er kontrollert i hver original. Vis bare kolonnen for 6–14 år ved 5 mg tyggetablett og fra 15 år ved 10 mg filmdrasjert tablett. Frekvens og placeboforbehold står i innledningen. 4 mg holdes utenfor. Artralgi er kontrollert per dose i hver av de to tabellene for Fluarix Tetra. «N/A» i de yngre gruppene betyr at det ikke er undersøkt.
 
 spc-reported.json inneholder ordrette andeler fra avgrensede grupper i punkt 4.8. De brukes kun i «Alle SPC-er» og har ingen plass i spc-rows.json. For Asacol 800 mg enterotabletter, tabell 1 på side 5, er første verdi i hver rad legemiddelgruppen og andre verdi placebogruppen. De øvrige verdiene gjelder bare sikkerhetsoppsummeringene for Bevespi Aerosphere på side 6 og Alyftrek fra 12 år på side 9. Ingen frekvenskategori beregnes fra tallene. Versjon, side, nøyaktig ord, kildegruppe og eventuelle sammenligningstall må følge treffet. Ingen pasientberegning.
+
+## Kontroll av henvisninger ved oppslag · 27.12.2026
+
+Søket kontrollerer sidetallet mot dokumentets grenser før det kombinerer ord eller viser en lenke. I dokumenter med flere avgrensede deler må siden også ligge i ett av de kontrollerte intervallene. Ved versjonsavvik eller manglende sidetall kan brukeren fortsatt åpne en trygg originaladresse. En eldre indeksoppføring skal aldri gi et sidetreff.
+
+Fem lokale EMA-originaler stemmer med det lagrede registeret. En slik sammenligning bekrefter ikke hvilken utgave EMA serverer nå. De fem adressene har fortsatt bare lenke. Det er ingen endring i frekvensgrunnlaget eller i koblingene til pasientlisten.

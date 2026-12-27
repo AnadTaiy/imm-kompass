@@ -226,6 +226,12 @@ function spcDecode(term){
  decoded.set(term,hits);
  return hits;
 }
+function spcPageAllowed(d,page){
+ if(!d||d.linkOnly||d.changed||!Number.isInteger(page)||page<1||!(d.page<=page&&page<=d.last))return false;
+ if(!d.manualNote&&!d.spans)return true;
+ return !!d.manualNote&&Array.isArray(d.spans)&&d.spans.some(span=>
+  Array.isArray(span)&&span.length===2&&span.every(Number.isInteger)&&span[0]<=page&&page<=span[1]);
+}
 function spcPageMatches(value,filter,all,issuer=''){
  const {documents, stride=100}=DATA.spcPages;
  const {byId,byDoc,order,names}=spcDirectory(documents);
@@ -239,18 +245,18 @@ function spcPageMatches(value,filter,all,issuer=''){
   if(!lists[0].length)continue;
   const required=lists.slice(1).map(hits=>new Set(hits));
   for(const id of lists[0]){
-   const i=Math.floor(id/stride);
-   if(!all&&(documents[i].manualNote||!eligible.has(documents[i])))continue;
+   const i=Math.floor(id/stride),d=documents[i],page=id%stride;
+   if(!spcPageAllowed(d,page)||(!all&&(d.manualNote||!eligible.has(d))))continue;
    if(!required.every(other=>other.has(id)))continue;
    if(!byPage.has(i))byPage.set(i,{pages:new Set(),terms:new Set(),exact:[]});
    const hit=byPage.get(i);
-   hit.pages.add(id%stride);hit.terms.add(variant);
-   if(!all&&documents[i].bindings){
+   hit.pages.add(page);hit.terms.add(variant);
+   if(!all&&d.bindings){
     if(!hit.byTerm)hit.byTerm=new Map();
     if(!hit.byTerm.has(variant))hit.byTerm.set(variant,[]);
-    hit.byTerm.get(variant).push(id%stride);
+    hit.byTerm.get(variant).push(page);
    }
-   if(variant===query)hit.exact.push(id%stride);
+   if(variant===query)hit.exact.push(page);
   }
  }
  const rows=[],skipped=[];
@@ -261,7 +267,7 @@ function spcPageMatches(value,filter,all,issuer=''){
   if(issuer&&issuer!==(d.ema?'ema':'dmp')||name&&!names[i].includes(name))continue;
   if(d.archived&&!name)continue;
   if(!all&&d.manualNote){links++;continue;}
-  if(d.linkOnly){
+  if(d.linkOnly||d.changed){
    links++;
    if(query){
     if((name||!all)&&skipped.length<spcPageSize)skipped.push(d);
@@ -272,7 +278,7 @@ function spcPageMatches(value,filter,all,issuer=''){
   const meds=eligible?.get(d);
   // Several products may share an EPAR. Restrict every term, alias, link
   // and draft to the exact 4.8 interval of the selected FEST product.
-  if(meds&&d.bindings){
+  if(meds&&d.bindings&&!d.changed&&!d.linkOnly){
    for(const med of meds){
     const {first,last}=byId.get(med.catalogId);
     const within=p=>first<=p&&p<=last;
@@ -286,7 +292,7 @@ function spcPageMatches(value,filter,all,issuer=''){
   }
   total++;
   if(query&&!hit)continue;
-  rows.push({d,i,meds,pages:hit?[...hit.pages].sort((a,b)=>a-b):d.page?[d.page]:[],
+  rows.push({d,i,meds,pages:hit?[...hit.pages].sort((a,b)=>a-b):spcPageAllowed(d,d.page)?[d.page]:[],
    terms:hit?[...hit.terms]:[],exact:hit?.exact||[],name:meds?[...new Set(meds.map(m=>m.name))].join(' / '):d.title});
  }
  if(!all)rows.sort((a,b)=>a.name.localeCompare(b.name,'nb'));
@@ -337,7 +343,7 @@ function spcResultHtml(value,filter,all,offset,issuer='',gradedOnly=false){
   const words=terms.length?(terms.length===1&&(!terms[0].includes(' ')||(detail&&d.table))?' · «'+esc(terms[0])+'»':' · '+terms.map(t=>esc(t.split(' ').join(' + '))).join(' / ')):'';
   const action=meds?.length===1&&exact.length&&spcCanDraft(query)?'<button type="button" class="small" data-spc-draft="'+i+'" data-spc-med="'+esc(meds[0].id)+'">Vurder i LRP</button>':'';
   const use=meds?.some(m=>!currentMedicineProduct(m))?' · Bruk uavklart':'';
-  return '<li><div><strong>'+esc(name)+'</strong><span>'+esc(label)+' · '+esc(what)+words+use+'</span>'+(!d.linkOnly&&d.manualNote?'<span>'+esc(d.manualNote)+'</span>':'')+detail+'</div><div class="spc-pages">'+anchors+action+'</div></li>';
+  return '<li><div><strong>'+esc(name)+'</strong><span>'+esc(label)+' · '+esc(what)+words+use+'</span>'+(!d.linkOnly&&!d.changed&&d.manualNote?'<span>'+esc(d.manualNote)+'</span>':'')+detail+'</div><div class="spc-pages">'+anchors+action+'</div></li>';
  }).join('');
  const pager=rows.length>spcPageSize?'<div class="spc-pager"><button type="button" data-spc-offset="'+(start-spcPageSize)+'" '+(start?'':'disabled')+'>Forrige</button><span>'+(start+1)+'–'+end+' av '+rows.length+'</span><button type="button" data-spc-offset="'+end+'" '+(end<rows.length?'':'disabled')+'>Neste</button></div>':'';
  const reasons=skipped.map(d=>'<li><div><strong>'+esc(d.title)+'</strong><span>'+

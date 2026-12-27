@@ -276,3 +276,31 @@ assert.equal(run("multiDoc.table.rows=multiDoc.table.rows.map(r=>r[1]===multiPag
  }
  console.log('PASS: group-specific reported proportions, placebo order, no clinical grade and no list transfer.');
 }
+
+// A stale word posting must not bridge two SPCs in one PDF or resurrect
+// an edition that only offers its original link. Exercise both query paths.
+{
+ const prior=DATA.spcPages;
+ const src=JSON.parse(require('node:zlib').gunzipSync(fs.readFileSync(__dirname+'/spc-ema.json.gz')));
+ const original=src.documents.find(d=>d.title==='Cimzia');
+ assert.deepEqual(original.spans,[[10,14],[43,47]]);
+ const d={...original};
+ try{
+  DATA.spcPages={documents:[d],stride:512,words:{utslett:[9,10,15,42,47,48],kløe:[15,42],feber:[15,47]}};
+  const result=matches('utslett').rows[0];
+  assert.deepEqual(result.pages,[10,47]);
+  assert.deepEqual(result.exact,[10,47]);
+  assert.deepEqual(matches('hudutslett').rows[0].pages,[10,47]);
+  assert.deepEqual(matches('utslett feber').rows[0].pages,[47]);
+  assert.equal(matches('kløe').rows.length,0);
+  assert.equal(matches('utslett','',false).rows.length,0);
+  for(const bad of [{changed:true},{linkOnly:true},{spans:[]},{spans:null}]){
+   DATA.spcPages.documents=[{...original,...bad}];
+   assert.equal(matches('utslett').rows.length,0);
+   assert.equal(matches('hudutslett').rows.length,0);
+   assert(!run("spcResultHtml('utslett','Cimzia',true,0)").includes('#page='));
+   assert(!run("spcResultHtml('','Cimzia',true,0)").includes('#page='));
+  }
+ }finally{DATA.spcPages=prior;}
+ console.log('PASS: separate SPC intervals, withheld editions, stale links, aliases and multiword hits.');
+}
