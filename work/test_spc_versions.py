@@ -114,6 +114,31 @@ class VersionChecks(unittest.TestCase):
         self.assertTrue(doc['table']['lookupOnly'])
         self.assertEqual(doc['table']['rows'][0][2],'Ukjent frekvens')
 
+    def test_scope_and_independent_pages_for_approved_phrases(self):
+        doc = dict(url=URL,sha256=HASH,page=2,last=6)
+        row = ['sløret syn',3,'Vanlige','Øyesykdommer']
+        data = dict(urls={URL:ROW['date']},rows=[row],lookupOnly=True,
+                    phrases=[row[0]],note='Tabell 1')
+        index = {'sløret':[3,4],'syn':[3,5,516]}
+        def attach(source=doc, refs=index, **patch):
+            out = source.copy()
+            attach_tables([out],refs,{HASH:{**data,**patch}})
+            return out['table']
+        self.assertEqual(attach()['rows'],[row])
+        for refs in [{'sløret syn':[3]}, {'sløret':[3]}, {'sløret':[3],'syn':[4,515]},
+                     {'sløret':[3,4],'syn':[3,4]}]:
+            with self.assertRaises(ValueError):
+                attach(refs=refs)
+        for patch in [dict(lookupOnly=False),dict(phrases=[]),dict(phrases=['syn sløret']),
+                      dict(note=' '),dict(pairedPages=[3,4]),dict(lines=[row[0]]),
+                      dict(rows=[row,['syn',3,*row[2:]]]),dict(rows=[row,row]),
+                      dict(rows=[[row[0],3,'sjeldne',row[3]]])]:
+            with self.assertRaises(ValueError):
+                attach(**patch)
+        for patch in [dict(bindings=[['id',2,6,1]]),dict(sha256='7'*64)]:
+            with self.assertRaises(ValueError):
+                attach(source={**doc,**patch})
+
     def test_independent_indication_tables_need_two_exact_matches(self):
         doc = dict(url=URL, sha256=HASH, page=2, last=16)
         row = ['ord',3,'Vanlige','S']

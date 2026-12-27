@@ -166,6 +166,7 @@ for (const file of ['spc-pages.json', 'spc-ema.json.gz', 'spc-dmp.json.gz']) {
         }
         if (table.lines) target.table.lines = table.lines;
         const terms = new Set(table.rows.map(r=>r[0]));
+        assert.deepEqual(table.phrases||[],table.rows.filter(r=>r[0].includes(' ')).map(r=>r[0]));
         if (table.pairedPages) {
           assert(table.lookupOnly && !table.sections && !table.lines && !d.bindings);
           assert.equal(table.pairedPages.length,2);
@@ -186,13 +187,24 @@ for (const file of ['spc-pages.json', 'spc-ema.json.gz', 'spc-dmp.json.gz']) {
           if (grade==='sjelden') {
             assert(table.lookupOnly && table.note.includes('Fotnote 1') && table.note.includes('«sjelden»'));
             assert(url.endsWith('/14-10100.pdf') && term==='ryggsmerter' && pg===11);
+          } else if (grade==='sjeldne'||grade==='mindre vanlige') {
+            assert(url.endsWith('/16-11455.pdf') && pg===11 && table.phrases.includes(term));
+            assert(table.note.includes('Tabell 6') && table.note.includes('voksne'));
+            assert.equal(grade,term==='hardhet på infusjonsstedet'?'sjeldne':'mindre vanlige');
           } else if (grade==='Ukjent frekvens') {
             assert(table.lookupOnly && table.note.includes('«Ukjent frekvens»'));
             assert.equal(built.table.rows.find(r=>r[0]===term)?.[2],grade);
           } else {
             assert(['Svært vanlige','Vanlige','Mindre vanlige','Sjeldne','Svært sjeldne','Ikke kjent'].includes(grade));
           }
-          assert(soc && source.words[term].some(([j,p])=>i===j && pg===p));
+          assert(soc);
+          if (term.includes(' ')) {
+            assert(table.lookupOnly && !d.bindings && !table.sections && !table.lines && !table.pairedPages);
+            const tokens=term.split(' ');
+            assert(tokens.every(t=>!terms.has(t)) && !source.words[term]);
+            const pages=tokens.map(t=>source.words[t].filter(([j])=>j===i).map(([,p])=>p));
+            assert.deepEqual(pages[0].filter(p=>pages.every(list=>list.includes(p))),[pg]);
+          } else assert(source.words[term].some(([j,p])=>i===j && pg===p));
           rowCount++;
         }
       }

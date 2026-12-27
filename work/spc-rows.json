@@ -5197,6 +5197,52 @@
    "https://www.ema.europa.eu/no/documents/product-information/cinacalcet-accordpharma-epar-product-information_no.pdf": "2026-12-16"
   }
  },
+ "2899fe1b1781d0b6a8f2428f44fac9c53c420206824271fc977b20e42d043199": {
+  "lookupOnly": true,
+  "note": "Fosaprepitant Accord 150 mg. Tabell 6 gjelder fosaprepitant. Kategoriene bygger på studier hos voksne. Barn omtales separat. Se også punkt 4.4 om reaksjoner på infusjonsstedet.",
+  "phrases": [
+   "erytem på infusjonsstedet",
+   "smerter på infusjonsstedet",
+   "kløe på infusjonsstedet",
+   "hardhet på infusjonsstedet",
+   "økt blodtrykk"
+  ],
+  "rows": [
+   [
+    "erytem på infusjonsstedet",
+    11,
+    "mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "smerter på infusjonsstedet",
+    11,
+    "mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "kløe på infusjonsstedet",
+    11,
+    "mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "hardhet på infusjonsstedet",
+    11,
+    "sjeldne",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "økt blodtrykk",
+    11,
+    "mindre vanlige",
+    "Undersøkelser"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/16-11455.pdf": "2026-12-23"
+  }
+ },
  "28b3a3bfb6e37c2b9115649ef95ae6031424339604f67b400b8795fa1d245ec7": {
   "lookupOnly": true,
   "note": "Overvåking etter markedsføring. Data er samlet for Havrix ved både 0,5 og 1 ml.",
@@ -17728,12 +17774,28 @@
  "87e197ef056358d0bad84b80cf58c18c68e0846bbe3ab5f01e55d2519c30dde4": {
   "lookupOnly": true,
   "note": "Seroquel. Tabell 1 om kvetiapinbehandling. Barn og ungdom omtales separat.",
+  "phrases": [
+   "sløret syn",
+   "seksuell dysfunksjon"
+  ],
   "rows": [
    [
     "dysartri",
     11,
     "Vanlige",
     "Nevrologiske sykdommer"
+   ],
+   [
+    "sløret syn",
+    11,
+    "Vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "seksuell dysfunksjon",
+    12,
+    "Mindre vanlige",
+    "Lidelser i kjønnsorganer og brystsykdommer"
    ]
   ],
   "urls": {
@@ -30250,7 +30312,10 @@
  },
  "dd8bf036a2e275a6d38ff9990b7cfd30fbc4744ff4b990e32127844096dd2d41": {
   "lookupOnly": true,
-  "note": "Catiolanze øyedråper, emulsjon. Tegnet ¥ ved hvert av de to ordene viser til frekvenser estimert fra studier av denne emulsjonen. Resten av tabellen omfatter også konserverte øyedråper i oppløsning.",
+  "note": "Catiolanze øyedråper, emulsjon. Tegnet ¥ ved hvert av de tre uttrykkene viser til frekvenser estimert fra studier av denne emulsjonen. Resten av tabellen omfatter også konserverte øyedråper i oppløsning.",
+  "phrases": [
+   "uklart syn"
+  ],
   "rows": [
    [
     "øyelokkødem",
@@ -30260,6 +30325,12 @@
    ],
    [
     "blefaritt",
+    6,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "uklart syn",
     6,
     "Mindre vanlige",
     "Øyesykdommer"

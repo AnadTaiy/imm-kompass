@@ -94,6 +94,7 @@ function spcTableRow(d,pages,key,all=false){
  const matches=t.rows.filter(([word,pg])=>word===key&&pages.includes(pg)&&pg>=d.page&&pg<=d.last);
  const row=matches[0];
  if(!row)return '';
+ if(key.includes(' ')&&(!t.lookupOnly||pages.length!==1||matches.length!==1||d.bindings))return '';
  if(t.pairedPages){
   const pair=t.pairedPages;
   if(!all||!t.lookupOnly||!Array.isArray(pair)||pair.length!==2||pair[0]>=pair[1]||
@@ -315,7 +316,7 @@ function spcResultHtml(value,filter,all,offset,issuer='',gradedOnly=false){
   const anchors=d.unsafe?'':pages.length?pages.map(page=>external(url+'#page='+page,'Side '+page+' ↗')).join(''):external(url,d.reason?'Se kilde ↗':'Åpne original ↗');
   const label=d.ema?'EMA '+d.ema:'DMP';
   const what=d.changed||d.linkOnly?spcUnavailableReason(d):d.checked?'Fil kontrollert '+d.checked:d.table?'Fil kontrollert '+d.table.date:'Norsk PDF';
-  const words=terms.length?(terms.length===1&&!terms[0].includes(' ')?' · «'+esc(terms[0])+'»':' · '+terms.map(t=>esc(t.split(' ').join(' + '))).join(' / ')):'';
+  const words=terms.length?(terms.length===1&&(!terms[0].includes(' ')||(detail&&d.table))?' · «'+esc(terms[0])+'»':' · '+terms.map(t=>esc(t.split(' ').join(' + '))).join(' / ')):'';
   const action=meds?.length===1&&exact.length&&spcCanDraft(query)?'<button type="button" class="small" data-spc-draft="'+i+'" data-spc-med="'+esc(meds[0].id)+'">Vurder i LRP</button>':'';
   const use=meds?.some(m=>!currentMedicineProduct(m))?' · Bruk uavklart':'';
   return '<li><div><strong>'+esc(name)+'</strong><span>'+esc(label)+' · '+esc(what)+words+use+'</span>'+(!d.linkOnly&&d.manualNote?'<span>'+esc(d.manualNote)+'</span>':'')+detail+'</div><div class="spc-pages">'+anchors+action+'</div></li>';

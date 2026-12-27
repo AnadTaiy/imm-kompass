@@ -172,7 +172,7 @@ def pack(values):
     return base64.b64encode(output).decode('ascii')
 
 
-TABLE_HASH = 'db9ef8bc9594c6bf4a371cd0571f74de848f1969b64299581e157d6a520cfb68'
+TABLE_HASH = 'fee3fc9d95442d1dee72da8c06affe517374bff1f6b9326b0c993e9c3cea6014'
 CATEGORIES = {'Svært vanlige','Vanlige','Mindre vanlige','Sjeldne','Svært sjeldne','Ikke kjent'}
 
 
@@ -184,6 +184,19 @@ def validate_rows(table):
             or len(set(table.get('lines', []))) != len(table.get('lines', []))
             or not set(table.get('lines', [])).issubset({r[0] for r in rows})):
         raise ValueError('Incomplete source evidence')
+    # Only named, source-reviewed phrases qualify. Page co-occurrence is
+    # necessary for search, but cannot supply a phrase or a frequency.
+    phrases = [row[0] for row in rows if ' ' in row[0]]
+    if phrases or 'phrases' in table:
+        if (not phrases or table.get('phrases') != phrases or table.get('lookupOnly') is not True
+                or not table['note'].strip() or any(k in table for k in ('lines','sections','pairedPages'))):
+            raise ValueError('Invalid phrase scope')
+        for phrase in phrases:
+            parts = phrase.split(' ')
+            if (not 2 <= len(parts) <= 4 or len(set(parts)) != len(parts)
+                    or any(not w.isalpha() or w != w.lower() or not 2 <= len(w) <= 55 for w in parts)
+                    or any(row[0] in parts for row in rows)):
+                raise ValueError('Invalid source phrase or ambiguous partial term')
     if 'pairedPages' in table:
         # Independent tables for two indications in ONE 4.8, not two formulations.
         pages = table['pairedPages']
@@ -241,6 +254,16 @@ def attach_tables(docs, index, tables):
                     if exact != table['pairedPages']:
                         raise ValueError('Paired terms require both pages and no other occurrences')
             for term, page, category, system in rows:
+                if type(page) is not int or not d['page'] <= page <= d['last']:
+                    raise ValueError('Page outside source section')
+                if term in table.get('phrases', ()):
+                    pages = set.intersection(*(
+                        {p % 512 for p in index.get(word, ()) if p // 512 == i}
+                        for word in term.split(' ')))
+                    if d.get('bindings') or pages != {page}:
+                        raise ValueError('Source phrase needs one independently indexed page')
+                elif i*512 + page not in index.get(term, ()):
+                    raise ValueError('Missing independent page match for table')
                 # Preserve this literal source label, never infer it from missing data.
                 literal_unknown = (category == 'Ukjent frekvens' and table.get('lookupOnly') is True
                                    and '«Ukjent frekvens»' in table['note'])
@@ -250,11 +273,14 @@ def attach_tables(docs, index, tables):
                                 and sha == '88047a8cb452fd3d3208f72855223fe2398be0ae575184e610035e5a1a89f23f'
                                 and url.endswith('/14-10100.pdf') and term == 'ryggsmerter' and page == 11
                                 and 'Fotnote 1' in table['note'] and '«sjelden»' in table['note'])
-                if ((category not in CATEGORIES and not literal_unknown and not literal_rare)
-                        or type(page) is not int or not system
-                        or not d['page'] <= page <= d['last']
-                        or i*512 + page not in index.get(term, ())):
-                    raise ValueError('Missing independent page match for table')
+                literal_fosaprepitant = (
+                    sha == '2899fe1b1781d0b6a8f2428f44fac9c53c420206824271fc977b20e42d043199'
+                    and page == 11 and term in table.get('phrases', ())
+                    and 'Tabell 6' in table['note'] and 'voksne' in table['note']
+                    and category in ('mindre vanlige','sjeldne'))
+                if ((category not in CATEGORIES and not literal_unknown and not literal_rare
+                     and not literal_fosaprepitant) or not system):
+                    raise ValueError('Invalid source label or system')
             d['table'] = dict(edition=sha, origin=url, date=max(date,d.get('checked',date)),
                               note=table['note'], rows=rows)
             if table.get('lookupOnly'):
