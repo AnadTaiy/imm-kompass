@@ -94,6 +94,11 @@ function spcTableRow(d,pages,key,all=false){
  const matches=t.rows.filter(([word,pg])=>word===key&&pages.includes(pg)&&pg>=d.page&&pg<=d.last);
  const row=matches[0];
  if(!row)return '';
+ if(t.pairedPages){
+  const pair=t.pairedPages;
+  if(!all||!t.lookupOnly||!Array.isArray(pair)||pair.length!==2||pair[0]>=pair[1]||
+     pages.length!==2||matches.length!==2||!pair.every(pg=>matches.some(r=>r[1]===pg)))return '';
+ }
  const [,,grade,system]=row;
  if(matches.some(r=>r[2]!==grade||r[3]!==system))return '';
  const location=t.lines?.includes(key)?'Punkt 4.8':'Tabell i punkt 4.8';

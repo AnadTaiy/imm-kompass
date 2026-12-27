@@ -1878,6 +1878,46 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/09-6602.pdf": "2026-12-13"
   }
  },
+ "0ed127c47206cf72c40a7f8429444da54a5886bb06f81dc907f12eed4739b61d": {
+  "lookupOnly": true,
+  "note": "Trabectedin EVER Pharma. Tabellen omfatter anbefalte regimer ved bløtvevssarkom og ovarialkreft, både monoterapi og kombinasjonsbehandling. Grunnlaget inkluderer laboratorieverdier og spontanrapporter. Ingen separat kategori per regime.",
+  "rows": [
+   [
+    "hypersensitivitet",
+    8,
+    "Vanlige",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "søvnløshet",
+    8,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "hodepine",
+    8,
+    "Svært vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "lungeødem",
+    8,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "dyspepsi",
+    8,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-14527.pdf": "2026-12-24",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-14528.pdf": "2026-12-21"
+  }
+ },
  "0f28f5cf941470781e95eca6d135ba92a5ad9a56541af8003bee9d4b08ce3587": {
   "note": "Noen av symptomene kan være relatert til selve migreneanfallet.",
   "rows": [
@@ -2926,6 +2966,58 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-14447.pdf": "2026-12-22"
+  }
+ },
+ "188c7eabd9806ddd3a1948ec5b2f5a297348c67c0459d5bbcca44555e504e365": {
+  "lookupOnly": true,
+  "note": "Candesartan Krka. Samme kategori står i to separate tabeller for behandling av hypertensjon (side 7) og hjertesvikt (side 8). Gjelder ikke barneavsnittet.",
+  "pairedPages": [
+   7,
+   8
+  ],
+  "rows": [
+   [
+    "leukopeni",
+    7,
+    "Svært sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "nøytropeni",
+    7,
+    "Svært sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "agranulocytose",
+    7,
+    "Svært sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "leukopeni",
+    8,
+    "Svært sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "nøytropeni",
+    8,
+    "Svært sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "agranulocytose",
+    8,
+    "Svært sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/10-7694.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/10-7695.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/10-7696.pdf": "2026-12-27",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/10-7697.pdf": "2026-12-23"
   }
  },
  "194b24e678ff53f550e3408dd7f2cc6c673f7c698b34de3bf43a8f49cb1dc576": {
@@ -6752,6 +6844,58 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/24-16675.pdf": "2026-12-13",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/24-16676.pdf": "2026-12-13",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/24-16677.pdf": "2026-12-13"
+  }
+ },
+ "35256dded7b258578cbeeb42b4ce9fe6b93f278296808851a00191a5eccdfe45": {
+  "lookupOnly": true,
+  "note": "Candesartan Sandoz. Samme kategori står i to separate tabeller for behandling av hypertensjon (side 8) og hjertesvikt (side 9). Gjelder ikke barneavsnittet.",
+  "pairedPages": [
+   8,
+   9
+  ],
+  "rows": [
+   [
+    "leukopeni",
+    8,
+    "Svært sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "neutropeni",
+    8,
+    "Svært sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "agranulocytose",
+    8,
+    "Svært sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "leukopeni",
+    9,
+    "Svært sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "neutropeni",
+    9,
+    "Svært sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "agranulocytose",
+    9,
+    "Svært sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/07-4961.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/07-4962.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/07-4963.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/07-4964.pdf": "2026-12-13"
   }
  },
  "355b9c3935806bda5994d5bb4f71b75675aaee62706043657b4024b0d6eef44c": {
@@ -12182,6 +12326,58 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1997-01875.pdf": "2026-12-13"
   }
  },
+ "60c822710611f7763cb5e90724a8e265f1959ae0941eb75da22ca7764affd33e": {
+  "lookupOnly": true,
+  "note": "Candesartan Medical Valley. Samme kategori står i to separate tabeller for behandling av hypertensjon (side 7) og hjertesvikt (side 8). Gjelder ikke barneavsnittet.",
+  "pairedPages": [
+   7,
+   8
+  ],
+  "rows": [
+   [
+    "leukopeni",
+    7,
+    "Svært sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "nøytropeni",
+    7,
+    "Svært sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "agranulocytose",
+    7,
+    "Svært sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "leukopeni",
+    8,
+    "Svært sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "nøytropeni",
+    8,
+    "Svært sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "agranulocytose",
+    8,
+    "Svært sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-15054.pdf": "2026-12-19",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-15055.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-15056.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-15057.pdf": "2026-12-25"
+  }
+ },
  "60f95fe4a4d34ea1cbbe8d5a22a26c75b60a66cee042cc6f008cc0e81a2aa150": {
   "note": "Spontanrapporter etter markedsføring av Alutard SQ Vepsegift. Begrensede data fra kliniske studier.",
   "rows": [
@@ -17529,6 +17725,24 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/19-13086.pdf": "2026-12-13"
   }
  },
+ "87e197ef056358d0bad84b80cf58c18c68e0846bbe3ab5f01e55d2519c30dde4": {
+  "lookupOnly": true,
+  "note": "Seroquel. Tabell 1 om kvetiapinbehandling. Barn og ungdom omtales separat.",
+  "rows": [
+   [
+    "dysartri",
+    11,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/02-1435.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/02-1436.pdf": "2026-12-23",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/02-1438.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/02-1439.pdf": "2026-12-20"
+  }
+ },
  "87f1ca4152ecab84313e9c625fec8fdfb296120c099ed5e0bc7fedc18008116e": {
   "lines": [
    "abdominalsmerter",
@@ -17593,6 +17807,21 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/10-7727.pdf": "2026-12-19"
+  }
+ },
+ "88047a8cb452fd3d3208f72855223fe2398be0ae575184e610035e5a1a89f23f": {
+  "lookupOnly": true,
+  "note": "Spiolto Respimat. Fotnote 1 knytter ryggsmerter til kombinasjonen og sier at reaksjonen ikke er rapportert med enkeltkomponentene. Tabellen sier «sjelden». Grunnlaget er åtte KOLS-studier med 5 mikrogram av hvert virkestoff i 4–52 uker.",
+  "rows": [
+   [
+    "ryggsmerter",
+    11,
+    "sjelden",
+    "Muskel-skjelett og bindevevssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/14-10100.pdf": "2026-12-13"
   }
  },
  "8838a57791ddccfc7ed3279c06357968888a3a37300351c13e7174b5d9655794": {
@@ -20762,6 +20991,84 @@
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/08-5681.pdf": "2026-12-13",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/08-5682.pdf": "2026-12-13"
+  }
+ },
+ "a0414761b1f55062a0920c7cd688de570c006f9d1796bb15754ee8a1378fd083": {
+  "lookupOnly": true,
+  "note": "Etoricoxib Orion. Frekvenskategoriene bygger på databasen for kliniske studier. Tabellen omfatter flere indikasjoner og doser, MEDAL-programmet, korttidsstudier og bruk etter markedsføring. Ingen egen kategori per dose, diagnose eller behandlingslengde.",
+  "rows": [
+   [
+    "svimmelhet",
+    8,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hodepine",
+    8,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "tåkesyn",
+    8,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "konjunktivitt",
+    8,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "tinnitus",
+    8,
+    "Mindre vanlige",
+    "Sykdommer i øre- og labyrint"
+   ],
+   [
+    "vertigo",
+    8,
+    "Mindre vanlige",
+    "Sykdommer i øre- og labyrint"
+   ],
+   [
+    "hypertensjon",
+    8,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "hoste",
+    8,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "dyspné",
+    8,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "neseblødning",
+    8,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "ekkymose",
+    9,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/15-10835.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/15-10836.pdf": "2026-12-26",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/15-10837.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/15-10838.pdf": "2026-12-13"
   }
  },
  "a04d22200055055d2cf48436c3a83f0c9bf6d87044f5d218cd39d0d9984d018a": {
@@ -26958,6 +27265,46 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1995-01388.pdf": "2026-12-22"
   }
  },
+ "ccc106240901b6ce585a02adf2c6cb29d5808d7aa3cc53622786bdd31a74be27": {
+  "lookupOnly": true,
+  "note": "Sufentanil hameln. Tabellen omfatter kliniske studier og erfaring etter markedsføring. I seks studier fikk 78 personer intravenøs og 572 epidural behandling. Ingen egen kategori for hver administrasjonsvei eller for barn.",
+  "rows": [
+   [
+    "rinitt",
+    8,
+    "Mindre vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "apati",
+    8,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "nervøsitet",
+    8,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "urinretensjon",
+    9,
+    "Vanlige",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "urininkontinens",
+    9,
+    "Vanlige",
+    "Sykdommer i nyre og urinveier"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-14082.pdf": "2026-12-22",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-14083.pdf": "2026-12-24"
+  }
+ },
  "ccc54554ce3ba98c953921711b0fa97c481f7051268b7eb522196fa733dc5dd6": {
   "note": "Observert og rapportert ved flukonazolbehandling. Barn omtales også i eget avsnitt.",
   "rows": [
@@ -27594,6 +27941,69 @@
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07896.pdf": "2026-12-26",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07991.pdf": "2026-12-26"
+  }
+ },
+ "d1c5b6561d7bd328b8c8bf28f2ad4e2a7a087d9955dfb9a00d56e94b68812257": {
+  "lookupOnly": true,
+  "note": "Etoricoxib Sandoz. Frekvenskategoriene bygger på databasen for kliniske studier. Tabellen omfatter flere indikasjoner og doser, MEDAL-programmet, korttidsstudier og bruk etter markedsføring. Ingen egen kategori per dose, diagnose eller behandlingslengde.",
+  "rows": [
+   [
+    "svimmelhet",
+    8,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hodepine",
+    8,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "tåkesyn",
+    8,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "konjunktivitt",
+    8,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "tinnitus",
+    8,
+    "Mindre vanlige",
+    "Sykdommer i øre- og labyrint"
+   ],
+   [
+    "vertigo",
+    8,
+    "Mindre vanlige",
+    "Sykdommer i øre- og labyrint"
+   ],
+   [
+    "hypertensjon",
+    9,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "abdominalsmerter",
+    9,
+    "Svært vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "ekkymose",
+    9,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/16-11060.pdf": "2026-12-13"
   }
  },
  "d29e53baaa1f36400586a2ea5cf85841d695559a09a615e85c8e0639f273fdef": {
@@ -29836,6 +30246,27 @@
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-15063.pdf": "2026-12-13",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-15064.pdf": "2026-12-13"
+  }
+ },
+ "dd8bf036a2e275a6d38ff9990b7cfd30fbc4744ff4b990e32127844096dd2d41": {
+  "lookupOnly": true,
+  "note": "Catiolanze øyedråper, emulsjon. Tegnet ¥ ved hvert av de to ordene viser til frekvenser estimert fra studier av denne emulsjonen. Resten av tabellen omfatter også konserverte øyedråper i oppløsning.",
+  "rows": [
+   [
+    "øyelokkødem",
+    6,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "blefaritt",
+    6,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/catiolanze-epar-product-information_no.pdf": "2026-12-25"
   }
  },
  "de38e0e63e8fcde8e4c5b035ec3412b18848dfb365475923fc83203a53f27f68": {
@@ -32307,6 +32738,31 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/08-5879.pdf": "2026-12-23"
   }
  },
+ "ef0aef4e0aae4bdecae7402ec448a6bc8eb9e8d9a966b563ab98c8e7f658ed59": {
+  "lines": [
+   "muskelspasmer",
+   "muskelsvakhet"
+  ],
+  "lookupOnly": true,
+  "note": "Miglustat Bluefish. Tabellen bygger på kliniske studier og spontanrapporter. De 11 studiene omfattet 247 pasienter, blant dem 132 med Gauchers sykdom type 1 og 40 med Niemann-Picks sykdom type C. Ingen egen kategori per diagnose eller dose.",
+  "rows": [
+   [
+    "muskelspasmer",
+    5,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "muskelsvakhet",
+    5,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/13-9746.pdf": "2026-12-25"
+  }
+ },
  "f094513092218b905f445aa635176ce8391c7c0a67b2850e8fd589fbbb085e5d": {
   "lookupOnly": true,
   "note": "Tabell 1 samler ezetimib alene mot placebo og ezetimib med statin mot statin alene. Omfatter høyere forekomst i studier og rapporter etter markedsføring. Ikke fordelt på behandlingsform.",
@@ -33140,6 +33596,130 @@
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/06-4631.pdf": "2026-12-21",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/06-4632.pdf": "2026-12-23"
+  }
+ },
+ "f91af048da5dcfff87529275c518a37c3859d6699f53bc01692e299556f43ac8": {
+  "lookupOnly": true,
+  "note": "Imatinib Krka d.d. Tabell 1 omfatter flere indikasjoner. Preparatomtalen beskriver blant annet forskjeller ved KML og GIST for myelosuppresjon og blødning. Frekvensene her gjelder tabellen samlet, uten fordeling på indikasjon eller aldersgruppe.",
+  "rows": [
+   [
+    "anoreksi",
+    12,
+    "Vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "insomni",
+    12,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "forvirring",
+    12,
+    "Sjeldne",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "svimmelhet",
+    12,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "parestesi",
+    12,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "smaksforstyrrelser",
+    12,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hypoestesi",
+    12,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "dyspné",
+    13,
+    "Vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "epistakse",
+    13,
+    "Vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "hoste",
+    13,
+    "Vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "gulsott",
+    13,
+    "Mindre vanlige",
+    "Sykdommer i lever og galleveier"
+   ],
+   [
+    "svakhet",
+    14,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "pyreksi",
+    14,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "anasarca",
+    14,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "frysninger",
+    14,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "stivhet",
+    14,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "brystsmerte",
+    14,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "utilpasshet",
+    14,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "vektreduksjon",
+    14,
+    "Vanlige",
+    "Undersøkelser"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-14647.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-14648.pdf": "2026-12-13"
   }
  },
  "f986693ff014e2d276912697d89ce594d04ebf7fdc1d8c814afc2e16b0ccb246": {

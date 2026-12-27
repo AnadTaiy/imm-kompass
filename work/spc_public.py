@@ -15,7 +15,7 @@ ROOT = Path(__file__).resolve().parent
 INDEXES = {
     'spc-pages.json': '1e02dc08bf1a8513c2a90d4a251c62e3ac043b6f46a0a771055156472b92ff8c',
     'spc-ema.json.gz': 'ed2b38dabb9d8e0ff0790a415d85ed1746847c8b5021af5161afdc2bf992d592',
-    'spc-dmp.json.gz': '65ac1da4bb66391881d15991f0d8bcde5169ce6218a9f7de43669ec50be6494e'
+    'spc-dmp.json.gz': '99f407672151e9133133e843a3e3116c8ebf0b9f4ebc77c6c454421bcd39834c'
 }
 
 
@@ -172,7 +172,7 @@ def pack(values):
     return base64.b64encode(output).decode('ascii')
 
 
-TABLE_HASH = '20ba0ca4348ad340ade6ca9a2ede61e27a7e62a789bf1ae0c4a7e5a10dd3dc10'
+TABLE_HASH = 'db9ef8bc9594c6bf4a371cd0571f74de848f1969b64299581e157d6a520cfb68'
 CATEGORIES = {'Svært vanlige','Vanlige','Mindre vanlige','Sjeldne','Svært sjeldne','Ikke kjent'}
 
 
@@ -184,6 +184,13 @@ def validate_rows(table):
             or len(set(table.get('lines', []))) != len(table.get('lines', []))
             or not set(table.get('lines', [])).issubset({r[0] for r in rows})):
         raise ValueError('Incomplete source evidence')
+    if 'pairedPages' in table:
+        # Independent tables for two indications in ONE 4.8, not two formulations.
+        pages = table['pairedPages']
+        if ('sections' in table or table.get('lookupOnly') is not True
+                or not isinstance(pages, list) or len(pages) != 2):
+            raise ValueError('Invalid paired table scope')
+        spans = [[p,p] for p in pages]
     if not spans:
         if len({r[0] for r in rows}) != len(rows):
             raise ValueError('Ambiguous source table')
@@ -226,11 +233,25 @@ def attach_tables(docs, index, tables):
                     if (not 1 <= seq <= len(spans) or spans[seq-1][0] != lo or hi > spans[seq-1][1]
                             or any(hi < row[1] <= spans[seq-1][1] for row in rows)):
                         raise ValueError('Section and product disagree')
+            if 'pairedPages' in table:
+                if d.get('bindings'):
+                    raise ValueError('Paired indications require a single 4.8')
+                for word in {r[0] for r in rows}:
+                    exact = sorted(p % 512 for p in index.get(word, ()) if p // 512 == i)
+                    if exact != table['pairedPages']:
+                        raise ValueError('Paired terms require both pages and no other occurrences')
             for term, page, category, system in rows:
                 # Preserve this literal source label, never infer it from missing data.
                 literal_unknown = (category == 'Ukjent frekvens' and table.get('lookupOnly') is True
                                    and '«Ukjent frekvens»' in table['note'])
-                if ((category not in CATEGORIES and not literal_unknown) or type(page) is not int or not system
+                # The superscript identifies the combination. Do not accept
+                # this spelling on other rows, other editions or patient matches.
+                literal_rare = (category == 'sjelden' and table.get('lookupOnly') is True
+                                and sha == '88047a8cb452fd3d3208f72855223fe2398be0ae575184e610035e5a1a89f23f'
+                                and url.endswith('/14-10100.pdf') and term == 'ryggsmerter' and page == 11
+                                and 'Fotnote 1' in table['note'] and '«sjelden»' in table['note'])
+                if ((category not in CATEGORIES and not literal_unknown and not literal_rare)
+                        or type(page) is not int or not system
                         or not d['page'] <= page <= d['last']
                         or i*512 + page not in index.get(term, ())):
                     raise ValueError('Missing independent page match for table')
@@ -240,6 +261,8 @@ def attach_tables(docs, index, tables):
                 if table['lookupOnly'] is not True or not table['note'].strip():
                     raise ValueError('Missing source limitation')
                 d['table']['lookupOnly'] = True
+                if 'pairedPages' in table:
+                    d['table']['pairedPages'] = table['pairedPages']
             if table.get('lines'):
                 d['table']['lines'] = table['lines']
 

@@ -1,12 +1,12 @@
-# Pasientoversikt og kilder · 26.12.2026
+# Pasientoversikt og kilder · 27.12.2026
 
 Bivirkningssøket er under utprøving. Ny gjennomgang er tom. Åtte kalibreringsprofiler er flyttet til kalkulatortesten. Pasientfeltene bruker feltveiledning uten foreslåtte målinger eller legemiddellister. Verken søk eller klikk på en kilde endrer legemiddellisten. «Vurder i LRP» åpner et redigerbart skjema med kilde for ett preparat, med eksplisitt lagring.
 
-4 134 av 4 157 adresser har sidetreff, til sammen 1 615 697 sidehenvisninger. De 16 særskilt avgrensede dokumentene kan bare søkes opp i «Alle SPC-er». Irbesartan Zentiva og Mavenclad har synlige forbehold om ATC-koder. Av de 23 uten sidetreff har seks motstridende versjoner, ni er i karantene og åtte har andre kildeavvik. Fem EMA-filer trenger ny versjonskontroll. Køen i laben er pauset.
+4 134 av 4 157 adresser har sidetreff, til sammen 1 615 663 sidehenvisninger. De 19 særskilt avgrensede dokumentene kan bare søkes opp i «Alle SPC-er». Irbesartan Zentiva og Mavenclad har synlige forbehold om ATC-koder. Av de 23 uten sidetreff har seks motstridende versjoner, ni er i karantene og åtte har andre kildeavvik. Fem EMA-filer trenger ny versjonskontroll. Køen i laben er pauset.
 
-4 170 koblinger mellom kildeord og kategori i 798 PDF-er utover de tre pilotene. Siste kontroll av 162 dokumenter ga 51 nye koblinger fra 16 PDF-er under «Alle SPC-er». Kildene oppgir 15 graderte frekvenser, 30 «Ikke kjent» og 6 «Ukjent frekvens». Ingen ny automatisk pasientkobling. I 146 dokumenter er det fortsatt ingen ny kategori, inkludert to tidligere utgaver. Ved flere avsnitt kreves kontroll av hvert avsnitt før samme ord kan få frekvens.
+4 234 koblinger mellom kildeord og kategori i 810 PDF-er utover de tre pilotene. Kontroll av de siste 146 dokumentene ga 64 nye koblinger fra 12 PDF-er i «Alle SPC-er». Ni av disse er kontrollert i to separate tabeller hver. Begge sidene må samsvare. Ingen nye kategorier i pasientlisten. 134 dokumenter ga ingen ny kategori, inkludert to tidligere utgaver. Ved flere avsnitt kreves kontroll av hvert avsnitt før samme ord kan få frekvens.
 
-Fire FEST-filer ga ingen ny entydig adresse for de 23. Kontroller de fem EMA-utgavene mot nye daterte kontrollsummer. Suboxone krever eksakt nasjonal pakningskobling, og Terclara har motstridende MT-nummer. Ingen lenker til de ni sperrede PDF-ene. Søket mangler full dekning og klinisk godkjenning. Behold varselet.
+Tre DMP-utgaver er erstattet med nye kontrollerte sidetreff for Cymevene 500 mg, Methotrexat Accord 100 mg/ml og Xanor Depot 3 mg. De tre kommer i tillegg til de 23 adressene som fortsatt står uten sidetreff. Fire FEST-filer ga ingen alternativ lenke for disse 23. De fire DMP-adressene i denne gruppen meldte uendret innhold 27.12.2026. Kontroller de fem EMA-utgavene mot nye daterte kontrollsummer. Suboxone krever eksakt nasjonal pakningskobling, og Terclara har motstridende MT-nummer. Ingen lenker til de ni sperrede PDF-ene. Søket mangler full dekning og klinisk godkjenning. Behold varselet.
 
 Klassisk er standard ved første besøk. Nederst i Verktøy kan brukeren velge Klassisk, Fjord eller Klinikk. Lagrede valg beholdes. Menylinjen veksler mellom det opprinnelige mørke temaet og sist valgte lyse tema.
 

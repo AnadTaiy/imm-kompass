@@ -114,6 +114,27 @@ class VersionChecks(unittest.TestCase):
         self.assertTrue(doc['table']['lookupOnly'])
         self.assertEqual(doc['table']['rows'][0][2],'Ukjent frekvens')
 
+    def test_independent_indication_tables_need_two_exact_matches(self):
+        doc = dict(url=URL, sha256=HASH, page=2, last=16)
+        row = ['ord',3,'Vanlige','S']
+        other = ['ord',13,'Vanlige','S']
+        data = dict(urls={URL:ROW['date']}, rows=[row,other], lookupOnly=True,
+                    note='Begge tabeller', pairedPages=[3,13])
+        def attach(pages, **patch):
+            out = doc.copy()
+            attach_tables([out],{'ord':pages},{HASH:{**data,**patch}})
+            return out['table']
+        self.assertEqual(attach([3,13])['pairedPages'],[3,13])
+        for pages in [[3],[13],[3,3],[3,4,13]]:
+            with self.assertRaises(ValueError):
+                attach(pages)
+        for patch in [dict(lookupOnly=False),dict(note=''),dict(sections=[[2,3],[4,16]]),
+                      dict(pairedPages=[3]),dict(pairedPages=[13,3]),dict(pairedPages=[3,3]),
+                      dict(rows=[row]),dict(rows=[row,row]),dict(rows=[row,['ord',13,'Vanlige','T']]),
+                      dict(rows=[row,['ord',13,'Sjeldne','S']])]:
+            with self.assertRaises(ValueError):
+                attach([3,13],**patch)
+
     def test_multi_section_requires_all_and_agreement(self):
         r = ['ord',3,'Vanlige','S']
         r2 = ['ord',13,'Vanlige','S']

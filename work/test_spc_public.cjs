@@ -111,6 +111,18 @@ for (const file of ['spc-pages.json', 'spc-ema.json.gz', 'spc-dmp.json.gz']) {
         assert.deepEqual(d.spans,[[9,11]]);
         assert.match(d.manualNote,/10 mg.*L04AA40.*L01BB04/);
       }
+      if (url.endsWith('/0000-07417.pdf')) {
+        assert.deepEqual(d.spans,[[7,11]]);
+        assert.match(d.manualNote,/Cymevene 500 mg/);
+      }
+      if (url.endsWith('/13-9714.pdf')) {
+        assert.deepEqual(d.spans,[[11,17]]);
+        assert(d.manualNote.includes('Methotrexat Accord 100 mg/ml'));
+      }
+      if (url.endsWith('/1995-02113.pdf')) {
+        assert.deepEqual(d.spans,[[5,7]]);
+        assert.match(d.manualNote,/Xanor Depot 0,5 mg og 3 mg.*gjelder 3 mg/);
+      }
       if (d.title==='Cimzia') assert.deepEqual(d.spans,[[10,14],[43,47]]);
     }
     if (d.conflictNote) assert(built.changed && built.linkOnly && !built.table && !built.page);
@@ -154,7 +166,16 @@ for (const file of ['spc-pages.json', 'spc-ema.json.gz', 'spc-dmp.json.gz']) {
         }
         if (table.lines) target.table.lines = table.lines;
         const terms = new Set(table.rows.map(r=>r[0]));
-        const spans = table.sections || [[d.page,d.last]];
+        if (table.pairedPages) {
+          assert(table.lookupOnly && !table.sections && !table.lines && !d.bindings);
+          assert.equal(table.pairedPages.length,2);
+          assert(table.pairedPages[0]<table.pairedPages[1]);
+          target.table.pairedPages=table.pairedPages;
+          for (const word of terms) {
+            assert.deepEqual(source.words[word].filter(([j])=>j===i).map(([,p])=>p).sort((a,b)=>a-b),table.pairedPages);
+          }
+        }
+        const spans = table.sections || table.pairedPages?.map(p=>[p,p]) || [[d.page,d.last]];
         assert.equal(terms.size*spans.length,table.rows.length);
         for (const term of terms) {
           const rows = table.rows.filter(r=>r[0]===term);
@@ -162,7 +183,10 @@ for (const file of ['spc-pages.json', 'spc-ema.json.gz', 'spc-dmp.json.gz']) {
           for(const [lo,hi] of spans)assert.equal(rows.filter(r=>lo<=r[1] && r[1]<=hi).length,1);
         }
         for (const [term, pg, grade, soc] of table.rows) {
-          if (grade==='Ukjent frekvens') {
+          if (grade==='sjelden') {
+            assert(table.lookupOnly && table.note.includes('Fotnote 1') && table.note.includes('«sjelden»'));
+            assert(url.endsWith('/14-10100.pdf') && term==='ryggsmerter' && pg===11);
+          } else if (grade==='Ukjent frekvens') {
             assert(table.lookupOnly && table.note.includes('«Ukjent frekvens»'));
             assert.equal(built.table.rows.find(r=>r[0]===term)?.[2],grade);
           } else {
@@ -191,8 +215,8 @@ for (const file of ['spc-pages.json', 'spc-ema.json.gz', 'spc-dmp.json.gz']) {
 assert.equal(exclusions.size,0);
 assert.equal(bound.size,Object.values(tables).reduce((n,t)=>n+Object.keys(t.urls).length,0));
 assert.equal(docs.length, offset);
-assert.equal(manual.size,16);
-assert.equal(replaced.size,11);
+assert.equal(manual.size,19);
+assert.equal(replaced.size,14);
 assert.equal(blocked.size,6);
 assert.deepEqual(new Set([...blocked,...replaced]), new Set(Object.keys(conflicts)), 'Stale or unaccounted conflict');
 assert.equal(words.size, expected.size);
