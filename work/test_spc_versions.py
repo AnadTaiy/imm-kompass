@@ -139,6 +139,32 @@ class VersionChecks(unittest.TestCase):
             with self.assertRaises(ValueError):
                 attach(source={**doc,**patch})
 
+    def test_treatment_must_match_the_only_page_of_the_term(self):
+        doc = dict(url=URL, sha256=HASH, page=12, last=29)
+        rows = [['hypertensjon',14,'Vanlige','Karsykdommer'],
+                ['rennende nese',18,'Svært vanlige','Sykdommer i respirasjonsorganer, thorax og mediastinum']]
+        notes = {'14':'Monoterapi', '18':'Kombinasjon med trastuzumab'}
+        data = dict(urls={URL:ROW['date']}, rows=rows, phrases=['rennende nese'], lookupOnly=True, note=notes)
+        idx = {'hypertensjon':[14], 'rennende':[18], 'nese':[18]}
+        def attach(source=doc, refs=idx, **patch):
+            out = source.copy()
+            attach_tables([out], refs, {HASH:{**data, **patch}})
+            return out['table']
+        self.assertEqual(attach()['note'], notes)
+        for note in [None, {}, {'14':'Monoterapi'}, {**notes,'18':' '}, {**notes,'18':'Monoterapi'},
+                     {**notes,'19':'Annet'}, {**notes,'18':[]}, list(notes.values())]:
+            with self.assertRaises(ValueError):
+                attach(note=note)
+        for patch in [dict(lookupOnly=False), dict(lines=[]), dict(pairedPages=[14,18]), dict(sections=[[12,16],[17,29]])]:
+            with self.assertRaises(ValueError):
+                attach(**patch)
+        for refs in [{**idx,'hypertensjon':[14,18]}, {**idx,'hypertensjon':[18]},
+                     {**idx,'rennende':[14,18],'nese':[14,18]}]:
+            with self.assertRaises(ValueError):
+                attach(refs=refs)
+        with self.assertRaises(ValueError):
+            attach(source={**doc,'bindings':[['id',12,29,1]]})
+
     def test_independent_indication_tables_need_two_exact_matches(self):
         doc = dict(url=URL, sha256=HASH, page=2, last=16)
         row = ['ord',3,'Vanlige','S']

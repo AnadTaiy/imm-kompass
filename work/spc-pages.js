@@ -88,12 +88,17 @@ const spcTables={
 // other pages and old or changed editions receive no category.
 function spcTableRow(d,pages,key,all=false){
  const t=d.table;
- if(d.manualNote||!t||(t.lookupOnly&&(all!==true||!t.note?.trim()))||d.linkOnly||d.changed||t.edition!==d.sha256||!t.origin||t.origin!==spcOriginal(d)||
+ if(d.manualNote||!t||(t.lookupOnly&&all!==true)||d.linkOnly||d.changed||t.edition!==d.sha256||!t.origin||t.origin!==spcOriginal(d)||
     !adverseFresh(t.date)||DATA.spcBlocked?.includes(d.sha256)||
     (Object.hasOwn(DATA.adverseChecks||{},d.sha256)&&DATA.adverseChecks[d.sha256]!=='verified'))return '';
  const matches=t.rows.filter(([word,pg])=>word===key&&pages.includes(pg)&&pg>=d.page&&pg<=d.last);
  const row=matches[0];
  if(!row)return '';
+ const scoped=typeof t.note!=='string'&&t.note!=null;
+ if(scoped&&(!all||t.lookupOnly!==true||pages.length!==1||matches.length!==1||
+    d.bindings||t.pairedPages||t.lines||Array.isArray(t.note)||!Object.hasOwn(t.note,row[1])))return '';
+ const note=scoped?t.note[row[1]]:t.note;
+ if(t.lookupOnly&&(typeof note!=='string'||!note.trim()))return '';
  if(key.includes(' ')&&(!t.lookupOnly||pages.length!==1||matches.length!==1||d.bindings))return '';
  if(t.pairedPages){
   const pair=t.pairedPages;
@@ -104,8 +109,8 @@ function spcTableRow(d,pages,key,all=false){
  if(matches.some(r=>r[2]!==grade||r[3]!==system))return '';
  const location=t.lines?.includes(key)?'Punkt 4.8':'Tabell i punkt 4.8';
  const where=matches.map(r=>r[1]).join(', ');
- return '<div class="spc-context"><b>'+esc(grade)+'</b> · '+location+' · Side '+where+
-  '<span>'+esc(system)+'</span>'+(t.note?'<p>'+esc(t.note)+'</p>':'')+'</div>';
+ return '<div class="spc-context">'+(scoped?'<p>'+esc(note)+'</p>':'')+'<b>'+esc(grade)+'</b> · '+location+' · Side '+where+
+  '<span>'+esc(system)+'</span>'+(!scoped&&note?'<p>'+esc(note)+'</p>':'')+'</div>';
 }
 function spcExtract(d,pages,term,all=false){
  if(d.manualNote)return '';

@@ -7645,6 +7645,24 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1995-01713.pdf": "2026-12-21"
   }
  },
+ "3a593e31a3da453b4ea827e55824303a13be8deb2d4e8828a9c357f81066a6dc": {
+  "lookupOnly": true,
+  "note": "Bimtim i endosebeholder. Ifølge fotnote 1 til tabell 1 på side 6 er denne bivirkningen bare observert med endoseformuleringen av bimatoprost og timolol.",
+  "phrases": [
+   "konjunktival irritasjon"
+  ],
+  "rows": [
+   [
+    "konjunktival irritasjon",
+    5,
+    "Vanlige",
+    "Øyesykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/24-16127.pdf": "2026-12-22"
+  }
+ },
  "3a5b5ddc9b032025370ede7cebe16be89380d088cc04657d43d53863f039d6d8": {
   "lookupOnly": true,
   "note": "Tabell 1 gjelder placebokontrollerte studier med sitagliptin alene og rapporter etter markedsføring.",
@@ -10710,6 +10728,85 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/14-10207.pdf": "2026-12-13",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/14-10208.pdf": "2026-12-13",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/14-10209.pdf": "2026-12-13"
+  }
+ },
+ "51c5003b21c8a695c4e4b9a893281b31358f26ebddf471f42d244b0dcbcb3ac9": {
+  "lookupOnly": true,
+  "note": {
+   "14": "Gjelder bare docetaksel 100 mg/m² som monoterapi ved brystkreft.",
+   "18": "Gjelder bare docetaksel 100 mg/m² i kombinasjon med trastuzumab ved brystkreft.",
+   "19": "Gjelder bare docetaksel 75 mg/m² i kombinasjon med kapecitabin ved brystkreft.",
+   "21": "Gjelder bare docetaxel 75 mg/m² i kombinasjon med prednison eller prednisolon og ADT (STAMPEDE-studien) ved høyrisiko lokalavansert eller metastatisk hormonsensitiv prostatakreft (overskrift på side 20)."
+  },
+  "phrases": [
+   "rennende nese",
+   "misfarging av negl",
+   "uklart syn"
+  ],
+  "rows": [
+   [
+    "hypertensjon",
+    14,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "nasofaryngitt",
+    18,
+    "Svært vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "rennende nese",
+    18,
+    "Svært vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "skjelettsmerter",
+    18,
+    "Svært vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "kuldegysninger",
+    18,
+    "Svært vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "munntørrhet",
+    19,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "dermatitt",
+    19,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "misfarging av negl",
+    19,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "vektreduksjon",
+    19,
+    "Vanlige",
+    "Undersøkelser"
+   ],
+   [
+    "uklart syn",
+    21,
+    "Vanlige",
+    "Øyesykdommer"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/docetaxel-accord-epar-product-information_no.pdf": "2026-12-16"
   }
  },
  "5232f8ae59932f6230f6024a3741257603f756d9bd8e4c3025273856ab8e5a90": {
@@ -15897,6 +15994,34 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13536.pdf": "2026-12-19"
+  }
+ },
+ "785590a40fcd74b5b0dd4f92576528b2f9d030c8df7fdd92d75c286caf0860f5": {
+  "lookupOnly": true,
+  "note": "Quetiapine Medical Valley depottabletter. Tabell 1 om kvetiapinbehandling har kolonneoverskrifter på side 10. Barn og ungdom omtales særskilt i tabell 2.",
+  "phrases": [
+   "seksuell dysfunksjon"
+  ],
+  "rows": [
+   [
+    "dysartri",
+    11,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "seksuell dysfunksjon",
+    12,
+    "Mindre vanlige",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13470.pdf": "2026-12-18",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13471.pdf": "2026-12-26",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13472.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13473.pdf": "2026-12-26",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13474.pdf": "2026-12-13"
   }
  },
  "78c5c8ecfddce86aec88445ea0da8769c6d196e1398c18113fe3af69935af1ed": {
@@ -21816,6 +21941,32 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/2001-10080.pdf": "2026-12-22"
   }
  },
+ "a4ed008de391447c337f98819b40d61e0fc9884ceb2138e9a590622e0c89d78d": {
+  "lookupOnly": true,
+  "note": "Quetiapine Oresund Pharma filmdrasjerte tabletter. Tabell 1 om kvetiapinbehandling har kolonneoverskrifter på side 9. Barn og ungdom omtales særskilt i tabell 2.",
+  "phrases": [
+   "seksuell dysfunksjon"
+  ],
+  "rows": [
+   [
+    "dysartri",
+    11,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "seksuell dysfunksjon",
+    12,
+    "Mindre vanlige",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/10-7580.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/10-7582.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/10-7583.pdf": "2026-12-13"
+  }
+ },
  "a53a436645bbedbfc9c51a10c7805c8456efad44a96d90b2e4a77d1757c1126d": {
   "note": "Bivirkningstabellen for Abboticin tabletter.",
   "rows": [
@@ -26486,6 +26637,33 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/2000-07373.pdf": "2026-12-21"
+  }
+ },
+ "c6f4b69026ea78da0d617d5e7dfb0181b9fba7815d0985e477a4c9a7bc6fc063": {
+  "lookupOnly": true,
+  "note": "Cyramza. Tabell 8 om ramucirumab omfatter kliniske studier og rapportering etter markedsføring. Kategorien gjelder ikke et bestemt behandlingsregime.",
+  "rows": [
+   [
+    "hemangiom",
+    16,
+    "Vanlige",
+    "Godartede, ondartede og uspesifiserte svulster (inkludert cyster og polypper)"
+   ],
+   [
+    "hypotyreoidisme",
+    16,
+    "Vanlige",
+    "Endokrine sykdommer"
+   ],
+   [
+    "dysfoni",
+    16,
+    "Vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/cyramza-epar-product-information_no.pdf": "2026-12-25"
   }
  },
  "c732d56287c15b49c630836a3fdd03ef2fd7e30f6e6a21b6d5b4113bcabbd31f": {

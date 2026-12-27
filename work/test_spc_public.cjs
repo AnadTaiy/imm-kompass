@@ -161,7 +161,16 @@ for (const file of ['spc-pages.json', 'spc-ema.json.gz', 'spc-dmp.json.gz']) {
           rows:table.rows,note:table.note};
         if (table.lookupOnly) {
           assert.equal(table.lookupOnly,true);
-          assert(table.note.trim());
+          if(typeof table.note==='string')assert(table.note.trim());
+          else {
+            assert(!d.bindings&&!table.lines&&!table.sections&&!table.pairedPages);
+            assert(!Array.isArray(table.note));
+            const pages=new Set(table.rows.map(row=>String(row[1])));
+            assert(pages.size>1);
+            assert.deepEqual(new Set(Object.keys(table.note)),pages);
+            const labels=Object.values(table.note).map(text=>text.trim());
+            assert(labels.every(Boolean)&&new Set(labels).size===pages.size);
+          }
           target.table.lookupOnly=true;
         }
         if (table.lines) target.table.lines = table.lines;
@@ -204,6 +213,9 @@ for (const file of ['spc-pages.json', 'spc-ema.json.gz', 'spc-dmp.json.gz']) {
             assert(tokens.every(t=>!terms.has(t)) && !source.words[term]);
             const pages=tokens.map(t=>source.words[t].filter(([j])=>j===i).map(([,p])=>p));
             assert.deepEqual(pages[0].filter(p=>pages.every(list=>list.includes(p))),[pg]);
+          } else if(typeof table.note!=='string'){
+            assert(table.lookupOnly);
+            assert.deepEqual(source.words[term].filter(([j])=>i===j).map(([,p])=>p),[pg]);
           } else assert(source.words[term].some(([j,p])=>i===j && pg===p));
           rowCount++;
         }

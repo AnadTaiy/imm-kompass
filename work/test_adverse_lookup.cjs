@@ -220,3 +220,30 @@ assert(onePage.includes('Side '+termPair[1][1]+'<'));
 assert(!onePage.includes('Side '+termPair[0][1]+'<'));
 assert(run("spcExtract(multiDoc,multiPages,multiTerm)").includes('Side '+context.multiPages.join(', ')));
 assert.equal(run("multiDoc.table.rows=multiDoc.table.rows.map(r=>r[1]===multiPages[1]?[...r.slice(0,3),'other']:r);spcExtract(multiDoc,multiPages,multiTerm)"),'');
+
+// Look up a regimen only when the original table and its precise scope are present.
+{
+ const [sha,t]=Object.entries(tableData).find(([,v])=>Object.keys(v.urls).some(u=>u.endsWith('/docetaxel-accord-epar-product-information_no.pdf')));
+ const [[url,date]]=Object.entries(t.urls);
+ context.regimenDoc={slug:url.split('/').pop().slice(0,-7),sha256:sha,page:12,last:29,table:{...t,edition:sha,origin:url,date}};
+ run("Date.now=()=>Date.parse(regimenDoc.table.date+'T03:00:00Z');DATA.spcBlocked=[]");
+ for(const [word,page,grade] of t.rows){
+  context.rWord=word;context.rPage=page;
+  const rendered=run("spcExtract(regimenDoc,[rPage],rWord,true)");
+  const contextText=t.note[page];
+  assert(rendered.includes(contextText)&&rendered.indexOf(contextText)<rendered.indexOf('<b>'+grade+'</b>'));
+  for(const [p,label] of Object.entries(t.note))if(+p!==page)assert(!rendered.includes(label));
+  for(const note of [null,{},[],{...t.note,[page]:' '},{[page]:false}]){
+   context.rNote=note;
+   assert.equal(run("spcExtract({...regimenDoc,table:{...regimenDoc.table,note:rNote}},[rPage],rWord,true)"),'');
+  }
+  assert.equal(run("spcExtract(regimenDoc,[rPage],rWord,false)"),'');
+  assert.equal(run("spcExtract(regimenDoc,[rPage,13],rWord,true)"),'');
+  assert.equal(run("spcExtract({...regimenDoc,table:{...regimenDoc.table,lookupOnly:false}},[rPage],rWord,true)"),'');
+ }
+ assert.match(t.note[14],/100 mg.m² som monoterapi ved brystkreft/);
+ assert.match(t.note[18],/100 mg.m² i kombinasjon med trastuzumab/);
+ assert.match(t.note[19],/75 mg.m² i kombinasjon med kapecitabin/);
+ assert.match(t.note[21],/prednison eller prednisolon og ADT .STAMPEDE/);
+ console.log('PASS: exact source page and indication required for each regimen.');
+}

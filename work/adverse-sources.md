@@ -195,3 +195,9 @@ For Candesartan Krka, Sandoz og Medical Valley må raden i hypertensjonstabellen
 Tabellene for Trabectedin EVER Pharma, Etoricoxib Orion, Etoricoxib Sandoz, Sufentanil hameln, Miglustat Bluefish og Imatinib Krka d.d. gjengis som dokumentoppslag med synlige forbehold. Kategoriene er ikke fordelt på pasientgrupper, doser, behandlingsregimer eller administrasjonsveier. Bruk originalen for hele sammenhengen.
 
 Den nye vedlikeholdsindeksen viste tre endringer i tillegg til de 23 uavklarte adressene. Tre lesere og kildekontroll av identitet, MT-nummer og punkt 4.8 ga nye sidetreff for Cymevene 500 mg (7–11), Methotrexat Accord 100 mg/ml (11–17) og Xanor Depot 3 mg (5–7). De erstattede filutgavene er sperret. Ingen kategori er flyttet mellom utgavene. For de 23 var det ingen alternativ adresse i fire FEST-filer. Fire betingede DMP-kontroller viste uendret fil. Fem EMA-utgaver mangler fortsatt fersk kontroll etter oppdatering. Ni filer er fortsatt i karantene. Ingen klinisk godkjenning.
+
+## Fire behandlingsregimer og formuleringer · 27.12.2026
+
+Docetaxel Accord har forskjellige tabeller for monoterapi og kombinasjonsbehandling. For ti entydige uttrykk gjelder sidene 14, 18, 19 og 21. Overskriften til side 21 står på side 20. Søket viser kun den tilsvarende teksten om dose, indikasjon og kombinasjon før kategorien. Ved flere treff på tvers av sider, ufullstendig avgrensning eller oppslag i pasientlisten utelates kategorien.
+
+Bimtim har ett uttrykk med fotnote 1 for endose. Den står på side 5 med forklaring på side 6. Cyramza har tre selvstendige rader fra tabell 8 på side 16. Epistakse står i ulike behandlingstabeller og tildeles ingen felles kategori. For Quetiapine Medical Valley og Quetiapine Oresund Pharma samsvarer de to aktuelle kolonnene i tabell 1 på tvers av sidene med både synlig rutenett og dokumentets tabellstruktur. Bare de to kontrollerte uttrykkene per utgave omfattes. Tabell 2 for barn og ungdom er holdt atskilt.

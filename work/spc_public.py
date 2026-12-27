@@ -14,8 +14,8 @@ from spc_versions import inspect_index, fetch_index, previous_record
 ROOT = Path(__file__).resolve().parent
 INDEXES = {
     'spc-pages.json': '1e02dc08bf1a8513c2a90d4a251c62e3ac043b6f46a0a771055156472b92ff8c',
-    'spc-ema.json.gz': 'ed2b38dabb9d8e0ff0790a415d85ed1746847c8b5021af5161afdc2bf992d592',
-    'spc-dmp.json.gz': '99f407672151e9133133e843a3e3116c8ebf0b9f4ebc77c6c454421bcd39834c'
+    'spc-ema.json.gz': 'b02e56ae19546ef2c6b523b98509ad9bbfb338fa4c575d9828a66676bdd15edb',
+    'spc-dmp.json.gz': '5228e96532bd323253d095408acabf6838016c4d0e724fe01a86df2bc38a17b6'
 }
 
 
@@ -172,7 +172,7 @@ def pack(values):
     return base64.b64encode(output).decode('ascii')
 
 
-TABLE_HASH = 'fee3fc9d95442d1dee72da8c06affe517374bff1f6b9326b0c993e9c3cea6014'
+TABLE_HASH = '0cef9872b6ea4369afa0ea8b95190bcfad7b9bc46e37d8712f1e6a9f97141d5f'
 CATEGORIES = {'Svært vanlige','Vanlige','Mindre vanlige','Sjeldne','Svært sjeldne','Ikke kjent'}
 
 
@@ -180,7 +180,17 @@ def validate_rows(table):
     """A repeated word needs one identical, independent row in every section."""
     rows = table['rows']
     spans = table.get('sections', [])
-    if (not table['urls'] or not rows or not isinstance(table['note'], str)
+    note = table['note']
+    if isinstance(note, dict):
+        # Each page must identify exactly one treatment. Never fall back to
+        # another page or to the name of the medicine.
+        if (table.get('lookupOnly') is not True or len(note) < 2
+                or set(note) != {str(row[1]) for row in rows}
+                or any(not isinstance(text, str) or not text.strip() for text in note.values())
+                or len({text.strip() for text in note.values()}) != len(note)
+                or any(k in table for k in ('lines', 'sections', 'pairedPages'))):
+            raise ValueError('Incomplete page-specific treatment context')
+    if (not table['urls'] or not rows or not isinstance(note, (str, dict))
             or len(set(table.get('lines', []))) != len(table.get('lines', []))
             or not set(table.get('lines', [])).issubset({r[0] for r in rows})):
         raise ValueError('Incomplete source evidence')
@@ -189,7 +199,7 @@ def validate_rows(table):
     phrases = [row[0] for row in rows if ' ' in row[0]]
     if phrases or 'phrases' in table:
         if (not phrases or table.get('phrases') != phrases or table.get('lookupOnly') is not True
-                or not table['note'].strip() or any(k in table for k in ('lines','sections','pairedPages'))):
+                or (isinstance(note, str) and not note.strip()) or any(k in table for k in ('lines','sections','pairedPages'))):
             raise ValueError('Invalid phrase scope')
         for phrase in phrases:
             parts = phrase.split(' ')
@@ -234,6 +244,8 @@ def attach_tables(docs, index, tables):
             d = docs[i]
             if sha != d['sha256'] or dt.date.fromisoformat(date).isoformat() != date:
                 raise ValueError('Recheck edition before using table')
+            if isinstance(table['note'], dict) and d.get('bindings'):
+                raise ValueError('Treatment context requires a single section')
             if d.get('manualNote'):
                 raise ValueError('Document-only source cannot carry a frequency')
             if d.get('linkOnly') or d.get('changed'):
@@ -262,6 +274,10 @@ def attach_tables(docs, index, tables):
                         for word in term.split(' ')))
                     if d.get('bindings') or pages != {page}:
                         raise ValueError('Source phrase needs one independently indexed page')
+                elif isinstance(table['note'], dict):
+                    exact = [p % 512 for p in index.get(term, ()) if p // 512 == i]
+                    if exact != [page]:
+                        raise ValueError('Treatment term must be unique to the specified page')
                 elif i*512 + page not in index.get(term, ()):
                     raise ValueError('Missing independent page match for table')
                 # Preserve this literal source label, never infer it from missing data.
@@ -284,7 +300,7 @@ def attach_tables(docs, index, tables):
             d['table'] = dict(edition=sha, origin=url, date=max(date,d.get('checked',date)),
                               note=table['note'], rows=rows)
             if table.get('lookupOnly'):
-                if table['lookupOnly'] is not True or not table['note'].strip():
+                if table['lookupOnly'] is not True or (isinstance(table['note'], str) and not table['note'].strip()):
                     raise ValueError('Missing source limitation')
                 d['table']['lookupOnly'] = True
                 if 'pairedPages' in table:
