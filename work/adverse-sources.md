@@ -212,4 +212,20 @@ spc-reported.json inneholder ordrette andeler fra avgrensede grupper i punkt 4.8
 
 Søket kontrollerer sidetallet mot dokumentets grenser før det kombinerer ord eller viser en lenke. I dokumenter med flere avgrensede deler må siden også ligge i ett av de kontrollerte intervallene. Ved versjonsavvik eller manglende sidetall kan brukeren fortsatt åpne en trygg originaladresse. En eldre indeksoppføring skal aldri gi et sidetreff.
 
-Fem lokale EMA-originaler stemmer med det lagrede registeret. En slik sammenligning bekrefter ikke hvilken utgave EMA serverer nå. De fem adressene har fortsatt bare lenke. Det er ingen endring i frekvensgrunnlaget eller i koblingene til pasientlisten.
+Fem lokale EMA-originaler stemmer med det lagrede registeret. En slik sammenligning bekrefter ikke hvilken utgave EMA serverer nå. De fem adressene hadde da bare lenke. Det er ingen endring i frekvensgrunnlaget eller i koblingene til pasientlisten.
+
+## Fem norske EMA-utgaver · 28.12.2026
+
+Den separate versjonskontrollen 27.12.2026 ga HTTP 200 på alle fem norske originaladresser uten omdirigering. Dokumentnummer, produktnummer, nettadresse, filstørrelse og SHA-256 for hele PDF-en ble kontrollert mot registeret og originalen. De eldre kontrollsummene i vedlikeholdsindeksen er fra 14.–20. desember. Kontrolldatoen er ikke en utgivelsesdato.
+
+| Preparat | EMA-dokument | PDF-sider med ord fra punkt 4.8 | Henvisninger |
+|---|---|---|---:|
+| Ayvakyt | 48912 | 10–18 | 942 |
+| Cosentyx | 25415 | 7–10, 33–36, 72–75 | 1 342 |
+| Erleada | 44058 | 8–10, 28–30 | 788 |
+| Tepadina | 4010 | 8–13, 26–30 | 1 144 |
+| Xeljanz | 13200 | 15–24, 64–71, 102–109 | 3 130 |
+
+Hvert treff er ett ord på én PDF-side i vedlegg I. Det kan også være omtale i fritekst eller en fotnote. Tre PDF-lesere måtte finne ordet på samme side mellom overskriftene for 4.8 og 4.9. Kontroll av tekstplassering utelot 77 mulige ordfragmenter eller ord med fotnotetegn. Side 19 i Ayvakyt begynner med punkt 4.9. Sideintervallene i søket viser hvilke formuleringer leseren skal kontrollere i originalen. Ingen kategori, andel, årsaksvurdering, automatisk produktkobling eller LRP-kladd følger av treffene.
+
+Kildedataene i spc-ema.json.gz er låst med kontrollsum. Feltet pageCheck binder den historiske kontrollen til dokumentets utgave. Dette gjelder kun sidetreff i «Alle SPC-er». spc-conflicts.json beholder de opprinnelige sperrene. Ved synk kreves enten den dokumenterte eldre observasjonen med nøyaktig samme dato og kontrollsum eller en samsvarende utgave fra og med 27.12.2026. Mellomlagerets versjon 3 skiller tidligere avstemte sperrer fra senere avvik. Et nytt avvik holder tilbake henvisningene også ved en senere gjentakelse av en eldre kontroll.

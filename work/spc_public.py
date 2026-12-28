@@ -9,12 +9,12 @@ from collections import defaultdict
 from pathlib import Path
 
 from adverse_sync import ALLOWED, reviewed
-from spc_versions import inspect_index, fetch_index, previous_record
+from spc_versions import confirmed_page_checks, inspect_index, fetch_index, previous_record
 
 ROOT = Path(__file__).resolve().parent
 INDEXES = {
     'spc-pages.json': '1e02dc08bf1a8513c2a90d4a251c62e3ac043b6f46a0a771055156472b92ff8c',
-    'spc-ema.json.gz': 'b02e56ae19546ef2c6b523b98509ad9bbfb338fa4c575d9828a66676bdd15edb',
+    'spc-ema.json.gz': 'f6e887b1cf072312c499af3baaed8482abffc27e68cef07775dd984b70113465',
     'spc-dmp.json.gz': '5228e96532bd323253d095408acabf6838016c4d0e724fe01a86df2bc38a17b6'
 }
 
@@ -28,7 +28,7 @@ def official(d):
 def document_scope(d):
     # Some source addresses support literal page references only. In
     # particular, the gap between two 4.8 sections is never searchable.
-    if not any(k in d for k in ('manualNote', 'spans', 'replaces')):
+    if not any(k in d for k in ('manualNote', 'spans', 'replaces', 'pageCheck')):
         return
     spans = d.get('spans')
     if (not isinstance(d.get('manualNote'), str) or not d['manualNote'].strip()
@@ -37,6 +37,21 @@ def document_scope(d):
             or (d.get('ema') and any(k in d for k in ('catalog', 'catalogs', 'replaces')))
             or (not d.get('ema') and not d.get('replaces'))):
         raise ValueError('Invalid document-only scope')
+    if 'pageCheck' in d:
+        evidence = d['pageCheck']
+        if (not d.get('ema') or not isinstance(evidence, dict)
+                or set(evidence) != {'previousDate', 'previousSha256', 'checked', 'bytes'}
+                or type(evidence['bytes']) is not int or evidence['bytes'] <= 0
+                or not isinstance(evidence['previousSha256'], str)
+                or not re.fullmatch('[0-9a-f]{64}', evidence['previousSha256'])
+                or evidence['previousSha256'] == d['sha256']
+                or any(k in d for k in ('checked', 'reported', 'url', 'changed'))):
+            raise ValueError('Invalid EMA page check')
+        before = dt.date.fromisoformat(evidence['previousDate'])
+        after = dt.date.fromisoformat(evidence['checked'])
+        if (not before < after <= dt.datetime.now(dt.timezone.utc).date()
+                or before.isoformat() != evidence['previousDate'] or after.isoformat() != evidence['checked']):
+            raise ValueError('Invalid EMA observation dates')
     end = 0
     for span in spans:
         if (not isinstance(span, list) or len(span) != 2
@@ -97,17 +112,23 @@ def version_check(docs, sync):
     # Preserve the original lock even if a later build has detected a
     # second conflicting hash for the same address.
     frozen = set()
+    page_checks = {}
     for d in docs:
         url = official(d)
         if conflicts.get(url) == d['sha256']:
             frozen.add(url)
+        if 'pageCheck' in d:
+            if url not in frozen:
+                raise ValueError('EMA page check does not match the frozen edition')
+            page_checks[url] = (d['sha256'], d.pop('pageCheck'))
         if 'replaces' in d:
             prior = d.pop('replaces')
             if (not prior or conflicts.get(url) != prior or prior == d['sha256']
                     or not d.get('manualNote') or 'ema' in d):
                 raise ValueError('Wrong predecessor for replacement edition')
-    if sync and lock.exists():
-        conflicts.update(json.loads(lock.read_text(encoding='utf8')))
+    cached = json.loads(lock.read_text(encoding='utf8')) if lock.exists() else {}
+    if sync:
+        conflicts.update(cached)
     reviewed_pins = {p['url']:(p['sha256'],p['checked']) for p in reviewed()}
     pins = {official(d):(d['sha256'],'2026-12-26') for d in docs}
     previous = {url for url,(sha,_) in reviewed_pins.items() if conflicts.get(url)==sha}
@@ -117,6 +138,15 @@ def version_check(docs, sync):
             raw = fetch_index()
         except (OSError, ValueError):
             print('SPC maintenance archive unavailable. Keeping source locks.')
+    # Schema 2 cached these exact five static holds before the independently
+    # observed PDF dates were known. Never consume a subsequent hold again.
+    confirmed = confirmed_page_checks(raw, page_checks) if sync else set(page_checks)
+    for url, (sha, evidence) in page_checks.items():
+        pins[url] = (sha, evidence['checked'])
+        initial = sync and cached.get('receiptSchema') == 2 and cached.get(url) == sha
+        if url in confirmed and (url not in cached or initial):
+            frozen.remove(url)
+            conflicts.pop(url, None)
     # The original cache stored only the local hash. Reconcile a historical
     # conflict once, only against the exact older record behind that conflict.
     for d in docs:
@@ -138,9 +168,11 @@ def version_check(docs, sync):
     previous, _ = inspect_index(raw,reviewed_pins,withdrawn=previous)
     if sync:
         lock.parent.mkdir(exist_ok=True)
-        if raw is not None and any('receipt' in d for d in docs):
-            conflicts['receiptSchema'] = 2
-        conflicts.update({url:pins[url][0] for url in blocked})
+        if raw is not None and (page_checks or any('receipt' in d for d in docs)):
+            conflicts['receiptSchema'] = max(conflicts.get('receiptSchema', 0), 3 if page_checks else 2)
+        # A different cached hold remains independent of the page receipt.
+        conflicts.update({url:pins[url][0] for url in blocked
+                          if url not in page_checks or url not in cached})
         conflicts.update({url:reviewed_pins[url][0] for url in previous})
         lock.write_text(json.dumps(conflicts,sort_keys=True),encoding='utf8')
     for d in docs:
@@ -151,8 +183,12 @@ def version_check(docs, sync):
             d.pop('bindings',None)
             d.pop('page',None)
             d.pop('last',None)
+            d.pop('spans',None)
+            d.pop('manualNote',None)
         elif url in matches:
             d['checked'] = matches[url]['checked']
+        elif url in page_checks:
+            d['checked'] = page_checks[url][1]['checked']
     return sorted(reviewed_pins[url][0] for url in previous)
 
 

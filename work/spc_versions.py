@@ -59,6 +59,35 @@ def previous_record(raw, url, sha, date):
         return False
 
 
+def confirmed_page_checks(raw, checks, today=None):
+    """Only a known predecessor or the same observed PDF supports a recheck."""
+    if not checks:
+        return set()
+    today = today or dt.datetime.now(dt.timezone.utc).date()
+    try:
+        records = _records(raw)
+    except (ValueError, EOFError, OSError, RecursionError, zlib.error):
+        return set()
+    confirmed = set()
+    for url, (sha, evidence) in checks.items():
+        row = records.get(url)
+        if not isinstance(row, dict) or not ALLOWED.fullmatch(url):
+            continue
+        try:
+            if not validate(row, today) or row['attempt'] != row['date']:
+                continue
+            if dt.date.fromisoformat(row['date']).isoformat() != row['date']:
+                continue
+            older = (row['date'] == evidence['previousDate']
+                     and row['sha256'] == evidence['previousSha256'])
+            current = row['date'] >= evidence['checked'] and row['sha256'] == sha
+            if older or current:
+                confirmed.add(url)
+        except (ValueError, KeyError, TypeError, OverflowError):
+            continue
+    return confirmed
+
+
 def inspect_index(raw, pins, today=None, withdrawn=()):
     """Return (blocked URLs, {URL: {checked, sha256}}) for exact URL pins.
 

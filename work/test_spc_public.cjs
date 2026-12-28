@@ -72,7 +72,15 @@ const reported = new Map(Object.entries(JSON.parse(read('work/spc-reported.json'
 const bound = new Set();
 let rowCount = 0;
 const conflicts = JSON.parse(read('work/spc-conflicts.json'));
-const replaced = new Set(), manual = new Set();
+const replaced = new Set(), manual = new Set(), reconciled = new Set();
+const rechecks = new Map([
+  ['48912',['Ayvakyt',790356,[[10,18]],942]],
+  ['25415',['Cosentyx',1833710,[[7,10],[33,36],[72,75]],1342]],
+  ['44058',['Erleada',1783433,[[8,10],[28,30]],788]],
+  ['4010',['Tepadina',1935227,[[8,13],[26,30]],1144]],
+  ['13200',['Xeljanz',1672678,[[15,24],[64,71],[102,109]],3130]]
+]);
+const pageCounts = new Map();
 let offset = 0, omitted = 0, references = 0;
 for (const file of ['spc-pages.json', 'spc-ema.json.gz', 'spc-dmp.json.gz']) {
   const bytes = read('work/' + file);
@@ -139,7 +147,21 @@ for (const file of ['spc-pages.json', 'spc-ema.json.gz', 'spc-dmp.json.gz']) {
       assert.deepEqual([d.page,d.last],[8,11]);
       assert(!built.catalog && !built.catalogs && !built.bindings && !built.table);
     }
-    if (conflicts[url] === d.sha256) {
+    if (d.pageCheck) {
+      const [title,size,intervals] = rechecks.get(d.ema);
+      assert.equal(d.title,title);
+      assert.equal(conflicts[url],d.sha256);
+      assert.equal(d.pageCheck.bytes,size);
+      assert.deepEqual(d.spans,intervals);
+      assert.equal(d.pageCheck.checked,'2026-12-27');
+      assert(d.pageCheck.previousDate < d.pageCheck.checked);
+      assert.match(d.pageCheck.previousSha256,/^[0-9a-f]{64}$/);
+      assert.notEqual(d.pageCheck.previousSha256,d.sha256);
+      assert(!d.receipt && !built.bindings && !built.catalog && !built.catalogs && !built.table && !built.reported);
+      if (!built.changed) assert(built.checked >= d.pageCheck.checked && !built.linkOnly && built.manualNote);
+      reconciled.add(url);
+      delete target.pageCheck;
+    } else if (conflicts[url] === d.sha256) {
       assert.equal(built.changed, true, url);
       blocked.add(url);
     }
@@ -149,6 +171,8 @@ for (const file of ['spc-pages.json', 'spc-ema.json.gz', 'spc-dmp.json.gz']) {
       delete target.bindings;
       delete target.page;
       delete target.last;
+      delete target.spans;
+      delete target.manualNote;
     } else if (built.checked) {
       assert.match(built.checked, /^\d{4}-\d\d-\d\d$/);
       assert.equal(new Date(built.checked).toISOString().slice(0,10), built.checked);
@@ -243,6 +267,10 @@ for (const file of ['spc-pages.json', 'spc-ema.json.gz', 'spc-dmp.json.gz']) {
       const d = source.documents[i];
       assert(Number.isInteger(i) && d && !d.linkOnly && Number.isInteger(page) && d.page <= page && page <= d.last, term);
       if (d.manualNote) assert(d.spans.some(([lo,hi])=>lo<=page && page<=hi),term);
+      if (d.pageCheck) {
+        pageCounts.set(d.ema,(pageCounts.get(d.ema)||0)+1);
+        assert(!['hypotyreosea','sykdomb','hjertesykdomd','krampeanfallc','lungesykdome','hudutslettf','frakturg','aminaser'].includes(term));
+      }
       if (docs[offset+i].changed) { omitted++; continue; }
       if (!expected.has(term)) expected.set(term, []);
       expected.get(term).push((offset+i)*512 + page);
@@ -255,10 +283,12 @@ assert.equal(exclusions.size,0);
 assert.equal(bound.size,Object.values(tables).reduce((n,t)=>n+Object.keys(t.urls).length,0));
 assert.equal(reported.size,0);
 assert.equal(docs.length, offset);
-assert.equal(manual.size,19);
+assert.equal(manual.size,24);
+for(const [id,expected] of rechecks) assert.equal(pageCounts.get(id),expected[3],id);
+assert.equal(reconciled.size,5);
 assert.equal(replaced.size,14);
-assert.equal(blocked.size,6);
-assert.deepEqual(new Set([...blocked,...replaced]), new Set(Object.keys(conflicts)), 'Stale or unaccounted conflict');
+assert.equal(blocked.size,1);
+assert.deepEqual(new Set([...blocked,...replaced,...reconciled]), new Set(Object.keys(conflicts)), 'Stale or unaccounted conflict');
 assert.equal(words.size, expected.size);
 for (const [term, refs] of expected) {
   assert(words.has(term), 'Missing term ' + term);

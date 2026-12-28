@@ -2,9 +2,12 @@
 import datetime as dt
 import gzip
 import json
+import tempfile
 import unittest
+from pathlib import Path
 from unittest.mock import patch
 
+import spc_public as public
 import spc_versions as versions
 from spc_public import attach_reported, attach_tables, catalog_review, validate_rows
 
@@ -232,6 +235,91 @@ class VersionChecks(unittest.TestCase):
         with patch.object(versions.urllib.request, 'build_opener') as opener:
             check(ROW)
             opener.assert_not_called()
+
+
+class PageChecks(unittest.TestCase):
+    def setUp(self):
+        now = dt.datetime.now(dt.timezone.utc).date()
+        self.today = now.isoformat()
+        self.checked = (now - dt.timedelta(days=1)).isoformat()
+        self.previous = (now - dt.timedelta(days=4)).isoformat()
+        self.first = dict(ROW, date=self.previous, attempt=self.previous, sha256='b'*64)
+        self.edition = dict(ROW, date=self.checked, attempt=self.checked)
+        evidence = dict(previousDate=self.previous, previousSha256='b'*64,
+                        checked=self.checked, bytes=120000)
+        self.doc = dict(slug='fixture', ema='999', sha256=HASH, page=2, last=7,
+                        spans=[[2, 3], [6, 7]], manualNote='4.8', pageCheck=evidence)
+        temp = tempfile.TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        root = Path(temp.name) / 'work'
+        root.mkdir()
+        self.lock = root.parent / '.state/spc-blocked.json'
+        self.lock.parent.mkdir()
+        self.frozen = root / 'spc-conflicts.json'
+        self.frozen.write_text(json.dumps({URL: HASH}))
+        self.enterContext(patch.object(public, 'ROOT', root))
+        self.enterContext(patch.object(public, 'reviewed', return_value=[]))
+
+    def build(self, raw=None, sync=True):
+        doc = self.doc.copy()
+        public.document_scope(doc)
+        with patch.object(public, 'fetch_index', return_value=raw) as fetch:
+            self.assertFalse(public.version_check([doc], sync))
+            self.assertEqual(fetch.call_count, int(sync))
+        self.assertNotIn('pageCheck', doc)
+        self.assertEqual(json.loads(self.frozen.read_text()), {URL: HASH})
+        if doc.get('changed'):
+            self.assertTrue(doc['linkOnly'])
+            self.assertFalse({'manualNote', 'spans', 'checked', 'page', 'last'} & doc.keys())
+        return doc
+
+    def test_independent_receipt_requires_exact_predecessor_or_current_pdf(self):
+        checks = {URL: (HASH, self.doc['pageCheck'])}
+        for ok in (self.first, self.edition, dict(self.edition, date=self.today, attempt=self.today)):
+            self.assertEqual(versions.confirmed_page_checks(pack({URL: ok}), checks), {URL})
+        for raw in [None, b'bad', pack({}), pack({URL+'x': self.first}),
+                    pack({URL: self.first}, clinical=True)]:
+            self.assertFalse(versions.confirmed_page_checks(raw, checks))
+        for row in [dict(self.first, attempt=self.today), dict(self.first, sha256='c'*64),
+                    dict(self.first, sections=0), dict(self.first, sha256=HASH),
+                    dict(self.edition, sha256='b'*64), dict(self.edition, attempt=self.today),
+                    dict(self.edition, sha256='f'*64, date=self.today, attempt=self.today)]:
+            self.assertFalse(versions.confirmed_page_checks(pack({URL: row}), checks))
+
+    def test_reconcile_historical_hold_once_and_never_reopen_a_new_change(self):
+        self.assertEqual(self.build(sync=False)['checked'], self.checked)
+        self.lock.write_text(json.dumps({URL: HASH, 'receiptSchema': 2}))
+        self.assertEqual(self.build(pack({URL:self.first}))['checked'], self.checked)
+        self.assertNotIn(URL, json.loads(self.lock.read_text()))
+        self.assertEqual(self.build(pack({URL:self.first}))['checked'], self.checked)
+        new = dict(self.edition, date=self.today, attempt=self.today)
+        self.assertEqual(self.build(pack({URL:new}))['checked'], self.today)
+        self.assertTrue(self.build(pack({URL:dict(new, sha256='f'*64)}))['changed'])
+        self.assertTrue(self.build(pack({URL:self.first}))['changed'])
+        self.assertTrue(self.build(pack({URL:new}))['changed'])
+        self.assertTrue(self.build(sync=False)['changed'])
+
+    def test_ambiguous_or_missing_evidence_is_held(self):
+        for cache in [{URL:'d'*64,'receiptSchema':2}, {URL:HASH}, {URL:HASH,'receiptSchema':3}]:
+            self.lock.write_text(json.dumps(cache))
+            self.assertTrue(self.build(pack({URL:self.first}))['changed'])
+            self.assertEqual(json.loads(self.lock.read_text())[URL], cache[URL])
+        self.lock.write_text('{}')
+        self.assertTrue(self.build(b'bad')['changed'])
+        self.frozen.write_text('{}')
+        with self.assertRaises(ValueError):
+            self.build(pack({URL:self.first}))
+
+    def test_no_product_context_or_unverified_page_evidence(self):
+        for invalid in [dict(bindings=[]), dict(catalog=[]), dict(receipt=[]),
+                        dict(manualNote=''), dict(reported={}), dict(table={}), dict(spans=[]),
+                        dict(url=URL), dict(checked=self.checked), dict(ema=None)]:
+            with self.assertRaises(ValueError):
+                public.document_scope({**self.doc, **invalid})
+        for bad in [dict(previousSha256=HASH), dict(previousSha256='x'), dict(bytes=True),
+                    dict(bytes=0), dict(checked=self.previous), dict(extra=True)]:
+            with self.assertRaises(ValueError):
+                public.document_scope(dict(self.doc, pageCheck={**self.doc['pageCheck'], **bad}))
 
 
 if __name__ == '__main__':
