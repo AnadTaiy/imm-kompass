@@ -304,10 +304,11 @@ const priorLevopidon = '3994c8690c846636566e4f789a2e8fa2d3250a87be1a8119708e0b09
 const priorDolcontin = '3ba57fd1929bf10483373c4289698ff3eeb415bb73f190c94b6d247150b6e285';
 assert(!docs.some(d=>d.sha256===priorLevopidon || d.sha256===priorDolcontin));
 const checkedStrengths = [
+  ['17-12046',5], ['17-12047',15], ['17-11967',55], ['17-11969',65],
   ['17-12068',10], ['17-12069',20], ['17-12070',25], ['16-11328',30], ['16-11329',35],
   ['16-11330',40], ['17-11965',45], ['17-11966',50], ['17-11968',60], ['17-11970',70],
   ['17-11971',75], ['0000-07940',5], ['0000-07070',10], ['0000-07071',30],
-  ['0000-07561',60], ['0000-07912',200]
+  ['0000-07561',60], ['0000-07912',200], ['0000-07072',100]
 ];
 for (const [number,dose] of checkedStrengths) {
   const url='https://produktinformasjon.legemiddelsok.no/preparatomtaler/'+number+'.pdf';
@@ -327,7 +328,11 @@ for (const [number,dose] of checkedStrengths) {
   } else {
     assert(!d.linkOnly && d.manualNote.includes(dolcontin ? 'styrken' : 'endose'));
     assert.deepEqual(d.spans,dolcontin ? [[6,8]] : [[10,11]]);
-    assert.deepEqual(pages('kvalme'),dolcontin ? [6,7,8] : [10]);
+    assert.deepEqual(pages('kvalme'),dolcontin ? [6,7,8] : [10,11]);
+    // Some complete words cross paint operations in the PDF.
+    assert.deepEqual(pages(dolcontin ? 'synssvekkelse' : 'bradykardi'),[dolcontin ? 7 : 10]);
+    assert.deepEqual(pages(dolcontin ? 'anafylaktoide' : 'xerostomi'),[dolcontin ? 6 : 11]);
+    assert.deepEqual(pages('valme'),[]);
   }
 }
 assert.deepEqual(new Set([...blocked,...replaced,...reconciled]), new Set(Object.keys(conflicts)), 'Stale or unaccounted conflict');

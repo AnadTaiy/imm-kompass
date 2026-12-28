@@ -256,3 +256,9 @@ DMP leverte en nyere fil på hver av de 14 adressene. For hver enkelt er FEST-id
 - Dolcontin depottabletter på 5, 10, 30, 60 og 200 mg har 316 henvisninger per styrke på side 6–8. Den tidligere utgaven hadde 310.
 
 Alle 4 007 gamle henvisninger er tatt ut. De 3 731 nye gjelder bare dokumentoppslag i «Alle SPC-er». Ingen nye pasientkoblinger eller frekvenser. De erstattede utgavene forblir sperret per adresse i spc-conflicts.json. Ved nytt versjonsavvik skal også de nye treffene falle bort.
+
+## Kontroll av ord med delte tekstobjekter · 28.12.2026
+
+I Levopidon er «Kvalme» på side 11 tegnet som en K og resten av ordet i to tilstøtende tekstobjekter. Et krav om at alle bokstavene lå i samme objekt utelot siden fra søket. En egen kontroll bekreftet de hele ordene i tre lesere, tabellens bivirkningsfelt, de trykte tegnene, sammenhengende plassering og synlig skrift innenfor punkt 4.8. Kontrollen sammenholdt hver enkelt adresse med sin egen utgave og sitt eget MT-nummer.
+
+Tillegget omfatter 19 ord- og sidetreff for hver av de 15 styrkene av Levopidon og sju for hver av de seks styrkene av Dolcontin. Til sammen 327 nye henvisninger. Dette gir 258 og 323 henvisninger per adresse. Treffene viser hvor ord står i den felles preparatomtalen. De gir ingen frekvens eller årsaksvurdering. Begrensningen til «Alle SPC-er» består.
