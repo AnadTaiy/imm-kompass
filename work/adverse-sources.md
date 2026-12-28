@@ -233,3 +233,9 @@ Kildedataene i spc-ema.json.gz er låst med kontrollsum. Feltet pageCheck binder
 ## Nye versjonsavvik ved synkronisering · 28.12.2026
 
 Vedlikeholdsindeksen for Levopidon mikstur 60 mg (17-11968) og 20 mg (17-12069) viste andre kontrollsummer enn de lagrede filene. Nettbygget utelot automatisk 273 henvisninger per adresse. De samme to sperrene står nå i spc-conflicts.json for bygg uten synkronisering. Ingen annen styrke eller adresse er brukt som erstatning.
+
+## Levopidon mikstur i endosebeholder · 28.12.2026
+
+DMPs PDF oppdatert 10.12.2026 angir 20 mg med MT 17-12069 og 60 mg med MT 17-11968 i punkt 1 og 8. For hver adresse samsvarte hele filen med kontrollsummen i vedlikeholdsindeksen 28.12.2026. FEST-identitet, legemiddelform, styrke, virkestoff, innehaver og ATC-kode er kontrollert mot preparatomtalen. Den felles omtalen angir mengde per endose.
+
+Tre lesere og kontroll av plassering i punkt 4.8 ga 239 ord- og sidehenvisninger per adresse på side 10–11. Punkt 4.9 starter på side 11 og er utelatt. Oppslaget er begrenset til «Alle SPC-er». Ingen frekvenser, andeler eller automatisk kobling til pasientlisten. Begge gamle utgaver med 273 henvisninger hver står fortsatt i spc-conflicts.json. Et nytt versjonsavvik sperrer nye henvisninger.

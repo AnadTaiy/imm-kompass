@@ -283,16 +283,27 @@ assert.equal(exclusions.size,0);
 assert.equal(bound.size,Object.values(tables).reduce((n,t)=>n+Object.keys(t.urls).length,0));
 assert.equal(reported.size,0);
 assert.equal(docs.length, offset);
-assert.equal(manual.size,24);
+assert.equal(manual.size,26);
 for(const [id,expected] of rechecks) assert.equal(pageCounts.get(id),expected[3],id);
 assert.equal(reconciled.size,5);
-assert.equal(replaced.size,14);
-assert.equal(blocked.size,3);
-for (const number of ['17-11968','17-12069']) {
+assert.equal(replaced.size,16);
+assert.equal(blocked.size,1);
+for (const [number,dose] of [['17-11968',60],['17-12069',20]]) {
   const url='https://produktinformasjon.legemiddelsok.no/preparatomtaler/'+number+'.pdf';
-  assert(blocked.has(url));
-  const d=docs.find(doc=>doc.url===url);
-  assert(d.changed && d.linkOnly && !d.page && !d.last && !d.table && !d.reported && !d.bindings);
+  assert(replaced.has(url) && manual.has(url));
+  assert.equal(conflicts[url],'3994c8690c846636566e4f789a2e8fa2d3250a87be1a8119708e0b095f388eb9');
+  const i=docs.findIndex(doc=>doc.url===url), d=docs[i];
+  assert.equal(d.title,'Levopidon mikst oppl '+dose+' mg');
+  assert.equal(d.sha256,'9b3054ef03b3dd63e5c2708f36a2e2c79675cd034b8fe0d15698249f69022d1f');
+  assert(!d.table && !d.reported && !d.bindings);
+  if (d.changed) {
+    assert(d.linkOnly && !d.page && !d.last && !d.spans && !d.manualNote);
+  } else {
+    assert(!d.linkOnly && d.manualNote.includes('endose'));
+    assert.deepEqual(d.spans,[[10,11]]);
+    assert(expected.get('kvalme').includes(i*512+10));
+    assert(!expected.get('overdosering')?.some(ref=>Math.floor(ref/512)===i));
+  }
 }
 assert.deepEqual(new Set([...blocked,...replaced,...reconciled]), new Set(Object.keys(conflicts)), 'Stale or unaccounted conflict');
 assert.equal(words.size, expected.size);
