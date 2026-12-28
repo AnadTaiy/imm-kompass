@@ -198,6 +198,12 @@ for (const file of ['spc-pages.json', 'spc-ema.json.gz', 'spc-dmp.json.gz']) {
           }
           target.table.lookupOnly=true;
         }
+        if (table.footnotePage!==undefined) {
+          assert(url.endsWith('/1996-02608.pdf') && table.lookupOnly);
+          assert.equal(table.footnotePage,21);
+          assert(Object.values(table.note).every(t=>t.includes('fotnote 2')&&t.includes('side 21')));
+          target.table.footnotePage=table.footnotePage;
+        }
         if (table.lines) target.table.lines = table.lines;
         const terms = new Set(table.rows.map(r=>r[0]));
         assert.deepEqual(table.phrases||[],table.rows.filter(r=>r[0].includes(' ')).map(r=>r[0]));
@@ -250,11 +256,17 @@ for (const file of ['spc-pages.json', 'spc-ema.json.gz', 'spc-dmp.json.gz']) {
     if(observed?.origin===url){
       reported.delete(d.sha256);
       assert(!table&&!d.manualNote&&observed.lookupOnly===true&&observed.note.trim());
-      assert(['trial','summary'].includes(observed.kind));
+      assert(['trial','summary','comparison'].includes(observed.kind));
+      if(observed.kind==='comparison'){
+        assert.equal(d.slug,'symkevi-epar-product-information');
+        assert.equal(observed.page,9);
+        assert.match(observed.note,/ivakaftor.*fra 12 år.*placebo/);
+        assert.deepEqual(observed.values,{hodepine:['14 %','11 %'],nasofaryngitt:['12 %','10 %']});
+      }
       for(const [term,rates] of Object.entries(observed.values)){
         assert.deepEqual(source.words[term].filter(([j])=>i===j).map(([,p])=>p),[observed.page]);
-        assert.equal(rates.length,observed.kind==='trial'?2:1);
-        for(const value of rates)assert.match(value,/^(?:[0-9]|[1-9][0-9]),[0-9] %$/);
+        assert.equal(rates.length,observed.kind==='summary'?1:2);
+        for(const value of rates)assert.match(value,observed.kind==='comparison'?/^[1-9][0-9]? %$/:/^(?:[0-9]|[1-9][0-9]),[0-9] %$/);
       }
       if(!built.linkOnly){
         target.reported={...observed,edition:d.sha256,date:built.checked>observed.date?built.checked:observed.date};

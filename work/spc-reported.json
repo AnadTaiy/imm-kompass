@@ -59,6 +59,24 @@
    ]
   }
  },
+ "9dda595f904517ed08af4d55d5cea27b54e96270eb1f1961bd8361c1df0f25bf": {
+  "date": "2026-12-22",
+  "kind": "comparison",
+  "lookupOnly": true,
+  "note": "Symkevi i kombinasjon med ivakaftor. Pasienter fra 12 år i fase III-studiene. Andelene gjelder kombinasjonen og placebo i sikkerhetssammendraget. Tabell 4 omfatter også monoterapi og er utelatt.",
+  "origin": "https://www.ema.europa.eu/no/documents/product-information/symkevi-epar-product-information_no.pdf",
+  "page": 9,
+  "values": {
+   "hodepine": [
+    "14 %",
+    "11 %"
+   ],
+   "nasofaryngitt": [
+    "12 %",
+    "10 %"
+   ]
+  }
+ },
  "ac263fbf05a40046d24f2519d8403eb7fda8980fb41c6aa6f85fc9e052b67ede": {
   "date": "2026-12-18",
   "kind": "summary",

@@ -96,10 +96,11 @@ function spcTableRow(d,pages,key,all=false){
      !Number.isInteger(t.page)||!(t.page>=d.page&&t.page<=d.last)||
      d.bindings?.some(([,lo,hi,n])=>lo!==d.page||hi!==d.last||n!==1)||
      typeof t.note!=='string'||!t.note.trim()||!Object.hasOwn(t.values||{},key))return '';
-  const values=t.values[key],trial=t.kind==='trial';
-  if(!Array.isArray(values)||(!trial&&t.kind!=='summary')||values.length!==(trial?2:1)||
-     !values.every(v=>typeof v==='string'&&/^(?:[0-9]|[1-9][0-9]),[0-9] %$/.test(v)))return '';
-  const result=trial?'Legemiddel <b>'+esc(values[0])+'</b> · Placebo <b>'+esc(values[1])+'</b>':
+  const values=t.values[key],trial=t.kind==='trial',comparison=t.kind==='comparison';
+  const format=comparison?/^(?:[0-9]|[1-9][0-9]) %$/:/^(?:[0-9]|[1-9][0-9]),[0-9] %$/;
+  if(!Array.isArray(values)||(!trial&&!comparison&&t.kind!=='summary')||values.length!==(trial||comparison?2:1)||
+     !values.every(v=>typeof v==='string'&&format.test(v)))return '';
+  const result=trial||comparison?(comparison?'Kombinasjon':'Legemiddel')+' <b>'+esc(values[0])+'</b> · Placebo <b>'+esc(values[1])+'</b>':
    'Rapportert andel <b>'+esc(values[0])+'</b>';
   return '<div class="spc-context"><p>'+esc(t.note)+'</p>'+result+
    '<span>'+(trial?'Studie i tabell 1':'Sikkerhetsprofil')+' · Punkt 4.8 · Side '+t.page+'</span></div>';
@@ -120,7 +121,10 @@ function spcTableRow(d,pages,key,all=false){
  }
  const [,,grade,system]=row;
  if(matches.some(r=>r[2]!==grade||r[3]!==system))return '';
- const location=t.lines?.includes(key)?'Punkt 4.8':'Tabell i punkt 4.8';
+ const footnote=t.footnotePage;
+ if(footnote!==undefined&&(!scoped||!Number.isInteger(footnote)||footnote!==d.last||
+    !t.rows.every(([,page])=>page<footnote)||!note.includes('side '+footnote+' ')))return '';
+ const location=footnote||t.lines?.includes(key)?'Punkt 4.8':'Tabell i punkt 4.8';
  const where=matches.map(r=>r[1]).join(', ');
  return '<div class="spc-context">'+(scoped?'<p>'+esc(note)+'</p>':'')+'<b>'+esc(grade)+'</b> · '+location+' · Side '+where+
   '<span>'+esc(system)+'</span>'+(!scoped&&note?'<p>'+esc(note)+'</p>':'')+'</div>';

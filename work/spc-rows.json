@@ -6493,6 +6493,55 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1997-04690.pdf": "2026-12-13"
   }
  },
+ "32a2a986873d72026af9d4cdcf15b503d8033f58bf85261db9a38818c4b5ea8a": {
+  "footnotePage": 21,
+  "lookupOnly": true,
+  "note": {
+   "19": "Orfiril 100 mg/ml injeksjonsvæske. Bare uttrykk merket med fotnote 2 på side 19. Forklaringen på side 21 gjelder reaksjoner rapportert ved injeksjon. Oversikten omfatter også peroral bruk.",
+   "20": "Orfiril 100 mg/ml injeksjonsvæske. Bare uttrykk merket med fotnote 2 på side 20. Forklaringen på side 21 gjelder reaksjoner rapportert ved injeksjon. Oversikten omfatter også peroral bruk."
+  },
+  "phrases": [
+   "metabolsk acidose",
+   "svimmelhet ved intravenøs administrasjon",
+   "uspesifikk smerte",
+   "inflammasjon på administrasjonsstedet"
+  ],
+  "rows": [
+   [
+    "metabolsk acidose",
+    19,
+    "Ikke kjent",
+    "Stoffskifte -og ernæringsbetingede sykdommer"
+   ],
+   [
+    "svimmelhet ved intravenøs administrasjon",
+    19,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hikke",
+    20,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "uspesifikk smerte",
+    20,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "inflammasjon på administrasjonsstedet",
+    20,
+    "Sjeldne",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1996-02608.pdf": "2026-12-22"
+  }
+ },
  "32cadda102fb5eecb291b2ee6a4ebd91803d29505f54c0fcee6208ea98be8fec": {
   "lookupOnly": true,
   "note": "Tabell 8 gjelder alle alvorlighetsgrader i sammenslåtte data ved anbefalt dose av Truqap sammen med fulvestrant.",
@@ -22838,6 +22887,134 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-05669.pdf": "2026-12-26"
+  }
+ },
+ "a980bde5509dbdc01d9783fe4cf80712aa43304293a25b8d6b1cfe849fd48cd1": {
+  "lookupOnly": true,
+  "note": {
+   "10": "Procren Depot · Bare barn. Fortsettelse av barnetabellen fra side 9. Felles omtale for flere styrker. Frekvensen er ikke angitt per styrke.",
+   "9": "Procren Depot · Bare barn. Egen tabell under «Pediatrisk populasjon». Felles omtale for flere styrker. Frekvensen er ikke angitt per styrke."
+  },
+  "phrases": [
+   "forsinket vekst",
+   "perifere karsykdommer",
+   "forverring av eksisterende tumor",
+   "tilstedeværelse av antinukleær faktor",
+   "forhøyet senkningsrate"
+  ],
+  "rows": [
+   [
+    "faryngitt",
+    9,
+    "Mindre vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "sinusitt",
+    9,
+    "Mindre vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "influensa",
+    9,
+    "Mindre vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "forsinket vekst",
+    9,
+    "Vanlige",
+    "Stoffskifte og ernæringsbetingede sykdommer"
+   ],
+   [
+    "hyperkinesi",
+    9,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "perifere karsykdommer",
+    9,
+    "Mindre vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "gingivitt",
+    9,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "purpura",
+    9,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "leukoderma",
+    9,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "negleforandringer",
+    9,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "hudhypertrofi",
+    9,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "muskelsykdom",
+    9,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "feminisering",
+    10,
+    "Mindre vanlige",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ],
+   [
+    "leddsmerter",
+    10,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "hypertrofi",
+    10,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "forverring av eksisterende tumor",
+    10,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "tilstedeværelse av antinukleær faktor",
+    10,
+    "Mindre vanlige",
+    "Undersøkelser"
+   ],
+   [
+    "forhøyet senkningsrate",
+    10,
+    "Mindre vanlige",
+    "Undersøkelser"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/04-2944.pdf": "2026-12-19",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/2002-00550.pdf": "2026-12-23"
   }
  },
  "a9a4a222b633ed302c40598e5c40e1cc3e04fb4efc793023ac31d69d9f057600": {

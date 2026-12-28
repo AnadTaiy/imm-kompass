@@ -182,6 +182,37 @@ console.log('PASS: symptom overview, exact source wording, age gate, manual LRP 
 
 // Use a real attested row, freeze its observation date and mutate the guards individually.
 const tableData=JSON.parse(read('spc-rows.json'));
+// The separate paediatric table and the injection footnote never supply a patient result.
+for(const [ending,approved,withheld] of [
+ ['/1996-02608.pdf',['hikke','metabolsk acidose','svimmelhet ved intravenøs administrasjon'],['svimmelhet','krampeanfall','acidose','smerte','ødem','hypotermi']],
+ ['/04-2944.pdf',['faryngitt','forsinket vekst','leddsmerter'],['rhinitt','somnolens','vekst','hodepine','dyspepsi','nekrose på injeksjonsstedet']],
+ ['/2002-00550.pdf',['gingivitt','leukoderma','forhøyet senkningsrate'],['rhinitt','hirsutisme','astma','depresjon']]
+]){
+ const [edition,t]=Object.entries(tableData).find(([,t])=>Object.keys(t.urls).some(u=>u.endsWith(ending)));
+ const origin=Object.keys(t.urls).find(u=>u.endsWith(ending)),date=t.urls[origin];
+ const injection=ending==='/1996-02608.pdf';
+ assert(t.lookupOnly && t.rows.length===(injection?5:18));
+ context.scopedDoc={sha256:edition,url:origin,page:injection?18:5,last:injection?21:10,table:{...t,origin,edition,date}};
+ run("Date.now=()=>Date.parse(scopedDoc.table.date+'T01:00:00Z');DATA.spcBlocked=[]");
+ for(const word of approved)assert(t.rows.some(r=>r[0]===word));
+ for(const word of withheld)assert(!t.rows.some(r=>r[0]===word));
+ for(const [word,pg,grade]of t.rows){
+  context.exactWord=word;context.exactPage=pg;
+  const out=run("spcExtract(scopedDoc,[exactPage],exactWord,true)");
+  const label=injection?'fotnote 2':'Bare barn';
+  assert(out.includes(label)&&out.indexOf(label)<out.indexOf('<b>'+grade+'</b>'));
+  assert(out.includes('Side '+pg));
+  assert.equal(run("spcExtract(scopedDoc,[exactPage],exactWord,false)"),'');
+  assert.equal(run("spcExtract(scopedDoc,[exactPage,exactPage+1],exactWord,true)"),'');
+  assert.equal(run("spcExtract({...scopedDoc,changed:true},[exactPage],exactWord,true)"),'');
+  assert.equal(run("spcExtract({...scopedDoc,table:{...scopedDoc.table,note:{}}},[exactPage],exactWord,true)"),'');
+  if(injection){
+   assert(!out.includes('Tabell i punkt'));
+   assert.equal(run("spcExtract({...scopedDoc,table:{...scopedDoc.table,footnotePage:20}},[exactPage],exactWord,true)"),'');
+  }
+ }
+}
+console.log('PASS: injection footnote, separate paediatric scope, full terms and negative controls.');
 const [edition,table]=Object.entries(tableData).find(([,t])=>t.note&&Object.keys(t.urls)[0].includes('legemiddelsok.no')&&t.rows.some(([word])=>word==='kvalme'));
 const [origin,date]=Object.entries(table.urls)[0];
 const [key,pg,category,soc]=table.rows.find(([word])=>word==='kvalme');
@@ -269,6 +300,11 @@ assert.equal(run("multiDoc.table.rows=multiDoc.table.rows.map(r=>r[1]===multiPag
    }
    for(const patch of ["changed:true","linkOnly:true","sha256:'x'","table:{}","manualNote:'x'"]){
     assert.equal(run("spcExtract({...prop,"+patch+"},[propPage],propTerm,true)"),'');
+   }
+   if(s.kind==='comparison'){
+    assert.match(shown,/fra 12 år.*Kombinasjon .*Placebo .*Sikkerhetsprofil/);
+    assert(!shown.includes('Tabell 1 ·'));
+    assert.equal(run("spcExtract({...prop,reported:{...prop.reported,kind:'trial'}},[propPage],propTerm,true)"),'');
    }
    if(word==='hematuri')assert(shown.includes('Legemiddel <b>2,9 %</b> · Placebo <b>2,1 %</b>'));
    if(word==='monocytopeni')assert(shown.includes('Legemiddel <b>1,4 %</b> · Placebo <b>2,8 %</b>'));

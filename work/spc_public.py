@@ -208,11 +208,11 @@ def pack(values):
     return base64.b64encode(output).decode('ascii')
 
 
-TABLE_HASH = '12225da6dbf1f3f9e5b9095178ff38e41f3ae8e9c57860a02f5222d7eabc186d'
+TABLE_HASH = '85b75364a3288f85da19bd60b93e2d5adff63483c65dd7c749f3b6230288781c'
 CATEGORIES = {'Svært vanlige','Vanlige','Mindre vanlige','Sjeldne','Svært sjeldne','Ikke kjent'}
 
 
-REPORTED_HASH = '484ca1bf6efa269713406c9f24d8f50a9e209cd6a522c0537154a3ea55ab3807'
+REPORTED_HASH = 'c4e540d8e8ec7d1abbc305ea8c42ebdacb5282ea1252e7b69bf573f24ee69579'
 
 
 def attach_reported(docs, index, sources):
@@ -224,7 +224,7 @@ def attach_reported(docs, index, sources):
         page, kind = source['page'], source['kind']
         date = source['date']
         if (doc['sha256'] != sha or source.get('lookupOnly') is not True
-                or kind not in ('trial', 'summary') or not source['values']
+                or kind not in ('trial', 'summary', 'comparison') or not source['values']
                 or not isinstance(source['note'], str) or not source['note'].strip()
                 or not isinstance(source['values'], dict) or type(page) is not int
                 or dt.date.fromisoformat(date).isoformat() != date
@@ -236,11 +236,20 @@ def attach_reported(docs, index, sources):
                 or any((lo, hi, seq) != (doc['page'], doc['last'], 1)
                        for _, lo, hi, seq in doc.get('bindings', ()))):
             raise ValueError('Observed proportions require a single source section')
+        # The whole percentages here belong to the combination in the
+        # safety summary. The following table pools different treatments.
+        if kind == 'comparison' and (
+                sha != '9dda595f904517ed08af4d55d5cea27b54e96270eb1f1961bd8361c1df0f25bf'
+                or doc.get('slug') != 'symkevi-epar-product-information' or page != 9
+                or not all(s in source['note'] for s in ('kombinasjon med ivakaftor', 'fra 12 år', 'placebo'))
+                or source['values'] != {'hodepine': ['14 %', '11 %'], 'nasofaryngitt': ['12 %', '10 %']}):
+            raise ValueError('Unverified comparison or patient group')
+        pattern = r'(?:[0-9]|[1-9][0-9])' + (r' %' if kind == 'comparison' else r',[0-9] %')
         for term, values in source['values'].items():
             pages = [p % 512 for p in index.get(term, ()) if p // 512 == i]
             if (not term.isalpha() or term != term.lower() or pages != [page]
-                    or not isinstance(values, list) or len(values) != (2 if kind == 'trial' else 1)
-                    or any(not isinstance(v, str) or not re.fullmatch(r'(?:[0-9]|[1-9][0-9]),[0-9] %', v)
+                    or not isinstance(values, list) or len(values) != (1 if kind == 'summary' else 2)
+                    or any(not isinstance(v, str) or not re.fullmatch(pattern, v)
                            for v in values)):
                 raise ValueError('Invalid observed value, comparison or page')
         doc['reported'] = dict(source, edition=sha, date=max(date, doc.get('checked', date)))
@@ -375,6 +384,14 @@ def attach_tables(docs, index, tables):
                 d['table']['lookupOnly'] = True
                 if 'pairedPages' in table:
                     d['table']['pairedPages'] = table['pairedPages']
+            if 'footnotePage' in table:
+                if (sha != '32a2a986873d72026af9d4cdcf15b503d8033f58bf85261db9a38818c4b5ea8a'
+                        or not url.endswith('/1996-02608.pdf') or table['footnotePage'] != 21
+                        or not isinstance(table['note'], dict) or set(table['note']) != {'19','20'}
+                        or not all('fotnote 2' in text and 'side 21' in text for text in table['note'].values())
+                        or not d['page'] <= 19 < 21 <= d['last']):
+                    raise ValueError('Unverified injection footnote')
+                d['table']['footnotePage'] = table['footnotePage']
             if table.get('lines'):
                 d['table']['lines'] = table['lines']
 
