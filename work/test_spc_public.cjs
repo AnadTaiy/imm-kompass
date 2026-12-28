@@ -295,26 +295,39 @@ assert.equal(exclusions.size,0);
 assert.equal(bound.size,Object.values(tables).reduce((n,t)=>n+Object.keys(t.urls).length,0));
 assert.equal(reported.size,0);
 assert.equal(docs.length, offset);
-assert.equal(manual.size,26);
+assert.equal(manual.size,40);
 for(const [id,expected] of rechecks) assert.equal(pageCounts.get(id),expected[3],id);
 assert.equal(reconciled.size,5);
-assert.equal(replaced.size,16);
+assert.equal(replaced.size,30);
 assert.equal(blocked.size,1);
-for (const [number,dose] of [['17-11968',60],['17-12069',20]]) {
+const priorLevopidon = '3994c8690c846636566e4f789a2e8fa2d3250a87be1a8119708e0b095f388eb9';
+const priorDolcontin = '3ba57fd1929bf10483373c4289698ff3eeb415bb73f190c94b6d247150b6e285';
+assert(!docs.some(d=>d.sha256===priorLevopidon || d.sha256===priorDolcontin));
+const checkedStrengths = [
+  ['17-12068',10], ['17-12069',20], ['17-12070',25], ['16-11328',30], ['16-11329',35],
+  ['16-11330',40], ['17-11965',45], ['17-11966',50], ['17-11968',60], ['17-11970',70],
+  ['17-11971',75], ['0000-07940',5], ['0000-07070',10], ['0000-07071',30],
+  ['0000-07561',60], ['0000-07912',200]
+];
+for (const [number,dose] of checkedStrengths) {
   const url='https://produktinformasjon.legemiddelsok.no/preparatomtaler/'+number+'.pdf';
+  const dolcontin=number.startsWith('0000-');
   assert(replaced.has(url) && manual.has(url));
-  assert.equal(conflicts[url],'3994c8690c846636566e4f789a2e8fa2d3250a87be1a8119708e0b095f388eb9');
+  assert.equal(conflicts[url],dolcontin ? priorDolcontin : priorLevopidon);
   const i=docs.findIndex(doc=>doc.url===url), d=docs[i];
-  assert.equal(d.title,'Levopidon mikst oppl '+dose+' mg');
-  assert.equal(d.sha256,'9b3054ef03b3dd63e5c2708f36a2e2c79675cd034b8fe0d15698249f69022d1f');
+  assert.equal(d.title,(dolcontin ? 'Dolcontin depottab ' : 'Levopidon mikst oppl ')+dose+' mg');
+  assert.equal(d.sha256,dolcontin ? '3631625a8faf69f44bbdf1a0819a5dd2e634f7d1d0256e4c325e0dee897cff29'
+    : '9b3054ef03b3dd63e5c2708f36a2e2c79675cd034b8fe0d15698249f69022d1f');
   assert(!d.table && !d.reported && !d.bindings);
+  const pages=term=>(expected.get(term)||[]).filter(ref=>Math.floor(ref/512)===i).map(ref=>ref%512).sort((a,b)=>a-b);
+  assert.deepEqual(pages('overdosering'),[]);
   if (d.changed) {
     assert(d.linkOnly && !d.page && !d.last && !d.spans && !d.manualNote);
+    assert.deepEqual(pages('kvalme'),[]);
   } else {
-    assert(!d.linkOnly && d.manualNote.includes('endose'));
-    assert.deepEqual(d.spans,[[10,11]]);
-    assert(expected.get('kvalme').includes(i*512+10));
-    assert(!expected.get('overdosering')?.some(ref=>Math.floor(ref/512)===i));
+    assert(!d.linkOnly && d.manualNote.includes(dolcontin ? 'styrken' : 'endose'));
+    assert.deepEqual(d.spans,dolcontin ? [[6,8]] : [[10,11]]);
+    assert.deepEqual(pages('kvalme'),dolcontin ? [6,7,8] : [10]);
   }
 }
 assert.deepEqual(new Set([...blocked,...replaced,...reconciled]), new Set(Object.keys(conflicts)), 'Stale or unaccounted conflict');

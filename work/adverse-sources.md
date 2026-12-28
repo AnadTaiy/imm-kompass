@@ -247,3 +247,12 @@ Av 123 tidligere vurderte PDF-er ble 121 kontrollert med tre lesere. To eldre ut
 - Orfiril 100 mg/ml injeksjonsvæske, 1996-02608, side 19–20. Fem uttrykk har markøren *2. Forklaringen på side 21 knytter dem til injeksjonsvæsken. Kontrollen sammenholder spalteposisjon, linje, organklasse og det hevede tallet med teksten i PDF-strukturen. Bare «metabolsk acidose» og «svimmelhet ved intravenøs administrasjon» har her den uttrykkelige kategorien «Ikke kjent». Delord, gjentatte krampeanfall og naboelementer uten markøren gir ingen kategori.
 - Procren Depot, 04-2944 og 2002-00550. Barnetabellen begynner under «Pediatrisk populasjon» på side 9 med egne frekvensgrenser. Den fortsetter på side 10. Atten uttrykk er unike og har samsvar mellom raden i PDF-strukturen, cellegrensene og tre lesere. Begge adressene har samme original. Frekvensene gjelder barnetabellen i den felles omtalen. De kan ikke fordeles per styrke eller brukes som frekvenser hos voksne.
 - Symkevi, side 9. Sikkerhetssammendraget sammenligner kombinasjonen med ivakaftor mot placebo i fase III-studier fra 12 års alder. To uttrykk har hvert sitt verdipar i hele prosent. Rekkefølge og skrivemåte bevares. Tabell 4 omfatter også monoterapi. Bare sikkerhetssammendraget er brukt, uten avledet frekvenskategori.
+
+## Nye sidetreff for ytterligere 14 adresser · 28.12.2026
+
+DMP leverte en nyere fil på hver av de 14 adressene. For hver enkelt er FEST-identitet, navn, form, styrke, virkestoff, ATC-kode, innehaver og MT-nummer kontrollert mot originalen. Tre lesere måtte være enige om grensene for punkt 4.8 og sidene for søkeordene. Plasseringen av ord på siden er kontrollert særskilt.
+
+- Levopidon mikstur i endosebeholder på 10, 25, 30, 35, 40, 45, 50, 70 og 75 mg har 239 henvisninger per styrke på side 10–11. Den tidligere utgaven hadde 273.
+- Dolcontin depottabletter på 5, 10, 30, 60 og 200 mg har 316 henvisninger per styrke på side 6–8. Den tidligere utgaven hadde 310.
+
+Alle 4 007 gamle henvisninger er tatt ut. De 3 731 nye gjelder bare dokumentoppslag i «Alle SPC-er». Ingen nye pasientkoblinger eller frekvenser. De erstattede utgavene forblir sperret per adresse i spc-conflicts.json. Ved nytt versjonsavvik skal også de nye treffene falle bort.

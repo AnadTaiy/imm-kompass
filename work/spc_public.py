@@ -15,7 +15,7 @@ ROOT = Path(__file__).resolve().parent
 INDEXES = {
     'spc-pages.json': '1e02dc08bf1a8513c2a90d4a251c62e3ac043b6f46a0a771055156472b92ff8c',
     'spc-ema.json.gz': 'f6e887b1cf072312c499af3baaed8482abffc27e68cef07775dd984b70113465',
-    'spc-dmp.json.gz': 'ad0617e8972dd6b6830613822bbf7f99a9b55fafb865c9a9d3f0e8956d2cd721'
+    'spc-dmp.json.gz': '8d5edfb759aa2117166180dfc623f2baa0d54bd97b68d6a0599f4cf380215185'
 }
 
 
