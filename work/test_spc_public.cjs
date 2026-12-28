@@ -287,7 +287,13 @@ assert.equal(manual.size,24);
 for(const [id,expected] of rechecks) assert.equal(pageCounts.get(id),expected[3],id);
 assert.equal(reconciled.size,5);
 assert.equal(replaced.size,14);
-assert.equal(blocked.size,1);
+assert.equal(blocked.size,3);
+for (const number of ['17-11968','17-12069']) {
+  const url='https://produktinformasjon.legemiddelsok.no/preparatomtaler/'+number+'.pdf';
+  assert(blocked.has(url));
+  const d=docs.find(doc=>doc.url===url);
+  assert(d.changed && d.linkOnly && !d.page && !d.last && !d.table && !d.reported && !d.bindings);
+}
 assert.deepEqual(new Set([...blocked,...replaced,...reconciled]), new Set(Object.keys(conflicts)), 'Stale or unaccounted conflict');
 assert.equal(words.size, expected.size);
 for (const [term, refs] of expected) {

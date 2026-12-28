@@ -2,7 +2,7 @@
 
 Bivirkningssøket er under utprøving. Ny gjennomgang er tom. Åtte kalibreringsprofiler er flyttet til kalkulatortesten. Pasientfeltene bruker feltveiledning uten foreslåtte målinger eller legemiddellister. Verken søk eller klikk på en kilde endrer legemiddellisten. «Vurder i LRP» åpner et redigerbart skjema med kilde for ett preparat, med eksplisitt lagring.
 
-4 139 av 4 157 adresser har sidetreff, til sammen 1 623 013 sidehenvisninger. De 24 særskilt avgrensede dokumentene kan bare søkes opp i «Alle SPC-er». Irbesartan Zentiva og Mavenclad har synlige forbehold om ATC-koder. Av de 18 uten sidetreff har én et versjonsavvik, ni er i karantene og åtte har andre kildeavvik. Søket kontrollerer sidegrensene for hver henvisning, også ved alternative skrivemåter og søk med flere ord. Køen i laben er pauset.
+4 137 av 4 157 adresser har sidetreff, til sammen 1 622 467 sidehenvisninger. De 24 særskilt avgrensede dokumentene kan bare søkes opp i «Alle SPC-er». Irbesartan Zentiva og Mavenclad har synlige forbehold om ATC-koder. Av de 20 uten sidetreff har tre versjonsavvik, ni er i karantene og åtte har andre kildeavvik. Levopidon mikstur 20 mg og 60 mg har fått nye kontrollsummer og vises bare med lenke, også i frakoblet bygg. Søket kontrollerer sidegrensene for hver henvisning, også ved alternative skrivemåter og søk med flere ord. Køen i laben er pauset.
 
 4 265 koblinger mellom kildeuttrykk og kategori i 821 PDF-er utover de tre pilotene. Gjennomgang av 133 PDF-er ga 23 nye koblinger fra ti dokumenter i «Alle SPC-er». Behandlingsregime eller aldersgruppe vises før kategorien ved sideavgrensning. To uavhengig kontrollerte tabeller kreves når artralgi vises for Fluarix Tetra. Ingen overføring av disse resultatene til pasientlisten.
 
