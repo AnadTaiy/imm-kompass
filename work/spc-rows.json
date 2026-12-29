@@ -8987,7 +8987,9 @@
    "tørr munn",
    "forstørret spyttkjertel",
    "paralytisk ileus",
-   "erektil dysfunksjon"
+   "erektil dysfunksjon",
+   "nedsatt appetitt",
+   "akutt glaukom"
   ],
   "rows": [
    [
@@ -9109,6 +9111,90 @@
     9,
     "Sjeldne",
     "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "benmargsdepresjon",
+    8,
+    "Sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "agranulocytose",
+    8,
+    "Sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "leukopeni",
+    8,
+    "Sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "trombocytopeni",
+    8,
+    "Sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "nedsatt appetitt",
+    8,
+    "Sjeldne",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "aggresjon",
+    8,
+    "Svært vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "forvirringstilstand",
+    8,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "paranoia",
+    8,
+    "Ikke kjent",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "dysgeusi",
+    8,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "parestesi",
+    8,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "akatisi",
+    8,
+    "Svært sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "polynevropati",
+    8,
+    "Svært sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "akkomodasjonsforstyrrelser",
+    8,
+    "Svært vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "akutt glaukom",
+    8,
+    "Svært sjeldne",
+    "Øyesykdommer"
    ]
   ],
   "urls": {
@@ -9129,6 +9215,99 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/09-6987.pdf": "2026-12-13"
+  }
+ },
+ "2b445c4b1269955e1d169c0f531b7fc8938fe1baea7f7155a6cbfb59ed199ac1": {
+  "lookupOnly": true,
+  "note": "Somavert, pegvisomant. Tabellen omfatter kliniske utprøvninger og spontane meldinger. I studiene med 550 pasienter var de fleste bivirkningene milde til moderate og av begrenset varighet.",
+  "rows": [
+   [
+    "sinne",
+    8,
+    "Ikke kjent",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "tremor",
+    8,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "svimmelhet",
+    8,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hypoestesi",
+    8,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "narkolepsi",
+    8,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "migrene",
+    8,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "dysgeusi",
+    8,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "forstoppelse",
+    8,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "kvalme",
+    8,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "dyspepsi",
+    8,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "flatulens",
+    8,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "hemoroider",
+    8,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "tannproblemer",
+    8,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "artritt",
+    8,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/somavert-epar-product-information_no.pdf": "2026-12-14"
   }
  },
  "2b4bb4f695368138c50108f950e0e111a6a1c564c7c6863a43132108d0dd2382": {
@@ -11829,6 +12008,12 @@
     10,
     "Vanlige",
     "Undersøkelser"
+   ],
+   [
+    "pyreksi",
+    10,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
    ]
   ],
   "urls": {
@@ -13322,6 +13507,21 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/15-10917.pdf": "2026-12-13"
+  }
+ },
+ "3cc372a0fd26dd182e7615d467294c4b0f0090a24ac2ed783dda646d1d1bc541": {
+  "lookupOnly": true,
+  "note": "Giapreza. Tabell 1 gjelder den samlede sikkerhetspopulasjonen behandlet med Giapreza i kliniske utprøvinger. I den pivotale studien fikk 163 pasienter Giapreza.",
+  "rows": [
+   [
+    "takykardi",
+    5,
+    "Vanlige",
+    "Hjertesykdommer"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/giapreza-epar-product-information_no.pdf": "2026-12-27"
   }
  },
  "3cd7e80d84f702fb7ffc0c66d1d0baf0fc6c51b56766a0b273f4d48ddafb2547": {
@@ -15250,7 +15450,8 @@
    "gingival hyperplasi",
    "misfarget avføring",
    "atrofisk vulvovaginitt",
-   "gastroduodenale sår"
+   "gastroduodenale sår",
+   "orofaryngeal smerte"
   ],
   "rows": [
    [
@@ -15786,6 +15987,42 @@
     10,
     "Mindre vanlige",
     "Gastrointestinale sykdommer"
+   ],
+   [
+    "dyspné",
+    10,
+    "Svært vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "lungeødem",
+    10,
+    "Vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "hypokapni",
+    10,
+    "Vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "ortopné",
+    10,
+    "Vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "epistaksis",
+    10,
+    "Vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "orofaryngeal smerte",
+    10,
+    "Vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
    ]
   ],
   "urls": {
@@ -16038,6 +16275,12 @@
     6,
     "Vanlige",
     "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "hodepine",
+    6,
+    "Svært vanlige",
+    "Nevrologiske sykdommer"
    ]
   ],
   "urls": {
@@ -17406,7 +17649,10 @@
    "revmatisk polymyalgi",
    "revmatoid artritt",
    "okulær hyperemi",
-   "toksisk epidermal nekrolyse"
+   "toksisk epidermal nekrolyse",
+   "lichenoid keratose",
+   "tørr hud",
+   "influensalignende sykdom"
   ],
   "rows": [
    [
@@ -17606,6 +17852,66 @@
     11,
     "Mindre vanlige",
     "Hud- og underhudssykdommer"
+   ],
+   [
+    "astma",
+    11,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "alopesi",
+    11,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "lichenoid keratose",
+    11,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "psoriasis",
+    11,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "urtikaria",
+    11,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "fotosensitivitetsreaksjon",
+    11,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "tørr hud",
+    11,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "influensalignende sykdom",
+    12,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "frysninger",
+    12,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "serositt",
+    12,
+    "Sjeldne",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
    ]
   ],
   "urls": {
@@ -22102,7 +22408,8 @@
    "økt svetting",
    "oppblåst mage",
    "perifert ødem",
-   "økt føflekkstørrelse"
+   "økt føflekkstørrelse",
+   "hyppig vannlating"
   ],
   "rows": [
    [
@@ -22302,6 +22609,18 @@
     5,
     "Vanlige",
     "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "tinnitus",
+    5,
+    "Mindre vanlige",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "hyppig vannlating",
+    5,
+    "Vanlige",
+    "Sykdommer i nyre og urinveier"
    ]
   ],
   "urls": {
@@ -34263,6 +34582,21 @@
    "https://www.ema.europa.eu/no/documents/product-information/fampyra-epar-product-information_no.pdf": "2026-12-27"
   }
  },
+ "89ca0394a39cb459dbd9bc891a7db912b0c13ebf036e5e6992e38b6390141bcd": {
+  "lookupOnly": true,
+  "note": "Zeposia. Tabellen omfatter ozanimod i kliniske studier ved multippel sklerose og ulcerøs kolitt og erfaring etter markedsføring, inkludert spontane rapporter.",
+  "rows": [
+   [
+    "hodepine",
+    11,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/zeposia-epar-product-information_no.pdf": "2026-12-18"
+  }
+ },
  "8a0ad8f1e2361907519a7353ef9df69d548002f89ebe198b0c7328590043a253": {
   "lookupOnly": true,
   "note": {
@@ -34709,6 +35043,12 @@
     7,
     "Vanlige",
     "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "sepsis",
+    6,
+    "Ikke kjent",
+    "Infeksiøse og parasittære sykdommer"
    ]
   ],
   "urls": {
@@ -35946,7 +36286,9 @@
   "lookupOnly": true,
   "note": "Namuscla. Tabell 2 for meksiletin. «Vanlige» bygger på MYOMEX. «Ikke kjent» står uttrykkelig i tabellen. Kilden omtaler barn og ungdom separat.",
   "phrases": [
-   "eksfoliativ dermatitt"
+   "eksfoliativ dermatitt",
+   "sirkulatorisk kollaps",
+   "pulmonal fibrose"
   ],
   "rows": [
    [
@@ -35960,6 +36302,108 @@
     9,
     "Vanlige",
     "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "leukopeni",
+    8,
+    "Ikke kjent",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "trombocytopeni",
+    8,
+    "Ikke kjent",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "somnolens",
+    8,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "hallusinasjoner",
+    8,
+    "Ikke kjent",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "konfusjonstilstand",
+    8,
+    "Ikke kjent",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "hodepine",
+    8,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "tåkesyn",
+    8,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "vertigo",
+    8,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "diplopi",
+    8,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "dysgeusi",
+    8,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "takykardi",
+    8,
+    "Vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "rødme",
+    9,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "sirkulatorisk kollaps",
+    9,
+    "Ikke kjent",
+    "Karsykdommer"
+   ],
+   [
+    "hetetokter",
+    9,
+    "Ikke kjent",
+    "Karsykdommer"
+   ],
+   [
+    "pulmonal fibrose",
+    9,
+    "Ikke kjent",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "kvalme",
+    9,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "akne",
+    9,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
    ]
   ],
   "urls": {
@@ -36279,6 +36723,24 @@
     12,
     "Ikke kjent",
     "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "abdominalsmerter",
+    12,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "flatulens",
+    12,
+    "Ikke kjent",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "hemoroider",
+    12,
+    "Ikke kjent",
+    "Gastrointestinale sykdommer"
    ]
   ],
   "urls": {
@@ -38505,6 +38967,33 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/19-13221.pdf": "2026-12-24"
   }
  },
+ "9cb1b5d50012c4b0e15dc0c47790d5b05068b219fd2b7b3bb35362f02934be8a": {
+  "lookupOnly": true,
+  "note": "Cotellic i kombinasjon med vemurafenib. Tabell 3 i GO28141 omfatter tidligere ubehandlede pasienter med BRAF V600-positivt, inoperabelt lokalavansert eller metastaserende melanom. 247 fikk kombinasjonen. Median oppfølging var 11,2 måneder. Data til 19. september 2014.",
+  "rows": [
+   [
+    "anemi",
+    12,
+    "Svært vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "pneumonitt",
+    12,
+    "Vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "stomatitt",
+    12,
+    "Svært vanlige",
+    "Gastrointestinale sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/cotellic-epar-product-information_no.pdf": "2026-12-19"
+  }
+ },
  "9cee09095bf1136593d68abf3d17c2609d78b86065aa8bb682d03416fbc46daf": {
   "lookup": {
    "lookupOnly": true,
@@ -39988,7 +40477,8 @@
   "phrases": [
    "anafylaktisk reaksjon",
    "superior sagittal sinustrombose",
-   "dyp venetrombose"
+   "dyp venetrombose",
+   "nedsatt appetitt"
   ],
   "rows": [
    [
@@ -40038,6 +40528,24 @@
     7,
     "Mindre vanlige",
     "Karsykdommer"
+   ],
+   [
+    "nedsatt appetitt",
+    7,
+    "Svært vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "hyperglykemi",
+    7,
+    "Svært vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "hypoalbuminemi",
+    7,
+    "Svært vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
    ]
   ],
   "urls": {
@@ -53392,6 +53900,30 @@
     14,
     "Vanlige",
     "Gastrointestinale sykdommer"
+   ],
+   [
+    "aspergillose",
+    14,
+    "Mindre vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "hypertensjon",
+    14,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "hematemese",
+    14,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "petekkier",
+    14,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
    ]
   ],
   "urls": {
@@ -58032,6 +58564,45 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/15-10776.pdf": "2026-12-13"
+  }
+ },
+ "e599e988922e09adccf7700c607832ea1ef31a9ddb6be8148229fdabe046cfb0": {
+  "lookupOnly": true,
+  "note": "Fotivda 890 og 1340 mikrogram. Samlede data fra fem monoterapistudier der tivozanib var innledende studiebehandling. Sikkerhetsvurderingen omfattet 674 pasienter med avansert nyrecellekarsinom.",
+  "rows": [
+   [
+    "anoreksi",
+    8,
+    "Vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "insomni",
+    8,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "duodenalsår",
+    9,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "ryggsmerter",
+    9,
+    "Svært vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "muskelsvakhet",
+    9,
+    "Mindre vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/fotivda-epar-product-information_no.pdf": "2026-12-20"
   }
  },
  "e5b5ad08ce324313abf989e78997a23c3eeef246694d5dc2ae3dea4c0d0c82a8": {

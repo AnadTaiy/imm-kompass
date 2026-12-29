@@ -398,3 +398,11 @@ Ved endret fil, utgått kontroll, tvetydig side eller manglende grunnlag beholde
 - Hvert nytt uttrykk har egen avgrensning i én celle. Begge linjene er kontrollert i hele cellen mot originalens synlige tegn, to tekstlesere og kolonne- eller radgrensene. Oppføringen gjelder den oppgitte utgaven og den samme avgrensningen som de andre treffene i tabellen.
 - For Eligard er 22,5 mg og 45 mg kontrollert i hver sin kilde. Tisseel gjelder oppføring fra kliniske studier i kirurgi. For Virafosc står «Ikke kjent» uttrykkelig i tabellen.
 - Flere mulige reaksjoner uten tydelig skilletegn, oppdelte enkeltord og eksempler som kan miste forbehold er utelatt.
+
+## Ny kontroll av tabellstreker og frekvensrader · 29.12.2026
+
+86 nye koblinger i 16 utgaver på 17 adresser. Opplysningene vises kun i «Alle SPC-er». Utprøvingsvarselet og pasientoppslagene er uendret.
+
+- Ruter med tidligere usikker kant er undersøkt fra originalen med to uavhengige posisjonsavlesninger, synlige tegn, vektorer og gjengitte tabellstreker. Hver valgt rute med slikt avvik har sammenhengende kant i alle de fire kontrollerte utsnittene. Avvik i tekst eller andre uavklarte felt gir ingen kategori.
+- Somavert omfatter både studier og spontane meldinger. Fotivda gjelder monoterapi. Cotellic gjelder kombinasjonen med vemurafenib i GO28141. Ved Opdualag er myositt fortsatt utelatt.
+- Sarotex har en felles tabell for to styrker med forbehold om symptomer på depresjon. For Namuscla vises nye treff kun med «Vanlige» fra MYOMEX eller «Ikke kjent» fra en uttrykkelig rad. På side 8 i begge kilder er tabellstart, kategori og organklasse kontrollert på selve siden, uavhengig av tidligere oppføringer på side 9.
