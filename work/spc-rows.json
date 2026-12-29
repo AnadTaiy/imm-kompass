@@ -296,6 +296,12 @@
     9,
     "Mindre vanlige",
     "Nevrologiske sykdommer"
+   ],
+   [
+    "ageusi",
+    9,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
    ]
   ],
   "urls": {
@@ -339,6 +345,43 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/07-4865.pdf": "2026-12-18"
+  }
+ },
+ "028044fdb6e1e0cfe7f7fbe4a6c283e9daa1637a01cb719d51656b223b0191be": {
+  "lookupOnly": true,
+  "note": "Pinex 24 mg/ml mikstur. Kategoriene gjelder uttrykkene i tabellen for denne formuleringen.",
+  "phrases": [
+   "hemolytisk anemi",
+   "allergisk reaksjon"
+  ],
+  "rows": [
+   [
+    "trombocytopeni",
+    5,
+    "Svært sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "leukopeni",
+    5,
+    "Svært sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "hemolytisk anemi",
+    5,
+    "Svært sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "allergisk reaksjon",
+    5,
+    "Sjeldne",
+    "Forstyrrelser i immunsystemet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06393.pdf": "2026-12-13"
   }
  },
  "0298d34d301f5877a5e2c4af4be64e67fb80ce253971adc08c582b35fe165d19": {
@@ -1339,6 +1382,31 @@
   }
  },
  "08e1f8cc8cca2f0a96fdbd13bfcbc04543641f648eeafcb7336209b3c16f0a67": {
+  "lookup": {
+   "lookupOnly": true,
+   "note": "Metoksyfluran til smertelindring. Tabellen bygger på kliniske studier, rapporter etter markedsføring og vitenskapelig litteratur.",
+   "phrases": [
+    "økt appetitt",
+    "nedsatt syn"
+   ],
+   "rows": [
+    [
+     "økt appetitt",
+     7,
+     "Mindre vanlige",
+     "Stoffskifte- og ernæringsbetingede sykdommer"
+    ],
+    [
+     "nedsatt syn",
+     7,
+     "Mindre vanlige",
+     "Øyesykdommer"
+    ]
+   ],
+   "urls": {
+    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/16-11456.pdf": "2026-12-13"
+   }
+  },
   "note": "Metoksyfluran til smertelindring. Tabellen bygger på kliniske studier, rapporter etter markedsføring og vitenskapelig litteratur.",
   "rows": [
    [
@@ -1668,6 +1736,36 @@
   }
  },
  "0c2047ad9456f8f9eab0a0d036008eb6ed7a7ca1c575b59b3c14c1a4fbbeff66": {
+  "lookup": {
+   "lookupOnly": true,
+   "note": "Observert ved administrering av glyseryltrinitrat.",
+   "phrases": [
+    "sure oppstøt"
+   ],
+   "rows": [
+    [
+     "palpitasjon",
+     5,
+     "Ikke kjent",
+     "Hjertesykdommer"
+    ],
+    [
+     "rødme",
+     5,
+     "Ikke kjent",
+     "Karsykdommer"
+    ],
+    [
+     "sure oppstøt",
+     5,
+     "Svært sjeldne",
+     "Gastrointestinale sykdommer"
+    ]
+   ],
+   "urls": {
+    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-14838.pdf": "2026-12-25"
+   }
+  },
   "note": "Observert ved administrering av glyseryltrinitrat.",
   "rows": [
    [
@@ -11490,6 +11588,27 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1994-00616.pdf": "2026-12-13"
   }
  },
+ "35ef1718c014cdd77b62e0ec274cae6b50c0f02bf3bc6c6a31d78e7e245a6400": {
+  "lookupOnly": true,
+  "note": "Kloramfenikol 5 mg/ml øyedråper. Tabellen oppgir at frekvensen ikke kan anslås ut fra tilgjengelige data.",
+  "rows": [
+   [
+    "øyesmerte",
+    2,
+    "Ikke kjent",
+    "Øyesykdommer"
+   ],
+   [
+    "øyeirritasjon",
+    2,
+    "Ikke kjent",
+    "Øyesykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-05785.pdf": "2026-12-21"
+  }
+ },
  "360bb027d0f9e4756777a3bd33c8d915acd05d57b69110b4481bd82c8c429a97": {
   "note": "",
   "rows": [
@@ -13057,6 +13176,24 @@
   }
  },
  "3c1b59493916489fff0195c341be9ae1bd7d1c0eac16a868efcc217d7430f806": {
+  "lookup": {
+   "lookupOnly": true,
+   "note": "Kliniske studier med Vagifem 10 mikrogram. Høyere forekomst enn ved placebo og mulig sammenheng med behandlingen.",
+   "phrases": [
+    "økt vekt"
+   ],
+   "rows": [
+    [
+     "økt vekt",
+     6,
+     "Mindre vanlige",
+     "Undersøkelser"
+    ]
+   ],
+   "urls": {
+    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/08-6376.pdf": "2026-12-23"
+   }
+  },
   "note": "Kliniske studier med Vagifem 10 mikrogram. Høyere forekomst enn ved placebo og mulig sammenheng med behandlingen.",
   "rows": [
    [
@@ -15624,6 +15761,9 @@
  "41aa3505ffe65d4142306030ab8bef405b47566e8def846a36dc181606903a8a": {
   "lookupOnly": true,
   "note": "Mulig sammenheng med behandling. Tabellen gjelder reaksjoner som forekom hyppigere med østradiolvalerat og noretisteronacetat enn med placebo.",
+  "phrases": [
+   "perifert ødem"
+  ],
   "rows": [
    [
     "kvalme",
@@ -15642,6 +15782,24 @@
     7,
     "Vanlige",
     "Undersøkelser"
+   ],
+   [
+    "nervøsitet",
+    7,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "leggkramper",
+    7,
+    "Mindre vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "perifert ødem",
+    7,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
    ]
   ],
   "urls": {
@@ -16047,6 +16205,12 @@
     7,
     "Vanlige",
     "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "nervøsitet",
+    7,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
    ]
   ],
   "urls": {
@@ -16205,6 +16369,36 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/03-1818.pdf": "2026-12-13"
+  }
+ },
+ "4413b58b4377afcd4279a4efdb2cf480339f062f965dbdc426ffbf68e46c15db": {
+  "lookupOnly": true,
+  "note": "Pinex 500 mg filmdrasjerte tabletter. Kategoriene gjelder uttrykkene i tabellen for denne formuleringen.",
+  "phrases": [
+   "allergisk reaksjon"
+  ],
+  "rows": [
+   [
+    "trombocytopeni",
+    4,
+    "Svært sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "leukopeni",
+    4,
+    "Svært sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "allergisk reaksjon",
+    4,
+    "Sjeldne",
+    "Forstyrrelser i immunsystemet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06256.pdf": "2026-12-28"
   }
  },
  "4448f9ca9a7f50776d9ed417282565d479215c5d9d3a55d7347defe33c394c38": {
@@ -16893,6 +17087,12 @@
      "tørr hud",
      3,
      "Vanlige",
+     "Hud- og underhudssykdommer"
+    ],
+    [
+     "solbrenthet",
+     3,
+     "Mindre vanlige",
      "Hud- og underhudssykdommer"
     ]
    ],
@@ -18300,6 +18500,9 @@
  "504e24aa24941de50778a49a0c6c4fadd226bb352016d1efa3a07fb3ec122912": {
   "lookupOnly": true,
   "note": "Propofol ved anestesi eller sedasjon. Type, alvorlighetsgrad og forekomst kan også henge sammen med pasientens tilstand og kirurgiske eller terapeutiske prosedyrer.",
+  "phrases": [
+   "postoperativ bevisstløshet"
+  ],
   "rows": [
    [
     "lungeødem",
@@ -18312,6 +18515,12 @@
     11,
     "Svært sjeldne",
     "Gastrointestinale sykdommer"
+   ],
+   [
+    "postoperativ bevisstløshet",
+    11,
+    "Svært sjeldne",
+    "Nevrologiske sykdommer"
    ]
   ],
   "urls": {
@@ -19677,6 +19886,24 @@
    "https://www.ema.europa.eu/no/documents/product-information/firdapse-epar-product-information_no.pdf": "2026-12-27"
   }
  },
+ "5722c0506b33ffe49f5647ea9a03e5600c42baa1ca2cc8295217d96b300a8e2f": {
+  "lookupOnly": true,
+  "note": "Intrarosa, prasteron 6,5 mg. Tabell 1 fra kliniske studier. Kilden knytter utflod til smelting av hardfettet og forventet økning av vaginalsekresjon.",
+  "phrases": [
+   "utflod fra administrasjonsstedet"
+  ],
+  "rows": [
+   [
+    "utflod fra administrasjonsstedet",
+    7,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/intrarosa-epar-product-information_no.pdf": "2026-12-28"
+  }
+ },
  "572dcc328f0f046bc1b11b313c1a1bc337fe0eb0651c653bd0d7c0880bf74555": {
   "note": "Rapportert etter markedsføring.",
   "rows": [
@@ -20468,6 +20695,21 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1995-02231.pdf": "2026-12-13"
+  }
+ },
+ "5ad97c8b960529b2b77ef037fa953733d79995ce1f3f608351419535e6b7ed66": {
+  "lookupOnly": true,
+  "note": "Vitamin B12 depot Orifarm 1 mg/ml injeksjonsvæske. Kategorien gjelder akne i tabellen.",
+  "rows": [
+   [
+    "akne",
+    2,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/17-11703.pdf": "2026-12-26"
   }
  },
  "5b27cb2c02c929c6e8f251e38621bee56ea1c1807179aa2c953a63ff882424d9": {
@@ -25031,6 +25273,21 @@
   }
  },
  "69c64e7b7a8fbe31c0cad553cac274a82ac7f356433dead3ecffe2539a9a5a32": {
+  "lookup": {
+   "lookupOnly": true,
+   "note": "Samlet analyse av kliniske studier, inkludert studier etter markedsføring, og spontanrapporter.",
+   "rows": [
+    [
+     "furunkel",
+     4,
+     "Sjeldne",
+     "Infeksiøse og parasittære sykdommer"
+    ]
+   ],
+   "urls": {
+    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13732.pdf": "2026-12-13"
+   }
+  },
   "note": "Samlet analyse av kliniske studier, inkludert studier etter markedsføring, og spontanrapporter.",
   "rows": [
    [
@@ -31938,6 +32195,21 @@
   }
  },
  "8186c78b3227cdc22a3971843fb182546298d66ef09f3779df03e489c7aed659": {
+  "lookup": {
+   "lookupOnly": true,
+   "note": "Kliniske studier med 1 561 pasienter som tok modafinil og erfaring etter markedsføring.",
+   "rows": [
+    [
+     "vasodilatasjon",
+     7,
+     "Vanlige",
+     "Karsykdommer"
+    ]
+   ],
+   "urls": {
+    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1998-04558.pdf": "2026-12-13"
+   }
+  },
   "note": "Kliniske studier med 1 561 pasienter som tok modafinil og erfaring etter markedsføring.",
   "rows": [
    [
@@ -34405,6 +34677,27 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/14-10021.pdf": "2026-12-19"
+  }
+ },
+ "8e81d582a838a7ca9db84a9f11b53e86649b5d567c6eee518b3f38d89b4016fc": {
+  "lookupOnly": true,
+  "note": "Kloramfenikol 10 mg/g øyesalve. Tabellen oppgir at frekvensen ikke kan anslås ut fra tilgjengelige data.",
+  "rows": [
+   [
+    "øyesmerte",
+    2,
+    "Ikke kjent",
+    "Øyesykdommer"
+   ],
+   [
+    "øyeirritasjon",
+    2,
+    "Ikke kjent",
+    "Øyesykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06647.pdf": "2026-12-27"
   }
  },
  "8ec0be7d731fd0ed1f089376315bfaadbedb2faad9951731fde450dad8e2e596": {
@@ -39672,6 +39965,54 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07548.pdf": "2026-12-26"
   }
  },
+ "a3762284304b135cb3d15fd6acdcaaae684afc52d042aef3eca6c6400d9ad961": {
+  "lookupOnly": true,
+  "note": "Felles tabell for Creon 20 000 og 35 000. Over 1 000 pasienter i kliniske studier. Mage- og tarmbivirkningene var hovedsakelig milde til moderate.",
+  "phrases": [
+   "utspilt mage"
+  ],
+  "rows": [
+   [
+    "magesmerte",
+    5,
+    "Svært vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "kvalme",
+    5,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "oppkast",
+    5,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "forstoppelse",
+    5,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "utspilt mage",
+    5,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "diaré",
+    5,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/17-11654.pdf": "2026-12-13"
+  }
+ },
  "a3e3d27692b1fdeb0c128acd6baa1c56eb5f827dd02d322f73d04907b4b3fc0e": {
   "lookup": {
    "lookupOnly": true,
@@ -42613,6 +42954,10 @@
  "b27decb3430ac2907dc097b900870d44ed3b352b78d1b849c3a0e93c812129a7": {
   "lookupOnly": true,
   "note": "Propofol ved anestesi og sedasjon. Pasientens tilstand, inngrep og behandling kan påvirke forekomsten.",
+  "phrases": [
+   "seksuell disinhibering",
+   "postoperativ bevisstløshet"
+  ],
   "rows": [
    [
     "lungeødem",
@@ -42625,6 +42970,18 @@
     7,
     "Svært sjeldne",
     "Gastrointestinale sykdommer"
+   ],
+   [
+    "seksuell disinhibering",
+    6,
+    "Svært sjeldne",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "postoperativ bevisstløshet",
+    6,
+    "Svært sjeldne",
+    "Nevrologiske sykdommer"
    ]
   ],
   "urls": {
@@ -49269,6 +49626,127 @@
   }
  },
  "cab1e18199692aa5ef49a16b99d461e986356c4187ef19c3c7e1dc799cb813fa": {
+  "lookup": {
+   "lookupOnly": true,
+   "note": "Tabellen omfatter rapporter ved både korttids- og langtidsbruk.",
+   "phrases": [
+    "hemolytisk anemi",
+    "aplastisk anemi"
+   ],
+   "rows": [
+    [
+     "trombocytopeni",
+     7,
+     "Svært sjeldne",
+     "Sykdommer i blod og lymfatiske organer"
+    ],
+    [
+     "leukopeni",
+     7,
+     "Svært sjeldne",
+     "Sykdommer i blod og lymfatiske organer"
+    ],
+    [
+     "hemolytisk anemi",
+     7,
+     "Svært sjeldne",
+     "Sykdommer i blod og lymfatiske organer"
+    ],
+    [
+     "aplastisk anemi",
+     7,
+     "Svært sjeldne",
+     "Sykdommer i blod og lymfatiske organer"
+    ],
+    [
+     "agranulocytose",
+     7,
+     "Svært sjeldne",
+     "Sykdommer i blod og lymfatiske organer"
+    ],
+    [
+     "desorientering",
+     7,
+     "Svært sjeldne",
+     "Psykiatriske lidelser"
+    ],
+    [
+     "depresjon",
+     7,
+     "Svært sjeldne",
+     "Psykiatriske lidelser"
+    ],
+    [
+     "søvnløshet",
+     7,
+     "Svært sjeldne",
+     "Psykiatriske lidelser"
+    ],
+    [
+     "mareritt",
+     7,
+     "Svært sjeldne",
+     "Psykiatriske lidelser"
+    ],
+    [
+     "irritabilitet",
+     7,
+     "Svært sjeldne",
+     "Psykiatriske lidelser"
+    ],
+    [
+     "parestesi",
+     7,
+     "Svært sjeldne",
+     "Nevrologiske sykdommer"
+    ],
+    [
+     "angst",
+     7,
+     "Svært sjeldne",
+     "Nevrologiske sykdommer"
+    ],
+    [
+     "tremor",
+     7,
+     "Svært sjeldne",
+     "Nevrologiske sykdommer"
+    ],
+    [
+     "smaksforstyrrelser",
+     7,
+     "Svært sjeldne",
+     "Nevrologiske sykdommer"
+    ],
+    [
+     "diplopia",
+     7,
+     "Svært sjeldne",
+     "Øyesykdommer"
+    ],
+    [
+     "vertigo",
+     7,
+     "Vanlige",
+     "Sykdommer i øre og labyrint"
+    ],
+    [
+     "vaskulitt",
+     7,
+     "Svært sjeldne",
+     "Karsykdommer"
+    ],
+    [
+     "pneumonitt",
+     7,
+     "Svært sjeldne",
+     "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+    ]
+   ],
+   "urls": {
+    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1996-03618.pdf": "2026-12-13"
+   }
+  },
   "note": "Tabellen omfatter rapporter ved både korttids- og langtidsbruk.",
   "rows": [
    [
@@ -49812,6 +50290,12 @@
     4,
     "Sjeldne",
     "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "furunkel",
+    4,
+    "Sjeldne",
+    "Infeksiøse og parasittære sykdommer"
    ]
   ],
   "urls": {
@@ -55972,6 +56456,18 @@
     7,
     "Vanlige",
     "Undersøkelser"
+   ],
+   [
+    "nervøsitet",
+    7,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "leggkramper",
+    7,
+    "Mindre vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
    ]
   ],
   "urls": {
@@ -58511,6 +59007,30 @@
     14,
     "Sjeldne",
     "Hjertesykdommer"
+   ],
+   [
+    "hypotyreose",
+    14,
+    "Mindre vanlige",
+    "Endokrine sykdommer"
+   ],
+   [
+    "hypertyreose",
+    14,
+    "Sjeldne",
+    "Endokrine sykdommer"
+   ],
+   [
+    "dyslipidemi",
+    14,
+    "Sjeldne",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "vertigo",
+    14,
+    "Sjeldne",
+    "Sykdommer i øre og labyrint"
    ]
   ],
   "urls": {
@@ -60254,6 +60774,12 @@
     8,
     "Sjeldne",
     "Sykdommer i lever og galleveier"
+   ],
+   [
+    "myasteni",
+    8,
+    "Sjeldne",
+    "Sykdommer i muskler, bindevev og skjelett"
    ]
   ],
   "urls": {
@@ -61080,6 +61606,18 @@
     10,
     "Vanlige",
     "Hud- og underhudssykdommer"
+   ],
+   [
+    "hypertensjon",
+    10,
+    "Mindre vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "hetetokter",
+    10,
+    "Mindre vanlige",
+    "Karsykdommer"
    ]
   ],
   "urls": {

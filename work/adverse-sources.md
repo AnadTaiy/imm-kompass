@@ -374,3 +374,11 @@ Ved endret fil, utgått kontroll, tvetydig side eller manglende grunnlag beholde
 - Ved orddeling i «Organklassesystem» krever kontrollen samsvar mellom det trykte tegnet, linjebruddet og leserens egne flagg. Alle frekvensord, reaksjoner og organklasser er kontrollert separat uten slik omtolkning.
 - For Desmopressin Sandoz vises studiegrunnlag for voksne på side 5 og for barn og ungdom på side 6 før den enkelte kategorien. Depo-Provera gjelder antikonsepsjon. Melatonin Orion Pharma gjelder voksentabellen.
 - For Copemyl 20 mg/ml følger opplysningen om forskjell mot placebo fra fotnoten med de utvalgte uttrykkene. Det gis ingen overføring til 40 mg/ml.
+
+## Kontrollen av kategoriord med trykte intervaller · 29.12.2026
+
+64 nye koblinger i 24 utgaver på 24 adresser. Opplysningene vises kun i «Alle SPC-er». Utprøvingsvarselet og pasientoppslagene er uendret.
+
+- Det er frekvensordet i originalen som vises. Tallintervaller i samme rute er kontrollert mot etiketten. Ingen kategori er beregnet fra en prosent eller tillagt fordi en verdi mangler.
+- Pinex mikstur og tabletter og Kloramfenikol øyedråper og øyesalve er undersøkt i hver sin utgave. Creon bruker én felles tabell for begge styrker. Intrarosa gjelder prasteron i kliniske studier.
+- Ved utvidelse av eksisterende treff er ny rute kontrollert i samme tabell og med samme avgrensning. For Tramadol/Paracetamol Orion gjelder det bare tabellen etter markedsføring på side 10.
