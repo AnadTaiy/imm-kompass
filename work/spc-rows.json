@@ -5892,7 +5892,10 @@
    "arytmi",
    "bradykardi",
    "urtikaria",
-   "hyperhidrose"
+   "hyperhidrose",
+   "erytem",
+   "angioødem",
+   "eksem"
   ],
   "lookupOnly": true,
   "note": "Dotarem 279,3 mg/ml. Tabellen for gadotersyre bygger på kliniske studier med 2 822 pasienter og observasjonsstudier med 185 500 pasienter. Ingen egen barnefrekvens her.",
@@ -5961,6 +5964,24 @@
     "hyperhidrose",
     5,
     "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "erytem",
+    5,
+    "Svært sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "angioødem",
+    5,
+    "Svært sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "eksem",
+    5,
+    "Svært sjeldne",
     "Hud- og underhudssykdommer"
    ]
   ],
@@ -31783,7 +31804,9 @@
  "6b0709c16b36a35760a784bfbbb98756e8a8268d9a4500f7afca96260e0a7fbd": {
   "lines": [
    "overfølsomhet",
-   "kvalme"
+   "kvalme",
+   "diaré",
+   "magesmerter"
   ],
   "lookupOnly": true,
   "note": "Cilox 3 mg/g øyesalve. Listen gjelder bruk i øyet og bygger på kliniske studier og erfaring etter markedsføring.",
@@ -31798,6 +31821,18 @@
     "kvalme",
     4,
     "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "diaré",
+    4,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "magesmerter",
+    4,
+    "Sjeldne",
     "Gastrointestinale sykdommer"
    ]
   ],
@@ -68679,7 +68714,9 @@
    "overfølsomhet",
    "hodepine",
    "svimmelhet",
-   "kvalme"
+   "kvalme",
+   "diaré",
+   "magesmerter"
   ],
   "lookupOnly": true,
   "note": "Cilox 3 mg/ml øyedråper. Listen for bruk i øyet bygger på kliniske studier og erfaring etter markedsføring. Omtalen av systemiske fluorokinoloner er utelatt.",
@@ -68712,6 +68749,18 @@
     "kvalme",
     4,
     "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "diaré",
+    4,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "magesmerter",
+    4,
+    "Sjeldne",
     "Gastrointestinale sykdommer"
    ]
   ],

@@ -518,3 +518,10 @@ Ved endret fil, utgått kontroll, tvetydig side eller manglende grunnlag beholde
 
 - Hver ny linje har egen trykt kategori med kolon og samme venstrekant som den foregående i punkt 4.8. Organklasse, linjeskille og neste grense er kontrollert mot originalen. Ingen frekvens er kopiert mellom linjer.
 - For Cilox gjelder tilleggene øyesalve og øyedråper. Betoptic S og Betoptic er vurdert hver for seg i delene om kliniske forsøk. Simvastatin Sandoz, Cuprior og Brinzolamide Hexal har eksplisitte rader med «Ikke kjent». Tidligere merknader og pasientsperrer er beholdt.
+
+## Tredje frekvenslinje for Dotarem og to legemiddelformer av Cilox · 29.12.2026
+
+7 nye koblinger i 3 utgaver på 3 adresser. Opplysningene vises kun i «Alle SPC-er». Utprøvingsvarselet og pasientoppslagene er uendret.
+
+- Dotarem 279,3 mg/ml har en egen linje med «Svært sjeldne» i hudtabellen på side 5. Den påfølgende raden om nefrogen systemisk fibrose er holdt utenfor på grunn av forbehold i brødteksten om samtidig bruk av andre kontrastmidler.
+- Cilox øyedråper og øyesalve har hver sin kontroll av kategorien «Sjeldne» på side 4 for diaré og magesmerter ved bruk i øyet. Disse funnene gjelder bare de to angitte utgavene. Ord, avsnittsgrenser og alle tre linjene er kontrollert for hver kilde.
