@@ -414,3 +414,11 @@ Ved endret fil, utgått kontroll, tvetydig side eller manglende grunnlag beholde
 - Tidligere utelatte enkeltuttrykk er kontrollert på nytt med egen celle, trykt kategori, organklasse og minst én tidligere bekreftet oppføring i samme fysiske tabell. Pasientlistene er uendret.
 - Eltrombopag gjelder bare deltabellene for immunmediert trombocytopeni. For Xeomin gjelder spastisk torticollis. Visipaque gjelder intravaskulær administrasjon. Separate oversikter for andre bruksområder er holdt utenfor.
 - For Havrix gjelder overvåking etter markedsføring. For Varilrix gjelder studiene der vaksinen ble gitt alene. Hver preparatomtale er kontrollert separat. Rader med uavklart kontekst eller merknad er holdt tilbake.
+
+## Kontroll av trykte frekvenslinjer · 29.12.2026
+
+260 nye koblinger i 67 utgaver på 108 adresser. Opplysningene vises kun i «Alle SPC-er». Utprøvingsvarselet og pasientoppslagene er uendret.
+
+- Hvert nytt uttrykk står på en avgrenset linje med egen frekvens i den kontrollerte utgaven av punkt 4.8. Lesemåten er kontrollert mot synlige tegn, organklasse og sammenheng med listen som allerede har en kildeavgrensning. Ingen ny frekvens arves fra en annen linje.
+- For deksmedetomidin gjelder de viste linjene tabell 1 for intensivbehandling. For Sandostatin er opplysningene fra studier i tabell 1, og for OncoTICE fra overvåking etter markedsføring. Ulike utgaver er kontrollert separat.
+- Ved forskjell mellom behandlingsgrunnlaget i listen og merknaden er tillegget holdt tilbake. Dette gjelder blant annet Telfast og reaksjoner etter markedsføring. Avvikende stavemåter er ikke rettet eller overført.
