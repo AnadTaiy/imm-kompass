@@ -318,3 +318,11 @@ Ved endret fil, utgått kontroll, tvetydig side eller manglende grunnlag beholde
 - Irinotecan Accord viser her feber ved monoterapi i det oppgitte regimet. For Bortezomib Viatris er det kombinasjonsregimet i tabell 8 ved mantelcellelymfom som er kontrollert. For Bortezomib STADA og Reddy gjelder tabell 7, som også omfatter meldinger etter markedsføring uavhengig av indikasjon.
 - For Cuvitru er aseptisk meningitt angitt i tabell 2 for preparatet, før omtalen av et annet immunglobulin. Atarax oppgir hepatitt under sykdommer i lever og galleveier.
 - Kun uttrykk som er komplette i kilden kan gi treff på kategori. Et sideskift midt i et uttrykk, en usikker fotnote eller en uavklart kobling gir ingen ny kategori.
+
+## Gjennomgangen av tidligere delvis dekkede tabeller · 29.12.2026
+
+1112 nye koblinger fra 155 dokumenter på 229 adresser, deriblant 342 hele fraser og 138 uttrykk der kilden angir «Ikke kjent». Kun egne treff i «Alle SPC-er». Produkt, dokumentutgave, ordlyd, kategori, organklasse og side er kontrollert mot preparatomtalen. Ingen endring i pasientoppslag eller kliniske regler.
+
+- Hver kategori er lest fra kildens egen frekvensetikett. Et tidligere kontrollert treff på samme side brukes til å bekrefte hvilken tabell eller sammenhengende liste opplysningen tilhører. Treff i en annen tabell på samme side er utilstrekkelig.
+- Avgrensningene er uendret. Virafosc beholder forbeholdene om pasientgruppen, hydrering og elektrolyttbalanse. Dasatinib gjelder monoterapi. Nilotinib har et samlet grunnlag for voksne og barn, uten egne tall per aldersgruppe.
+- Frasene vises bare ved treff på hele uttrykket. Rader med uklare fortsettelser over sideskift, uavklarte markører eller uforenlige forbehold holdes utenfor.
