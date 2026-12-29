@@ -358,3 +358,11 @@ Ved endret fil, utgått kontroll, tvetydig side eller manglende grunnlag beholde
 - Frekvensordet må stå i en fysisk avgrenset celle for den aktuelle raden eller kolonnen. Ved en egen organklasse over flere rader kontrolleres alle mellomliggende etiketter. Intervallene erstatter aldri kategoriordet.
 - Fulvestrant EVER Pharma og Fulvestrant Accord er lest hver for seg. Begge kildene oppgir monoterapi med 500 mg i tabell 1. Pakningsstyrken er 250 mg. Kombinasjonstabellene er utelatt.
 - For Dexamethasone Orifarm og Allopurinol Sandoz vises kildenes forbehold om begrenset dokumentasjon. For Tisseel er bare utvalgte reaksjoner fra kliniske studier med. Ingen overføring av spontanrapporter eller separate klassereaksjoner.
+
+## Utvidet kontroll av delvis dekkede tabeller · 29.12.2026
+
+513 nye koblinger i 83 utgaver på 124 adresser. Opplysningene vises kun i «Alle SPC-er». Utprøvingsvarselet og pasientoppslagene er uendret.
+
+- Hver ny oppføring må ha dokumentert organklasse, frekvens og eget uttrykk i samme utgave. I tillegg er siden, tabellen og avgrensningen sammenholdt med tidligere kontrollerte treff før utvidelsen. Eksisterende pasientrader er identiske.
+- Ved eltrombopag gjelder tilleggene ITP. For Visipaque er bare tabellen for intravaskulær administrasjon brukt. For Mysimba er tabellen for enkeltstoffer utelatt.
+- «Lepper» i en opplisting av steder med hevelse gir ingen egen kategori. For Toredin og Optamont er øyesmerter holdt tilbake på grunn av ulik angivelse i sammendraget og tabellen.
