@@ -89,6 +89,45 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-04115.pdf": "2026-12-13"
   }
  },
+ "0173d3f9b93ed1835c2b631f0014523b5be94c28a9b5b816edab2781f4e9034f": {
+  "lines": [
+   "søvnløshet",
+   "oppkast",
+   "diaré",
+   "dyspepsi"
+  ],
+  "lookupOnly": true,
+  "note": "Entecavir Viatris 0,5 og 1 mg. Bivirkninger med minst en mulig sammenheng med entekavir. Tabellen bygger på overvåking etter markedsføring og fire studier med dobbeltblind behandling ved kronisk hepatitt B og kompensert leversykdom. Av 1 720 fikk 862 entekavir og 858 lamivudin i opptil 107 uker. Gruppene med entekavir var 679 nukleosidnaive på 0,5 mg (median 53 uker) og 183 lamivudinrefraktære på 1 mg (median 69 uker). Ingen egen kategori per styrke eller for dekompensert sykdom.",
+  "rows": [
+   [
+    "søvnløshet",
+    8,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "oppkast",
+    8,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "diaré",
+    8,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "dyspepsi",
+    8,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/entecavir-viatris-epar-product-information_no.pdf": "2026-12-26"
+  }
+ },
  "021cfe031085fcb163b39896687fc68022fb9689b0f35da8892ce61eaf58d45d": {
   "lookup": {
    "lookupOnly": true,
@@ -1073,6 +1112,66 @@
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1995-02919.pdf": "2026-12-22",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1995-02920.pdf": "2026-12-22"
+  }
+ },
+ "069122f7be96d434e4bfa7617a209039d233ff1dd7a12dc2efa12f84be79e9cb": {
+  "lines": [
+   "afasi",
+   "svimmelhet",
+   "hodepine",
+   "parestesi",
+   "sinustakykardi",
+   "rødme",
+   "kvalme"
+  ],
+  "lookupOnly": true,
+  "note": "Lymphoseek. Studiene omfattet 553 personer fra 18 år. Reaksjonene fulgte behandlingen i tid og kan ha skyldtes andre legemidler eller kirurgiske prosedyrer.",
+  "rows": [
+   [
+    "afasi",
+    5,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "svimmelhet",
+    5,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hodepine",
+    5,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "parestesi",
+    5,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "sinustakykardi",
+    5,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "rødme",
+    5,
+    "Mindre vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "kvalme",
+    5,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/lymphoseek-epar-product-information_no.pdf": "2026-12-28"
   }
  },
  "06bb9aba3f7032aaeb65243fef8692456d0e3fb8c385f30a2170c68d7506c39a": {
@@ -4594,6 +4693,24 @@
    "https://www.ema.europa.eu/no/documents/product-information/jyseleca-epar-product-information_no.pdf": "2026-12-20"
   }
  },
+ "146d72be3d852bc31068baa5f76b5e79c8c20e4012f95229cde241146f45352a": {
+  "lines": [
+   "tinnitus"
+  ],
+  "lookupOnly": true,
+  "note": "Brinzolamide Hexal 10 mg/ml øyedråper. Tabellen bygger på kliniske studier og spontanrapporter etter markedsføring. Sammendraget omfatter 2 732 pasienter med monoterapi eller tilleggsbehandling til timololmaleat 5 mg/ml. Ingen separat frekvens for barn eller behandlingsregime.",
+  "rows": [
+   [
+    "tinnitus",
+    6,
+    "Sjeldne",
+    "Sykdommer i øre og labyrint"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/24-16449.pdf": "2026-12-13"
+  }
+ },
  "1478df64c8a396d0e5594c5253d6c639e5353a7cbaf9d9d0281e856d3eb6d8ae": {
   "lines": [
    "hypoglykemi"
@@ -5740,6 +5857,45 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/15-10657.pdf": "2026-12-21"
+  }
+ },
+ "1928344001d06b69f8e814e1f8a58eca739ffdb9dc003755072893ad80ac88c6": {
+  "lines": [
+   "angst",
+   "øyelokkødem",
+   "palpitasjoner",
+   "magesmerter"
+  ],
+  "lookupOnly": true,
+  "note": "Dotarem 279,3 mg/ml. Tabellen for gadotersyre bygger på kliniske studier med 2 822 pasienter og observasjonsstudier med 185 500 pasienter. Ingen egen barnefrekvens her.",
+  "rows": [
+   [
+    "angst",
+    5,
+    "Sjeldne",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "øyelokkødem",
+    5,
+    "Sjeldne",
+    "Øyesykdommer"
+   ],
+   [
+    "palpitasjoner",
+    5,
+    "Sjeldne",
+    "Hjertesykdommer"
+   ],
+   [
+    "magesmerter",
+    5,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1995-02155.pdf": "2026-12-21"
   }
  },
  "194b24e678ff53f550e3408dd7f2cc6c673f7c698b34de3bf43a8f49cb1dc576": {
@@ -10201,6 +10357,45 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-14944.pdf": "2026-12-21"
   }
  },
+ "25defd8ec2588c786033ab0d809c9f760c6009e5c3944323239e8ac172c279e4": {
+  "lines": [
+   "dysgeusi",
+   "overfølsomhet",
+   "svimmelhet",
+   "hodepine"
+  ],
+  "lookupOnly": true,
+  "note": "Isopto-Maxidex 1 mg/ml øyedråper. Dysgeusi står i tabellen fra kliniske studier. De viste radene med «Ikke kjent» kommer fra den separate listen etter markedsføring.",
+  "rows": [
+   [
+    "dysgeusi",
+    4,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "overfølsomhet",
+    5,
+    "Ikke kjent",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "svimmelhet",
+    5,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hodepine",
+    5,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-05454.pdf": "2026-12-19"
+  }
+ },
  "25f017dbc1dedcd33e77f5aa9cac4489948784e027dd273724d241788f8a66d1": {
   "note": "Disse symptomene er også beskrevet ved mulig overfølsomhet under eller kort tid etter infusjon. Hudreaksjonene omtales også som infusjonsrelaterte reaksjoner. Se punkt 4.4.",
   "rows": [
@@ -12290,6 +12485,52 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-08041.pdf": "2026-12-23"
+  }
+ },
+ "2ceee9a468769fe6ed32848d1b4c9c6eed9ddddded58498d52a546d92553c524": {
+  "lines": [
+   "søvnløshet",
+   "søvnighet",
+   "oppkast",
+   "diaré",
+   "dyspepsi"
+  ],
+  "lookupOnly": true,
+  "note": "Entecavir Sandoz 0,5 og 1 mg. Bivirkninger med minst en mulig sammenheng med entekavir. Tabellen bygger på overvåking etter markedsføring og fire studier med dobbeltblind behandling ved kronisk hepatitt B og kompensert leversykdom. Av 1 720 fikk 862 entekavir og 858 lamivudin i opptil 107 uker. Gruppene med entekavir var 679 nukleosidnaive på 0,5 mg (median 53 uker) og 183 lamivudinrefraktære på 1 mg (median 69 uker). Ingen egen kategori per styrke eller for dekompensert sykdom.",
+  "rows": [
+   [
+    "søvnløshet",
+    7,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "søvnighet",
+    7,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "oppkast",
+    7,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "diaré",
+    7,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "dyspepsi",
+    7,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/16-11256.pdf": "2026-12-13"
   }
  },
  "2d16f0dcff461206e9716d31ebf9c06658345bca9955dfac4004285036270b72": {
@@ -20950,6 +21191,24 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/04-2478.pdf": "2026-12-13"
   }
  },
+ "459c3c097cd14224c0e4a03bcb032dba45a7efd161377ce43eaa90149d3f4411": {
+  "lines": [
+   "hodepine"
+  ],
+  "lookupOnly": true,
+  "note": "Iluvien 190 mikrogram. Felles oversikt over bivirkninger vurdert som behandlingsrelaterte i fase 3-studier ved diabetisk maculaødem og uveitt, samt spontanrapporter. Ingen egen frekvens per indikasjon.",
+  "rows": [
+   [
+    "hodepine",
+    5,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/14-9997.pdf": "2026-12-13"
+  }
+ },
  "45ea76bbed91dfb7ad1e533181680d76e7c8feb20057b83cae273d7659ddf9db": {
   "lines": [
    "kløe",
@@ -22819,6 +23078,45 @@
   ],
   "urls": {
    "https://www.ema.europa.eu/no/documents/product-information/plegridy-epar-product-information_no.pdf": "2026-12-17"
+  }
+ },
+ "4c037a7d5efe57012ca0821d5c494acc20063748f1fbe728d69475bdb5435e7a": {
+  "lines": [
+   "diaré",
+   "utslett",
+   "myopati",
+   "rabdomyolyse"
+  ],
+  "lookupOnly": true,
+  "note": "Abiraterone Glenmark 500 mg. Tabell 1 omfatter kliniske studier og meldinger etter markedsføring. Pasientene i studiene hadde metastaserende, avansert prostatakreft og brukte en LHRH-analog eller hadde gjennomgått orkiektomi. Studiene gjaldt abirateronacetat 1 000 mg daglig sammen med prednison eller prednisolon 5 eller 10 mg daglig avhengig av indikasjon. Ingen egen kategori per dose.",
+  "rows": [
+   [
+    "diaré",
+    7,
+    "Svært vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "utslett",
+    7,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "myopati",
+    7,
+    "Mindre vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "rabdomyolyse",
+    7,
+    "Mindre vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/19-13045.pdf": "2026-12-26"
   }
  },
  "4c4501c69b1bf74d87152047416f676539fdd99ace7f183cd9b67d2fa8bb3afc": {
@@ -25234,6 +25532,39 @@
   ],
   "urls": {
    "https://www.ema.europa.eu/no/documents/product-information/firdapse-epar-product-information_no.pdf": "2026-12-27"
+  }
+ },
+ "5719ecd92d0edc9f784eb07ec9c5c7b0a19399d651caf619fa082cc25f8f8ff8": {
+  "lines": [
+   "angst",
+   "øyelokksødem",
+   "palpitasjoner"
+  ],
+  "lookupOnly": true,
+  "note": "Clariscan 0,5 mmol/ml. For gadotersyre brukes kliniske studier med 2 822 pasienter der disse dataene er tilgjengelige, ellers observasjonsstudier med 185 500 pasienter. Felles tabell uten egen frekvens for barn eller for ferdigfylt sprøyte.",
+  "rows": [
+   [
+    "angst",
+    6,
+    "Sjeldne",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "øyelokksødem",
+    6,
+    "Sjeldne",
+    "Øyesykdommer"
+   ],
+   [
+    "palpitasjoner",
+    6,
+    "Sjeldne",
+    "Hjertesykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/16-11096.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/16-11097.pdf": "2026-12-25"
   }
  },
  "5722c0506b33ffe49f5647ea9a03e5600c42baa1ca2cc8295217d96b300a8e2f": {
@@ -27818,6 +28149,24 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-14705.pdf": "2026-12-13"
+  }
+ },
+ "607d0f72bc7efec87b5bf03fa22e436f2fee3a6d6bb13a0f83a5131369ace7a9": {
+  "lines": [
+   "hodepine"
+  ],
+  "lookupOnly": true,
+  "note": "Cilox 3 mg/ml øredråper. Opplysningen gjelder bruk i øret og bygger på kliniske studier og erfaring etter markedsføring.",
+  "rows": [
+   [
+    "hodepine",
+    3,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/2001-00840.pdf": "2026-12-19"
   }
  },
  "608da52e83463c780b3353428866993e60e17c244190f6eb22280d1165f808d1": {
@@ -31317,6 +31666,24 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/15-10955.pdf": "2026-12-13"
+  }
+ },
+ "6b0709c16b36a35760a784bfbbb98756e8a8268d9a4500f7afca96260e0a7fbd": {
+  "lines": [
+   "overfølsomhet"
+  ],
+  "lookupOnly": true,
+  "note": "Cilox 3 mg/g øyesalve. Listen gjelder bruk i øyet og bygger på kliniske studier og erfaring etter markedsføring.",
+  "rows": [
+   [
+    "overfølsomhet",
+    3,
+    "Sjeldne",
+    "Forstyrrelser i immunsystemet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/2000-04370.pdf": "2026-12-13"
   }
  },
  "6b202435baa63e30919aa3098f8c7693c10e7e1b0c9c835797c9e4ef2fbb6f26": {
@@ -39471,6 +39838,24 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-08250.pdf": "2026-12-13"
   }
  },
+ "805a2ef855741ef77ffca358fa5ee5d0df929bb4c5690eedca5e2996c9af0f5c": {
+  "lines": [
+   "bradykardi"
+  ],
+  "lookupOnly": true,
+  "note": "Paclitaxel Fresenius Kabi. Tabellen gjelder paklitaksel alene som tre timers infusjon ved fjernmetastaser (812 pasienter i studier) og rapporter etter markedsføring uavhengig av behandlingsregime. Ingen egen frekvens for kombinasjonsbehandling eller Kaposis sarkom.",
+  "rows": [
+   [
+    "bradykardi",
+    10,
+    "Vanlige",
+    "Hjertesykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/08-5690.pdf": "2026-12-13"
+  }
+ },
  "806d8696bf1e12ba0ab2125ec9dfb497c2d10bd123727d46c446c59501d09e9c": {
   "note": "",
   "rows": [
@@ -40355,6 +40740,38 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/2001-06270.pdf": "2026-12-13"
+  }
+ },
+ "822591701465a20d20dc82958a5005dd5537b934ece134277071cd6fa431b9c8": {
+  "lines": [
+   "agitasjon",
+   "irritabilitet",
+   "inkontinens"
+  ],
+  "lookupOnly": true,
+  "note": "Cystadane 1 g pulver. Rapporterte bivirkninger ved behandling med vannfritt betain. Fotnoten om cerebralt ødem og hypermetioninemi gjelder andre opplysninger.",
+  "rows": [
+   [
+    "agitasjon",
+    4,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "irritabilitet",
+    4,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "inkontinens",
+    4,
+    "Mindre vanlige",
+    "Sykdommer i nyre og urinveier"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/cystadane-epar-product-information_no.pdf": "2026-12-25"
   }
  },
  "82f06553dffe04bee1533abd85229a3a63812c3a69bdbfee82f5d2c765751f57": {
@@ -45354,6 +45771,24 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-14632.pdf": "2026-12-18"
   }
  },
+ "94b52c922d77fe1356e92f6dbb8e55e91e7153fd6064cc4e829441a1de43c7ac": {
+  "lines": [
+   "overfølsomhet"
+  ],
+  "lookupOnly": true,
+  "note": "Maxitrol øyedråper, suspensjon. Tabellen omfatter kliniske studier og rapporter etter markedsføring. Kilden angir «Ikke kjent».",
+  "rows": [
+   [
+    "overfølsomhet",
+    5,
+    "Ikke kjent",
+    "Forstyrrelser i immunsystemet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-05754.pdf": "2026-12-26"
+  }
+ },
  "94bbb8202d7309be29d1658b47b2d549eb77e86f73c5b9a019ba8ccaf3c21798": {
   "lines": [
    "hikke",
@@ -45528,6 +45963,52 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/13-9739.pdf": "2026-12-20"
+  }
+ },
+ "9584146588f9f2b38db729689f92512b019cf077f1f689f6b85bd8218c9ea28f": {
+  "lines": [
+   "søvnløshet",
+   "søvnighet",
+   "oppkast",
+   "diaré",
+   "dyspepsi"
+  ],
+  "lookupOnly": true,
+  "note": "Entecavir Sandoz 0,5 og 1 mg. Bivirkninger med minst en mulig sammenheng med entekavir. Tabellen bygger på overvåking etter markedsføring og fire studier med dobbeltblind behandling ved kronisk hepatitt B og kompensert leversykdom. Av 1 720 fikk 862 entekavir og 858 lamivudin i opptil 107 uker. Gruppene med entekavir var 679 nukleosidnaive på 0,5 mg (median 53 uker) og 183 lamivudinrefraktære på 1 mg (median 69 uker). Ingen egen kategori per styrke eller for dekompensert sykdom.",
+  "rows": [
+   [
+    "søvnløshet",
+    7,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "søvnighet",
+    7,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "oppkast",
+    7,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "diaré",
+    7,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "dyspepsi",
+    7,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/16-11255.pdf": "2026-12-13"
   }
  },
  "9621b56dac7bbec447b111bed09a8b89713fb23e9faa8f2a6d388bb0a05a8a2b": {
@@ -50885,6 +51366,24 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/18-12418.pdf": "2026-12-13"
   }
  },
+ "a79663f2c7ebbe1a65c28ffed917528003f044432c84b3dfce39880cd0ec6596": {
+  "lines": [
+   "hjertebank"
+  ],
+  "lookupOnly": true,
+  "note": "Proscar 5 mg. Tabellen bygger på kliniske studier og meldinger etter markedsføring. For spontanrapporter kan frekvensen ikke fastslås. Kilden angir «Ikke kjent».",
+  "rows": [
+   [
+    "hjertebank",
+    4,
+    "Ikke kjent",
+    "Hjertesykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07841.pdf": "2026-12-13"
+  }
+ },
  "a7ab221b89f43b47110e44e7168800e2cdcf5d7856b95247206aa16f4aaa2814": {
   "lines": [
    "døsighet",
@@ -52631,6 +53130,24 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/05-3858.pdf": "2026-12-26"
   }
  },
+ "b135a249addd613009581c24f5187446b7e72bd6c474dc0e11a2e5a8f72dcd1a": {
+  "lines": [
+   "diaré"
+  ],
+  "lookupOnly": true,
+  "note": "Abirateron Sandoz 500 mg. Tabell 1 omfatter kliniske studier og meldinger etter markedsføring. Pasientene i studiene hadde metastaserende, avansert prostatakreft og brukte en LHRH-analog eller hadde gjennomgått orkiektomi. Studiene gjaldt abirateron 1 000 mg daglig sammen med prednison eller prednisolon 5 eller 10 mg daglig avhengig av indikasjon. Ingen egen kategori per dose.",
+  "rows": [
+   [
+    "diaré",
+    7,
+    "Svært vanlige",
+    "Gastrointestinale sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/19-13222.pdf": "2026-12-29"
+  }
+ },
  "b17b56e5cdee7eaaa8ff85a4e0dfcfe449eb531267464b99bc9b1dfc89c7df1b": {
   "lookup": {
    "lookupOnly": true,
@@ -53044,6 +53561,45 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/23-15313.pdf": "2026-12-20"
+  }
+ },
+ "b2e7530a442d245cc7295a4d8ca835c4945bbb645c4972c69e2c83e654bc182c": {
+  "lines": [
+   "trombocytopeni",
+   "nøytropeni",
+   "oliguri",
+   "væskeretensjon"
+  ],
+  "lookupOnly": true,
+  "note": "Pedea. Litteratur om ibuprofen og kliniske studier med Pedea omfatter til sammen ca. 1 000 premature nyfødte. Årsakssammenhengen er vanskelig å vurdere. Både kretsløpsfølger av åpen ductus arteriosus og direkte effekter av ibuprofen kan ha betydning.",
+  "rows": [
+   [
+    "trombocytopeni",
+    4,
+    "Svært vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "nøytropeni",
+    4,
+    "Svært vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "oliguri",
+    4,
+    "Vanlige",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "væskeretensjon",
+    4,
+    "Vanlige",
+    "Sykdommer i nyre og urinveier"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/pedea-epar-product-information_no.pdf": "2026-12-29"
   }
  },
  "b2ff3e01e0a9e029ea5cbcb60dc318ff343638cbae995a5de3468efd22e062df": {
@@ -55540,6 +56096,24 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/07-4995.pdf": "2026-12-13"
   }
  },
+ "b98668eaa72ef6437714ec09652035de12cd1a0a3023e9cc857c045790a33441": {
+  "lines": [
+   "rødme"
+  ],
+  "lookupOnly": true,
+  "note": "Cetraxal Comp øredråper i endosebeholder. Tabellen gjelder observasjoner i kliniske studier eller etter markedsføring. Kilden bruker ordet «rødme».",
+  "rows": [
+   [
+    "rødme",
+    4,
+    "Mindre vanlige",
+    "Karsykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/17-11563.pdf": "2026-12-13"
+  }
+ },
  "b9ebc7bab4669a1589e234719b48738e0bf0130c7c581596f6e1cb694051572b": {
   "lookup": {
    "lookupOnly": true,
@@ -57348,6 +57922,91 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/19-12979.pdf": "2026-12-13"
+  }
+ },
+ "c184b6041e3fe7c62291aa550bf4ebdc7c5ae4a7c6389c7b7a29493e37a9f715": {
+  "lines": [
+   "angst",
+   "hodepine",
+   "kvalme",
+   "overfølsomhet",
+   "depresjon",
+   "insomnia",
+   "svimmelhet",
+   "arytmi"
+  ],
+  "lookupOnly": true,
+  "note": "Betoptic 5 mg/ml øyedråper, oppløsning. «Vanlige», «Mindre vanlige» og «Sjeldne» kommer fra kliniske forsøk med Betoptic. «Ikke kjent» står i den separate listen etter markedsføring. Den etterfølgende omtalen av klasseeffekter er utelatt.",
+  "rows": [
+   [
+    "angst",
+    4,
+    "Sjeldne",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "hodepine",
+    4,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "kvalme",
+    5,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "overfølsomhet",
+    5,
+    "Ikke kjent",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "depresjon",
+    5,
+    "Ikke kjent",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "insomnia",
+    5,
+    "Ikke kjent",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "svimmelhet",
+    5,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "arytmi",
+    5,
+    "Ikke kjent",
+    "Hjertesykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07399.pdf": "2026-12-13"
+  }
+ },
+ "c19762bb4386d214cbd130946c0440b53694d47ff7c1bad35d409cf8f2f719bd": {
+  "lines": [
+   "flushing"
+  ],
+  "lookupOnly": true,
+  "note": "Cetraxal Comp øredråper, oppløsning. Oversikten gjelder observasjoner i kliniske studier eller etter markedsføring. Kilden bruker ordet «flushing».",
+  "rows": [
+   [
+    "flushing",
+    5,
+    "Mindre vanlige",
+    "Karsykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/12-9039.pdf": "2026-12-27"
   }
  },
  "c1b1be1cdbcb76fd516530758ae4b0ccc127dfcf448e554f49d90ff941dd8a90": {
@@ -59724,6 +60383,87 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/09-7087.pdf": "2026-12-13"
   }
  },
+ "c78f905766b7ec038846844c354baf3fb8ac1dcfe8a878640ef61ac2abc1f651": {
+  "lines": [
+   "angst",
+   "hodepine",
+   "bradykardi",
+   "takykardi",
+   "kvalme",
+   "overfølsomhet",
+   "depresjon",
+   "insomnia",
+   "svimmelhet",
+   "arytmi"
+  ],
+  "lookupOnly": true,
+  "note": "Betoptic S 2,5 mg/ml øyedråper, suspensjon. «Vanlige», «Mindre vanlige» og «Sjeldne» kommer fra kliniske forsøk med Betoptic S. «Ikke kjent» står i den separate listen etter markedsføring. Den etterfølgende omtalen av klasseeffekter er utelatt.",
+  "rows": [
+   [
+    "angst",
+    4,
+    "Sjeldne",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "hodepine",
+    4,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "bradykardi",
+    5,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "takykardi",
+    5,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "kvalme",
+    5,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "overfølsomhet",
+    5,
+    "Ikke kjent",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "depresjon",
+    5,
+    "Ikke kjent",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "insomnia",
+    5,
+    "Ikke kjent",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "svimmelhet",
+    5,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "arytmi",
+    5,
+    "Ikke kjent",
+    "Hjertesykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07924.pdf": "2026-12-18"
+  }
+ },
  "c7d046498bdf5a6ff5627b3cb3cc2326a3b7e9fa2eb739a055ecb5d7d4fd14b1": {
   "lookupOnly": true,
   "note": "Tisseel. Disse radene i tabell 1 gjelder kliniske studier i kirurgi. Oppføringene merket P etter markedsføring og de separate klassereaksjonene er utelatt.",
@@ -59954,6 +60694,24 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/04-2423.pdf": "2026-12-13",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/04-2424.pdf": "2026-12-13",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/11-8175.pdf": "2026-12-13"
+  }
+ },
+ "c8dd1d181f33e6b5cca883e3865c1e4ec7a746e37095a6d9114dfdc726b66cff": {
+  "lines": [
+   "angst"
+  ],
+  "lookupOnly": true,
+  "note": "Questran Loc 4 g pulver til mikstur. Kilden oppgir «Ikke kjent» for angst.",
+  "rows": [
+   [
+    "angst",
+    4,
+    "Ikke kjent",
+    "Psykiatriske lidelser"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07528.pdf": "2026-12-27"
   }
  },
  "c9690a9dcb7a78af7212b71b4f52c68dd0136f688b5ec3812e4510900a959038": {
@@ -61657,6 +62415,52 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-14803.pdf": "2026-12-13"
   }
  },
+ "cd005070661c67820194c0a8142eda1b8b081e1cd9fcaec7daf338f95dfc67b8": {
+  "lines": [
+   "binyreinsuffisiens",
+   "diaré",
+   "utslett",
+   "myopati",
+   "rabdomyolyse"
+  ],
+  "lookupOnly": true,
+  "note": "Abiraterone Qilu 500 mg. Tabell 1 omfatter kliniske studier og meldinger etter markedsføring. Pasientene i studiene hadde metastaserende, avansert prostatakreft og brukte en LHRH-analog eller hadde gjennomgått orkiektomi. Studiene gjaldt abirateronacetat 1 000 mg daglig sammen med prednison eller prednisolon 5 eller 10 mg daglig avhengig av indikasjon. Ingen egen kategori per dose.",
+  "rows": [
+   [
+    "binyreinsuffisiens",
+    7,
+    "Mindre vanlige",
+    "Endokrine sykdommer"
+   ],
+   [
+    "diaré",
+    7,
+    "Svært vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "utslett",
+    7,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "myopati",
+    7,
+    "Mindre vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "rabdomyolyse",
+    7,
+    "Mindre vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13512.pdf": "2026-12-13"
+  }
+ },
  "cd5518fbb56f374b3ee619cecf7277cf15c2f6b6141ec3e404d3363428c2e016": {
   "lines": [
    "forstoppelse",
@@ -62482,6 +63286,31 @@
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07896.pdf": "2026-12-26",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07991.pdf": "2026-12-26"
+  }
+ },
+ "d1853d9a6ba6d261bb731839d40593e11e7720f9fa70c978ffbbf66a5a22b06c": {
+  "lines": [
+   "bradykardi",
+   "blødning"
+  ],
+  "lookupOnly": true,
+  "note": "Paclitaxel Accord. Tabellen gjelder paklitaksel alene som tre timers infusjon ved metastatisk sykdom (812 pasienter i kliniske studier). Stjernemerkede meldinger etter markedsføring og de separate avsnittene om kombinasjoner og Kaposis sarkom er utelatt.",
+  "rows": [
+   [
+    "bradykardi",
+    9,
+    "Vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "blødning",
+    9,
+    "Svært vanlige",
+    "Karsykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/08-6092.pdf": "2026-12-13"
   }
  },
  "d1c5b6561d7bd328b8c8bf28f2ad4e2a7a087d9955dfb9a00d56e94b68812257": {
@@ -66988,6 +67817,61 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/06-3991.pdf": "2026-12-13"
   }
  },
+ "db0e25ffd82b0b134b3bbc4261beb53d6471e4f95eb546f7b9f1fcb07fe7da6d": {
+  "lines": [
+   "anemi",
+   "anafylaksi",
+   "insomnia",
+   "utslett",
+   "kløe",
+   "alopesi"
+  ],
+  "lookupOnly": true,
+  "note": "Simvastatin Sandoz 10, 20 og 40 mg. Felles liste fra studier og rapporter etter markedsføring. Klassifiseringen bygger på placebokontrollerte langtidsstudier som HPS (20 536) og 4S (4 444). I 4S ble alle de oppførte bivirkningene registrert. HPS registrerte bare alvorlige bivirkninger, myalgi og økte transaminaser og CK. Kategorien «Sjeldne» omfatter også hendelser med høyst samme insidens som ved placebo og omtrent like mange spontane meldinger med sannsynlig årsakssammenheng. Ingen egen barne- eller styrkefrekvens.",
+  "rows": [
+   [
+    "anemi",
+    15,
+    "Sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "anafylaksi",
+    15,
+    "Svært sjeldne",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "insomnia",
+    15,
+    "Svært sjeldne",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "utslett",
+    15,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "kløe",
+    15,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "alopesi",
+    15,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/05-3623.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/05-3624.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/05-3625.pdf": "2026-12-23"
+  }
+ },
  "db689460ac305784ca8e1c6f463c96abd918b840b185fe2fd9585e4a27a69611": {
   "lookupOnly": true,
   "note": {
@@ -67626,6 +68510,38 @@
   ],
   "urls": {
    "https://www.ema.europa.eu/no/documents/product-information/catiolanze-epar-product-information_no.pdf": "2026-12-25"
+  }
+ },
+ "ddeae33aec610afe877a1c903716097cd492d9cfe9d56a05c95f7280c0263e10": {
+  "lines": [
+   "superinfeksjon",
+   "overfølsomhet",
+   "hodepine"
+  ],
+  "lookupOnly": true,
+  "note": "Cilox 3 mg/ml øyedråper. Listen for bruk i øyet bygger på kliniske studier og erfaring etter markedsføring. Omtalen av systemiske fluorokinoloner er utelatt.",
+  "rows": [
+   [
+    "superinfeksjon",
+    4,
+    "Mindre vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "overfølsomhet",
+    4,
+    "Sjeldne",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "hodepine",
+    4,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-08129.pdf": "2026-12-13"
   }
  },
  "de38e0e63e8fcde8e4c5b035ec3412b18848dfb365475923fc83203a53f27f68": {
@@ -69345,6 +70261,24 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-04088.pdf": "2026-12-19"
   }
  },
+ "e2a45d9b834cf314d64eb61b27eaee366d0978156d8ebb331ee57e7fee30edb9": {
+  "lines": [
+   "vertigo"
+  ],
+  "lookupOnly": true,
+  "note": "Neofordex 40 mg. Tabellen gjelder pasienter behandlet med deksametason. Forekomsten av enkelte bivirkninger varierer med kombinasjonsbehandlingen. Ingen egen frekvens for en bestemt kombinasjon, dose eller behandlingsvarighet.",
+  "rows": [
+   [
+    "vertigo",
+    10,
+    "Vanlige",
+    "Sykdommer i øre og labyrint"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/neofordex-epar-product-information_no.pdf": "2026-12-29"
+  }
+ },
  "e2d0582ffc6a11af05e98c495dac47376b3e601aa7bbac6846d9e16b911856e5": {
   "lines": [
    "munntørrhet",
@@ -71007,6 +71941,38 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1996-03559.pdf": "2026-12-18"
   }
  },
+ "e7720c9f95b4a3d5d5252ee592e700e2a9fc31547fa4cb9a7ad6131081a3c410": {
+  "lines": [
+   "hudutslett",
+   "pruritus",
+   "erytem"
+  ],
+  "lookupOnly": true,
+  "note": "Cuprior 150 mg. Tabellen gjelder bruk av trientin ved Wilsons sykdom.",
+  "rows": [
+   [
+    "hudutslett",
+    5,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "pruritus",
+    5,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "erytem",
+    5,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/cuprior-epar-product-information_no.pdf": "2026-12-25"
+  }
+ },
  "e7bef30ccec076814e10d9f10cbfdcc37f6096150e74d3f3f3f1beef20808aca": {
   "lookupOnly": true,
   "note": "Fenylefrin. De fleste bivirkningene er doseavhengige. Frekvensen for disse er angitt som ukjent.",
@@ -71528,6 +72494,24 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07433.pdf": "2026-12-13"
+  }
+ },
+ "e953f4b9a4ef5d8031c17761a9433a43ce298aad7b51cfb40a8150f169da11f4": {
+  "lines": [
+   "angst"
+  ],
+  "lookupOnly": true,
+  "note": "Questran 4 g pulver til mikstur. Kilden oppgir «Ikke kjent» for angst.",
+  "rows": [
+   [
+    "angst",
+    4,
+    "Ikke kjent",
+    "Psykiatriske lidelser"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-05986.pdf": "2026-12-13"
   }
  },
  "e9895a282aa3625613c9b8a4194c44e1e4a5be392fe5135b701d4149b689b88f": {
@@ -72106,6 +73090,24 @@
   ],
   "urls": {
    "https://www.ema.europa.eu/no/documents/product-information/alprolix-epar-product-information_no.pdf": "2026-12-14"
+  }
+ },
+ "ec734ea7ff78aa06812c4385b6ef3807ac0c4b76ee65aa7a902880605d077ec7": {
+  "lines": [
+   "hodepine"
+  ],
+  "lookupOnly": true,
+  "note": "Tears Naturale øyedråper. Første tabell bygger på kliniske studier med 177 pasienter. Den separate tabellen etter markedsføring er utelatt.",
+  "rows": [
+   [
+    "hodepine",
+    2,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1999-00473.pdf": "2026-12-13"
   }
  },
  "ece0ecb0db69f8bff0e3f63a7c4fcb53927e43e6f5899dcd6bb088d0f46770ca": {

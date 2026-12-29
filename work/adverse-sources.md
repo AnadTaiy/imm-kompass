@@ -503,3 +503,11 @@ Ved endret fil, utgått kontroll, tvetydig side eller manglende grunnlag beholde
 - For Sinalfa er hovedtabellen på side 5 avgrenset mot den separate listen med uavklart sammenheng med terazosin. Tre nye rader har uttrykkelig «Ikke kjent». Svimmelhet er utelatt.
 - For Telmisartan Actavis gjelder de fem radene på side 8 den samlede oversikten. De har ingen av fotnotene om sepsis, hypotensjon, lever eller interstitiell lungesykdom. Studiegrunnlaget står i merknaden.
 - Begge kildene har uklare tallgrenser. Kun trykte kategorinavn er gjengitt, uten tolking av grensene eller overføring mellom styrker.
+
+## Frekvens med kolon i samme felt som bivirkningen · 29.12.2026
+
+94 nye koblinger i 31 utgaver på 34 adresser. Opplysningene vises kun i «Alle SPC-er». Utprøvingsvarselet og pasientoppslagene er uendret.
+
+- Organklassen står i venstre felt. Kategori, kolon og hele den avgrensede ordlisten står i høyre felt på samme linje. Stor og liten forbokstav er kontrollert mot den enkelte originalen. Tabellenes ordlyd og virkeområde er kontrollert separat.
+- For Betoptic, Betoptic S og Isopto-Maxidex skiller merknadene mellom kliniske forsøk og opplysninger etter markedsføring. Cilox har egne kilder for øredråper, øyedråper og øyesalve. «Rødme» og «flushing» i de to utgavene av Cetraxal Comp er egne søkeord.
+- Pedea gjelder premature nyfødte. For Lymphoseek er både alder og forbeholdet om andre mulige årsaker med. Entecavir viser grunnlaget ved kompensert leversykdom. Ved abirateron og paklitaksel står behandlingsvilkårene i merknaden. Ingen kategori er beregnet fra prosenttall.
