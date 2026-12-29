@@ -291,3 +291,12 @@ Hver rad er bundet til norsk originaladresse, filens SHA-256, dato, side, organk
 - EMA 29069, 31488, 59296, 27052 og 18763. Elmiron beholder sammenligningen med placebo og usikkerheten om årsak. Lamzede oppgir flere rapporteringskilder. Opfolda gjelder bare kombinasjonsbehandling. Galafold skiller tabellen fra omtalen av ungdom. Firdapse viser bare utvalgte rader uten fotnoten om enkeltdoser hos friske frivillige.
 
 Ved endret fil, utgått kontroll, tvetydig side eller manglende grunnlag beholdes sperrene. Videre kontroll prioriterer entydige uttrykk i resten av samlingen før de 108 særtilfellene og 18 adresseavvikene vurderes på nytt.
+
+## Hudreaksjoner og avgrensede studietabeller · 29.12.2026
+
+18 nye PDF-utgaver på 19 adresser gir 170 nye koblinger i «Alle SPC-er». Kontrollene for ordlyd, preparat, side, dato og kildeversjon er de samme som ovenfor. De nye oppføringene endrer ingen pasientkoblinger. Alle 18 adresser med kildeavvik er fortsatt sperret.
+
+- Paracet har ti PDF-utgaver på elleve DMP-adresser. Side 4 er kontrollert i hver utgave. Allergiske hudreaksjoner og eksantem står under «Sjeldne». De svært sjeldne tilfellene av alvorlige hudreaksjoner har en egen omtale. Bare smeltetabletten med banansmak har her egne treff på «hypersensitivitet overfor legemidlet» og «fiksert legemiddelutslett».
+- For stikkpillene finnes egne adresser for hver styrke, med en felles tabell i hver fil. Den felles tablettfilen identifiserer både 500 mg og 1 g med hvert sitt MT-nummer. Mikstur, brusetabletter og filmdrasjerte tabletter er kontrollert separat.
+- Nulojix (EMA 18739) gjelder tabell 2 for nylig transplanterte pasienter med begge belataceptregimene samlet gjennom år 3. Opdualag (56131) gjelder kombinasjonen i CA224047 og hendelser av alle årsaker. Minjuvi (52379) gjelder L-MIND ved residiverende eller refraktært DLBCL, med egen avgrensning mot follikulært lymfom. Elahere (66057) gjelder tabell 4 fra fire studier og alle grader.
+- Opatanol (39337) samler behandlingsrelaterte rapporter fra kliniske studier og etter markedsføring. I Mirvaso (4319) er oppføringer med stjerne utelatt fra utvalget. For Naglazyme (30115) er «Ikke kjent» hentet direkte fra tabell 1 med forbehold om rapportering etter markedsføring. Kiovig (11118) gjelder bare den første tabellen med kliniske studier.

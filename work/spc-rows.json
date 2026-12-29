@@ -2001,6 +2001,32 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-08242.pdf": "2026-12-13"
   }
  },
+ "0ff782d50c3e4d76f8a3fce05227bbad3382928a44ad84302cb7a2d8fcc39115": {
+  "lookupOnly": true,
+  "note": {
+   "4": "Paracet 1 g stikkpiller. Preparatomtalen har en felles tabell for stikkpiller fra 60 mg til 1 g. Alvorlige hudreaksjoner omtales separat som svært sjeldne."
+  },
+  "phrases": [
+   "allergiske hudreaksjoner"
+  ],
+  "rows": [
+   [
+    "allergiske hudreaksjoner",
+    4,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "eksantem",
+    4,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07511.pdf": "2026-12-27"
+  }
+ },
  "109231331f6d64115bef7f059906a40242e69949028c884da6715f25d21d1fa0": {
   "note": "Tabellen gjelder tolfenamsyre. Andre NSAID-er omtales separat etter tabellen.",
   "rows": [
@@ -4490,6 +4516,63 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1997-02232.pdf": "2026-12-23"
+  }
+ },
+ "23a7b0d7fbbc34c7e62eb319d112bab7c74fa23b087e646e70edee9db11390a4": {
+  "lookupOnly": true,
+  "note": {
+   "5": "Mirvaso 3 mg/g gel. Tabell 1 har egen merking for data fra tiden etter markedsføring. Bare rader uten dette merket er tatt med her."
+  },
+  "phrases": [
+   "tett nese",
+   "kalde ekstremiteter"
+  ],
+  "rows": [
+   [
+    "hodepine",
+    5,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "parestesi",
+    5,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "øyelokksødem",
+    5,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "tett nese",
+    5,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "munntørrhet",
+    5,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "varmefølelse",
+    5,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "kalde ekstremiteter",
+    5,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/mirvaso-epar-product-information_no.pdf": "2026-12-29"
   }
  },
  "24365ac87889a0255bf16c828690174ec335ec6989694f5d9bfb48264b4f5dbe": {
@@ -7195,6 +7278,72 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/17-11894.pdf": "2026-12-23"
   }
  },
+ "3693877c139fe1d8d08f6940a87846219968c1b319d2a9a904c0a78f9b9b9821": {
+  "lookupOnly": true,
+  "note": {
+   "10": "Side 10. Elahere 5 mg/ml. Tabell 4 samler alle grader i fire studier med 682 pasienter med epitelial eggstokk-, eggleder- eller primær bukhinnekreft. Dosen var 6 mg/kg AIBW hver tredje uke. Hendelser av alle årsaker inngår for reaksjoner med minst en rimelig mulighet for årsakssammenheng.",
+   "9": "Side 9. Elahere 5 mg/ml. Tabell 4 samler alle grader i fire studier med 682 pasienter med epitelial eggstokk-, eggleder- eller primær bukhinnekreft. Dosen var 6 mg/kg AIBW hver tredje uke. Hendelser av alle årsaker inngår for reaksjoner med minst en rimelig mulighet for årsakssammenheng."
+  },
+  "rows": [
+   [
+    "urinveisinfeksjon",
+    9,
+    "Svært vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "anemi",
+    9,
+    "Svært vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "hypokalemi",
+    9,
+    "Vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "insomni",
+    9,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "dysgeusi",
+    9,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "svimmelhet",
+    9,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hypertensjon",
+    10,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "stomatitt",
+    10,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "dyspepsi",
+    10,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/elahere-epar-product-information_no.pdf": "2026-12-26"
+  }
+ },
  "36b8eef6f70111da745ae39446dd74450e4868e11a962c5f261a063e8efa06e2": {
   "note": "Reseptfri bruk av flurbiprofen ved korttidsbehandling.",
   "rows": [
@@ -8958,6 +9107,380 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/11-8799.pdf": "2026-12-22"
   }
  },
+ "408c8879732d20e94d2b8694cc48224b55579059b54992021630c140875cb41d": {
+  "lookupOnly": true,
+  "note": {
+   "10": "Side 10. Nulojix 250 mg. Tabell 2 gjelder nylig transplanterte pasienter, samlet for begge belataceptregimene (MI og LI) til og med år 3. Sammenhengen var minst mistenkt. Underliggende sykdom og samtidig behandling gjør den vanskelig å vurdere.",
+   "9": "Side 9. Nulojix 250 mg. Tabell 2 gjelder nylig transplanterte pasienter, samlet for begge belataceptregimene (MI og LI) til og med år 3. Sammenhengen var minst mistenkt. Underliggende sykdom og samtidig behandling gjør den vanskelig å vurdere."
+  },
+  "phrases": [
+   "cushing symptomer",
+   "utilstrekkelig binyrefunksjon",
+   "cerebrovaskulær skade",
+   "okulær hyperemi",
+   "nedsatt hørsel",
+   "aftøs stomatitt",
+   "abdominal brokk",
+   "cytolytisk hepatitt",
+   "unormal leverfunksjonstest",
+   "unormal hårvekst",
+   "sår på penis",
+   "opphovnet ansikt"
+  ],
+  "rows": [
+   [
+    "trombocytopeni",
+    9,
+    "Vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "nøytropeni",
+    9,
+    "Vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "leukocytose",
+    9,
+    "Vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "polycytemi",
+    9,
+    "Vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "lymfopeni",
+    9,
+    "Vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "hypogammaglobulinemi",
+    9,
+    "Mindre vanlige",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "sesongallergi",
+    9,
+    "Mindre vanlige",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "cushing symptomer",
+    9,
+    "Vanlige",
+    "Endokrine sykdommer"
+   ],
+   [
+    "utilstrekkelig binyrefunksjon",
+    9,
+    "Mindre vanlige",
+    "Endokrine sykdommer"
+   ],
+   [
+    "søvnløshet",
+    9,
+    "Svært vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "uro",
+    9,
+    "Svært vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "depresjon",
+    9,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "tremor",
+    9,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "parestesi",
+    9,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "cerebrovaskulær skade",
+    9,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "svimmelhet",
+    9,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "synkope",
+    9,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "letargi",
+    9,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "katarakt",
+    9,
+    "Vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "okulær hyperemi",
+    9,
+    "Vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "tåkesyn",
+    9,
+    "Vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "retinitt",
+    9,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "konjunktivitt",
+    9,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "øyebetennelse",
+    9,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "keratitt",
+    9,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "lysømfintlighet",
+    9,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "øyelokkødem",
+    9,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "nedsatt hørsel",
+    10,
+    "Mindre vanlige",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "sjokk",
+    10,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "infarkt",
+    10,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "lymfocele",
+    10,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "angiopati",
+    10,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "arteriefibrose",
+    10,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "venetrombose",
+    10,
+    "Mindre vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "arterietrombose",
+    10,
+    "Mindre vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "tromboflebitt",
+    10,
+    "Mindre vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "abdominalsmerter",
+    10,
+    "Svært vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "dyspepsi",
+    10,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "aftøs stomatitt",
+    10,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "abdominal brokk",
+    10,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "cytolytisk hepatitt",
+    10,
+    "Vanlige",
+    "Sykdommer i lever og galleveier"
+   ],
+   [
+    "unormal leverfunksjonstest",
+    10,
+    "Vanlige",
+    "Sykdommer i lever og galleveier"
+   ],
+   [
+    "gallestein",
+    10,
+    "Mindre vanlige",
+    "Sykdommer i lever og galleveier"
+   ],
+   [
+    "levercyste",
+    10,
+    "Mindre vanlige",
+    "Sykdommer i lever og galleveier"
+   ],
+   [
+    "leversteatose",
+    10,
+    "Mindre vanlige",
+    "Sykdommer i lever og galleveier"
+   ],
+   [
+    "akne",
+    10,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "kløe",
+    10,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "alopesi",
+    10,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "hudforandring",
+    10,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "utslett",
+    10,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "nattesvette",
+    10,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "hyperhidrose",
+    10,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "psoriasis",
+    10,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "unormal hårvekst",
+    10,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "onychoclasis",
+    10,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "sår på penis",
+    10,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "opphovnet ansikt",
+    10,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "trikoptilose",
+    10,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/nulojix-epar-product-information_no.pdf": "2026-12-29"
+  }
+ },
  "40c81edd001ffe608e04be19199003b276c1e54cac0d48f4607c21dd42aeaa74": {
   "note": "Frekvensen er per vaksinedose i en samleanalyse av standard og akselerert vaksinasjonsskjema for Twinrix Adult.",
   "rows": [
@@ -10074,6 +10597,215 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/10-7568.pdf": "2026-12-26"
+  }
+ },
+ "4ac957de0a5e15cff359a09d88c575a9bfd5021f3d4c43e5be276d3f8641f430": {
+  "lookupOnly": true,
+  "note": {
+   "11": "Side 11. Opdualag 240 mg/80 mg. Tabell 2 gjelder nivolumab sammen med relatlimab hos 355 pasienter med avansert melanom i CA224047. Median oppfølging var 19,94 måneder. Frekvensene omfatter hendelser av alle årsaker.",
+   "12": "Side 12. Opdualag 240 mg/80 mg. Tabell 2 gjelder nivolumab sammen med relatlimab hos 355 pasienter med avansert melanom i CA224047. Median oppfølging var 19,94 måneder. Frekvensene omfatter hendelser av alle årsaker."
+  },
+  "phrases": [
+   "hemolytisk anemi",
+   "perifer nevropati",
+   "tørre øyne",
+   "økt lakrimasjon",
+   "tørr munn",
+   "eksokrin pankreasinsuffisiens",
+   "sjøgrens syndrom",
+   "revmatisk polymyalgi",
+   "revmatoid artritt"
+  ],
+  "rows": [
+   [
+    "follikulitt",
+    11,
+    "Vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "hemolytisk anemi",
+    11,
+    "Mindre vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "tyreoiditt",
+    11,
+    "Vanlige",
+    "Endokrine sykdommer"
+   ],
+   [
+    "hypogonadisme",
+    11,
+    "Mindre vanlige",
+    "Endokrine sykdommer"
+   ],
+   [
+    "forvirringstilstand",
+    11,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "perifer nevropati",
+    11,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "dysgeusi",
+    11,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "uveitt",
+    11,
+    "Vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "synsforstyrrelser",
+    11,
+    "Vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "tørre øyne",
+    11,
+    "Vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "økt lakrimasjon",
+    11,
+    "Vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "perikardeffusjon",
+    11,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "flebitt",
+    11,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "pankreatitt",
+    11,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "gastritt",
+    11,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "dysfagi",
+    11,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "stomatitt",
+    11,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "tørr munn",
+    11,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "øsofagitt",
+    11,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "eksokrin pankreasinsuffisiens",
+    11,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "cøliaki",
+    11,
+    "Ikke kjent",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "kolangitt",
+    11,
+    "Mindre vanlige",
+    "Sykdommer i lever og galleveier"
+   ],
+   [
+    "pruritus",
+    11,
+    "Svært vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "muskelkramper",
+    12,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "muskelsvakhet",
+    12,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "sjøgrens syndrom",
+    12,
+    "Mindre vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "revmatisk polymyalgi",
+    12,
+    "Mindre vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "revmatoid artritt",
+    12,
+    "Mindre vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "nyresvikt",
+    12,
+    "Vanlige",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "proteinuri",
+    12,
+    "Vanlige",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "azoospermi",
+    12,
+    "Mindre vanlige",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/opdualag-epar-product-information_no.pdf": "2026-12-29"
   }
  },
  "4ae554f2382fbe77be9ee23dcf9ee3592da6892042c2a8b015828c69d657fd7d": {
@@ -12105,6 +12837,32 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/2001-07877.pdf": "2026-12-13"
+  }
+ },
+ "5bcc337521d5a0c27dd53b4ad4f7e38abb16ed2f5b7f810dca127b872c15862d": {
+  "lookupOnly": true,
+  "note": {
+   "4": "Paracet 24 mg/ml mikstur. Kategorien gjelder tabellraden for allergiske hudreaksjoner og eksantem. Alvorlige hudreaksjoner omtales separat som svært sjeldne."
+  },
+  "phrases": [
+   "allergiske hudreaksjoner"
+  ],
+  "rows": [
+   [
+    "allergiske hudreaksjoner",
+    4,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "eksantem",
+    4,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06395.pdf": "2026-12-22"
   }
  },
  "5c0cadbf095723a4e381a2fe67e121cd2bf2545d9686ecba04a7fd349fdf20c6": {
@@ -14469,6 +15227,71 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-04456.pdf": "2026-12-13"
   }
  },
+ "69bca1308ab247d711089c6bd46462e80a00696105e6522497ca16388dbe2068": {
+  "lookupOnly": true,
+  "note": {
+   "5": "Opatanol 1 mg/ml øyedråper. Behandlingsrelaterte bivirkninger fra kliniske studier og etter markedsføring. Studiene omfattet bruk alene eller som tillegg til loratadin 10 mg."
+  },
+  "rows": [
+   [
+    "rhinitt",
+    5,
+    "Mindre vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "somnolens",
+    5,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "dyspné",
+    5,
+    "Ikke kjent",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "bihulebetennelse",
+    5,
+    "Ikke kjent",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "dermatitt",
+    5,
+    "Ikke kjent",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "erytem",
+    5,
+    "Ikke kjent",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "fatigue",
+    5,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "asteni",
+    5,
+    "Ikke kjent",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "malaise",
+    5,
+    "Ikke kjent",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/opatanol-epar-product-information_no.pdf": "2026-12-29"
+  }
+ },
  "69c64e7b7a8fbe31c0cad553cac274a82ac7f356433dead3ecffe2539a9a5a32": {
   "note": "Samlet analyse av kliniske studier, inkludert studier etter markedsføring, og spontanrapporter.",
   "rows": [
@@ -15254,6 +16077,32 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/15-10919.pdf": "2026-12-13"
   }
  },
+ "70e35941ef50cad0cb4ec8d9ed7a740bd9d82452d6a569b9faa4ad8733a69241": {
+  "lookupOnly": true,
+  "note": {
+   "4": "Paracet 500 mg stikkpiller. Preparatomtalen har en felles tabell for stikkpiller fra 60 mg til 1 g. Alvorlige hudreaksjoner omtales separat som svært sjeldne."
+  },
+  "phrases": [
+   "allergiske hudreaksjoner"
+  ],
+  "rows": [
+   [
+    "allergiske hudreaksjoner",
+    4,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "eksantem",
+    4,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06640.pdf": "2026-12-13"
+  }
+ },
  "7122b9b187061e2e18b960c71ba584e3db9b1fa2acf6048bb5e729fa0bd13437": {
   "lookupOnly": true,
   "note": "Tabell 1 omfatter studier og rapporter etter markedsføring. Studiene gjaldt metastaserende, avansert prostatakreft ved bruk av LHRH-analog eller etter orkiektomi. Dose 1 000 mg daglig med prednison eller prednisolon 5 eller 10 mg daglig, avhengig av indikasjon.",
@@ -15285,6 +16134,59 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13700.pdf": "2026-12-13"
+  }
+ },
+ "719424d2de542ef7338d0e9318df831a4bed8619b9114c730b28957e27dc16fc": {
+  "lookupOnly": true,
+  "note": {
+   "6": "Naglazyme 1 mg/ml. Tabell 1 bruker «Ikke kjent» for rapporter etter markedsføring. Pasienttallene fra de kliniske studiene gjelder ikke som nevner for disse rapportene."
+  },
+  "rows": [
+   [
+    "anafylaksi",
+    6,
+    "Ikke kjent",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "sjokk",
+    6,
+    "Ikke kjent",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "parestesi",
+    6,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "bradykardi",
+    6,
+    "Ikke kjent",
+    "Hjertesykdommer"
+   ],
+   [
+    "takykardi",
+    6,
+    "Ikke kjent",
+    "Hjertesykdommer"
+   ],
+   [
+    "cyanose",
+    6,
+    "Ikke kjent",
+    "Hjertesykdommer"
+   ],
+   [
+    "pallor",
+    6,
+    "Ikke kjent",
+    "Karsykdommer"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/naglazyme-epar-product-information_no.pdf": "2026-12-29"
   }
  },
  "71e51a170d87d25b29954cf0ffac7ef8841e41e79499a288cf034b4c02ad77f1": {
@@ -19099,6 +20001,32 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/14-10117.pdf": "2026-12-13"
   }
  },
+ "8a9b7db22ae17b3f6689a2d150c55b15b945bbf35980fc7424b9335ce1cf4d11": {
+  "lookupOnly": true,
+  "note": {
+   "4": "Paracet 500 mg filmdrasjerte tabletter. Kategorien gjelder tabellraden for allergiske hudreaksjoner og eksantem. Alvorlige hudreaksjoner omtales separat som svært sjeldne."
+  },
+  "phrases": [
+   "allergiske hudreaksjoner"
+  ],
+  "rows": [
+   [
+    "allergiske hudreaksjoner",
+    4,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "eksantem",
+    4,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/15-10633.pdf": "2026-12-13"
+  }
+ },
  "8abfb787b29fbf9a4e1db6a22042f2641a44ae9d30146be90369fc5d41c90896": {
   "lookupOnly": true,
   "note": "Tabell 1 samler behandling med vildagliptin og metformin alene, i fast kombinasjon eller med andre diabetesmidler. Studier og erfaring etter markedsføring. Ingen separat kategori for hvert regime.",
@@ -20219,6 +21147,33 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-13993.pdf": "2026-12-24"
   }
  },
+ "9363e3e186acaa09541a872cb6be12eec56c61236cf4e65ded2c748683e60c5b": {
+  "lookupOnly": true,
+  "note": {
+   "4": "Paracet tabletter. Preparatomtalen har en felles tabell for 500 mg og 1 g. Alvorlige hudreaksjoner omtales separat som svært sjeldne."
+  },
+  "phrases": [
+   "allergiske hudreaksjoner"
+  ],
+  "rows": [
+   [
+    "allergiske hudreaksjoner",
+    4,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "eksantem",
+    4,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06208.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/2001-09312.pdf": "2026-12-20"
+  }
+ },
  "9388d8b4866e157183d6d12ec57992d653765534163e6da7f372ea87042a67a2": {
   "lookupOnly": true,
   "note": "Tabell 1 for fast naltrekson/bupropion. Forekomst i studier på minst 0,1 % og det dobbelte av placebo og/eller funn etter markedsføring.",
@@ -21333,6 +22288,93 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-05882.pdf": "2026-12-13"
+  }
+ },
+ "9a07cd70fa7438a4a09a45cf0961b0d094f330edd493cc39c179023879c57378": {
+  "lookupOnly": true,
+  "note": {
+   "9": "Minjuvi 200 mg. Tabell 2 gjelder L-MIND med 81 pasienter med residiverende eller refraktært DLBCL. Tafasitamab med lenalidomid i inntil tolv sykluser, deretter tafasitamab alene. Frekvensene omfatter alle årsaker. Follikulært lymfom har egen tabell."
+  },
+  "phrases": [
+   "økt blodkreatinin",
+   "mukosal inflammasjon"
+  ],
+  "rows": [
+   [
+    "hypogammaglobulinemi",
+    9,
+    "Vanlige",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "hypokalsemi",
+    9,
+    "Vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "hypomagnesemi",
+    9,
+    "Vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "parestesi",
+    9,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "dysgeusi",
+    9,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "oppkast",
+    9,
+    "Svært vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "alopecia",
+    9,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "erytem",
+    9,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "hyperhidrose",
+    9,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "ryggsmerter",
+    9,
+    "Svært vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "økt blodkreatinin",
+    9,
+    "Vanlige",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "mukosal inflammasjon",
+    9,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/minjuvi-epar-product-information_no.pdf": "2026-12-29"
   }
  },
  "9a0b5b5a81c7e8452eb9ea1e62998b36ad613cbd8aca0218afe309940c7a767e": {
@@ -24378,6 +25420,105 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/09-7267.pdf": "2026-12-19"
   }
  },
+ "addff592eca071e8b686fb7c114bffc29f519b3c78eaade60f402b6f566ead40": {
+  "lookupOnly": true,
+  "note": "Kiovig 100 mg/ml. Tabell 1 gjelder kliniske studier med Kiovig. Rapportene etter markedsføring har en egen tabell.",
+  "rows": [
+   [
+    "soppinfeksjon",
+    10,
+    "Mindre vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "nyreinfeksjon",
+    10,
+    "Mindre vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "amnesi",
+    10,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "dysartri",
+    10,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "dysgeusi",
+    10,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "balanseforstyrrelser",
+    10,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "øyesmerter",
+    10,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "rhinoré",
+    11,
+    "Vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "astma",
+    11,
+    "Vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "nesetetthet",
+    11,
+    "Vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "diaré",
+    11,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "abdominalsmerter",
+    11,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "angioødem",
+    11,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "kaldsvetting",
+    11,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "nattesvette",
+    11,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/kiovig-epar-product-information_no.pdf": "2026-12-28"
+  }
+ },
  "ae07f862b2ba2fe292a8b4280089f6c0302b6e0b9c5558b527f87ccf1bf9d124": {
   "note": "Bivirkningslisten bygger på data innhentet etter markedsføring.",
   "rows": [
@@ -25392,6 +26533,46 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1994-03028.pdf": "2026-12-13"
   }
  },
+ "b527520a05a5d965721c8060e8ec80018df6ae5114826a6de4e93336d8771830": {
+  "lookupOnly": true,
+  "note": {
+   "4": "Paracet 250 mg smeltetabletter med banansmak. Se også egen omtale av svært sjeldne tilfeller av alvorlige hudreaksjoner."
+  },
+  "phrases": [
+   "hypersensitivitet overfor legemidlet",
+   "allergiske hudreaksjoner",
+   "fiksert legemiddelutslett"
+  ],
+  "rows": [
+   [
+    "hypersensitivitet overfor legemidlet",
+    4,
+    "Sjeldne",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "allergiske hudreaksjoner",
+    4,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "eksantem",
+    4,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "fiksert legemiddelutslett",
+    4,
+    "Ikke kjent",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/2002-00074.pdf": "2026-12-13"
+  }
+ },
  "b52ef91e5f9abfd855885d14ad507409aa71411b49cfe34f91469957ed97fb60": {
   "lookupOnly": true,
   "note": "Tabell 1 gjelder studie 1 og 2 med flere doser daridoreksant eller rapporter etter markedsføring.",
@@ -25516,6 +26697,32 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/09-6947.pdf": "2026-12-13"
+  }
+ },
+ "b5a728d60ceddebe632d94fae639aff7fed634fafdf6e404e98d46bc2628e574": {
+  "lookupOnly": true,
+  "note": {
+   "4": "Paracet 250 mg stikkpiller. Preparatomtalen har en felles tabell for stikkpiller fra 60 mg til 1 g. Alvorlige hudreaksjoner omtales separat som svært sjeldne."
+  },
+  "phrases": [
+   "allergiske hudreaksjoner"
+  ],
+  "rows": [
+   [
+    "allergiske hudreaksjoner",
+    4,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "eksantem",
+    4,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06940.pdf": "2026-12-13"
   }
  },
  "b5ab759f8c48097f2e3359b13f1fae80b7f482de06c9d4d4469d2160a443f51c": {
@@ -28963,6 +30170,32 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1995-01388.pdf": "2026-12-22"
   }
  },
+ "ccae2a62464e8eccecd959c4162d250181d9ebd656c2cefbe0853aa023428b31": {
+  "lookupOnly": true,
+  "note": {
+   "4": "Paracet 125 mg stikkpiller. Preparatomtalen har en felles tabell for stikkpiller fra 60 mg til 1 g. Alvorlige hudreaksjoner omtales separat som svært sjeldne."
+  },
+  "phrases": [
+   "allergiske hudreaksjoner"
+  ],
+  "rows": [
+   [
+    "allergiske hudreaksjoner",
+    4,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "eksantem",
+    4,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07457.pdf": "2026-12-13"
+  }
+ },
  "ccc106240901b6ce585a02adf2c6cb29d5808d7aa3cc53622786bdd31a74be27": {
   "lookupOnly": true,
   "note": "Sufentanil hameln. Tabellen omfatter kliniske studier og erfaring etter markedsføring. I seks studier fikk 78 personer intravenøs og 572 epidural behandling. Ingen egen kategori for hver administrasjonsvei eller for barn.",
@@ -29216,6 +30449,32 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/17-11666.pdf": "2026-12-13"
+  }
+ },
+ "cea1526761e4b9081666fbdc3d5909be6f3a21927171ba86c46a32dcf9750177": {
+  "lookupOnly": true,
+  "note": {
+   "4": "Paracet 500 mg brusetabletter. Kategorien gjelder tabellraden for allergiske hudreaksjoner og eksantem. Alvorlige hudreaksjoner omtales separat som svært sjeldne."
+  },
+  "phrases": [
+   "allergiske hudreaksjoner"
+  ],
+  "rows": [
+   [
+    "allergiske hudreaksjoner",
+    4,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "eksantem",
+    4,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07405.pdf": "2026-12-13"
   }
  },
  "cf0de1ff0fad5e6598a12272d8723267eff429a79bbb3c52ba5f823de40146af": {
@@ -35734,6 +36993,32 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/16-11137.pdf": "2026-12-18"
+  }
+ },
+ "fa6f70accf01a457922aab5e2767d112acf740ba06d9bff383ff9d07c5b2f4a1": {
+  "lookupOnly": true,
+  "note": {
+   "4": "Paracet 60 mg stikkpiller. Preparatomtalen har en felles tabell for stikkpiller fra 60 mg til 1 g. Alvorlige hudreaksjoner omtales separat som svært sjeldne."
+  },
+  "phrases": [
+   "allergiske hudreaksjoner"
+  ],
+  "rows": [
+   [
+    "allergiske hudreaksjoner",
+    4,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "eksantem",
+    4,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07753.pdf": "2026-12-24"
   }
  },
  "fab147a7350f44e9a3ea763911ad1d53c30aaddc4f3544a2c323d4c8465515e0": {
