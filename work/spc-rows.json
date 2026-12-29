@@ -16865,10 +16865,15 @@
    "flatulens",
    "oppkast",
    "pruritus",
-   "utslett"
+   "utslett",
+   "eosinofili",
+   "insomni",
+   "angst",
+   "somnolens",
+   "synsforstyrrelser"
   ],
   "lookupOnly": true,
-  "note": "Telmisartan Actavis 20, 40 og 80 mg. Felles tabell fra hypertensjonsstudier og bruk etter markedsføring. Omfatter også alvorlige bivirkninger og bivirkninger som førte til behandlingsstans i tre langtidsstudier med 21 642 pasienter behandlet for å redusere kardiovaskulær sykelighet og dødelighet i opptil seks år. Ingen separat frekvens per indikasjon eller styrke.",
+  "note": "Telmisartan Actavis 20, 40 og 80 mg. Felles tabell fra hypertensjonsstudier og bruk etter markedsføring. Omfatter også alvorlige bivirkninger og bivirkninger som førte til behandlingsstans i tre langtidsstudier med 21 642 pasienter behandlet for å redusere kardiovaskulær sykelighet og dødelighet i opptil seks år. Ingen separat frekvens per indikasjon eller styrke. Kategoriene er gjengitt som trykt. Uklare intervallgrenser i kilden er ikke tallfestet her.",
   "rows": [
    [
     "anemi",
@@ -16941,6 +16946,36 @@
     9,
     "Mindre vanlige",
     "Hud- og underhudssykdommer"
+   ],
+   [
+    "eosinofili",
+    8,
+    "Sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "insomni",
+    8,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "angst",
+    8,
+    "Sjeldne",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "somnolens",
+    8,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "synsforstyrrelser",
+    8,
+    "Sjeldne",
+    "Øyesykdommer"
    ]
   ],
   "urls": {
@@ -19120,16 +19155,51 @@
  },
  "4059a5279d198264298cc4b5c99ba9eca4cb984e9bd002dcd1f5f6cb033bb4ab": {
   "lines": [
-   "palpitasjoner"
+   "palpitasjoner",
+   "trombocytopeni",
+   "depresjon",
+   "synkope",
+   "amblyopi",
+   "kvalme"
   ],
   "lookupOnly": true,
-  "note": "Sinalfa 1, 2, 5 og 10 mg. Felles liste i punkt 4.8 uten separat frekvens per styrke. Tilleggslisten med uavklart sammenheng med terazosin er utelatt.",
+  "note": "Sinalfa 1, 2, 5 og 10 mg. Felles liste i punkt 4.8 uten separat frekvens per styrke. Tilleggslisten med uavklart sammenheng med terazosin er utelatt. Kategoriene er gjengitt som trykt. Uklare intervallgrenser i kilden er ikke tallfestet her.",
   "rows": [
    [
     "palpitasjoner",
     5,
     "Vanlige",
     "Hjertesykdommer"
+   ],
+   [
+    "trombocytopeni",
+    5,
+    "Sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "depresjon",
+    5,
+    "Ikke kjent",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "synkope",
+    5,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "amblyopi",
+    5,
+    "Ikke kjent",
+    "Øyesykdommer"
+   ],
+   [
+    "kvalme",
+    5,
+    "Ikke kjent",
+    "Gastrointestinale sykdommer"
    ]
   ],
   "urls": {

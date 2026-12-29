@@ -495,3 +495,11 @@ Ved endret fil, utgått kontroll, tvetydig side eller manglende grunnlag beholde
 - Bokstaver i raden over kan gå inn i kanten av et tekstutsnitt. For hvert nytt uttrykk er hele ordlyden kontrollert på nytt i begge tekstlagene og visuelt med to gjengivelsesmotorer. Ekstra bokstaver må være gjenfunnet med riktig posisjon på raden over.
 - Telmisartan Actavis har en felles tabell for flere styrker og studiegrunnlag. Dukoral skiller kliniske forsøk fra etterfølgende rapportering. IXIARO gjelder bare delen om voksne og eldre voksne.
 - Pazenir er utelatt der kolonnen for behandlingsgruppe mangler egen overskrift på siden. Ingen ny pasientkobling.
+
+## Kontroll av hovedtabeller og forbehold · 29.12.2026
+
+10 nye koblinger i 2 utgaver på 3 adresser. Opplysningene vises kun i «Alle SPC-er». Utprøvingsvarselet og pasientoppslagene er uendret.
+
+- For Sinalfa er hovedtabellen på side 5 avgrenset mot den separate listen med uavklart sammenheng med terazosin. Tre nye rader har uttrykkelig «Ikke kjent». Svimmelhet er utelatt.
+- For Telmisartan Actavis gjelder de fem radene på side 8 den samlede oversikten. De har ingen av fotnotene om sepsis, hypotensjon, lever eller interstitiell lungesykdom. Studiegrunnlaget står i merknaden.
+- Begge kildene har uklare tallgrenser. Kun trykte kategorinavn er gjengitt, uten tolking av grensene eller overføring mellom styrker.
