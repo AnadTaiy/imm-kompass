@@ -69,6 +69,8 @@ const expected = new Map(), urls = new Set(), blocked = new Set();
 const tables = JSON.parse(read('work/spc-rows.json'));
 const exclusions = new Map(Object.entries(JSON.parse(read('work/spc-unavailable.json'))));
 const reported = new Map(Object.entries(JSON.parse(read('work/spc-reported.json'))));
+const summaries=JSON.parse(read('work/spc-summaries.json'));
+const summariesLeft=new Set(Object.values(summaries).flatMap(s=>Object.keys(s.urls)));
 const bound = new Set();
 let rowCount = 0;
 const conflicts = JSON.parse(read('work/spc-conflicts.json'));
@@ -272,6 +274,42 @@ for (const file of ['spc-pages.json', 'spc-ema.json.gz', 'spc-dmp.json.gz']) {
         target.reported={...observed,edition:d.sha256,date:built.checked>observed.date?built.checked:observed.date};
       }
     }
+    const summary=summaries[d.sha256];
+    if(summary?.urls[url]){
+      assert(summariesLeft.delete(url));
+      const {groups,matches,lookupOnly}=summary,date=summary.urls[url];
+      assert(!table&&!observed&&!d.manualNote&&lookupOnly===true);
+      assert(!d.bindings?.some(([,lo,hi,n])=>lo!==d.page||hi!==d.last||n!==1));
+      for(const [term,pages] of Object.entries(matches)){
+        assert(pages.length>1);
+        assert.deepEqual(source.words[term].filter(([j])=>i===j).map(([,p])=>p),pages);
+        for(const g of groups)assert(g.note.trim()&&g.values[term]&&pages.includes(g.page));
+      }
+      if(d.ema==='26427'){
+        assert.deepEqual(matches,{nasofaryngitt:[6,7]});
+        assert.equal(groups[0].page,6);
+        assert.equal(groups[0].values.nasofaryngitt,'9 %');
+        assert(groups[0].note.includes('høyere doser'));
+      }else if(d.ema==='8314'){
+        assert.equal(groups[0].page,8);
+        assert.equal(groups[0].values.dyskinesier,'ca. 19 %');
+        assert.equal(groups[0].values.kromaturi,'ca. 10 %');
+        assert.equal(groups[0].values.kvalme,'Kvalme og diaré, henholdsvis ca. 15 % og 12 %');
+        assert.equal(groups[0].values.kvalme,groups[0].values['diaré']);
+      }else if(url.endsWith('/21-14255.pdf')){
+        assert.equal(groups[0].page,5);
+        assert.equal(groups[0].values.somnolens,'≥5 %');
+        assert.match(groups[0].note,/133 kvinner.*placebo .128/);
+      }else{
+        assert.match(url,/\/22-1521[789]\.pdf$/);
+        assert.deepEqual(groups.map(g=>g.page),[10,12]);
+        assert.match(groups[0].note,/Voksne.*1 372/);
+        assert.match(groups[1].note,/Barn fra 1 år.*55 barn.*BCHILD/);
+        assert.deepEqual(groups.map(g=>g.values),[{hodepine:'20,3 %',pyreksi:'23,4 %'},{hodepine:'33 %',pyreksi:'33 %'}]);
+      }
+      if(!built.linkOnly)target.summary={edition:d.sha256,origin:url,date:built.checked>date?built.checked:date,
+        groups,matches,lookupOnly};
+    }
     assert.deepEqual(built, target, url);
   }
   for (const [term, refs] of Object.entries(source.words)) {
@@ -294,6 +332,7 @@ for (const file of ['spc-pages.json', 'spc-ema.json.gz', 'spc-dmp.json.gz']) {
 assert.equal(exclusions.size,0);
 assert.equal(bound.size,Object.values(tables).reduce((n,t)=>n+Object.keys(t.urls).length,0));
 assert.equal(reported.size,0);
+assert.equal(summariesLeft.size,0);
 assert.equal(docs.length, offset);
 assert.equal(manual.size,40);
 for(const [id,expected] of rechecks) assert.equal(pageCounts.get(id),expected[3],id);

@@ -262,3 +262,15 @@ Alle 4 007 gamle henvisninger er tatt ut. De 3 731 nye gjelder bare dokumentopps
 I Levopidon er «Kvalme» på side 11 tegnet som en K og resten av ordet i to tilstøtende tekstobjekter. Et krav om at alle bokstavene lå i samme objekt utelot siden fra søket. En egen kontroll bekreftet de hele ordene i tre lesere, tabellens bivirkningsfelt, de trykte tegnene, sammenhengende plassering og synlig skrift innenfor punkt 4.8. Kontrollen sammenholdt hver enkelt adresse med sin egen utgave og sitt eget MT-nummer.
 
 Tillegget omfatter 19 ord- og sidetreff for hver av de 15 styrkene av Levopidon og sju for hver av de seks styrkene av Dolcontin. Til sammen 327 nye henvisninger. Dette gir 258 og 323 henvisninger per adresse. Treffene viser hvor ord står i den felles preparatomtalen. De gir ingen frekvens eller årsaksvurdering. Begrensningen til «Alle SPC-er» består.
+
+## Sikkerhetssammendrag og dialyse · 29.12.2026
+
+Av 117 dokumenter var 115 fortsatt aktuelle for 157 adresser. Tre lesere bekreftet tekstgrunnlaget på 355 sider. De to erstattede utgavene for Levopidon og Dolcontin forblir sperret. I de tre FEST-utgavene fant vi ingen alternativ, entydig SPC-adresse for de 18 uten sidetreff.
+
+- Nutrineal PD4, 0000-08254, side 4–5. Fjorten uttrykk er entydige i tabellstrukturen og i de synlige kolonnene. Alle linjene må stemme ved lesing av hver celle. Fire rader har uttrykkelig «Ikke kjent». Avgrensningen på side 4 omfatter både væsken og peritonealdialysen. Den separate prosedyrelisten og mage-tarmraden er utelatt fra kategorisøket.
+- Stalevo, EMA 8314, side 8. Sammendraget har fire uttrykk. To anslag beholder «ca.», og kvalme og diaré vises som et par i kilderekkefølge. Ingen frekvens hentes fra den etterfølgende tabellen med flere behandlingsregimer.
+- Anoro Ellipta, EMA 26427. Alle bokstaver i nasofaryngitt er kontrollerte på side 6. Side 7 beholdes som ordtreff. Sammendraget skiller ikke mellom dosene.
+- Embagyn, 21-14255, side 5. Somnolens har en nedre grense i en egen studie med placebogruppe. Tall fra tabellen for flere legemidler overføres ikke.
+- Bosutinib Zentiva, 22-15217, 22-15218 og 22-15219. Samme filutgave for alle tre. Hodepine og pyreksi har separate andeler for de voksne i sammendraget på side 9–10 og barna i BCHILD på side 12. Ingen omregning til kategorier, gradering etter toksisitet eller fordeling på styrker. Tabell 3 er fremdeles utelatt.
+
+Nye frekvenser finnes bare i «Alle SPC-er». Kontrolldatoene for EMA gjelder den lagrede utgaven. For de fem DMP-adressene svarte utgiver 29.12 at filene var uendret ved betinget kontroll. Tallene sier ikke noe om risiko for en bestemt pasient. Se også avgrensningene i originalene.

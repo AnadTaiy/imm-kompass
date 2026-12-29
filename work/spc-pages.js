@@ -84,13 +84,44 @@ const spcTables={
   ]
  }
 };
+// The summary is a separate source. All exact pages must still be present,
+// including those for which we make no statement about a frequency.
+function spcSummary(d,t,pages,key,all){
+ if(all!==true||t.lookupOnly!==true||d.table||d.reported||d.spans||
+    d.bindings?.some(([,lo,hi,n])=>lo!==d.page||hi!==d.last||n!==1)||
+    !Object.hasOwn(t.matches||{},key))return '';
+ const exact=t.matches[key],groups=t.groups;
+ if(!Array.isArray(exact)||exact.length<2||pages.length!==exact.length||
+    !exact.every((pg,i)=>spcPageAllowed(d,pg)&&pages[i]===pg&&(!i||pg>exact[i-1]))||
+    !Array.isArray(groups)||groups.length!==(/\/22-1521[789]\.pdf$/.test(t.origin)?2:1))return '';
+ const pair='Kvalme og diaré, henholdsvis ca. 15 % og 12 %';
+ let html='',last=0;
+ for(const g of groups){
+  if(!g||typeof g.note!=='string'||!g.note.trim()||!exact.includes(g.page)||g.page<=last||
+     !Object.hasOwn(g.values||{},key))return '';
+  const rate=g.values[key],paired=rate===pair;
+  if(d.ema==='8314'&&['kvalme','diaré'].includes(key)&&!paired)return '';
+  if(groups.length===2){
+   if((!last&&(g.page!==10||!g.note.startsWith('Voksne med leukemi.')))||
+      (last&&(g.page!==12||!g.note.startsWith('Barn fra 1 år.'))))return '';
+  }
+  if(paired){
+   if(d.ema!=='8314'||!['kvalme','diaré'].includes(key)||g.values.kvalme!==pair||g.values['diaré']!==pair)return '';
+  }else if(typeof rate!=='string'||!/^(?:ca[.] |≥)?[1-9][0-9]?(?:,[0-9])? %$/.test(rate))return '';
+  last=g.page;
+  html+='<p>'+esc(g.note)+'</p>'+(paired?'Rapporterte andeler · ':'Rapportert andel ')+
+    '<b>'+esc(rate)+'</b><span>Punkt 4.8 · Side '+g.page+'</span>';
+ }
+ return '<div class="spc-context">'+html+'</div>';
+}
 // Literal categories describe the matching source statement. Search aliases,
 // other pages and old or changed editions receive no category.
 function spcTableRow(d,pages,key,all=false){
- const t=d.table||d.reported;
+ const t=d.summary||d.table||d.reported;
  if(d.manualNote||!t||(t.lookupOnly&&all!==true)||d.linkOnly||d.changed||t.edition!==d.sha256||!t.origin||t.origin!==spcOriginal(d)||
     !adverseFresh(t.date)||DATA.spcBlocked?.includes(d.sha256)||
     (Object.hasOwn(DATA.adverseChecks||{},d.sha256)&&DATA.adverseChecks[d.sha256]!=='verified'))return '';
+ if(d.summary)return spcSummary(d,t,pages,key,all);
  if(d.reported){
   if(d.table||all!==true||t.lookupOnly!==true||pages.length!==1||pages[0]!==t.page||
      !Number.isInteger(t.page)||!(t.page>=d.page&&t.page<=d.last)||
@@ -133,7 +164,7 @@ function spcTableRow(d,pages,key,all=false){
 }
 function spcExtract(d,pages,term,all=false){
  if(d.manualNote)return '';
- if(d.table||d.reported)return spcTableRow(d,pages,term.trim().normalize('NFC').toLowerCase(),all);
+ if(d.table||d.reported||d.summary)return spcTableRow(d,pages,term.trim().normalize('NFC').toLowerCase(),all);
  const source=spcTables[d.sha256];
  if(!Object.hasOwn(spcTables,d.sha256)||source.ema!==d.ema||source.slug!==d.slug||d.linkOnly||DATA.spcBlocked?.includes(d.sha256)||(DATA.adverseChecks&&DATA.adverseChecks[d.sha256]!=='verified'))return '';
  const key=term.trim().normalize('NFC').toLowerCase();
@@ -320,7 +351,7 @@ function spcResultHtml(value,filter,all,offset,issuer='',gradedOnly=false){
  const {rows:matches,total,links,skipped}=spcPageMatches(query,all?filter:'',all,all?issuer:'');
  const graded=[];
  if(query)for(const hit of matches){
-  if(!hit.exact.length||(!hit.d.table&&!hit.d.reported&&!Object.hasOwn(spcTables,hit.d.sha256)))continue;
+  if(!hit.exact.length||(!hit.d.table&&!hit.d.reported&&!hit.d.summary&&!Object.hasOwn(spcTables,hit.d.sha256)))continue;
   hit.detail=spcExtract(hit.d,hit.exact,query,all);
   const prose=spcTables[hit.d.sha256]?.prose;
   if(hit.detail&&!prose?.includes(query.normalize('NFC').toLowerCase()))graded.push(hit);
@@ -345,7 +376,7 @@ function spcResultHtml(value,filter,all,offset,issuer='',gradedOnly=false){
   const url=spcOriginal(d);
   const anchors=d.unsafe?'':pages.length?pages.map(page=>external(url+'#page='+page,'Side '+page+' ↗')).join(''):external(url,d.reason?'Se kilde ↗':'Åpne original ↗');
   const label=d.ema?'EMA '+d.ema:'DMP';
-  const what=d.changed||d.linkOnly?spcUnavailableReason(d):d.checked?'Fil kontrollert '+d.checked:(d.table||d.reported)?'Fil kontrollert '+(d.table||d.reported).date:'Norsk PDF';
+  const what=d.changed||d.linkOnly?spcUnavailableReason(d):d.checked?'Fil kontrollert '+d.checked:(d.table||d.reported||d.summary)?'Fil kontrollert '+(d.table||d.reported||d.summary).date:'Norsk PDF';
   const words=terms.length?(terms.length===1&&(!terms[0].includes(' ')||(detail&&d.table))?' · «'+esc(terms[0])+'»':' · '+terms.map(t=>esc(t.split(' ').join(' + '))).join(' / ')):'';
   const action=meds?.length===1&&exact.length&&spcCanDraft(query)?'<button type="button" class="small" data-spc-draft="'+i+'" data-spc-med="'+esc(meds[0].id)+'">Vurder i LRP</button>':'';
   const use=meds?.some(m=>!currentMedicineProduct(m))?' · Bruk uavklart':'';
@@ -360,7 +391,7 @@ function spcResultHtml(value,filter,all,offset,issuer='',gradedOnly=false){
  return '<section class="spc-refs" aria-label="Sidetreff i preparatomtaler"><h3 tabindex="-1">'+
   (query?'Ordtreff i punkt 4.8':'Norske preparatomtaler')+' · '+count+'</h3><p class="smalltext muted">'+hint+'</p>'+
   controls+empty+(body?'<ul>'+body+'</ul>':'')+pager+omitted+
-  '<p class="smalltext muted">Indeks oppdatert 28.12.2026. Kontroller preparat, styrke, form og side i originalen. Dokumentet kan være endret.</p></section>';
+  '<p class="smalltext muted">Indeks oppdatert 29.12.2026. Kontroller preparat, styrke, form og side i originalen. Dokumentet kan være endret.</p></section>';
 }
 
 function spcCanDraft(term){

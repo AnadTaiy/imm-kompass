@@ -124,4 +124,6 @@ Bygget kombinerer de tre kildene i spc_public.py. Den bruker spc_versions.py for
 
 Nettleseren laster det samme settet med innholdskontrollerte filer ved første bruk. Ordindeksen bruker differansekoding med dokumentnummer multiplisert med 512 og sidetall fra 1 til 511. Bare valgte ord pakkes ut ved søk. Ingen søkeord eller legemiddeldata inngår i nettadressen. Det frakoblede bygget har samme indeks. Et eksplisitt valg av «Vurder i LRP» kan kopiere en kilde og en valgt term til et nytt skjema. Området er bivirkninger og problemtypen er uavklart.
 
+Andeler fra ett avgrenset sidetreff ligger i spc-reported.json. Når ordet finnes på flere sider, krever spc-summaries.json en kontrollert liste over samtlige sidetreff og egen kildehenvisning for hver gruppe. Bygget kontrollerer filutgave, adresser, avsnitt, ord og sider. Nettleseren viser gruppene samlet bare i «Alle SPC-er» ved eksakt søk og gyldig datokontroll. Prosenter utløser ingen frekvenskategori eller pasientregel.
+
 Kjør work/test_spc_versions.py og work/test_spc_monitor.py med Python. Kontroller oppslag med node work/test_adverse_lookup.cjs. Etter bygg leser node work/test_spc_public.cjs alle sidehenvisninger tilbake fra de ferdige filene. test_web_build.cjs kontrollerer også at bare aktuelle filer finnes i byggmappen og avviser testprofiler i referansedata.

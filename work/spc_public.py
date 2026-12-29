@@ -14,7 +14,7 @@ from spc_versions import confirmed_page_checks, inspect_index, fetch_index, prev
 ROOT = Path(__file__).resolve().parent
 INDEXES = {
     'spc-pages.json': '1e02dc08bf1a8513c2a90d4a251c62e3ac043b6f46a0a771055156472b92ff8c',
-    'spc-ema.json.gz': 'f6e887b1cf072312c499af3baaed8482abffc27e68cef07775dd984b70113465',
+    'spc-ema.json.gz': '2c6a61b8a0d9e46faccf8a2e58a28fcedfc127d200a4af17bffb5f2f99e6de3a',
     'spc-dmp.json.gz': 'fa74444c27e7317401bb77ebc721dc661a8702b0a4422e7be25655aae80f5f2d'
 }
 
@@ -213,6 +213,49 @@ CATEGORIES = {'Svært vanlige','Vanlige','Mindre vanlige','Sjeldne','Svært sjel
 
 
 REPORTED_HASH = 'c4e540d8e8ec7d1abbc305ea8c42ebdacb5282ea1252e7b69bf573f24ee69579'
+
+
+SUMMARY_HASH = '37beb93e99140ff41d6faa62bd8f88ad84b75dc1eb3680876b8a66a7f64ab45f'
+
+
+def attach_summaries(docs, index, sources):
+    """Amounts from prose, only when the complete set of term pages is preserved."""
+    positions = {official(d): i for i, d in enumerate(docs)}
+    pair = 'Kvalme og diaré, henholdsvis ca. 15 % og 12 %'
+    for sha, source in sources.items():
+        groups, matches = source['groups'], source['matches']
+        if (source.get('lookupOnly') is not True or not source['urls'] or not matches
+                or not groups or len(groups) != len({g['page'] for g in groups})):
+            raise ValueError('Missing or ambiguous study population')
+        for g in groups:
+            if (not isinstance(g['note'], str) or not g['note'].strip()
+                    or type(g['page']) is not int or set(g['values']) != set(matches)):
+                raise ValueError('Incomplete study summary')
+            for word, value in g['values'].items():
+                if value == pair:
+                    if (word not in ('kvalme', 'diaré') or sha != '5e9c8f70c55b45ab499e2891c3a01b77c7806ec5c8fa8ce7809e0ea82f62a3f1'
+                            or not all(g['values'].get(k) == pair for k in ('kvalme', 'diaré'))):
+                        raise ValueError('Keep both amounts and their original order')
+                elif not re.fullmatch(r'(?:ca[.] |≥)?[1-9][0-9]?(?:,[0-9])? %', value):
+                    raise ValueError('Unexpected proportion')
+        for url, date in source['urls'].items():
+            i = positions[url]
+            d = docs[i]
+            if sha != d['sha256'] or dt.date.fromisoformat(date).isoformat() != date:
+                raise ValueError('Recheck safety summary edition')
+            if d.get('linkOnly') or d.get('changed'):
+                continue
+            if (any(k in d for k in ('table', 'reported', 'manualNote', 'summary', 'spans'))
+                    or any((lo, hi, n) != (d['page'], d['last'], 1)
+                           for _, lo, hi, n in d.get('bindings', ()))):
+                raise ValueError('Incompatible section or source')
+            for term, pages in matches.items():
+                exact = sorted(p % 512 for p in index.get(term, ()) if p // 512 == i)
+                if (pages != exact or len(pages) < 2 or any(g['page'] not in pages for g in groups)
+                        or any(type(p) is not int or not d['page'] <= p <= d['last'] for p in pages)):
+                    raise ValueError('Summary and term pages disagree')
+            d['summary'] = dict(edition=sha, origin=url, date=max(date, d.get('checked', date)),
+                                lookupOnly=True, groups=groups, matches=matches)
 
 
 def attach_reported(docs, index, sources):
@@ -445,6 +488,10 @@ def concordance(sync=False):
     if hashlib.sha256(raw).hexdigest() != REPORTED_HASH:
         raise ValueError('Confirm reported proportions and comparators before changing values')
     attach_reported(docs, index, json.loads(raw))
+    raw = (ROOT/'spc-summaries.json').read_bytes()
+    if hashlib.sha256(raw).hexdigest() != SUMMARY_HASH:
+        raise ValueError('Confirm summary, group, proportions and all word pages')
+    attach_summaries(docs, index, json.loads(raw))
     words = {k:pack(sorted(v)) for k,v in sorted(index.items())}
     return {'documents':docs,'words':words,'stride':512},locks
 

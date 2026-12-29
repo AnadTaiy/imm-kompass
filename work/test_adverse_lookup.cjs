@@ -303,6 +303,52 @@ assert.equal(run("multiDoc.table.rows=multiDoc.table.rows.map(r=>r[1]===multiPag
 }
 
 {
+ const sources=JSON.parse(read('spc-summaries.json'));
+ let tested=0;
+ for(const [edition,{urls,groups,matches,lookupOnly}] of Object.entries(sources)){
+  for(const [origin,date] of Object.entries(urls)){
+   const d=origin.includes('legemiddelsok.no')?{url:origin}:
+    {slug:origin.split('/').pop().slice(0,-7),ema:origin.includes('stalevo')?'8314':'26427'};
+   const [page,last]=d.ema==='8314'?[8,10]:d.ema==='26427'?[6,7]:origin.endsWith('/21-14255.pdf')?[5,7]:[9,14];
+   context.reviewedDoc={...d,sha256:edition,page,last,summary:{origin,edition,date,lookupOnly,groups,matches}};
+   run("Date.now=()=>Date.parse(reviewedDoc.summary.date+'T01:00:00Z');DATA.spcBlocked=[]");
+   for(const [word,refs] of Object.entries(matches)){
+    context.reviewWord=word;context.reviewRefs=refs;
+    const call=(patch='',pages='reviewRefs',all='true')=>run(
+     'spcExtract({...reviewedDoc,'+patch+'},'+pages+',reviewWord,'+all+')');
+    const shown=call();
+    for(const g of groups){
+     const index=shown.indexOf('<b>'+g.values[word]+'</b>');
+     assert(index>shown.indexOf(g.note)&&shown.includes(g.note)&&shown.includes('Side '+g.page));
+    }
+    assert(!/Vanlige|Sjeldne|Ikke kjent/.test(shown));
+    assert.equal(call('','reviewRefs','false'),'');
+    for(const pages of ['reviewRefs.slice(1)','reviewRefs.slice(0,-1)','reviewRefs.concat(99)','reviewRefs.slice().reverse()'])
+     assert.equal(call('',pages),'');
+    for(const patch of ['manualNote:true','table:{}','reported:{}','linkOnly:true','changed:true','bindings:[[[],1,2,2]]',
+                       "sha256:''","url:'invalid'"])assert.equal(call(patch),'');
+    for(const patch of ['lookupOnly:false',"origin:''","date:'2019-01-01'","edition:''","groups:[]","matches:{}",
+       "groups:reviewedDoc.summary.groups.map(g=>({...g,note:' '}))","groups:reviewedDoc.summary.groups.slice(0,-1)",
+       "groups:reviewedDoc.summary.groups.map(g=>({...g,values:{}}))"])
+     assert.equal(call('summary:{...reviewedDoc.summary,'+patch+'}'),'');
+    if(groups.length===2){
+     assert.equal(call('summary:{...reviewedDoc.summary,groups:reviewedDoc.summary.groups.slice().reverse()}'),'');
+     assert.equal(call('summary:{...reviewedDoc.summary,groups:reviewedDoc.summary.groups.map(g=>({...g,note:reviewedDoc.summary.groups[0].note}))}'),'');
+    }
+    if(['kvalme','diaré'].includes(word)){
+     assert.equal(call("summary:{...reviewedDoc.summary,groups:reviewedDoc.summary.groups.map(g=>({...g,values:{[reviewWord]:'12 %'}}))}"),'');
+    }
+    run("DATA.spcBlocked=[reviewedDoc.sha256]");assert.equal(call(),'');run("DATA.spcBlocked=[]");
+    context.reviewWord=word==='hodepine'?'headache':word+'x';
+    assert.equal(call(),'');tested++;
+   }
+  }
+ }
+ assert.equal(tested,12);
+ console.log('PASS: exact summary pages, paired observations, populations, dates and scope.');
+}
+
+{
  const sources=JSON.parse(read('spc-reported.json'));
  for(const [edition,s]of Object.entries(sources)){
   const d=s.origin.includes('legemiddelsok.no')?{url:s.origin}:{slug:s.origin.split('/').pop().slice(0,-7)};

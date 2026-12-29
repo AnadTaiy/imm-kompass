@@ -1,0 +1,120 @@
+{
+ "5e9c8f70c55b45ab499e2891c3a01b77c7806ec5c8fa8ce7809e0ea82f62a3f1": {
+  "groups": [
+   {
+    "note": "Stalevo. Sammendraget gjelder de behandlede pasientene samlet. Ingen fordeling på styrker. Tabell 1 i preparatomtalen omfatter også annen behandling.",
+    "page": 8,
+    "values": {
+     "diaré": "Kvalme og diaré, henholdsvis ca. 15 % og 12 %",
+     "dyskinesier": "ca. 19 %",
+     "kromaturi": "ca. 10 %",
+     "kvalme": "Kvalme og diaré, henholdsvis ca. 15 % og 12 %"
+    }
+   }
+  ],
+  "lookupOnly": true,
+  "matches": {
+   "diaré": [
+    8,
+    9,
+    10
+   ],
+   "dyskinesier": [
+    8,
+    9,
+    10
+   ],
+   "kromaturi": [
+    8,
+    9
+   ],
+   "kvalme": [
+    8,
+    9,
+    10
+   ]
+  },
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/stalevo-epar-product-information_no.pdf": "2026-12-13"
+  }
+ },
+ "dce14f2b8a41f511026e96e05548603b9d826a082c8ab93e062bad976d26fbac": {
+  "groups": [
+   {
+    "note": "15 dagers randomisert, dobbeltblind studie av svangerskapskvalme og oppkast. Somnolens var vanligere med doksylamin og pyridoksin (133 kvinner) enn med placebo (128). Andelen gjelder behandlingsgruppen. Sammendraget oppgir ingen egen andel for 20 mg/20 mg.",
+    "page": 5,
+    "values": {
+     "somnolens": "≥5 %"
+    }
+   }
+  ],
+  "lookupOnly": true,
+  "matches": {
+   "somnolens": [
+    5,
+    6
+   ]
+  },
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-14255.pdf": "2026-12-29"
+  }
+ },
+ "e83174e4be0ee664e2dd9ea67ded140f6712ecc4d289aae938c9eb4ec48e2adb": {
+  "groups": [
+   {
+    "note": "Voksne med leukemi. 1 372 fikk bosutinib alene. Alle alvorlighetsgrader. Ingen fordeling på styrker. Se studiegrunnlaget på side 9.",
+    "page": 10,
+    "values": {
+     "hodepine": "20,3 %",
+     "pyreksi": "23,4 %"
+    }
+   },
+   {
+    "note": "Barn fra 1 år. 55 barn fikk bosutinib i den åpne BCHILD-studien uten kontrollgruppe. Alle alvorlighetsgrader. Ingen fordeling på styrker.",
+    "page": 12,
+    "values": {
+     "hodepine": "33 %",
+     "pyreksi": "33 %"
+    }
+   }
+  ],
+  "lookupOnly": true,
+  "matches": {
+   "hodepine": [
+    10,
+    12
+   ],
+   "pyreksi": [
+    10,
+    11,
+    12
+   ]
+  },
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-15217.pdf": "2026-12-29",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-15218.pdf": "2026-12-29",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-15219.pdf": "2026-12-29"
+  }
+ },
+ "eda86a1ac4707983f8019d3464ee4325ce4ccb1f55f0bfe521c98309c063cf0f": {
+  "groups": [
+   {
+    "note": "Anoro Ellipta. Sammendraget oppgir én samlet andel. Studieprogrammet omfattet også høyere doser enn anbefalt. Ingen egen andel er oppgitt for 55/22 mikrogram.",
+    "page": 6,
+    "values": {
+     "nasofaryngitt": "9 %"
+    }
+   }
+  ],
+  "lookupOnly": true,
+  "matches": {
+   "nasofaryngitt": [
+    6,
+    7
+   ]
+  },
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/anoro-ellipta-epar-product-information_no.pdf": "2026-12-24"
+  }
+ }
+}
