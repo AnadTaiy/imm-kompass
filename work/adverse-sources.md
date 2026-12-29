@@ -300,3 +300,12 @@ Ved endret fil, utgått kontroll, tvetydig side eller manglende grunnlag beholde
 - For stikkpillene finnes egne adresser for hver styrke, med en felles tabell i hver fil. Den felles tablettfilen identifiserer både 500 mg og 1 g med hvert sitt MT-nummer. Mikstur, brusetabletter og filmdrasjerte tabletter er kontrollert separat.
 - Nulojix (EMA 18739) gjelder tabell 2 for nylig transplanterte pasienter med begge belataceptregimene samlet gjennom år 3. Opdualag (56131) gjelder kombinasjonen i CA224047 og hendelser av alle årsaker. Minjuvi (52379) gjelder L-MIND ved residiverende eller refraktært DLBCL, med egen avgrensning mot follikulært lymfom. Elahere (66057) gjelder tabell 4 fra fire studier og alle grader.
 - Opatanol (39337) samler behandlingsrelaterte rapporter fra kliniske studier og etter markedsføring. I Mirvaso (4319) er oppføringer med stjerne utelatt fra utvalget. For Naglazyme (30115) er «Ikke kjent» hentet direkte fra tabell 1 med forbehold om rapportering etter markedsføring. Kiovig (11118) gjelder bare den første tabellen med kliniske studier.
+
+## Gjennomgangen av tabeller og frekvenslister med egne kildeavgrensninger · 29.12.2026
+
+121 nye koblinger fra 35 dokumenter på 37 adresser, deriblant 44 hele fraser og 29 uttrykk der kilden angir «Ikke kjent». Kun egne treff i «Alle SPC-er». Produkt, dokumentutgave, ordlyd, kategori, organklasse og side er kontrollert mot preparatomtalen. Ingen endring i pasientoppslag eller kliniske regler.
+
+- I tabell 1 for Enrylaze gjelder opplysningene seks doser sammen med kjemoterapi med flere legemidler. Andre legemidler kan ha bidratt. For Finlee gjelder tabell 4 barn behandlet med dabrafenib og trametinib.
+- Odomzo gjelder bare kolonnen for 200 mg og alle grader. Studiearmen med 800 mg gir ingen egen kategori. For Artiss er grunnlaget for kjent frekvens den kontrollerte studien med 138 pasienter.
+- Begge styrkene av Meriofert Set har samme tabell for kvinner i de kliniske utprøvingene. Berinert har også en felles tabell. De to PDF-ene for Cefuroxim MIP er kontrollert hver for seg.
+- Ord i en frase gir ingen frekvens hver for seg. Tall, beskrivelser av andre doser og bivirkninger knyttet bare til en prosedyre er ikke brukt til å fastsette frekvens.

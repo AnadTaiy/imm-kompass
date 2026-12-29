@@ -1,4 +1,43 @@
 {
+ "006a9dc967594b9605d7ba7f5acab674cf8574fddfb0c08a21f6b6cf2fba254f": {
+  "lookupOnly": true,
+  "note": {
+   "4": "Epiduo 0,3 % / 2,5 % gel. Tabell 1 gjelder en vehikkelkontrollert klinisk fase 3-studie. Utvalget utelater stjernemerkede meldinger."
+  },
+  "phrases": [
+   "erytem på øyelokket",
+   "tørr hud"
+  ],
+  "rows": [
+   [
+    "erytem på øyelokket",
+    4,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "tørr hud",
+    4,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "pruritus",
+    4,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "utslett",
+    4,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/15-10930.pdf": "2026-12-18"
+  }
+ },
  "0137b01a012f2134a81f52d60377dce7ce29233c0c497190658ac65df9f777d7": {
   "lines": [
    "hodepine",
@@ -194,6 +233,24 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/07-4865.pdf": "2026-12-18"
+  }
+ },
+ "03a1b4f8e83d6096f10c531162801522bac2cc108c8f9be3b584985172fc22c8": {
+  "lookupOnly": true,
+  "note": {
+   "4": "Berinert 500 IU og 1500 IU. Felles tabell basert på erfaring etter markedsføring og vitenskapelig litteratur. Fotnoten om høyere doser ved hjertekirurgi er knyttet til trombose."
+  },
+  "rows": [
+   [
+    "sjokk",
+    4,
+    "Svært sjeldne",
+    "Forstyrrelser i immunsystemet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/08-6216.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/13-9927.pdf": "2026-12-18"
   }
  },
  "03abb432c725e98e351097662c583813ea71607a1bb50bffae0b21108320b686": {
@@ -1956,6 +2013,26 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/09-6728.pdf": "2026-12-26"
   }
  },
+ "0f303ecda1c70ca058f881e4660a7a3d688c9cf57ab5c7fcc9cade9d4b73abb8": {
+  "lookupOnly": true,
+  "note": {
+   "7": "Nilemdo 180 mg. Tabell 1 for bempedoinsyre bygger på insidensrater i fase 3-studier ved primær hyperlipidemi og eksponeringsjusterte insidensrater fra CLEAR Outcomes."
+  },
+  "phrases": [
+   "økt alaninaminotransferase"
+  ],
+  "rows": [
+   [
+    "økt alaninaminotransferase",
+    7,
+    "Mindre vanlige",
+    "Sykdommer i lever og galleveier"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/nilemdo-epar-product-information_no.pdf": "2026-12-29"
+  }
+ },
  "0fa62af41dc72b61678ad22ae127dd787bd249153b40ad5d9d3443a2e88cb30d": {
   "lines": [
    "anoreksi",
@@ -2771,6 +2848,26 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-14539.pdf": "2026-12-13"
+  }
+ },
+ "168b99293448ada5e6290ca5b7896bec5ef6dcde296aae959211736cfdf12b54": {
+  "lookupOnly": true,
+  "note": {
+   "15": "Ornibel. Tabellen gjelder vaginalring med etonogestrel/etinyløstradiol og bygger på kliniske studier, observasjonsstudier og erfaring etter markedsføring."
+  },
+  "phrases": [
+   "økt appetitt"
+  ],
+  "rows": [
+   [
+    "økt appetitt",
+    15,
+    "Mindre vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/16-11118.pdf": "2026-12-27"
   }
  },
  "16c08d1a5009c295d475735989a2f4c82214c66415ec54c0b43cd716741ba656": {
@@ -4343,6 +4440,31 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/09-7280.pdf": "2026-12-13"
   }
  },
+ "21a4f85888542f08dbdfc9e3325ce0269f3f81d8a0689842920097208a4a9b11": {
+  "lines": [
+   "hodepine",
+   "kvalme"
+  ],
+  "lookupOnly": true,
+  "note": "Cetrotide 0,25 mg. Frekvensen står i bivirkningslisten for preparatet.",
+  "rows": [
+   [
+    "hodepine",
+    5,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "kvalme",
+    5,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/cetrotide-epar-product-information_no.pdf": "2026-12-25"
+  }
+ },
  "21c37ae7bb22ebbd11423dc6277ac9764a1c1c6057edf22538e1b4c8b3a69971": {
   "lines": [
    "diaré",
@@ -5665,6 +5787,23 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/05-3456.pdf": "2026-12-13"
+  }
+ },
+ "2c7113763c4f4e778aafba6f38477458fbe759e5ea1293f4d55729c5f87f3744": {
+  "lookupOnly": true,
+  "note": {
+   "8": "Natriumklorid-Glucos Baxter Viaflo 4,5 mg/ml + 25 mg/ml. Rapportert etter markedsføring. Tabellen angir «Ikke kjent»."
+  },
+  "rows": [
+   [
+    "flebitt",
+    8,
+    "Ikke kjent",
+    "Karsykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/02-1594.pdf": "2026-12-25"
   }
  },
  "2c9375665cffb653713e0c73590434023cd1c0412f6e91401c11374b59da936b": {
@@ -8798,6 +8937,39 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/04-3137.pdf": "2026-12-13"
   }
  },
+ "3efdd138c13a384ed6a926a8784c7bde45c57ddae33f80452a818702c041943a": {
+  "lookupOnly": true,
+  "note": {
+   "5": "Meriofert Set 75 IE og 150 IE. Felles tabell over de viktigste bivirkningene (>1 %) hos kvinner behandlet med Meriofert Set i kliniske utprøvinger. Ingen egen frekvens per styrke."
+  },
+  "phrases": [
+   "tung følelse"
+  ],
+  "rows": [
+   [
+    "ryggsmerter",
+    5,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "tung følelse",
+    5,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "tørste",
+    5,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13557.pdf": "2026-12-18",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13558.pdf": "2026-12-13"
+  }
+ },
  "3f0f1517702243ed4622551e77ddee2aa9e2337c06f64f435e87c079bd867d92": {
   "note": "",
   "rows": [
@@ -10005,6 +10177,26 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-13962.pdf": "2026-12-13"
   }
  },
+ "43117e772cc849b9a9a8101a417f1ab32ea03673b6d7459e4702b00436f4c6be": {
+  "lookupOnly": true,
+  "note": {
+   "7": "Foskarnetnatriumheksahydrat Tillomed. Tabell 4 bygger på kliniske utprøvinger og overvåking etter markedsføring. Pasientens tilstand, underliggende sykdom, andre infeksjoner og samtidig behandling bidrar til observerte bivirkninger."
+  },
+  "phrases": [
+   "diabetes insipidus"
+  ],
+  "rows": [
+   [
+    "diabetes insipidus",
+    7,
+    "Ikke kjent",
+    "Endokrine sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13494.pdf": "2026-12-13"
+  }
+ },
  "439d948a5feee03e4abe682a86d6cc2a366c2f0220ae8223b28a76b29292ad89": {
   "lines": [
    "amnesi",
@@ -10363,6 +10555,23 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/11-8803.pdf": "2026-12-13",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/11-8804.pdf": "2026-12-13",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/11-8805.pdf": "2026-12-24"
+  }
+ },
+ "481532076b90413496a4cc97c3de53ef07bbb0df136b7fb3bd6fb495033a834b": {
+  "lookupOnly": true,
+  "note": {
+   "9": "Livtencity 200 mg. Tabell 2 gjelder fase 3-studien med registrering under behandling og oppfølging frem til studieuke 20. Gjennomsnittlig eksponering var 48,6 dager (SD 13,82), maksimalt 60 dager."
+  },
+  "rows": [
+   [
+    "hodepine",
+    9,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/livtencity-epar-product-information_no.pdf": "2026-12-28"
   }
  },
  "481f74d1c2c16b6111b74cae3ed3803b5e28131a3ecfa98d16c9e92ad495d66f": {
@@ -11995,6 +12204,26 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/16-11429.pdf": "2026-12-18"
   }
  },
+ "5430c253e23c86caa551234de0bab80f5a25fe79aa44753e0fd471f5af745370": {
+  "lookupOnly": true,
+  "note": {
+   "10": "Perindoprilarginin Servier 5 mg. Tabellen oppgir «Ikke kjent» for Raynauds fenomen. Grunnlaget er kliniske studier og/eller erfaring etter markedsføring med perindopril."
+  },
+  "phrases": [
+   "raynauds fenomen"
+  ],
+  "rows": [
+   [
+    "raynauds fenomen",
+    10,
+    "Ikke kjent",
+    "Karsykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/04-3126.pdf": "2026-12-22"
+  }
+ },
  "5463a9038391319cbd8b21d19e6cab6c6eaa5a991f652222e70ed7b879e5d03b": {
   "note": "Tabell 3 gjelder kliniske studier med tidligere behandlede og ubehandlede pasienter med moderat eller alvorlig hemofili B.",
   "rows": [
@@ -12152,6 +12381,35 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/24-16392.pdf": "2026-12-26"
+  }
+ },
+ "555471a7bfa5f11edab181a791af93d3fbecd31c57219b2ebbae48b3435ad212": {
+  "lookupOnly": true,
+  "note": {
+   "7": "Fetcroja 1 g. Tabell 4 i avsnittet om kliniske studier med cefiderokol angir frekvensen direkte som «Ikke kjent»."
+  },
+  "rows": [
+   [
+    "nøytropeni",
+    7,
+    "Ikke kjent",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "eosinofili",
+    7,
+    "Ikke kjent",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "kromaturi",
+    7,
+    "Ikke kjent",
+    "Sykdommer i nyre og urinveier"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/fetcroja-epar-product-information_no.pdf": "2026-12-27"
   }
  },
  "5557dd7505fd0c76ad943920863b4f7477f83ec609dfd839e7fec57dc2cf097c": {
@@ -13511,6 +13769,23 @@
    "https://www.ema.europa.eu/no/documents/product-information/elmiron-epar-product-information_no.pdf": "2026-12-26"
   }
  },
+ "5ff2154e28dc0f2fc078b85241fd2e91ed67fd0656d82594ef3901f0bc52bee2": {
+  "lookupOnly": true,
+  "note": {
+   "7": "Suprane 100 % til inhalasjon. Tabellen oppgir uttrykkelig «Ikke kjent» for koagulopati."
+  },
+  "rows": [
+   [
+    "koagulopati",
+    7,
+    "Ikke kjent",
+    "Sykdommer i blod og lymfatiske organer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-14705.pdf": "2026-12-13"
+  }
+ },
  "608da52e83463c780b3353428866993e60e17c244190f6eb22280d1165f808d1": {
   "lookupOnly": true,
   "note": "Tabell 3 gjelder voksne med kronisk nyreinsuffisiens.",
@@ -14714,6 +14989,23 @@
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07571.pdf": "2026-12-13",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07572.pdf": "2026-12-13"
+  }
+ },
+ "673c452d6f980e97cafa7a11d07da63627be1adb7d4757f96fcec650e0ea66b8": {
+  "lookupOnly": true,
+  "note": {
+   "4": "Fluttasino 400 mikrogram nesedråper. Tabellen angir «Ikke kjent». Ved frekvenstildelingen ble bakgrunnsfrekvensene i placebogruppene utelatt fordi de generelt var sammenlignbare eller høyere."
+  },
+  "rows": [
+   [
+    "nesesår",
+    4,
+    "Ikke kjent",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/23-15879.pdf": "2026-12-13"
   }
  },
  "67481f102908bda29e7d9a30c071c5d80bf474ee250e9fac62c4ef14fdd90b3a": {
@@ -17774,6 +18066,60 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/14-10395.pdf": "2026-12-23"
   }
  },
+ "7bb4c0a6424d13aa912d8bab9ccdcb6a33e1adf5c09079377b15597b40d07906": {
+  "lookupOnly": true,
+  "note": {
+   "16": "Dabigatran etexilate Zentiva, 75 mg kapsler. Tabell 10 i avsnittet om VTE-profylakse. I aktivt kontrollerte studier fikk 6 684 pasienter 150 eller 220 mg daglig. Styrken på kapselen er ikke en egen dosegruppe."
+  },
+  "phrases": [
+   "blodig væsking",
+   "postoperativt hematom",
+   "postoperativ blødning",
+   "postoperativ væsking",
+   "postoperativ anemi"
+  ],
+  "rows": [
+   [
+    "blodig væsking",
+    16,
+    "Sjeldne",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "postoperativt hematom",
+    16,
+    "Mindre vanlige",
+    "Skader, forgiftninger og komplikasjoner ved medisinske prosedyrer"
+   ],
+   [
+    "postoperativ blødning",
+    16,
+    "Mindre vanlige",
+    "Skader, forgiftninger og komplikasjoner ved medisinske prosedyrer"
+   ],
+   [
+    "postoperativ væsking",
+    16,
+    "Mindre vanlige",
+    "Skader, forgiftninger og komplikasjoner ved medisinske prosedyrer"
+   ],
+   [
+    "sårsekresjon",
+    16,
+    "Mindre vanlige",
+    "Skader, forgiftninger og komplikasjoner ved medisinske prosedyrer"
+   ],
+   [
+    "postoperativ anemi",
+    16,
+    "Sjeldne",
+    "Skader, forgiftninger og komplikasjoner ved medisinske prosedyrer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/23-15244.pdf": "2026-12-13"
+  }
+ },
  "7c13f21e391ed763ff48ef119802fa82d0ea1559d6893d5d4647501089d5fd8b": {
   "note": "Bivirkninger fra flere kilder, inkludert kliniske studier og spontanrapporter.",
   "rows": [
@@ -18621,6 +18967,38 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/16-11027.pdf": "2026-12-13",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/16-11028.pdf": "2026-12-21",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/16-11029.pdf": "2026-12-13"
+  }
+ },
+ "7fff974bd79f3274a6da2f8314e3087348d0ba9954db442eee7a737bd37e7f8d": {
+  "lookupOnly": true,
+  "note": {
+   "6": "Iqirvo 80 mg. Kategoriene er hentet fra bivirkningstabellen for elafibranor. Sammendraget sammenligner andre hendelser hos 108 behandlede og 53 som fikk placebo."
+  },
+  "phrases": [
+   "kløende utslett"
+  ],
+  "rows": [
+   [
+    "forstoppelse",
+    6,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "gallestein",
+    6,
+    "Vanlige",
+    "Sykdommer i lever og galleveier"
+   ],
+   [
+    "kløende utslett",
+    6,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/iqirvo-epar-product-information_no.pdf": "2026-12-28"
   }
  },
  "80556286c6119857938661bf0a19464fc12061ee8ef25266779b93516d4dc8a8": {
@@ -19945,6 +20323,23 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/10-8046.pdf": "2026-12-13"
   }
  },
+ "89b06afc6b6e45c7b92bca157599e72a26a18bb88d8452f4b23d1d6af4750c2e": {
+  "lookupOnly": true,
+  "note": {
+   "6": "Fampyra 10 mg. Tabell 1 angir absolutt frekvens. Sikkerheten ble undersøkt i randomiserte kontrollerte studier, åpne langtidsstudier og etter markedsføring."
+  },
+  "rows": [
+   [
+    "ryggsmerte",
+    6,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/fampyra-epar-product-information_no.pdf": "2026-12-27"
+  }
+ },
  "8a0ad8f1e2361907519a7353ef9df69d548002f89ebe198b0c7328590043a253": {
   "lookupOnly": true,
   "note": {
@@ -20249,6 +20644,58 @@
   ],
   "urls": {
    "https://www.ema.europa.eu/no/documents/product-information/afinitor-epar-product-information_no.pdf": "2026-12-16"
+  }
+ },
+ "8c69e947845edefe4e44fd0697c337c840f0d7f5fbbcaef18b692fddb6745a0b": {
+  "lookupOnly": true,
+  "note": {
+   "6": "Side 6. Gencebok. Tabellen viser mulige bivirkninger av koffeinsitrat fra publisert litteratur og en sikkerhetsstudie etter godkjennelse med kort og lang oppfølging.",
+   "7": "Side 7. Gencebok. Tabellen viser mulige bivirkninger av koffeinsitrat fra publisert litteratur og en sikkerhetsstudie etter godkjennelse med kort og lang oppfølging."
+  },
+  "phrases": [
+   "øket gastrisk aspirat",
+   "flebitt på infusjonsstedet"
+  ],
+  "rows": [
+   [
+    "overfølsomhetsreaksjon",
+    6,
+    "Sjeldne",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "hypoglykemi",
+    6,
+    "Ikke kjent",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "matintoleranse",
+    6,
+    "Ikke kjent",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "regurgitasjon",
+    7,
+    "Ikke kjent",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "øket gastrisk aspirat",
+    7,
+    "Ikke kjent",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "flebitt på infusjonsstedet",
+    7,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/gencebok-epar-product-information_no.pdf": "2026-12-27"
   }
  },
  "8cdc32851beab96c1032d10e444ab372186525790f32dd284dec5ec7a78e68ee": {
@@ -20825,6 +21272,64 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/2000-09210.pdf": "2026-12-20"
   }
  },
+ "8f7a1e08d790a3230566272bd1a7d489305d6ddc7a8a030459f1dae69b83c2da": {
+  "lookupOnly": true,
+  "note": {
+   "14": "Side 14. Finlee. Tabell 4 gjelder dabrafenib i kombinasjon med trametinib. To studier omfattet 171 pediatriske pasienter med langtkomne solide svulster med BRAF V600-mutasjon. Egen omtale av voksne er utelatt.",
+   "15": "Side 15. Finlee. Tabell 4 gjelder dabrafenib i kombinasjon med trametinib. To studier omfattet 171 pediatriske pasienter med langtkomne solide svulster med BRAF V600-mutasjon. Egen omtale av voksne er utelatt."
+  },
+  "phrases": [
+   "nedsatt appetitt",
+   "periorbitalt ødem"
+  ],
+  "rows": [
+   [
+    "urinveisinfeksjon",
+    14,
+    "Vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "cellulitt",
+    14,
+    "Vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "overfølsomhet",
+    14,
+    "Vanlige",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "nedsatt appetitt",
+    14,
+    "Vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "retinaløsning",
+    15,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "periorbitalt ødem",
+    15,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "stomatitt",
+    15,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/finlee-epar-product-information_no.pdf": "2026-12-27"
+  }
+ },
  "8fac0c4a77cc31739d0de981b813d5a31e814b901deb2516a088aaac19071e18": {
   "lines": [
    "bronkitt",
@@ -21145,6 +21650,41 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-13991.pdf": "2026-12-13",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-13992.pdf": "2026-12-13",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-13993.pdf": "2026-12-24"
+  }
+ },
+ "92eebab23cbfe17c1f2e9cc7fc2a5924f5deb932c2e19a5a15ce1c304e41a5a3": {
+  "lookupOnly": true,
+  "note": {
+   "7": "Side 7. Imaxi 100 mg/ml mikstur. Felles tabell med 50 mg/ml fra kliniske studier og overvåking etter markedsføring av amoksicillin. Utvalget utelater hendelser med stjerne eller egen fotnote.",
+   "8": "Side 8. Imaxi 100 mg/ml mikstur. Felles tabell med 50 mg/ml fra kliniske studier og overvåking etter markedsføring av amoksicillin. Utvalget utelater hendelser med stjerne eller egen fotnote."
+  },
+  "phrases": [
+   "mukokutan candidiasis",
+   "aseptisk meningitt",
+   "kounis syndrom"
+  ],
+  "rows": [
+   [
+    "mukokutan candidiasis",
+    7,
+    "Svært sjeldne",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "aseptisk meningitt",
+    8,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "kounis syndrom",
+    8,
+    "Ikke kjent",
+    "Hjertesykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/17-11496.pdf": "2026-12-13"
   }
  },
  "9363e3e186acaa09541a872cb6be12eec56c61236cf4e65ded2c748683e60c5b": {
@@ -22877,6 +23417,32 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1997-04376.pdf": "2026-12-13"
   }
  },
+ "9f1d14c3bac507e9909086e7a593dcb06c606dfee48877653f4d28aed0d28215": {
+  "lookupOnly": true,
+  "note": {
+   "6": "Kyntheum 210 mg. Tabell 1 bygger på kliniske studier og erfaring etter markedsføring."
+  },
+  "phrases": [
+   "pyoderma gangrenosum"
+  ],
+  "rows": [
+   [
+    "konjunktivitt",
+    6,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "pyoderma gangrenosum",
+    6,
+    "Ikke kjent",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/kyntheum-epar-product-information_no.pdf": "2026-12-28"
+  }
+ },
  "9f2a8d687da5bdb6906d504b73b060711afaa55edabd0951f67e36744592eef3": {
   "lookupOnly": true,
   "note": "Neo-Mercazole. Bivirkningene opptrer vanligvis i løpet av de første åtte ukene. For disse treffene oppgir tabellen «Ikke kjent».",
@@ -23530,6 +24096,70 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/10-8023.pdf": "2026-12-26"
   }
  },
+ "a2401b65c434d34a0010665da001b3ec2b4bd5440644d9637e44964a0e678888": {
+  "lookupOnly": true,
+  "note": {
+   "7": "Enrylaze. Tabell 1 i JZP458-201 gjelder 228 pasienter som fikk seks doser sammen med kjemoterapi med flere legemidler. Andre legemidler kan ha medvirket. Ved blant annet benmargssuppresjon og infeksjoner er bidraget fra Enrylaze uklart."
+  },
+  "phrases": [
+   "anafylaktisk reaksjon",
+   "superior sagittal sinustrombose",
+   "dyp venetrombose"
+  ],
+  "rows": [
+   [
+    "anafylaktisk reaksjon",
+    7,
+    "Vanlige",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "angst",
+    7,
+    "Svært vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "irritabilitet",
+    7,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "svimmelhet",
+    7,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "superior sagittal sinustrombose",
+    7,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hypotensjon",
+    7,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "jugularvenetrombose",
+    7,
+    "Mindre vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "dyp venetrombose",
+    7,
+    "Mindre vanlige",
+    "Karsykdommer"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/enrylaze-epar-product-information_no.pdf": "2026-12-26"
+  }
+ },
  "a2ba3414af265f33133ab2648a6241b52b4045da4dbe5649dc7355a504564f33": {
   "lookupOnly": true,
   "note": "Tabell 2 gjelder tenofoviralafenamid ved kronisk hepatitt B. Frekvensen bygger på analysen ved uke 96.",
@@ -23931,6 +24561,45 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1997-02716.pdf": "2026-12-23",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/2001-10079.pdf": "2026-12-13",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/2001-10080.pdf": "2026-12-22"
+  }
+ },
+ "a4b32d387c477d0184972ce683aaeea3abd1ae252810bbb6c55f5c6967122b74": {
+  "lines": [
+   "hypotyreose",
+   "takykardi",
+   "hjertearytmi",
+   "kvalme"
+  ],
+  "lookupOnly": true,
+  "note": "Nipruss. Listen for behandling med natriumnitroprussid angir uttrykkelig «Ikke kjent» for dette søkeuttrykket.",
+  "rows": [
+   [
+    "hypotyreose",
+    5,
+    "Ikke kjent",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "takykardi",
+    5,
+    "Ikke kjent",
+    "Hjertesykdommer"
+   ],
+   [
+    "hjertearytmi",
+    5,
+    "Ikke kjent",
+    "Hjertesykdommer"
+   ],
+   [
+    "kvalme",
+    6,
+    "Ikke kjent",
+    "Gastrointestinale sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/18-12351.pdf": "2026-12-21"
   }
  },
  "a4ed008de391447c337f98819b40d61e0fc9884ceb2138e9a590622e0c89d78d": {
@@ -27180,6 +27849,52 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-02961.pdf": "2026-12-22"
   }
  },
+ "b860bb90ef24203493a63b1c2c95decad703bb02491fc6d2387a4cc9024b3087": {
+  "lookupOnly": true,
+  "note": {
+   "5": "Side 5. Defitelio. Tabellen viser høyeste rapporterte frekvens. Fire studier omfatter blant annet behandling av VOD med 25 mg/kg/dag. Grunnlaget er hendelser rapportert som mulig relaterte minst to ganger og hendelser som oppstod eller ble verre etter første dose i Behandling-IND 2006-05.",
+   "6": "Side 6. Defitelio. Tabellen viser høyeste rapporterte frekvens. Fire studier omfatter blant annet behandling av VOD med 25 mg/kg/dag. Grunnlaget er hendelser rapportert som mulig relaterte minst to ganger og hendelser som oppstod eller ble verre etter første dose i Behandling-IND 2006-05."
+  },
+  "phrases": [
+   "cerebrale hematomer",
+   "konjunktival blødning"
+  ],
+  "rows": [
+   [
+    "koagulopati",
+    5,
+    "Vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "hjerneblødning",
+    5,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "cerebrale hematomer",
+    5,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "konjunktival blødning",
+    5,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "hematuri",
+    6,
+    "Vanlige",
+    "Sykdommer i nyre og urinveier"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/defitelio-epar-product-information_no.pdf": "2026-12-25"
+  }
+ },
  "b91ed6169165a10aa96fc682a461cdccad89acedd53b752766948c5bb96280ec": {
   "note": "Se også omtalen av studier hos voksne, erfaring etter markedsføring og sikkerhetsprofilen hos barn.",
   "rows": [
@@ -27841,6 +28556,51 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-15042.pdf": "2026-12-26"
   }
  },
+ "bbfce00e256f5a9345b56f531b5f94a1f3133452dbcc7639d66a2373d325b4c3": {
+  "lookupOnly": true,
+  "note": {
+   "5": "Cefuroxim MIP 750 mg. Felles tabell med 1,5 g for alle grader. Frekvensene er anslag og kan variere med indikasjonen. Kliniske studier ligger til grunn fra svært vanlig til sjelden. Meldetall etter markedsføring gir ingen målt forekomst."
+  },
+  "phrases": [
+   "kutan vaskulitt",
+   "kounis syndrom"
+  ],
+  "rows": [
+   [
+    "leukopeni",
+    5,
+    "Mindre vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "trombocytopeni",
+    5,
+    "Ikke kjent",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "anafylaksi",
+    5,
+    "Ikke kjent",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "kutan vaskulitt",
+    5,
+    "Ikke kjent",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "kounis syndrom",
+    5,
+    "Ikke kjent",
+    "Hjertesykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/11-8440.pdf": "2026-12-29"
+  }
+ },
  "bc2cfa4340a40b24250b3a9f44a5b192b273928d5ce492d6eacf6b2784682159": {
   "lookupOnly": true,
   "note": "Fingolimod. Tabellen bygger på kliniske studier og rapporter etter markedsføring.",
@@ -28074,6 +28834,72 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06932.pdf": "2026-12-26"
+  }
+ },
+ "bf5be173309a65ee31db404e7fc85b9df64d91b336e98238f23ca509ac8e74d0": {
+  "lookupOnly": true,
+  "note": {
+   "6": "ELIGARD 22,5 mg. Tabell 1 gjelder kliniske utprøvinger hos pasienter med prostatakarsinom i avansert stadium."
+  },
+  "phrases": [
+   "smerte på injeksjonsstedet",
+   "hardhet på injeksjonsstedet",
+   "sår på injeksjonsstedet",
+   "nekrose på injeksjonsstedet",
+   "hematologiske endringer"
+  ],
+  "rows": [
+   [
+    "smerte på injeksjonsstedet",
+    6,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "hardhet på injeksjonsstedet",
+    6,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "letargi",
+    6,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "feber",
+    6,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "sår på injeksjonsstedet",
+    6,
+    "Sjeldne",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "nekrose på injeksjonsstedet",
+    6,
+    "Svært sjeldne",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "hematologiske endringer",
+    6,
+    "Vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "anemi",
+    6,
+    "Vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/04-2882.pdf": "2026-12-13"
   }
  },
  "c04e981fdefa5ae52c012f2a141c5f10ed7970345ffb03ab19d200c51a6651fa": {
@@ -28957,6 +29783,31 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/11-8522.pdf": "2026-12-13"
+  }
+ },
+ "c45675ee7b2d5c0b96f6a8aa41ee99e93e9d2e2d596e40b893eb576b0eb6c19b": {
+  "lines": [
+   "follikulitt",
+   "hypersensitivitetsreaksjoner"
+  ],
+  "lookupOnly": true,
+  "note": "Calcipotriol Sandoz 50 mikrogram/g salve. Frekvensen står i listen etter organklasse. Risikoen for systemiske reaksjoner øker hvis anbefalt totaldose overskrides.",
+  "rows": [
+   [
+    "follikulitt",
+    4,
+    "Mindre vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "hypersensitivitetsreaksjoner",
+    4,
+    "Mindre vanlige",
+    "Forstyrrelser i immunsystemet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/05-3852.pdf": "2026-12-28"
   }
  },
  "c5000cf81cb484b6a18c7f5733085e4ac31a4d0a18fbc9ff13076edd0f9798fc": {
@@ -31261,6 +32112,29 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/23-15295.pdf": "2026-12-13"
   }
  },
+ "d45a57dd720dea1b1e1c357d3772d21c47610fc3eeffdbf2fb5c949815cca393": {
+  "lookupOnly": true,
+  "note": {
+   "4": "OPTISON 0,19 mg/ml. Tabellen viser uønskede hendelser rapportert i kliniske studier med OPTISON."
+  },
+  "rows": [
+   [
+    "eosinofili",
+    4,
+    "Mindre vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "dyspné",
+    4,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/optison-epar-product-information_no.pdf": "2026-12-29"
+  }
+ },
  "d4ccb6f37858a7d6047c81b255412409f14768a2066ba77d856009867d6a5068": {
   "lines": [
    "smaksforstyrrelser"
@@ -31998,6 +32872,51 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13427.pdf": "2026-12-13"
+  }
+ },
+ "d7f08660043ba27d50af19282ab1ef23bd161bbe03940adc4d976de9d89ce3cf": {
+  "lookupOnly": true,
+  "note": {
+   "5": "Cefuroxim MIP 1,5 g. Felles tabell med 750 mg for alle grader. Frekvensene er anslag og kan variere med indikasjonen. Kliniske studier ligger til grunn fra svært vanlig til sjelden. Meldetall etter markedsføring gir ingen målt forekomst."
+  },
+  "phrases": [
+   "kutan vaskulitt",
+   "kounis syndrom"
+  ],
+  "rows": [
+   [
+    "leukopeni",
+    5,
+    "Mindre vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "trombocytopeni",
+    5,
+    "Ikke kjent",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "anafylaksi",
+    5,
+    "Ikke kjent",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "kutan vaskulitt",
+    5,
+    "Ikke kjent",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "kounis syndrom",
+    5,
+    "Ikke kjent",
+    "Hjertesykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/11-8441.pdf": "2026-12-29"
   }
  },
  "d80c45c48d45087c21eadf8d28de3a573866ee6789b56afa8c0383300c9ac05b": {
@@ -33331,6 +34250,59 @@
    "https://www.ema.europa.eu/no/documents/product-information/cabometyx-epar-product-information_no.pdf": "2026-12-16"
   }
  },
+ "de437d01b4d3c02bb3dfe2a9110605abc5da47a2a2511d31cde64954915c9383": {
+  "lookupOnly": true,
+  "note": {
+   "7": "IXCHIQ. Tabell 1 gjelder personer fra 12 år. Frekvensene her gjelder det samlede aldersspennet. Uttrykk med aldersspesifikke fotnoter er utelatt."
+  },
+  "rows": [
+   [
+    "parestesi",
+    7,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "synkope",
+    7,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "forvirringstilstand",
+    7,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "encefalopati",
+    7,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "oppkast",
+    7,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "diaré",
+    7,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "gysninger",
+    7,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/ixchiq-epar-product-information_no.pdf": "2026-12-28"
+  }
+ },
  "de5a6df16bd0bff5dc6a215d4b643869150eb3b956860e11780c65457ad8ddbe": {
   "lines": [
    "blødning",
@@ -33903,6 +34875,47 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/24-16497.pdf": "2026-12-13"
+  }
+ },
+ "e1c9e4e16fac5df5ab69173c4a1929d6fa62ccd79dbfe285e9c0ea0176f3f06a": {
+  "lookupOnly": true,
+  "note": {
+   "6": "EVENITY 105 mg. Felles bivirkningstabell for ferdigfylt penn og sprøyte. Ingen egen frekvens per administrasjonsutstyr."
+  },
+  "rows": [
+   [
+    "sinusitt",
+    6,
+    "Vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "hodepine",
+    6,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "katarakt",
+    6,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "nakkesmerte",
+    6,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "muskelspasmer",
+    6,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/evenity-epar-product-information_no.pdf": "2026-12-26"
   }
  },
  "e22c7f516807550f9049a66a830214b5379277323683e353529a0fa323870d48": {
@@ -35250,6 +36263,44 @@
    "https://www.ema.europa.eu/no/documents/product-information/balversa-epar-product-information_no.pdf": "2026-12-16"
   }
  },
+ "eacd8f5aec02ce3ba9848cdab590e4ca37b0ee379dee96334ecbc83b8fe9031b": {
+  "lookupOnly": true,
+  "note": {
+   "12": "Hemgenix. Tabell 3 angir frekvens per pasient. 57 voksne fikk én intravenøs dose etranakogendezaparvovek og ble fulgt i fem år."
+  },
+  "phrases": [
+   "forhøyet blodbilirubin"
+  ],
+  "rows": [
+   [
+    "kvalme",
+    12,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "fatigue",
+    12,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "malaise",
+    12,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "forhøyet blodbilirubin",
+    12,
+    "Vanlige",
+    "Undersøkelser"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/hemgenix-epar-product-information_no.pdf": "2026-12-27"
+  }
+ },
  "eb9d4b3410d8a20e859a93294552d77c4632bb298114dda007754d84cea4b613": {
   "lookupOnly": true,
   "note": "Mirena. Tabell 3 bygger på samlede rådata for antikonsepsjon og idiopatisk menoragi eller kraftige menstruasjonsblødninger (5 091 kvinner, 12 101 kvinneår). Ingen separat kategori per indikasjon. Studien om beskyttelse mot endometriehyperplasi er omtalt særskilt med fotnoteunntak.",
@@ -35864,6 +36915,41 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/13-9746.pdf": "2026-12-25"
   }
  },
+ "eff808f2263d03a061760d1e6976a51300a7d31099f931eb904ce1312d02bb01": {
+  "lookupOnly": true,
+  "note": {
+   "7": "Side 7. Amoxicillin Sandoz 100 mg/ml mikstur. Tabellen bygger på kliniske studier og overvåking etter markedsføring av amoksicillin. Utvalget utelater hendelser med stjerne eller egen fotnote.",
+   "8": "Side 8. Amoxicillin Sandoz 100 mg/ml mikstur. Tabellen bygger på kliniske studier og overvåking etter markedsføring av amoksicillin. Utvalget utelater hendelser med stjerne eller egen fotnote."
+  },
+  "phrases": [
+   "mukokutan candidiasis",
+   "aseptisk meningitt",
+   "interstitiell nefritt"
+  ],
+  "rows": [
+   [
+    "mukokutan candidiasis",
+    7,
+    "Svært sjeldne",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "aseptisk meningitt",
+    7,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "interstitiell nefritt",
+    8,
+    "Svært sjeldne",
+    "Sykdommer i nyre og urinveier"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/03-1909.pdf": "2026-12-22"
+  }
+ },
  "f094513092218b905f445aa635176ce8391c7c0a67b2850e8fd589fbbb085e5d": {
   "lookupOnly": true,
   "note": "Tabell 1 samler ezetimib alene mot placebo og ezetimib med statin mot statin alene. Omfatter høyere forekomst i studier og rapporter etter markedsføring. Ikke fordelt på behandlingsform.",
@@ -36308,6 +37394,33 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/05-3506.pdf": "2026-12-22"
+  }
+ },
+ "f5397119ba8f38d34984cc7a18be38828610dae5561442cc107fd61eeb6bf552": {
+  "lookupOnly": true,
+  "note": {
+   "6": "Artiss. Kjent hyppighet i tabell 1 bygger på en kontrollert studie med 138 pasienter der Artiss festet hudgraft til eksiderte brannsår. Ingen studiehendelser ble klassifisert som alvorlige. P markerer separate meldinger om Baxter fibrinvevslim."
+  },
+  "phrases": [
+   "dermal cyste",
+   "sviktende hudgraft"
+  ],
+  "rows": [
+   [
+    "dermal cyste",
+    6,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "sviktende hudgraft",
+    6,
+    "Vanlige",
+    "Skader, forgiftninger og komplikasjoner ved medisinske prosedyrer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/07-5091.pdf": "2026-12-13"
   }
  },
  "f5405d3fe34dc25b33adf272996e7c4e4369c0667e4d97fe13de713f22e7140f": {
@@ -37344,6 +38457,105 @@
   ],
   "urls": {
    "https://www.ema.europa.eu/no/documents/product-information/efmody-epar-product-information_no.pdf": "2026-12-19"
+  }
+ },
+ "fd9508867bc800425f7f282d4acf12ebcfc92ceaa5da089578ab48ab451754ca": {
+  "lookupOnly": true,
+  "note": {
+   "8": "Enerzair Breezhaler. Frekvensene i tabell 1 bygger på IRIDIUM-studien. Oppsummeringen gjelder 52 uker."
+  },
+  "rows": [
+   [
+    "katarakt",
+    8,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "hoste",
+    8,
+    "Vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "dysfoni",
+    8,
+    "Vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "muskelkramper",
+    8,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "dysuri",
+    8,
+    "Mindre vanlige",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "pyreksi",
+    8,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/enerzair-breezhaler-epar-product-information_no.pdf": "2026-12-26"
+  }
+ },
+ "fd9826ba7e0a9283e82f09da48fc8081415cbc0ec5b823ece186d8b841662fd0": {
+  "lookupOnly": true,
+  "note": {
+   "11": "Odomzo. Tabell 2 gjelder alle grader ved 200 mg. Fase II-studien ved lokalavansert eller metastaserende basalcellekarsinom hadde 79 voksne på 200 mg daglig og 150 på 800 mg daglig. Tabellen omfatter også erfaring etter markedsføring."
+  },
+  "phrases": [
+   "gastroøsofageal reflukssykdom",
+   "unormal hårvekst",
+   "redusert antall lymfocytter"
+  ],
+  "rows": [
+   [
+    "dyspepsi",
+    11,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "forstoppelse",
+    11,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "gastroøsofageal reflukssykdom",
+    11,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "utslett",
+    11,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "unormal hårvekst",
+    11,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "redusert antall lymfocytter",
+    11,
+    "Svært vanlige",
+    "Undersøkelser"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/odomzo-epar-product-information_no.pdf": "2026-12-29"
   }
  },
  "fda8242ff694e69cf776e2a95dfc6b788c55b81ca2dea650db46494db28879c6": {
