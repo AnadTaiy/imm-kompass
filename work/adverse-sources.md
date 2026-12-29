@@ -511,3 +511,10 @@ Ved endret fil, utgått kontroll, tvetydig side eller manglende grunnlag beholde
 - Organklassen står i venstre felt. Kategori, kolon og hele den avgrensede ordlisten står i høyre felt på samme linje. Stor og liten forbokstav er kontrollert mot den enkelte originalen. Tabellenes ordlyd og virkeområde er kontrollert separat.
 - For Betoptic, Betoptic S og Isopto-Maxidex skiller merknadene mellom kliniske forsøk og opplysninger etter markedsføring. Cilox har egne kilder for øredråper, øyedråper og øyesalve. «Rødme» og «flushing» i de to utgavene av Cetraxal Comp er egne søkeord.
 - Pedea gjelder premature nyfødte. For Lymphoseek er både alder og forbeholdet om andre mulige årsaker med. Entecavir viser grunnlaget ved kompensert leversykdom. Ved abirateron og paklitaksel står behandlingsvilkårene i merknaden. Ingen kategori er beregnet fra prosenttall.
+
+## Kontroll av neste frekvenslinje i samme kolonne · 29.12.2026
+
+26 nye koblinger i 11 utgaver på 14 adresser. Opplysningene vises kun i «Alle SPC-er». Utprøvingsvarselet og pasientoppslagene er uendret.
+
+- Hver ny linje har egen trykt kategori med kolon og samme venstrekant som den foregående i punkt 4.8. Organklasse, linjeskille og neste grense er kontrollert mot originalen. Ingen frekvens er kopiert mellom linjer.
+- For Cilox gjelder tilleggene øyesalve og øyedråper. Betoptic S og Betoptic er vurdert hver for seg i delene om kliniske forsøk. Simvastatin Sandoz, Cuprior og Brinzolamide Hexal har eksplisitte rader med «Ikke kjent». Tidligere merknader og pasientsperrer er beholdt.

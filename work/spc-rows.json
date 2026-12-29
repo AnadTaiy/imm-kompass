@@ -4695,7 +4695,10 @@
  },
  "146d72be3d852bc31068baa5f76b5e79c8c20e4012f95229cde241146f45352a": {
   "lines": [
-   "tinnitus"
+   "tinnitus",
+   "vertigo",
+   "urtikaria",
+   "alopeci"
   ],
   "lookupOnly": true,
   "note": "Brinzolamide Hexal 10 mg/ml øyedråper. Tabellen bygger på kliniske studier og spontanrapporter etter markedsføring. Sammendraget omfatter 2 732 pasienter med monoterapi eller tilleggsbehandling til timololmaleat 5 mg/ml. Ingen separat frekvens for barn eller behandlingsregime.",
@@ -4705,6 +4708,24 @@
     6,
     "Sjeldne",
     "Sykdommer i øre og labyrint"
+   ],
+   [
+    "vertigo",
+    6,
+    "Ikke kjent",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "urtikaria",
+    6,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "alopeci",
+    6,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
    ]
   ],
   "urls": {
@@ -5864,7 +5885,14 @@
    "angst",
    "øyelokkødem",
    "palpitasjoner",
-   "magesmerter"
+   "magesmerter",
+   "agitasjon",
+   "takykardi",
+   "hjertestans",
+   "arytmi",
+   "bradykardi",
+   "urtikaria",
+   "hyperhidrose"
   ],
   "lookupOnly": true,
   "note": "Dotarem 279,3 mg/ml. Tabellen for gadotersyre bygger på kliniske studier med 2 822 pasienter og observasjonsstudier med 185 500 pasienter. Ingen egen barnefrekvens her.",
@@ -5892,6 +5920,48 @@
     5,
     "Mindre vanlige",
     "Gastrointestinale sykdommer"
+   ],
+   [
+    "agitasjon",
+    5,
+    "Svært sjeldne",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "takykardi",
+    5,
+    "Svært sjeldne",
+    "Hjertesykdommer"
+   ],
+   [
+    "hjertestans",
+    5,
+    "Svært sjeldne",
+    "Hjertesykdommer"
+   ],
+   [
+    "arytmi",
+    5,
+    "Svært sjeldne",
+    "Hjertesykdommer"
+   ],
+   [
+    "bradykardi",
+    5,
+    "Svært sjeldne",
+    "Hjertesykdommer"
+   ],
+   [
+    "urtikaria",
+    5,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "hyperhidrose",
+    5,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
    ]
   ],
   "urls": {
@@ -23085,7 +23155,9 @@
    "diaré",
    "utslett",
    "myopati",
-   "rabdomyolyse"
+   "rabdomyolyse",
+   "sepsis",
+   "dyspepsi"
   ],
   "lookupOnly": true,
   "note": "Abiraterone Glenmark 500 mg. Tabell 1 omfatter kliniske studier og meldinger etter markedsføring. Pasientene i studiene hadde metastaserende, avansert prostatakreft og brukte en LHRH-analog eller hadde gjennomgått orkiektomi. Studiene gjaldt abirateronacetat 1 000 mg daglig sammen med prednison eller prednisolon 5 eller 10 mg daglig avhengig av indikasjon. Ingen egen kategori per dose.",
@@ -23113,6 +23185,18 @@
     7,
     "Mindre vanlige",
     "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "sepsis",
+    7,
+    "Vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "dyspepsi",
+    7,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
    ]
   ],
   "urls": {
@@ -25538,7 +25622,11 @@
   "lines": [
    "angst",
    "øyelokksødem",
-   "palpitasjoner"
+   "palpitasjoner",
+   "hjertestans",
+   "bradykardi",
+   "takykardi",
+   "arytmi"
   ],
   "lookupOnly": true,
   "note": "Clariscan 0,5 mmol/ml. For gadotersyre brukes kliniske studier med 2 822 pasienter der disse dataene er tilgjengelige, ellers observasjonsstudier med 185 500 pasienter. Felles tabell uten egen frekvens for barn eller for ferdigfylt sprøyte.",
@@ -25559,6 +25647,30 @@
     "palpitasjoner",
     6,
     "Sjeldne",
+    "Hjertesykdommer"
+   ],
+   [
+    "hjertestans",
+    6,
+    "Svært sjeldne",
+    "Hjertesykdommer"
+   ],
+   [
+    "bradykardi",
+    6,
+    "Svært sjeldne",
+    "Hjertesykdommer"
+   ],
+   [
+    "takykardi",
+    6,
+    "Svært sjeldne",
+    "Hjertesykdommer"
+   ],
+   [
+    "arytmi",
+    6,
+    "Svært sjeldne",
     "Hjertesykdommer"
    ]
   ],
@@ -31670,7 +31782,8 @@
  },
  "6b0709c16b36a35760a784bfbbb98756e8a8268d9a4500f7afca96260e0a7fbd": {
   "lines": [
-   "overfølsomhet"
+   "overfølsomhet",
+   "kvalme"
   ],
   "lookupOnly": true,
   "note": "Cilox 3 mg/g øyesalve. Listen gjelder bruk i øyet og bygger på kliniske studier og erfaring etter markedsføring.",
@@ -31680,6 +31793,12 @@
     3,
     "Sjeldne",
     "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "kvalme",
+    4,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
    ]
   ],
   "urls": {
@@ -53132,7 +53251,8 @@
  },
  "b135a249addd613009581c24f5187446b7e72bd6c474dc0e11a2e5a8f72dcd1a": {
   "lines": [
-   "diaré"
+   "diaré",
+   "dyspepsi"
   ],
   "lookupOnly": true,
   "note": "Abirateron Sandoz 500 mg. Tabell 1 omfatter kliniske studier og meldinger etter markedsføring. Pasientene i studiene hadde metastaserende, avansert prostatakreft og brukte en LHRH-analog eller hadde gjennomgått orkiektomi. Studiene gjaldt abirateron 1 000 mg daglig sammen med prednison eller prednisolon 5 eller 10 mg daglig avhengig av indikasjon. Ingen egen kategori per dose.",
@@ -53141,6 +53261,12 @@
     "diaré",
     7,
     "Svært vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "dyspepsi",
+    7,
+    "Vanlige",
     "Gastrointestinale sykdommer"
    ]
   ],
@@ -57933,7 +58059,9 @@
    "depresjon",
    "insomnia",
    "svimmelhet",
-   "arytmi"
+   "arytmi",
+   "synkope",
+   "dysgeusi"
   ],
   "lookupOnly": true,
   "note": "Betoptic 5 mg/ml øyedråper, oppløsning. «Vanlige», «Mindre vanlige» og «Sjeldne» kommer fra kliniske forsøk med Betoptic. «Ikke kjent» står i den separate listen etter markedsføring. Den etterfølgende omtalen av klasseeffekter er utelatt.",
@@ -57985,6 +58113,18 @@
     5,
     "Ikke kjent",
     "Hjertesykdommer"
+   ],
+   [
+    "synkope",
+    4,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "dysgeusi",
+    5,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
    ]
   ],
   "urls": {
@@ -60394,7 +60534,9 @@
    "depresjon",
    "insomnia",
    "svimmelhet",
-   "arytmi"
+   "arytmi",
+   "synkope",
+   "dysgeusi"
   ],
   "lookupOnly": true,
   "note": "Betoptic S 2,5 mg/ml øyedråper, suspensjon. «Vanlige», «Mindre vanlige» og «Sjeldne» kommer fra kliniske forsøk med Betoptic S. «Ikke kjent» står i den separate listen etter markedsføring. Den etterfølgende omtalen av klasseeffekter er utelatt.",
@@ -60458,6 +60600,18 @@
     5,
     "Ikke kjent",
     "Hjertesykdommer"
+   ],
+   [
+    "synkope",
+    4,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "dysgeusi",
+    5,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
    ]
   ],
   "urls": {
@@ -67824,7 +67978,8 @@
    "insomnia",
    "utslett",
    "kløe",
-   "alopesi"
+   "alopesi",
+   "depresjon"
   ],
   "lookupOnly": true,
   "note": "Simvastatin Sandoz 10, 20 og 40 mg. Felles liste fra studier og rapporter etter markedsføring. Klassifiseringen bygger på placebokontrollerte langtidsstudier som HPS (20 536) og 4S (4 444). I 4S ble alle de oppførte bivirkningene registrert. HPS registrerte bare alvorlige bivirkninger, myalgi og økte transaminaser og CK. Kategorien «Sjeldne» omfatter også hendelser med høyst samme insidens som ved placebo og omtrent like mange spontane meldinger med sannsynlig årsakssammenheng. Ingen egen barne- eller styrkefrekvens.",
@@ -67864,6 +68019,12 @@
     15,
     "Sjeldne",
     "Hud- og underhudssykdommer"
+   ],
+   [
+    "depresjon",
+    15,
+    "Ikke kjent",
+    "Psykiatriske lidelser"
    ]
   ],
   "urls": {
@@ -68516,7 +68677,9 @@
   "lines": [
    "superinfeksjon",
    "overfølsomhet",
-   "hodepine"
+   "hodepine",
+   "svimmelhet",
+   "kvalme"
   ],
   "lookupOnly": true,
   "note": "Cilox 3 mg/ml øyedråper. Listen for bruk i øyet bygger på kliniske studier og erfaring etter markedsføring. Omtalen av systemiske fluorokinoloner er utelatt.",
@@ -68538,6 +68701,18 @@
     4,
     "Mindre vanlige",
     "Nevrologiske sykdommer"
+   ],
+   [
+    "svimmelhet",
+    4,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "kvalme",
+    4,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
    ]
   ],
   "urls": {
@@ -71945,7 +72120,8 @@
   "lines": [
    "hudutslett",
    "pruritus",
-   "erytem"
+   "erytem",
+   "urtikaria"
   ],
   "lookupOnly": true,
   "note": "Cuprior 150 mg. Tabellen gjelder bruk av trientin ved Wilsons sykdom.",
@@ -71966,6 +72142,12 @@
     "erytem",
     5,
     "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "urtikaria",
+    5,
+    "Ikke kjent",
     "Hud- og underhudssykdommer"
    ]
   ],
