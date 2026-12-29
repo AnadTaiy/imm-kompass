@@ -455,3 +455,11 @@ Ved endret fil, utgått kontroll, tvetydig side eller manglende grunnlag beholde
 - Oxytocin Orifarm viser bare tabell 1 for mor. Tall og reaksjoner hos foster eller nyfødte er holdt separat. For Fendrix er bare entydige oppføringer for friske etter primærvaksinasjon tatt med.
 - For Sufenta og Sufenta Forte fremgår begge administrasjonsveiene og utvalget i studiene. For Deflazacort XGX Pharma er den egne studien på gutter holdt utenfor. Naratriptan har forbehold om migrenesymptomer.
 - Egne norske utgaver er kontrollert hver for seg, også der styrkene har lik tekst. Kolonner for enkeltstoffer gir ingen kategori for kombinasjonen. En kildeoppgitt kategori står uendret selv når treffet bare gjelder en avgrenset studie eller periode.
+
+## Nye linjer i tidligere kontrollerte preparatomtaler · 29.12.2026
+
+128 nye koblinger i 22 utgaver på 40 adresser. Opplysningene vises kun i «Alle SPC-er». Utprøvingsvarselet og pasientoppslagene er uendret.
+
+- Atarax 10 og 25 mg har hver sin kildekontroll. Den separate omtalen av cetirizin er utelatt. For Letrozol Accord gjengir merknaden grunnlaget som angitt i innledningen til tabell 1.
+- Doxorubicin Accord beholder samme avgrensning til «Svært vanlige» på grunn av overlapp i andre frekvensintervaller. Tillegget gjelder kardiotoksisitet. For Zoledo vises grunnlaget i tabell 2.
+- Atorvastatinpreparatene er kontrollert hver for seg. Ordlyden fra den enkelte listen er beholdt, også forskjellen på muskelspasmer og muskelkramper. Nye opplysninger har ingen virkning på pasientoppslag.

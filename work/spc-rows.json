@@ -1638,7 +1638,12 @@
     "mareritt",
     "søvnløshet",
     "vaskulitt",
-    "epistaksis"
+    "epistaksis",
+    "myalgi",
+    "artralgi",
+    "muskelspasmer",
+    "leddhevelser",
+    "ryggsmerter"
    ],
    "lookupOnly": true,
    "note": "Anslåtte frekvenser for atorvastatin fra kliniske studier og erfaring etter markedsføring.",
@@ -1666,6 +1671,36 @@
      11,
      "Vanlige",
      "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+    ],
+    [
+     "myalgi",
+     12,
+     "Vanlige",
+     "Sykdommer i muskler, bindevev og skjelett"
+    ],
+    [
+     "artralgi",
+     12,
+     "Vanlige",
+     "Sykdommer i muskler, bindevev og skjelett"
+    ],
+    [
+     "muskelspasmer",
+     12,
+     "Vanlige",
+     "Sykdommer i muskler, bindevev og skjelett"
+    ],
+    [
+     "leddhevelser",
+     12,
+     "Vanlige",
+     "Sykdommer i muskler, bindevev og skjelett"
+    ],
+    [
+     "ryggsmerter",
+     12,
+     "Vanlige",
+     "Sykdommer i muskler, bindevev og skjelett"
     ]
    ],
    "urls": {
@@ -2517,7 +2552,9 @@
    "rødme",
    "heshet",
    "epistakse",
-   "muskelskjelettsmerte"
+   "muskelskjelettsmerte",
+   "diaré",
+   "munnsår"
   ],
   "lookupOnly": true,
   "note": "Absolutt frekvens fra to kliniske studier med Aridol (1046 deltakere i alderen 6–83 år).",
@@ -2593,6 +2630,18 @@
     6,
     "Mindre vanlige",
     "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "diaré",
+    6,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "munnsår",
+    6,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
    ]
   ],
   "urls": {
@@ -2815,7 +2864,11 @@
     "neseblødning",
     "hepatitt",
     "kolestase",
-    "leversvikt"
+    "leversvikt",
+    "myalgi",
+    "artralgi",
+    "muskelkramper",
+    "ryggsmerter"
    ],
    "lookupOnly": true,
    "note": "Anslåtte frekvenser for atorvastatin fra kliniske studier og erfaring etter markedsføring.",
@@ -2855,6 +2908,30 @@
      13,
      "Svært sjeldne",
      "Sykdommer i lever og galleveier"
+    ],
+    [
+     "myalgi",
+     13,
+     "Vanlige",
+     "Sykdommer i muskler, bindevev og skjelett"
+    ],
+    [
+     "artralgi",
+     13,
+     "Vanlige",
+     "Sykdommer i muskler, bindevev og skjelett"
+    ],
+    [
+     "muskelkramper",
+     13,
+     "Vanlige",
+     "Sykdommer i muskler, bindevev og skjelett"
+    ],
+    [
+     "ryggsmerter",
+     13,
+     "Vanlige",
+     "Sykdommer i muskler, bindevev og skjelett"
     ]
    ],
    "urls": {
@@ -3416,7 +3493,8 @@
    "erytem",
    "eufori",
    "gingivitt",
-   "hyperhidrose"
+   "hyperhidrose",
+   "dysfagi"
   ],
   "lookupOnly": true,
   "note": "Reaksjoner ved bruk av artikain/adrenalin er vanligvis doserelaterte. Overfølsomhet, idiosynkrasi og redusert toleranse er også omtalt. Barn omtales særskilt.",
@@ -3444,6 +3522,12 @@
     9,
     "Ikke kjent",
     "Hud- og underhudssykdommer"
+   ],
+   [
+    "dysfagi",
+    9,
+    "Ikke kjent",
+    "Gastrointestinale sykdommer"
    ]
   ],
   "urls": {
@@ -12594,7 +12678,11 @@
     "anafylakse",
     "mareritt",
     "søvnløshet",
-    "epistaksis"
+    "epistaksis",
+    "myalgi",
+    "artralgi",
+    "muskelkramper",
+    "ryggsmerter"
    ],
    "lookupOnly": true,
    "note": "Anslåtte frekvenser for atorvastatin fra kliniske studier og erfaring etter markedsføring.",
@@ -12622,6 +12710,30 @@
      13,
      "Vanlige",
      "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+    ],
+    [
+     "myalgi",
+     14,
+     "Vanlige",
+     "Sykdommer i muskler, bindevev og skjelett"
+    ],
+    [
+     "artralgi",
+     14,
+     "Vanlige",
+     "Sykdommer i muskler, bindevev og skjelett"
+    ],
+    [
+     "muskelkramper",
+     14,
+     "Vanlige",
+     "Sykdommer i muskler, bindevev og skjelett"
+    ],
+    [
+     "ryggsmerter",
+     14,
+     "Vanlige",
+     "Sykdommer i muskler, bindevev og skjelett"
     ]
    ],
    "urls": {
@@ -13404,16 +13516,156 @@
  },
  "32b83b83566aaad37eb37f7f9d5075bc82286a078a027d98dad0145cd8673922": {
   "lines": [
-   "hepatitt"
+   "hepatitt",
+   "akkommodasjonsforstyrrelser",
+   "tåkesyn",
+   "munntørrhet",
+   "obstipasjon",
+   "utmattelse",
+   "malaise",
+   "overfølsomhet",
+   "døsighet",
+   "hodepine",
+   "sedasjon",
+   "svimmelhet",
+   "insomni",
+   "krampe",
+   "dyskinesi",
+   "agitasjon",
+   "desorientering",
+   "bronkospasme",
+   "pruritus",
+   "urtikaria",
+   "dermatitt"
   ],
   "lookupOnly": true,
-  "note": "Atarax 25 mg. Felles liste med 10 mg. Under sykdommer i lever og galleveier er «Ikke kjent» angitt for hepatitt.",
+  "note": "Atarax 25 mg. Felles liste med 10 mg. Den separate omtalen av reaksjoner sett med cetirizin er holdt utenfor.",
   "rows": [
    [
     "hepatitt",
     6,
     "Ikke kjent",
     "Sykdommer i lever og galleveier"
+   ],
+   [
+    "akkommodasjonsforstyrrelser",
+    5,
+    "Sjeldne",
+    "Øyesykdommer"
+   ],
+   [
+    "tåkesyn",
+    5,
+    "Sjeldne",
+    "Øyesykdommer"
+   ],
+   [
+    "munntørrhet",
+    5,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "obstipasjon",
+    5,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "utmattelse",
+    5,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "malaise",
+    5,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "overfølsomhet",
+    5,
+    "Sjeldne",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "døsighet",
+    5,
+    "Svært vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hodepine",
+    5,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "sedasjon",
+    5,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "svimmelhet",
+    5,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "insomni",
+    5,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "krampe",
+    5,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "dyskinesi",
+    5,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "agitasjon",
+    5,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "desorientering",
+    5,
+    "Sjeldne",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "bronkospasme",
+    5,
+    "Svært sjeldne",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "pruritus",
+    5,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "urtikaria",
+    5,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "dermatitt",
+    5,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
    ]
   ],
   "urls": {
@@ -23093,7 +23345,15 @@
    "trombocytopeni",
    "depresjon",
    "dyspepsi",
-   "forstoppelse"
+   "forstoppelse",
+   "rastløshet",
+   "insomni",
+   "angst",
+   "fotofobi",
+   "aspirasjonspneumoni",
+   "pankreatitt",
+   "priapisme",
+   "utmattelse"
   ],
   "lookupOnly": true,
   "note": "Kliniske studier og bruk etter markedsføring av aripiprazol. Spontanrapporter angis som «Ikke kjent». Ungdom omtales også separat.",
@@ -23139,6 +23399,54 @@
     9,
     "Vanlige",
     "Gastrointestinale sykdommer"
+   ],
+   [
+    "rastløshet",
+    9,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "insomni",
+    9,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "angst",
+    9,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "fotofobi",
+    9,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "aspirasjonspneumoni",
+    9,
+    "Ikke kjent",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "pankreatitt",
+    9,
+    "Ikke kjent",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "priapisme",
+    9,
+    "Ikke kjent",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ],
+   [
+    "utmattelse",
+    9,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
    ]
   ],
   "urls": {
@@ -37596,6 +37904,187 @@
   "lines": [
    "hyperglykemi"
   ],
+  "lookup": {
+   "lines": [
+    "nasofaryngitt",
+    "trombocytopeni",
+    "anafylaksi",
+    "synsforstyrrelser",
+    "neseblødning",
+    "hepatitt",
+    "kolestase",
+    "leversvikt",
+    "urticaria",
+    "hudutslett",
+    "kløe",
+    "alopesi",
+    "myalgi",
+    "artralgi",
+    "muskelkramper",
+    "ryggsmerter",
+    "nakkesmerter",
+    "muskeltretthet",
+    "gynekomasti",
+    "ubehag",
+    "asteni",
+    "brystsmerter",
+    "fatigue",
+    "feber"
+   ],
+   "lookupOnly": true,
+   "note": "Estimert frekvens for atorvastatin fra kliniske studier og erfaring etter markedsføring. Barn omtales separat.",
+   "rows": [
+    [
+     "nasofaryngitt",
+     12,
+     "Vanlige",
+     "Infeksiøse og parasittære sykdommer"
+    ],
+    [
+     "trombocytopeni",
+     12,
+     "Sjeldne",
+     "Sykdommer i blod og lymfatiske organer"
+    ],
+    [
+     "anafylaksi",
+     12,
+     "Svært sjeldne",
+     "Forstyrrelser i immunsystemet"
+    ],
+    [
+     "synsforstyrrelser",
+     12,
+     "Sjeldne",
+     "Øyesykdommer"
+    ],
+    [
+     "neseblødning",
+     12,
+     "Vanlige",
+     "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+    ],
+    [
+     "hepatitt",
+     13,
+     "Mindre vanlige",
+     "Sykdommer i lever og galleveier"
+    ],
+    [
+     "kolestase",
+     13,
+     "Sjeldne",
+     "Sykdommer i lever og galleveier"
+    ],
+    [
+     "leversvikt",
+     13,
+     "Svært sjeldne",
+     "Sykdommer i lever og galleveier"
+    ],
+    [
+     "urticaria",
+     13,
+     "Mindre vanlige",
+     "Hud- og underhudssykdommer"
+    ],
+    [
+     "hudutslett",
+     13,
+     "Mindre vanlige",
+     "Hud- og underhudssykdommer"
+    ],
+    [
+     "kløe",
+     13,
+     "Mindre vanlige",
+     "Hud- og underhudssykdommer"
+    ],
+    [
+     "alopesi",
+     13,
+     "Mindre vanlige",
+     "Hud- og underhudssykdommer"
+    ],
+    [
+     "myalgi",
+     13,
+     "Vanlige",
+     "Sykdommer i muskler, bindevev og skjelett"
+    ],
+    [
+     "artralgi",
+     13,
+     "Vanlige",
+     "Sykdommer i muskler, bindevev og skjelett"
+    ],
+    [
+     "muskelkramper",
+     13,
+     "Vanlige",
+     "Sykdommer i muskler, bindevev og skjelett"
+    ],
+    [
+     "ryggsmerter",
+     13,
+     "Vanlige",
+     "Sykdommer i muskler, bindevev og skjelett"
+    ],
+    [
+     "nakkesmerter",
+     13,
+     "Mindre vanlige",
+     "Sykdommer i muskler, bindevev og skjelett"
+    ],
+    [
+     "muskeltretthet",
+     13,
+     "Mindre vanlige",
+     "Sykdommer i muskler, bindevev og skjelett"
+    ],
+    [
+     "gynekomasti",
+     13,
+     "Svært sjeldne",
+     "Lidelser i kjønnsorganer og brystsykdommer"
+    ],
+    [
+     "ubehag",
+     13,
+     "Mindre vanlige",
+     "Generelle lidelser og reaksjoner på administrasjonsstedet"
+    ],
+    [
+     "asteni",
+     13,
+     "Mindre vanlige",
+     "Generelle lidelser og reaksjoner på administrasjonsstedet"
+    ],
+    [
+     "brystsmerter",
+     13,
+     "Mindre vanlige",
+     "Generelle lidelser og reaksjoner på administrasjonsstedet"
+    ],
+    [
+     "fatigue",
+     13,
+     "Mindre vanlige",
+     "Generelle lidelser og reaksjoner på administrasjonsstedet"
+    ],
+    [
+     "feber",
+     13,
+     "Mindre vanlige",
+     "Generelle lidelser og reaksjoner på administrasjonsstedet"
+    ]
+   ],
+   "urls": {
+    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/09-7257.pdf": "2026-12-26",
+    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/09-7258.pdf": "2026-12-19",
+    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/09-7260.pdf": "2026-12-13"
+   }
+  },
   "note": "Estimert frekvens for atorvastatin fra kliniske studier og erfaring etter markedsføring. Barn omtales separat.",
   "rows": [
    [
@@ -37645,7 +38134,11 @@
     "hepatitt",
     "kolestase",
     "leversvikt",
-    "vaskulitt"
+    "vaskulitt",
+    "myalgi",
+    "artralgi",
+    "muskelkramper",
+    "ryggsmerter"
    ],
    "lookupOnly": true,
    "note": "Estimert frekvens for atorvastatin fra kliniske studier og erfaring etter markedsføring. Barn omtales separat.",
@@ -37679,6 +38172,30 @@
      12,
      "Sjeldne",
      "Karsykdommer"
+    ],
+    [
+     "myalgi",
+     13,
+     "Vanlige",
+     "Sykdommer i muskler, bindevev og skjelett"
+    ],
+    [
+     "artralgi",
+     13,
+     "Vanlige",
+     "Sykdommer i muskler, bindevev og skjelett"
+    ],
+    [
+     "muskelkramper",
+     13,
+     "Vanlige",
+     "Sykdommer i muskler, bindevev og skjelett"
+    ],
+    [
+     "ryggsmerter",
+     13,
+     "Vanlige",
+     "Sykdommer i muskler, bindevev og skjelett"
     ]
    ],
    "urls": {
@@ -39523,16 +40040,163 @@
  },
  "864b303b6205c99bec7d46d3b7b5430e8b2b0aee286d646f994180b2527406dc": {
   "lines": [
-   "hepatitt"
+   "hepatitt",
+   "akkommodasjonsforstyrrelser",
+   "tåkesyn",
+   "munntørrhet",
+   "obstipasjon",
+   "utmattelse",
+   "malaise",
+   "overfølsomhet",
+   "døsighet",
+   "hodepine",
+   "sedasjon",
+   "svimmelhet",
+   "insomni",
+   "krampe",
+   "dyskinesi",
+   "agitasjon",
+   "desorientering",
+   "urinretensjon",
+   "bronkospasme",
+   "pruritus",
+   "urtikaria",
+   "dermatitt"
   ],
   "lookupOnly": true,
-  "note": "Atarax 10 mg. Felles liste med 25 mg. Under sykdommer i lever og galleveier er «Ikke kjent» angitt for hepatitt.",
+  "note": "Atarax 10 mg. Felles liste med 25 mg. Den separate omtalen av reaksjoner sett med cetirizin er holdt utenfor.",
   "rows": [
    [
     "hepatitt",
     6,
     "Ikke kjent",
     "Sykdommer i lever og galleveier"
+   ],
+   [
+    "akkommodasjonsforstyrrelser",
+    5,
+    "Sjeldne",
+    "Øyesykdommer"
+   ],
+   [
+    "tåkesyn",
+    5,
+    "Sjeldne",
+    "Øyesykdommer"
+   ],
+   [
+    "munntørrhet",
+    5,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "obstipasjon",
+    5,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "utmattelse",
+    5,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "malaise",
+    5,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "overfølsomhet",
+    5,
+    "Sjeldne",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "døsighet",
+    5,
+    "Svært vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hodepine",
+    5,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "sedasjon",
+    5,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "svimmelhet",
+    5,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "insomni",
+    5,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "krampe",
+    5,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "dyskinesi",
+    5,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "agitasjon",
+    5,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "desorientering",
+    5,
+    "Sjeldne",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "urinretensjon",
+    5,
+    "Sjeldne",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "bronkospasme",
+    5,
+    "Svært sjeldne",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "pruritus",
+    5,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "urtikaria",
+    5,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "dermatitt",
+    5,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
    ]
   ],
   "urls": {
@@ -43091,7 +43755,8 @@
     "søvnforstyrrelser",
     "mareritt",
     "ødem",
-    "impotens"
+    "impotens",
+    "vektøkning"
    ],
    "lookupOnly": true,
    "note": "Bivirkningene er vanligvis milde og forbigående.",
@@ -43125,6 +43790,12 @@
      7,
      "Sjeldne",
      "Lidelser i kjønnsorganer og brystsykdommer"
+    ],
+    [
+     "vektøkning",
+     7,
+     "Mindre vanlige",
+     "Undersøkelser"
     ]
    ],
    "urls": {
@@ -44139,7 +44810,9 @@
    "dyspné",
    "hypertensjon",
    "flebitt",
-   "hjerteklapp"
+   "hjerteklapp",
+   "kvalme",
+   "brekninger"
   ],
   "lookupOnly": true,
   "note": "Sinemet. Gjelder denne preparatomtalen, uten egen frekvens for det enkelte sykdomsstadiet.",
@@ -44167,6 +44840,18 @@
     5,
     "Vanlige",
     "Hjertesykdommer"
+   ],
+   [
+    "kvalme",
+    5,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "brekninger",
+    5,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
    ]
   ],
   "urls": {
@@ -48452,7 +49137,11 @@
     "neseblødning",
     "hepatitt",
     "kolestase",
-    "leversvikt"
+    "leversvikt",
+    "myalgi",
+    "artralgi",
+    "muskelkramper",
+    "ryggsmerter"
    ],
    "lookupOnly": true,
    "note": "Estimert frekvens for Lipitor fra kliniske studier og erfaring etter markedsføring. Barn omtales separat.",
@@ -48492,6 +49181,30 @@
      13,
      "Svært sjeldne",
      "Sykdommer i lever og galleveier"
+    ],
+    [
+     "myalgi",
+     13,
+     "Vanlige",
+     "Sykdommer i muskler, bindevev og skjelett"
+    ],
+    [
+     "artralgi",
+     13,
+     "Vanlige",
+     "Sykdommer i muskler, bindevev og skjelett"
+    ],
+    [
+     "muskelkramper",
+     13,
+     "Vanlige",
+     "Sykdommer i muskler, bindevev og skjelett"
+    ],
+    [
+     "ryggsmerter",
+     13,
+     "Vanlige",
+     "Sykdommer i muskler, bindevev og skjelett"
     ]
    ],
    "urls": {
@@ -50525,7 +51238,8 @@
    "leukopeni",
    "nøytropeni",
    "pyreksi",
-   "trombocytopeni"
+   "trombocytopeni",
+   "kardiotoksisitet"
   ],
   "lookupOnly": true,
   "note": "Doksorubicinbehandling. Hyppigheten påvirkes av dose og administrasjonshastighet. Bare «svært vanlige» er gjengitt. Intervallene for to andre kategorier overlapper i kilden.",
@@ -50577,6 +51291,12 @@
     13,
     "Svært vanlige",
     "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "kardiotoksisitet",
+    12,
+    "Svært vanlige",
+    "Hjertesykdommer"
    ]
   ],
   "urls": {
@@ -63952,7 +64672,12 @@
     "urticaria",
     "hudutslett",
     "kløe",
-    "håravfall"
+    "håravfall",
+    "myalgi",
+    "artralgi",
+    "muskelspasmer",
+    "leddhevelser",
+    "ryggsmerter"
    ],
    "lookupOnly": true,
    "note": "Estimert frekvens for atorvastatin fra kliniske studier og erfaring etter markedsføring. Barn omtales separat.",
@@ -64022,6 +64747,36 @@
      12,
      "Mindre vanlige",
      "Hud- og underhudssykdommer"
+    ],
+    [
+     "myalgi",
+     12,
+     "Vanlige",
+     "Sykdommer i muskler, bindevev og skjelett"
+    ],
+    [
+     "artralgi",
+     12,
+     "Vanlige",
+     "Sykdommer i muskler, bindevev og skjelett"
+    ],
+    [
+     "muskelspasmer",
+     12,
+     "Vanlige",
+     "Sykdommer i muskler, bindevev og skjelett"
+    ],
+    [
+     "leddhevelser",
+     12,
+     "Vanlige",
+     "Sykdommer i muskler, bindevev og skjelett"
+    ],
+    [
+     "ryggsmerter",
+     12,
+     "Vanlige",
+     "Sykdommer i muskler, bindevev og skjelett"
     ]
    ],
    "urls": {
@@ -65372,7 +66127,8 @@
    "synkope",
    "takykardi",
    "hjerneiskemi",
-   "respirasjonshemming"
+   "respirasjonshemming",
+   "bradykardi"
   ],
   "lookupOnly": true,
   "note": "Nitrolingual. Frekvenser fra bivirkningslisten. Kilden beskriver hodepine ved behandlingsstart separat.",
@@ -65424,6 +66180,12 @@
     5,
     "Svært sjeldne",
     "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "bradykardi",
+    4,
+    "Mindre vanlige",
+    "Hjertesykdommer"
    ]
   ],
   "urls": {
@@ -67593,10 +68355,15 @@
    "hyperhidrose",
    "leukopeni",
    "svimmelhet",
-   "vektøkning"
+   "vektøkning",
+   "depresjon",
+   "katarakt",
+   "tåkesyn",
+   "hyperbilirubinemi",
+   "gulsott"
   ],
   "lookupOnly": true,
-  "note": "Tabell 1 for letrozol. Omfatter kliniske studier og erfaring etter markedsføring. Ingen egen kategori for det enkelte behandlingsopplegget.",
+  "note": "Tabell 1 for Letrozol Accord bygger på kliniske studier og erfaring med preparatet. Ingen egen kategori for det enkelte behandlingsopplegget.",
   "rows": [
    [
     "leukopeni",
@@ -67627,6 +68394,36 @@
     6,
     "Vanlige",
     "Undersøkelser"
+   ],
+   [
+    "depresjon",
+    5,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "katarakt",
+    5,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "tåkesyn",
+    5,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "hyperbilirubinemi",
+    5,
+    "Mindre vanlige",
+    "Sykdommer i lever og galleveier"
+   ],
+   [
+    "gulsott",
+    5,
+    "Mindre vanlige",
+    "Sykdommer i lever og galleveier"
    ]
   ],
   "urls": {
@@ -67950,7 +68747,8 @@
    "kvalme",
    "fordøyelsesbesvær",
    "eksantem",
-   "kløe"
+   "kløe",
+   "mareritt"
   ],
   "lookupOnly": true,
   "note": "Zopitin 7,5 mg tabletter. Frekvensene gjelder rapporterte bivirkninger. Se også egen omtale av avhengighet og seponering.",
@@ -67996,6 +68794,12 @@
     4,
     "Sjeldne",
     "Hud- og underhudssykdommer"
+   ],
+   [
+    "mareritt",
+    4,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
    ]
   ],
   "urls": {
@@ -71864,7 +72668,9 @@
  },
  "f66b3f7591803ab95b8419dd222e0428a9d06533941a5fcc73e2204be6ae4585": {
   "lines": [
-   "asteni"
+   "asteni",
+   "nedstemthet",
+   "dyspné"
   ],
   "lookupOnly": true,
   "note": "Fingolimod. Tabellen bygger på kliniske studier og rapporter etter markedsføring.",
@@ -71874,6 +72680,18 @@
     13,
     "Vanlige",
     "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "nedstemthet",
+    12,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "dyspné",
+    13,
+    "Vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
    ]
   ],
   "urls": {
@@ -71947,7 +72765,16 @@
    "leukopeni",
    "søvnforstyrrelser",
    "trombocytopeni",
-   "overfølsomhetsreaksjoner"
+   "overfølsomhetsreaksjoner",
+   "pancytopeni",
+   "forvirring",
+   "uveitt",
+   "episkleritt",
+   "muskelspasmer",
+   "hematuri",
+   "proteinuri",
+   "hypomagnesemi",
+   "hypokalemi"
   ],
   "lookupOnly": true,
   "note": "Tabell 2 bygger på studier og rapporter etter markedsføring, hovedsakelig ved kronisk behandling med 4 mg zoledronsyre.",
@@ -71993,6 +72820,60 @@
     8,
     "Mindre vanlige",
     "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "pancytopeni",
+    8,
+    "Sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "forvirring",
+    8,
+    "Sjeldne",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "uveitt",
+    8,
+    "Sjeldne",
+    "Øyesykdommer"
+   ],
+   [
+    "episkleritt",
+    8,
+    "Svært sjeldne",
+    "Øyesykdommer"
+   ],
+   [
+    "muskelspasmer",
+    8,
+    "Mindre vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "hematuri",
+    8,
+    "Mindre vanlige",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "proteinuri",
+    8,
+    "Mindre vanlige",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "hypomagnesemi",
+    9,
+    "Mindre vanlige",
+    "Undersøkelser"
+   ],
+   [
+    "hypokalemi",
+    9,
+    "Mindre vanlige",
+    "Undersøkelser"
    ]
   ],
   "urls": {
@@ -72951,7 +73832,9 @@
     "blærekontraktur",
     "pyuri",
     "urinretensjon",
-    "uretraobstruksjon"
+    "uretraobstruksjon",
+    "epididymitt",
+    "stivhet"
    ],
    "lookupOnly": true,
    "note": "Tabell 1 gjelder rapporter etter markedsføring ved intravesikal behandling.",
@@ -73015,6 +73898,18 @@
      4,
      "Mindre vanlige",
      "Sykdommer i nyre og urinveier"
+    ],
+    [
+     "epididymitt",
+     4,
+     "Sjeldne",
+     "Lidelser i kjønnsorganer og brystsykdommer"
+    ],
+    [
+     "stivhet",
+     5,
+     "Vanlige",
+     "Generelle lidelser og reaksjoner på administrasjonsstedet"
     ]
    ],
    "urls": {
@@ -73465,7 +74360,9 @@
    "bronkospasmer",
    "epistaksis",
    "respirasjonsstans",
-   "hoste"
+   "hoste",
+   "hodepine",
+   "søvnighet"
   ],
   "lookupOnly": true,
   "note": "Alfentanil ved anestesi. Kilden viser til 18 kliniske studier med 1 157 personer og erfaring etter markedsføring. Barn har egne forbehold.",
@@ -73607,6 +74504,18 @@
     7,
     "Svært sjeldne",
     "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "hodepine",
+    7,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "søvnighet",
+    7,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
    ]
   ],
   "urls": {
