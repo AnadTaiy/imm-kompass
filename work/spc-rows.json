@@ -24807,6 +24807,102 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/08-5827.pdf": "2026-12-18"
   }
  },
+ "b77826e372eb4f697086af27aa81cb5d6141a1cefb5cc51874fa8955655ac382": {
+  "lookupOnly": true,
+  "note": {
+   "4": "Hos pasienter behandlet med Nutrineal i kliniske studier og etter markedsføring. Hendelsene kan være knyttet til Nutrineal eller til peritonealdialysen. Frekvensen gjelder ikke væsken alene.",
+   "5": "Hos pasienter behandlet med Nutrineal i kliniske studier og etter markedsføring. Hendelsene kan være knyttet til Nutrineal eller til peritonealdialysen. Frekvensen gjelder ikke væsken alene. Se avgrensningen på side 4."
+  },
+  "rows": [
+   [
+    "infeksjon",
+    4,
+    "Vanlige",
+    "Infeksiøse og Parasittære sykdommer"
+   ],
+   [
+    "overfølsomhet",
+    4,
+    "Ikke kjent",
+    "Sykdommer i immunsystemet"
+   ],
+   [
+    "anemi",
+    5,
+    "Vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "acidose",
+    5,
+    "Svært vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "hypervolemi",
+    5,
+    "Svært vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "hypokalemi",
+    5,
+    "Vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "hypovolemi",
+    5,
+    "Vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "anoreksi",
+    5,
+    "Svært vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "depresjon",
+    5,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "dyspné",
+    5,
+    "Vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "asteni",
+    5,
+    "Svært vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "pyreksi",
+    5,
+    "Ikke kjent",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "pruritus",
+    5,
+    "Ikke kjent",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "angioødem",
+    5,
+    "Ikke kjent",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-08254.pdf": "2026-12-29"
+  }
+ },
  "b7badfca1546ea3d03ea4b0a55331faa582be49ffa988c685bb6b6fc2fc5029c": {
   "lookupOnly": true,
   "note": "Heminevrin. Kilden omtaler reaksjoner etter første dose og egen samlet forekomst hos eldre. Tabellen angir ikke separate kategorier for eldre.",

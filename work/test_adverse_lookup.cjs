@@ -252,6 +252,29 @@ assert(!onePage.includes('Side '+termPair[0][1]+'<'));
 assert(run("spcExtract(multiDoc,multiPages,multiTerm)").includes('Side '+context.multiPages.join(', ')));
 assert.equal(run("multiDoc.table.rows=multiDoc.table.rows.map(r=>r[1]===multiPages[1]?[...r.slice(0,3),'other']:r);spcExtract(multiDoc,multiPages,multiTerm)"),'');
 
+// Nutrineal and the dialysis procedure share a table. No attribution to the solution alone.
+{
+ const [edition,t]=Object.entries(tableData).find(([,v])=>Object.keys(v.urls).some(u=>u.endsWith('/0000-08254.pdf')));
+ const [[url,date]]=Object.entries(t.urls);
+ context.dialysis={sha256:edition,url,page:4,last:5,table:{...t,origin:url,date,edition}};
+ run("Date.now=()=>Date.parse(dialysis.table.date+'T01:00:00Z');DATA.spcBlocked=[]");
+ assert.equal(t.rows.length,14);
+ for(const [word,page,label] of t.rows){
+  const call=(doc,pages,all)=>run("spcExtract("+doc+","+JSON.stringify(pages)+",'"+word+"',"+all+")");
+  const s=call('dialysis',[page],true);
+  assert(s.includes(t.note[page])&&s.indexOf(t.note[page])<s.indexOf('<b>'+label+'</b>'));
+  assert(s.includes('Nutrineal eller til peritonealdialysen')&&s.includes('Side '+page));
+  assert.equal(call('dialysis',[page],false),'');
+  assert.equal(call('dialysis',[4,5],true),'');
+  for(const patch of ['lookupOnly:false',"note:'Nutrineal'","note:{4:'Nutrineal',5:'Nutrineal'}","edition:''"]){
+   assert.equal(call('{...dialysis,table:{...dialysis.table,'+patch+'}}',[page],true),'');
+  }
+ }
+ for(const term of ['peritonitt','ubehag','kvalme','brekninger','hypokalsemi']){
+  assert.equal(run("spcExtract(dialysis,[5],'"+term+"',true)"),'');
+ }
+}
+
 // Look up a regimen only when the original table and its precise scope are present.
 {
  const [sha,t]=Object.entries(tableData).find(([,v])=>Object.keys(v.urls).some(u=>u.endsWith('/docetaxel-accord-epar-product-information_no.pdf')));

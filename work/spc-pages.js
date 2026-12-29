@@ -113,6 +113,8 @@ function spcTableRow(d,pages,key,all=false){
     d.bindings||t.pairedPages||t.lines||Array.isArray(t.note)||!Object.hasOwn(t.note,row[1])))return '';
  const note=scoped?t.note[row[1]]:t.note;
  if(t.lookupOnly&&(typeof note!=='string'||!note.trim()))return '';
+ if(t.origin.endsWith('/0000-08254.pdf')&&(!scoped||all!==true||
+    !note.includes('Nutrineal eller til peritonealdialysen')||d.page!==4||d.last!==5))return '';
  if(key.includes(' ')&&(!t.lookupOnly||pages.length!==1||matches.length!==1||d.bindings))return '';
  if(t.pairedPages){
   const pair=t.pairedPages;

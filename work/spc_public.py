@@ -208,7 +208,7 @@ def pack(values):
     return base64.b64encode(output).decode('ascii')
 
 
-TABLE_HASH = '85b75364a3288f85da19bd60b93e2d5adff63483c65dd7c749f3b6230288781c'
+TABLE_HASH = 'de25c24ae17283ed5dfa7b9ac9daaf9eb9baa89a3b1869bd5d2e8b70f2378d2c'
 CATEGORIES = {'Svært vanlige','Vanlige','Mindre vanlige','Sjeldne','Svært sjeldne','Ikke kjent'}
 
 
@@ -323,6 +323,13 @@ def attach_tables(docs, index, tables):
             d = docs[i]
             if sha != d['sha256'] or dt.date.fromisoformat(date).isoformat() != date:
                 raise ValueError('Recheck edition before using table')
+            if sha == 'b77826e372eb4f697086af27aa81cb5d6141a1cefb5cc51874fa8955655ac382':
+                # The table covers both the solution and the dialysis procedure.
+                if (not url.endswith('/0000-08254.pdf') or (d['page'], d['last']) != (4, 5)
+                        or not isinstance(table['note'], dict) or set(table['note']) != {'4','5'}
+                        or not all('Nutrineal eller til peritonealdialysen' in s
+                                   for s in table['note'].values())):
+                    raise ValueError('Missing dialysis context')
             if isinstance(table['note'], dict) and d.get('bindings'):
                 raise ValueError('Treatment context requires a single section')
             if d.get('manualNote'):
