@@ -1760,6 +1760,12 @@
      5,
      "Svært sjeldne",
      "Gastrointestinale sykdommer"
+    ],
+    [
+     "asteni",
+     5,
+     "Vanlige",
+     "Generelle lidelser og reaksjoner på administrasjons- stedet"
     ]
    ],
    "urls": {
@@ -10143,7 +10149,8 @@
    "lookupOnly": true,
    "note": "Buprenorfin som depotplaster.",
    "phrases": [
-    "tørre øyne"
+    "tørre øyne",
+    "tørr hud"
    ],
    "rows": [
     [
@@ -10181,6 +10188,36 @@
      10,
      "Mindre vanlige",
      "Sykdommer i muskler, bindevev og skjelett"
+    ],
+    [
+     "pruritus",
+     10,
+     "Svært vanlige",
+     "Hud- og underhuds- sykdommer"
+    ],
+    [
+     "svetting",
+     10,
+     "Vanlige",
+     "Hud- og underhuds- sykdommer"
+    ],
+    [
+     "eksantem",
+     10,
+     "Vanlige",
+     "Hud- og underhuds- sykdommer"
+    ],
+    [
+     "tørr hud",
+     10,
+     "Mindre vanlige",
+     "Hud- og underhuds- sykdommer"
+    ],
+    [
+     "urtikaria",
+     10,
+     "Mindre vanlige",
+     "Hud- og underhuds- sykdommer"
     ]
    ],
    "urls": {
@@ -14518,6 +14555,9 @@
  "3ef0dc727b3320748098e39f6a315a5b5e63e5707a9cf307c27adfe88952f806": {
   "lookupOnly": true,
   "note": "Tabell 1 gjelder observerte reaksjoner hos kvinner behandlet med Sequidot. Klasseeffekter og risikotabeller for hormonbehandling er omtalt separat.",
+  "phrases": [
+   "uterin leiomyom"
+  ],
   "rows": [
    [
     "hypersensitivitet",
@@ -14614,6 +14654,30 @@
     8,
     "Sjeldne",
     "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "alopeci",
+    8,
+    "Sjeldne",
+    "Hud- og underhuds- sykdommer"
+   ],
+   [
+    "hudnekrose",
+    8,
+    "Svært sjeldne",
+    "Hud- og underhuds- sykdommer"
+   ],
+   [
+    "kontakteksem",
+    8,
+    "Ikke kjent",
+    "Hud- og underhuds- sykdommer"
+   ],
+   [
+    "uterin leiomyom",
+    8,
+    "Sjeldne",
+    "Lidelser i kjønnsorganer og bryst- sykdommer"
    ]
   ],
   "urls": {
@@ -21209,7 +21273,11 @@
    "misfargede vener",
    "venøs insuffisiens",
    "vestibulær nevronitt",
-   "uspesifiserte ørelidelser"
+   "uspesifiserte ørelidelser",
+   "jessners lymfocytiske infiltrasjon",
+   "subkutane blødninger",
+   "livedo reticularis",
+   "uspesifiserte hudsykdommer"
   ],
   "rows": [
    [
@@ -21289,6 +21357,78 @@
     15,
     "Sjeldne",
     "Sykdommer i øre og labyrint"
+   ],
+   [
+    "hudreaksjon",
+    16,
+    "Sjeldne",
+    "Hud- og underhuds- sykdommer"
+   ],
+   [
+    "jessners lymfocytiske infiltrasjon",
+    16,
+    "Sjeldne",
+    "Hud- og underhuds- sykdommer"
+   ],
+   [
+    "subkutane blødninger",
+    16,
+    "Sjeldne",
+    "Hud- og underhuds- sykdommer"
+   ],
+   [
+    "livedo reticularis",
+    16,
+    "Sjeldne",
+    "Hud- og underhuds- sykdommer"
+   ],
+   [
+    "papler",
+    16,
+    "Sjeldne",
+    "Hud- og underhuds- sykdommer"
+   ],
+   [
+    "fotosensitivitetsreaksjon",
+    16,
+    "Sjeldne",
+    "Hud- og underhuds- sykdommer"
+   ],
+   [
+    "seboré",
+    16,
+    "Sjeldne",
+    "Hud- og underhuds- sykdommer"
+   ],
+   [
+    "kaldsvetting",
+    16,
+    "Sjeldne",
+    "Hud- og underhuds- sykdommer"
+   ],
+   [
+    "uspesifiserte hudsykdommer",
+    16,
+    "Sjeldne",
+    "Hud- og underhuds- sykdommer"
+   ],
+   [
+    "erytrose",
+    16,
+    "Sjeldne",
+    "Hud- og underhuds- sykdommer"
+   ],
+   [
+    "hudsår",
+    16,
+    "Sjeldne",
+    "Hud- og underhuds- sykdommer"
+   ],
+   [
+    "neglforandringer",
+    16,
+    "Sjeldne",
+    "Hud- og underhuds- sykdommer"
    ]
   ],
   "urls": {
@@ -22405,6 +22545,24 @@
      5,
      "Sjeldne",
      "Sykdommer i blod og lymfatiske organer"
+    ],
+    [
+     "kvalme",
+     6,
+     "Mindre vanlige",
+     "Gastro- intestinale sykdommer"
+    ],
+    [
+     "diaré",
+     6,
+     "Sjeldne",
+     "Gastro- intestinale sykdommer"
+    ],
+    [
+     "brekninger",
+     6,
+     "Sjeldne",
+     "Gastro- intestinale sykdommer"
     ]
    ],
    "urls": {
@@ -22823,6 +22981,18 @@
     7,
     "Svært vanlige",
     "Nevrologiske sykdommer"
+   ],
+   [
+    "utslett",
+    7,
+    "Vanlige",
+    "Hud- og underhuds- sykdommer"
+   ],
+   [
+    "urtikaria",
+    7,
+    "Mindre vanlige",
+    "Hud- og underhuds- sykdommer"
    ]
   ],
   "urls": {
@@ -28846,6 +29016,18 @@
     5,
     "Vanlige",
     "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "elveblest",
+    5,
+    "Vanlige",
+    "Hud og underhuds- sykdommer"
+   ],
+   [
+    "utslett",
+    5,
+    "Mindre vanlige",
+    "Hud og underhuds- sykdommer"
    ]
   ],
   "urls": {
@@ -32700,6 +32882,12 @@
     9,
     "Ikke kjent",
     "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "hjerteinfarkt",
+    9,
+    "Sjeldne",
+    "Hjerte- sykdommer"
    ]
   ],
   "urls": {
@@ -38657,6 +38845,24 @@
      5,
      "Sjeldne",
      "Sykdommer i blod og lymfatiske organer"
+    ],
+    [
+     "kvalme",
+     6,
+     "Mindre vanlige",
+     "Gastro- intestinale sykdommer"
+    ],
+    [
+     "diaré",
+     6,
+     "Sjeldne",
+     "Gastro- intestinale sykdommer"
+    ],
+    [
+     "brekninger",
+     6,
+     "Sjeldne",
+     "Gastro- intestinale sykdommer"
     ]
    ],
    "urls": {
@@ -42320,6 +42526,18 @@
     5,
     "Sjeldne",
     "Sykdommer i lever og galleveier"
+   ],
+   [
+    "urtikaria",
+    5,
+    "Mindre vanlige",
+    "Hud- og underhuds- sykdommer"
+   ],
+   [
+    "fotosensibilitet",
+    5,
+    "Sjeldne",
+    "Hud- og underhuds- sykdommer"
    ]
   ],
   "urls": {
@@ -50447,6 +50665,24 @@
      15,
      "Mindre vanlige",
      "Sykdommer i øre og labyrint"
+    ],
+    [
+     "fatigue",
+     15,
+     "Mindre vanlige",
+     "Generelle lidelser og reaksjoner på administrasjons- stedet"
+    ],
+    [
+     "malaise",
+     15,
+     "Mindre vanlige",
+     "Generelle lidelser og reaksjoner på administrasjons- stedet"
+    ],
+    [
+     "asteni",
+     15,
+     "Mindre vanlige",
+     "Generelle lidelser og reaksjoner på administrasjons- stedet"
     ]
    ],
    "urls": {
@@ -56444,6 +56680,9 @@
  "e15e17550fb05562aacee01b4d7bde3d2af0f70316242cfa3d9ef517109c4e20": {
   "lookupOnly": true,
   "note": "Activelle. Reaksjoner med høyere frekvens enn ved placebo i randomiserte studier og mulig sammenheng med behandlingen.",
+  "phrases": [
+   "perifert ødem"
+  ],
   "rows": [
    [
     "ryggsmerter",
@@ -56468,6 +56707,12 @@
     7,
     "Mindre vanlige",
     "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "perifert ødem",
+    7,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjons- stedet"
    ]
   ],
   "urls": {
@@ -59288,6 +59533,33 @@
   }
  },
  "ed6c82308aa1ad4a473431d8d67b1c1692543911d1be0c37aa52e9588139d87b": {
+  "lookup": {
+   "lookupOnly": true,
+   "note": "Kilden beskriver de fleste bivirkningene ved høye doser. Omtrent 95 % av reaksjonene er doseavhengige.",
+   "rows": [
+    [
+     "kvalme",
+     6,
+     "Mindre vanlige",
+     "Gastro- intestinale sykdommer"
+    ],
+    [
+     "diaré",
+     6,
+     "Sjeldne",
+     "Gastro- intestinale sykdommer"
+    ],
+    [
+     "brekninger",
+     6,
+     "Sjeldne",
+     "Gastro- intestinale sykdommer"
+    ]
+   ],
+   "urls": {
+    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06818.pdf": "2026-12-13"
+   }
+  },
   "note": "Kilden beskriver de fleste bivirkningene ved høye doser. Omtrent 95 % av reaksjonene er doseavhengige.",
   "rows": [
    [
@@ -59524,6 +59796,24 @@
      4,
      "Sjeldne",
      "Nevrologiske sykdommer"
+    ],
+    [
+     "diaforese",
+     4,
+     "Vanlige",
+     "Hud- og underhuds- sykdommer"
+    ],
+    [
+     "eksantem",
+     4,
+     "Sjeldne",
+     "Hud- og underhuds- sykdommer"
+    ],
+    [
+     "fotosensibilisering",
+     4,
+     "Svært sjeldne",
+     "Hud- og underhuds- sykdommer"
     ]
    ],
    "urls": {
@@ -60744,6 +61034,9 @@
  "f4b5acc8c098df91927de55d4811c2cf585d36ff63bc4ba1e7154aa8b008ae16": {
   "lookupOnly": true,
   "note": "Tabell 1 gjelder kvinner behandlet med Estalis. Separate risikotabeller inngår ikke.",
+  "phrases": [
+   "uterin leiomyom"
+  ],
   "rows": [
    [
     "migrene",
@@ -60780,6 +61073,42 @@
     8,
     "Sjeldne",
     "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "hypersensitivitet",
+    8,
+    "Sjeldne",
+    "Forstyrrelser i immun- systemet"
+   ],
+   [
+    "hypertensjon",
+    8,
+    "Mindre vanlige",
+    "Kar- sykdommer"
+   ],
+   [
+    "åreknuter",
+    8,
+    "Mindre vanlige",
+    "Kar- sykdommer"
+   ],
+   [
+    "alopeci",
+    8,
+    "Ikke kjent",
+    "Hud- og underhuds- sykdommer"
+   ],
+   [
+    "kontakteksem",
+    8,
+    "Ikke kjent",
+    "Hud- og underhuds- sykdommer"
+   ],
+   [
+    "uterin leiomyom",
+    8,
+    "Sjeldne",
+    "Lidelser i kjønnsorganer og bryst- sykdommer"
    ]
   ],
   "urls": {

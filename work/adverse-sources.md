@@ -382,3 +382,11 @@ Ved endret fil, utgått kontroll, tvetydig side eller manglende grunnlag beholde
 - Det er frekvensordet i originalen som vises. Tallintervaller i samme rute er kontrollert mot etiketten. Ingen kategori er beregnet fra en prosent eller tillagt fordi en verdi mangler.
 - Pinex mikstur og tabletter og Kloramfenikol øyedråper og øyesalve er undersøkt i hver sin utgave. Creon bruker én felles tabell for begge styrker. Intrarosa gjelder prasteron i kliniske studier.
 - Ved utvidelse av eksisterende treff er ny rute kontrollert i samme tabell og med samme avgrensning. For Tramadol/Paracetamol Orion gjelder det bare tabellen etter markedsføring på side 10.
+
+## Kontrollen av orddeling i organklasser · 29.12.2026
+
+51 nye koblinger i 15 utgaver på 21 adresser. Opplysningene vises kun i «Alle SPC-er». Utprøvingsvarselet og pasientoppslagene er uendret.
+
+- Ved orddeling i en organklasse er hvert trykte tegn og plasseringen av bindestreken på slutten av linjen sammenlignet med PDF-leserens egen markering. Denne kontrollen gjelder bare organklassen. Uttrykket og kategorien må kunne leses entydig hver for seg.
+- For Nevolat gjelder tabell 4 for voksne. For Bortezomib STADA gjelder tabell 7 på side 16 med den eksisterende avgrensningen for multippelt myelom og meldinger etter markedsføring. Hver Furix-utgave er kontrollert separat.
+- Samme side og tabell som tidligere dokumenterte oppføringer er kontrollert i tillegg til den enkelte ruten. Ingen overføring mellom preparater eller pasientgrupper.
