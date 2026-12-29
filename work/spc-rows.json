@@ -1876,6 +1876,88 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/13-9687.pdf": "2026-12-13"
   }
  },
+ "0b56419e1fff0319fe477b1dca1e037274e0fc8148081ab9635154a246e6e269": {
+  "lines": [
+   "vektøkning",
+   "dysartri",
+   "stamming",
+   "rastløshet",
+   "hypertensjon",
+   "anoreksi",
+   "munntørrhet",
+   "hudreaksjoner",
+   "urinretensjon",
+   "urininkontinens"
+  ],
+  "lookupOnly": true,
+  "note": "Leponex 25 og 100 mg. Tabell 6 gjelder hendelser under behandling. Frekvensene er estimater ut fra spontanrapporter og rapporter fra kliniske studier.",
+  "rows": [
+   [
+    "vektøkning",
+    17,
+    "Vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "dysartri",
+    17,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "stamming",
+    17,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "rastløshet",
+    17,
+    "Sjeldne",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "hypertensjon",
+    17,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "anoreksi",
+    17,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "munntørrhet",
+    17,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "hudreaksjoner",
+    18,
+    "Svært sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "urinretensjon",
+    18,
+    "Vanlige",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "urininkontinens",
+    18,
+    "Vanlige",
+    "Sykdommer i nyre og urinveier"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07578.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07579.pdf": "2026-12-13"
+  }
+ },
  "0bcb34b08957436484957318671f2c1369045b8210ab631aaa72e2309aaae03a": {
   "lines": [
    "agitasjon",
@@ -3610,6 +3692,81 @@
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/10-8036.pdf": "2026-12-18",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/10-8037.pdf": "2026-12-23"
+  }
+ },
+ "13399bacfb980808edd269c62ef9aba7f3fc4bd5f15eac61453f27b16bf32ba1": {
+  "lines": [
+   "muskelsvakhet",
+   "akkomodasjonsforstyrrelser",
+   "glaukom",
+   "tinnitus",
+   "hyperhidrose",
+   "vannlatingsforstyrrelser",
+   "urinretensjon",
+   "vektøkning",
+   "blodtrykksøkning"
+  ],
+  "lookupOnly": true,
+  "note": "Anafranil 10 og 25 mg. Tabell 1 bygger på kliniske studier og rapporter etter markedsføring. Det kan være vanskelig å skille uønskede effekter fra sykdomssymptomer.",
+  "rows": [
+   [
+    "muskelsvakhet",
+    9,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "akkomodasjonsforstyrrelser",
+    9,
+    "Svært vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "glaukom",
+    9,
+    "Svært sjeldne",
+    "Øyesykdommer"
+   ],
+   [
+    "tinnitus",
+    9,
+    "Vanlige",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "hyperhidrose",
+    10,
+    "Svært vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "vannlatingsforstyrrelser",
+    10,
+    "Svært vanlige",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "urinretensjon",
+    10,
+    "Svært vanlige",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "vektøkning",
+    10,
+    "Svært vanlige",
+    "Undersøkelser"
+   ],
+   [
+    "blodtrykksøkning",
+    10,
+    "Mindre vanlige",
+    "Undersøkelser"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-05467.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-05757.pdf": "2026-12-13"
   }
  },
  "13b49ce37f88519790062adad1d3acbf6195aa18978d376ccbc65327e71d45db": {
@@ -18188,6 +18345,94 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-15234.pdf": "2026-12-13"
   }
  },
+ "41051165c31106f2f731796f2db57e1218a1e579a2ce9003064dfe1802454a80": {
+  "lines": [
+   "overfølsomhetsreaksjoner",
+   "fatigue",
+   "døsighet",
+   "søvnløshet",
+   "svimmelhet",
+   "svetting",
+   "magesmerter",
+   "diaré",
+   "forstoppelse",
+   "hudutslett",
+   "dyspné"
+  ],
+  "lookupOnly": true,
+  "note": "Clemastine Macure 1 mg/ml injeksjonsvæske. Frekvenslisten skiller ut enkelte reaksjoner spesielt hos barn. Disse radene er utelatt her.",
+  "rows": [
+   [
+    "overfølsomhetsreaksjoner",
+    3,
+    "Mindre vanlige",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "fatigue",
+    3,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "døsighet",
+    3,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "søvnløshet",
+    3,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "svimmelhet",
+    3,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "svetting",
+    3,
+    "Svært sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "magesmerter",
+    3,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "diaré",
+    3,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "forstoppelse",
+    3,
+    "Svært sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "hudutslett",
+    3,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "dyspné",
+    3,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/25-16794.pdf": "2026-12-13"
+  }
+ },
  "41aa3505ffe65d4142306030ab8bef405b47566e8def846a36dc181606903a8a": {
   "lookupOnly": true,
   "note": "Mulig sammenheng med behandling. Tabellen gjelder reaksjoner som forekom hyppigere med østradiolvalerat og noretisteronacetat enn med placebo.",
@@ -32206,6 +32451,115 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/11-8360.pdf": "2026-12-13"
   }
  },
+ "7695a1c831eeb0ca83f638aeebd3b5c96fe20b4375bd0636c21344c9abda5cb5": {
+  "lines": [
+   "overfølsomhet",
+   "angst",
+   "eksitabilitet",
+   "forvirring",
+   "nervøsitet",
+   "søvnløshet",
+   "parestesi",
+   "tremor",
+   "takykardi",
+   "palpitasjon",
+   "arytmi",
+   "myokardiskemi",
+   "hjerneblødning",
+   "muskelsvakhet"
+  ],
+  "lookupOnly": true,
+  "note": "Fenylefrin Unimedic. Felles liste for injeksjonsvæske 0,05 og 0,1 mg/ml. «Ikke kjent» er oppgitt i selve listen. Hypertensjon forekommer oftere ved høye doser.",
+  "rows": [
+   [
+    "overfølsomhet",
+    4,
+    "Ikke kjent",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "angst",
+    4,
+    "Ikke kjent",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "eksitabilitet",
+    4,
+    "Ikke kjent",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "forvirring",
+    4,
+    "Ikke kjent",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "nervøsitet",
+    4,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "søvnløshet",
+    4,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "parestesi",
+    4,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "tremor",
+    4,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "takykardi",
+    4,
+    "Ikke kjent",
+    "Hjertesykdommer"
+   ],
+   [
+    "palpitasjon",
+    4,
+    "Ikke kjent",
+    "Hjertesykdommer"
+   ],
+   [
+    "arytmi",
+    4,
+    "Ikke kjent",
+    "Hjertesykdommer"
+   ],
+   [
+    "myokardiskemi",
+    4,
+    "Ikke kjent",
+    "Hjertesykdommer"
+   ],
+   [
+    "hjerneblødning",
+    4,
+    "Ikke kjent",
+    "Karsykdommer"
+   ],
+   [
+    "muskelsvakhet",
+    5,
+    "Ikke kjent",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/15-10762.pdf": "2026-12-21"
+  }
+ },
  "76c68d0cede148f47755786a1700b79c6b8bc33f7cbc03d5326e78431a308297": {
   "lines": [
    "alopesi",
@@ -43364,6 +43718,110 @@
    "https://www.ema.europa.eu/no/documents/product-information/ixiaro-epar-product-information_no.pdf": "2026-12-28"
   }
  },
+ "9b14d05e63c9d6ce120a897c3e3d459b11ee0d31770d7b073c4311c51341cc95": {
+  "lines": [
+   "insomni",
+   "engstelse",
+   "orgasmedysfunksjon",
+   "forvirring",
+   "bradykardi",
+   "hypertensjon",
+   "angioødem",
+   "urticaria",
+   "fotosensitivitetsreaksjoner",
+   "osteopeni",
+   "osteoporose",
+   "rabdomyolyse",
+   "vektøkning"
+  ],
+  "lookupOnly": true,
+  "note": "Solian. Felles liste for 50 og 200 mg tabletter og 400 mg filmdrasjerte tabletter. Ingen egen frekvens per styrke.",
+  "rows": [
+   [
+    "insomni",
+    5,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "engstelse",
+    5,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "orgasmedysfunksjon",
+    5,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "forvirring",
+    5,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "bradykardi",
+    5,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "hypertensjon",
+    5,
+    "Mindre vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "angioødem",
+    6,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "urticaria",
+    6,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "fotosensitivitetsreaksjoner",
+    6,
+    "Ikke kjent",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "osteopeni",
+    6,
+    "Mindre vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "osteoporose",
+    6,
+    "Mindre vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "rabdomyolyse",
+    6,
+    "Ikke kjent",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "vektøkning",
+    6,
+    "Vanlige",
+    "Undersøkelser"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1997-03714.pdf": "2026-12-25",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1997-03715.pdf": "2026-12-24",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1998-05801.pdf": "2026-12-23"
+  }
+ },
  "9b4099e680dd274a2bc614b5b0ad080367a423c9a734876eeded0210ea159df7": {
   "lookupOnly": true,
   "note": "Bare fulvestrant som monoterapi i tabell 1. Kombinasjonsbehandling er utelatt.",
@@ -52624,6 +53082,150 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1998-01432.pdf": "2026-12-23"
   }
  },
+ "c18323ec9062e1738a35c573166af64d188e4afb35ea8323cf15048b613179ee": {
+  "lines": [
+   "trombocytopeni",
+   "hodepine",
+   "parestesi",
+   "smaksforstyrrelser",
+   "kramper",
+   "hyperkinesi",
+   "tåkesyn",
+   "tinnitus",
+   "hjerteinsuffisiens",
+   "hjertesvikt",
+   "palpitasjoner",
+   "bradykardi",
+   "hepatitt",
+   "leversvikt",
+   "svetting",
+   "kløe",
+   "urtikaria",
+   "purpura",
+   "myalgi"
+  ],
+  "lookupOnly": true,
+  "note": "Caloket 30 mg/ml. Tabellen gjelder pasienter behandlet med injeksjons- eller infusjonsvæsken. Det er ikke oppgitt separate frekvenser per administrasjonsmåte.",
+  "rows": [
+   [
+    "trombocytopeni",
+    9,
+    "Sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "hodepine",
+    9,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "parestesi",
+    9,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "smaksforstyrrelser",
+    9,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "kramper",
+    9,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hyperkinesi",
+    9,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "tåkesyn",
+    9,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "tinnitus",
+    9,
+    "Svært sjeldne",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "hjerteinsuffisiens",
+    9,
+    "Sjeldne",
+    "Hjertesykdommer"
+   ],
+   [
+    "hjertesvikt",
+    9,
+    "Sjeldne",
+    "Hjertesykdommer"
+   ],
+   [
+    "palpitasjoner",
+    9,
+    "Svært sjeldne",
+    "Hjertesykdommer"
+   ],
+   [
+    "bradykardi",
+    9,
+    "Svært sjeldne",
+    "Hjertesykdommer"
+   ],
+   [
+    "hepatitt",
+    10,
+    "Svært sjeldne",
+    "Sykdommer i lever og galleveier"
+   ],
+   [
+    "leversvikt",
+    10,
+    "Svært sjeldne",
+    "Sykdommer i lever og galleveier"
+   ],
+   [
+    "svetting",
+    10,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "kløe",
+    10,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "urtikaria",
+    10,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "purpura",
+    10,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "myalgi",
+    10,
+    "Mindre vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/19-12979.pdf": "2026-12-13"
+  }
+ },
  "c1b1be1cdbcb76fd516530758ae4b0ccc127dfcf448e554f49d90ff941dd8a90": {
   "lookupOnly": true,
   "note": "Tabell 1 gjelder forekomst på minst 2 % hos 623 pasienter med 2403 mg pirfenidon per døgn i tre fase 3-studier og observasjoner etter markedsføring.",
@@ -57586,6 +58188,153 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/16-11060.pdf": "2026-12-13"
   }
  },
+ "d1db14f34d872cccfb4d8cf3c96bdc4a3b949ebd60dc908bde632bba3d2e83c6": {
+  "lines": [
+   "anafylaksi",
+   "søvnløshet",
+   "depresjon",
+   "hodepine",
+   "parestesier",
+   "tåkesyn",
+   "synssvekkelse",
+   "konstipasjon",
+   "abdominalsmerter",
+   "flatulens",
+   "dyspepsi",
+   "diaré",
+   "kvalme",
+   "oppkast",
+   "pankreatitt",
+   "utslett",
+   "pruritus",
+   "alopesi",
+   "gynekomasti"
+  ],
+  "lookupOnly": true,
+  "note": "Simvastatin Bluefish 10–80 mg. Felles liste fra studier og bruk etter markedsføring, vurdert blant annet mot HPS og 4S. Ved forekomst høyst som ved placebo og samme sannsynlige sammenheng ved spontanrapportering brukte kilden «sjeldne».",
+  "rows": [
+   [
+    "anafylaksi",
+    13,
+    "Svært sjeldne",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "søvnløshet",
+    13,
+    "Svært sjeldne",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "depresjon",
+    13,
+    "Ikke kjent",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "hodepine",
+    13,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "parestesier",
+    13,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "tåkesyn",
+    13,
+    "Sjeldne",
+    "Øyesykdommer"
+   ],
+   [
+    "synssvekkelse",
+    13,
+    "Sjeldne",
+    "Øyesykdommer"
+   ],
+   [
+    "konstipasjon",
+    13,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "abdominalsmerter",
+    13,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "flatulens",
+    13,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "dyspepsi",
+    13,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "diaré",
+    13,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "kvalme",
+    13,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "oppkast",
+    13,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "pankreatitt",
+    13,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "utslett",
+    13,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "pruritus",
+    13,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "alopesi",
+    13,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "gynekomasti",
+    13,
+    "Svært sjeldne",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/08-5739.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/08-5740.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/08-5741.pdf": "2026-12-23",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/08-5742.pdf": "2026-12-13"
+  }
+ },
  "d29e53baaa1f36400586a2ea5cf85841d695559a09a615e85c8e0639f273fdef": {
   "lookup": {
    "lookupOnly": true,
@@ -57760,6 +58509,108 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/17-11649.pdf": "2026-12-13"
+  }
+ },
+ "d2ad57cc06263f14f52a19bf49e5a099dccb5ac655b61cb5a9cedabb66f45295": {
+  "lines": [
+   "overfølsomhet",
+   "angst",
+   "irritabilitet",
+   "agitasjon",
+   "forvirring",
+   "nervøsitet",
+   "søvnløshet",
+   "skjelving",
+   "hjerneblødning",
+   "blodtrykkskrise",
+   "kortpustethet",
+   "lungeødem",
+   "muskelsvakhet"
+  ],
+  "lookupOnly": true,
+  "note": "Fenylefrin Aguettant 100 mikrogram/ml til injeksjon eller infusjon. Listen angir «Ikke kjent». Høyt blodtrykk forekommer oftere ved høye doser.",
+  "rows": [
+   [
+    "overfølsomhet",
+    4,
+    "Ikke kjent",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "angst",
+    4,
+    "Ikke kjent",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "irritabilitet",
+    4,
+    "Ikke kjent",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "agitasjon",
+    4,
+    "Ikke kjent",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "forvirring",
+    4,
+    "Ikke kjent",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "nervøsitet",
+    4,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "søvnløshet",
+    4,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "skjelving",
+    4,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hjerneblødning",
+    4,
+    "Ikke kjent",
+    "Karsykdommer"
+   ],
+   [
+    "blodtrykkskrise",
+    4,
+    "Ikke kjent",
+    "Karsykdommer"
+   ],
+   [
+    "kortpustethet",
+    4,
+    "Ikke kjent",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "lungeødem",
+    4,
+    "Ikke kjent",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "muskelsvakhet",
+    5,
+    "Ikke kjent",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/19-12698.pdf": "2026-12-18"
   }
  },
  "d2b72bd9fff535b1efbc13dc80367d4bc7cc4cbddc453adea4250c792cfebe90": {
@@ -60068,6 +60919,151 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/17-11705.pdf": "2026-12-20"
+  }
+ },
+ "d82bd2f023e9e5074d66033f8432af06adcca00d2d9c9e4f0f4dbad35174cd16": {
+  "lines": [
+   "pyelonefritt",
+   "infeksjon",
+   "faryngitt",
+   "eosinofili",
+   "søvnløshet",
+   "hypoestesi",
+   "atrieflimmer",
+   "takykardi",
+   "diaré",
+   "kvalme",
+   "forstoppelse",
+   "oppkast",
+   "utslett",
+   "kløe",
+   "angioødem",
+   "hyperhidrose",
+   "muskelkramper",
+   "ryggsmerter",
+   "kolecystitt"
+  ],
+  "lookupOnly": true,
+  "note": "Inspra 25 og 50 mg. Tabell 2 gjelder EPHESUS og EMPHASIS-HF med samlet forekomst som ved placebo. Listen omfatter antatt behandlingsrelaterte hendelser uten tilfeller med placebo, alvorlige hendelser med signifikant høyere forekomst eller observasjoner etter markedsføring.",
+  "rows": [
+   [
+    "pyelonefritt",
+    7,
+    "Mindre vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "infeksjon",
+    7,
+    "Mindre vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "faryngitt",
+    7,
+    "Mindre vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "eosinofili",
+    7,
+    "Mindre vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "søvnløshet",
+    7,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "hypoestesi",
+    7,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "atrieflimmer",
+    7,
+    "Vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "takykardi",
+    7,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "diaré",
+    7,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "kvalme",
+    7,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "forstoppelse",
+    7,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "oppkast",
+    7,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "utslett",
+    8,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "kløe",
+    8,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "angioødem",
+    8,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "hyperhidrose",
+    8,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "muskelkramper",
+    8,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "ryggsmerter",
+    8,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "kolecystitt",
+    8,
+    "Mindre vanlige",
+    "Sykdommer i lever og galleveier"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/04-2664.pdf": "2026-12-21",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/04-2665.pdf": "2026-12-25"
   }
  },
  "d8802d6d2b12aeb21b1c5f49da6cb31d0f648c2691929111a64842c90debd113": {
@@ -62832,6 +63828,89 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/15-10630.pdf": "2026-12-20"
   }
  },
+ "dfa96a94d4ab83dc5b3f46204190aa75c55c26196eb846d3e12ef0915a890348": {
+  "lines": [
+   "gastroenteritt",
+   "laryngitt",
+   "eosinofili",
+   "smaksendringer",
+   "diaré",
+   "oppkast",
+   "forstoppelse",
+   "dyspepsi",
+   "flatulens",
+   "alopesi"
+  ],
+  "lookupOnly": true,
+  "note": "Fosrenol tyggetabletter. Felles liste for alle styrker. Mage- og tarmbivirkninger reduseres ved inntak sammen med mat og avtar generelt over tid. Frekvens, type og alvorlighetsgrad hos barn er ikke fullt ut fastslått.",
+  "rows": [
+   [
+    "gastroenteritt",
+    4,
+    "Mindre vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "laryngitt",
+    4,
+    "Mindre vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "eosinofili",
+    4,
+    "Mindre vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "smaksendringer",
+    4,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "diaré",
+    4,
+    "Svært vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "oppkast",
+    4,
+    "Svært vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "forstoppelse",
+    4,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "dyspepsi",
+    4,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "flatulens",
+    4,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "alopesi",
+    5,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/06-4022.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/06-4023.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/06-4024.pdf": "2026-12-13"
+  }
+ },
  "dfcd46ab174915cfaf2c102c5a7d7c7f3bc3bfa8ca26aa9fe55ab71563fefff6": {
   "lookup": {
    "lookupOnly": true,
@@ -63495,6 +64574,89 @@
   ],
   "urls": {
    "https://www.ema.europa.eu/no/documents/product-information/evenity-epar-product-information_no.pdf": "2026-12-26"
+  }
+ },
+ "e20a83c23f67bdd6f47c60bdf0888b27782ffa7829e36c0541a33efdc01f15a5": {
+  "lines": [
+   "gastroenteritt",
+   "laryngitt",
+   "eosinofili",
+   "smaksendringer",
+   "diaré",
+   "oppkast",
+   "forstoppelse",
+   "dyspepsi",
+   "flatulens",
+   "alopesi"
+  ],
+  "lookupOnly": true,
+  "note": "Lanthanum Viatris tyggetabletter. Felles liste for alle styrker. Mage- og tarmbivirkninger reduseres ved inntak med mat og avtar generelt over tid. Frekvens, type og alvorlighetsgrad hos barn er ikke fullt ut fastslått.",
+  "rows": [
+   [
+    "gastroenteritt",
+    4,
+    "Mindre vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "laryngitt",
+    4,
+    "Mindre vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "eosinofili",
+    4,
+    "Mindre vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "smaksendringer",
+    4,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "diaré",
+    5,
+    "Svært vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "oppkast",
+    5,
+    "Svært vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "forstoppelse",
+    5,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "dyspepsi",
+    5,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "flatulens",
+    5,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "alopesi",
+    5,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-15184.pdf": "2026-12-28",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-15185.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-15186.pdf": "2026-12-13"
   }
  },
  "e22c7f516807550f9049a66a830214b5379277323683e353529a0fa323870d48": {
@@ -65897,6 +67059,108 @@
   ],
   "urls": {
    "https://www.ema.europa.eu/no/documents/product-information/genvoya-epar-product-information_no.pdf": "2026-12-17"
+  }
+ },
+ "ea30c40908726fcd69ef2f1c3902b06da2f1d7ee0c6812bb195221bc21ac3f99": {
+  "lines": [
+   "overfølsomhet",
+   "angst",
+   "irritabilitet",
+   "agitasjon",
+   "forvirring",
+   "nervøsitet",
+   "søvnløshet",
+   "skjelving",
+   "hjerneblødning",
+   "blodtrykkskrise",
+   "kortpustethet",
+   "lungeødem",
+   "muskelsvakhet"
+  ],
+  "lookupOnly": true,
+  "note": "Fenylefrin Aguettant 50 mikrogram/ml i ferdigfylt sprøyte. Listen angir «Ikke kjent». Høyt blodtrykk forekommer oftere ved høye doser.",
+  "rows": [
+   [
+    "overfølsomhet",
+    4,
+    "Ikke kjent",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "angst",
+    4,
+    "Ikke kjent",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "irritabilitet",
+    4,
+    "Ikke kjent",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "agitasjon",
+    4,
+    "Ikke kjent",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "forvirring",
+    4,
+    "Ikke kjent",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "nervøsitet",
+    4,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "søvnløshet",
+    4,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "skjelving",
+    4,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hjerneblødning",
+    4,
+    "Ikke kjent",
+    "Karsykdommer"
+   ],
+   [
+    "blodtrykkskrise",
+    4,
+    "Ikke kjent",
+    "Karsykdommer"
+   ],
+   [
+    "kortpustethet",
+    4,
+    "Ikke kjent",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "lungeødem",
+    4,
+    "Ikke kjent",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "muskelsvakhet",
+    5,
+    "Ikke kjent",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/14-10252.pdf": "2026-12-13"
   }
  },
  "ea4dbf2da58ee9b2b2c55d0a87e8bccb28e75f651ad21e268999aa6b1410e9b4": {

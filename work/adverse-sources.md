@@ -439,3 +439,11 @@ Ved endret fil, utgått kontroll, tvetydig side eller manglende grunnlag beholde
 - Hydroxyzine Bluefish og Cetimax viser her anslåtte frekvenser fra erfaring etter markedsføring. De separate placebosammenligningene inngår ikke i disse kategoriene. For Varenicline Orion gjelder tabellen høyere forekomst enn med placebo.
 - For Myfortic 180 og 360 mg er tabell 1 kontrollert mot hver sin original, med kombinasjonsbehandling, døgndose og behandlingstid i merknaden. For Rivastor vises studiegrunnlaget for depotplaster og opplysning om overvåking etter markedsføring.
 - Uavklarte overganger fra kombinasjon til enkeltstoff, fra et enkeltpreparat til en hel klasse eller mellom formuleringer er holdt utenfor.
+
+## Kontroll av frekvenslister og produktgrenser · 29.12.2026
+
+160 nye koblinger i 12 utgaver på 24 adresser. Opplysningene vises kun i «Alle SPC-er». Utprøvingsvarselet og pasientoppslagene er uendret.
+
+- For Inspra er utvalget i tabell 2 skilt fra den samlede forekomsten mot placebo. Simvastatin Bluefish har egne klassifiseringsvilkår i studiene. Leponex har estimater i tabell 6.
+- Fenylefrin Unimedic og de to utgavene av Fenylefrin Aguettant har eksplisitt «Ikke kjent» på de viste linjene. Hver utgave har egne kildehenvisninger. To uavklarte skrivemåter holdes utenfor.
+- Diklofenaklister som også omfatter andre formuleringer, og opplysninger fra enkeltstoffer etter en kombinasjonstabell, gir ingen nye treff.
