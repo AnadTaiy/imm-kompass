@@ -309,3 +309,12 @@ Ved endret fil, utgått kontroll, tvetydig side eller manglende grunnlag beholde
 - Odomzo gjelder bare kolonnen for 200 mg og alle grader. Studiearmen med 800 mg gir ingen egen kategori. For Artiss er grunnlaget for kjent frekvens den kontrollerte studien med 138 pasienter.
 - Begge styrkene av Meriofert Set har samme tabell for kvinner i de kliniske utprøvingene. Berinert har også en felles tabell. De to PDF-ene for Cefuroxim MIP er kontrollert hver for seg.
 - Ord i en frase gir ingen frekvens hver for seg. Tall, beskrivelser av andre doser og bivirkninger knyttet bare til en prosedyre er ikke brukt til å fastsette frekvens.
+
+## Gjennomgangen av studier, deltabeller og egne rapporteringsgrunnlag · 29.12.2026
+
+132 nye koblinger fra 37 dokumenter på 42 adresser, deriblant 30 hele fraser og 15 uttrykk der kilden angir «Ikke kjent». Kun egne treff i «Alle SPC-er». Produkt, dokumentutgave, ordlyd, kategori, organklasse og side er kontrollert mot preparatomtalen. Ingen endring i pasientoppslag eller kliniske regler.
+
+- For Kanuma gjelder abdominal distensjon bare tabell 2 med 106 barn og voksne. Spedbarn har en annen tabell. For IXIARO vises bare oppføringer fra voksenlisten.
+- Irinotecan Accord viser her feber ved monoterapi i det oppgitte regimet. For Bortezomib Viatris er det kombinasjonsregimet i tabell 8 ved mantelcellelymfom som er kontrollert. For Bortezomib STADA og Reddy gjelder tabell 7, som også omfatter meldinger etter markedsføring uavhengig av indikasjon.
+- For Cuvitru er aseptisk meningitt angitt i tabell 2 for preparatet, før omtalen av et annet immunglobulin. Atarax oppgir hepatitt under sykdommer i lever og galleveier.
+- Kun uttrykk som er komplette i kilden kan gi treff på kategori. Et sideskift midt i et uttrykk, en usikker fotnote eller en uavklart kobling gir ingen ny kategori.
