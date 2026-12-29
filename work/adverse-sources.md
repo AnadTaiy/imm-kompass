@@ -471,3 +471,11 @@ Ved endret fil, utgått kontroll, tvetydig side eller manglende grunnlag beholde
 - Organklasse, frekvens og reaksjon er bekreftet i tre separate felt på samme linje. Punkt 4.8 og neste rad er kontrollert for hver oppføring. Ingen ny pasientkobling.
 - Bare Aitmyte 300 RI har fått frekvenser fra gruppen med 1 583 deltakere. De er holdt utenfor startpakningen og 100 RI. For Alutard SQ Timotei gjelder tilleggene kun den separate tabellen fra erfaring etter markedsføring.
 - Mysimba gjelder fast kombinasjon i tabell 1. Enkeltstoffene i tabell 2 er utelatt. For pentamidin beholdes skillet mellom parenteral bruk og inhalasjon.
+
+## Kontroll av avsnittsgrenser og MT-nummer · 29.12.2026
+
+79 nye koblinger i 39 utgaver på 61 adresser. Opplysningene vises kun i «Alle SPC-er». Utprøvingsvarselet og pasientoppslagene er uendret.
+
+- Hvert nytt uttrykk er kontrollert innenfor punkt 4.8. Ord som også forekommer i et annet avsnitt på samme sidesett er skilt ved hjelp av ordets plassering. Uklare eller flere forekomster i punkt 4.8 er utelatt.
+- For Calcium-Sandoz, Taloxa og Mometason Glenmark er nummeret i punkt 8 kontrollert med to tekstlesere. Kategori og organklasse er kontrollert mot den trykte raden i punkt 4.8.
+- Taptiqom gjelder kombinasjonen i endosebeholder. Opplysninger fra enkeltstoffer og andre formuleringer er holdt utenfor. For Atarax er den separate omtalen av cetirizin utelatt.

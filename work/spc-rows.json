@@ -1989,7 +1989,9 @@
    "munntørrhet",
    "hudreaksjoner",
    "urinretensjon",
-   "urininkontinens"
+   "urininkontinens",
+   "agitasjon",
+   "tåkesyn"
   ],
   "lookupOnly": true,
   "note": "Leponex 25 og 100 mg. Tabell 6 gjelder hendelser under behandling. Frekvensene er estimater ut fra spontanrapporter og rapporter fra kliniske studier.",
@@ -2053,6 +2055,18 @@
     18,
     "Vanlige",
     "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "agitasjon",
+    17,
+    "Sjeldne",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "tåkesyn",
+    17,
+    "Vanlige",
+    "Øyesykdommer"
    ]
   ],
   "urls": {
@@ -3982,7 +3996,10 @@
    "vannlatingsforstyrrelser",
    "urinretensjon",
    "vektøkning",
-   "blodtrykksøkning"
+   "blodtrykksøkning",
+   "rastløshet",
+   "tåkesyn",
+   "mydriasis"
   ],
   "lookupOnly": true,
   "note": "Anafranil 10 og 25 mg. Tabell 1 bygger på kliniske studier og rapporter etter markedsføring. Det kan være vanskelig å skille uønskede effekter fra sykdomssymptomer.",
@@ -4040,6 +4057,24 @@
     10,
     "Mindre vanlige",
     "Undersøkelser"
+   ],
+   [
+    "rastløshet",
+    9,
+    "Svært vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "tåkesyn",
+    9,
+    "Svært vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "mydriasis",
+    9,
+    "Vanlige",
+    "Øyesykdommer"
    ]
   ],
   "urls": {
@@ -4055,7 +4090,8 @@
    "hepatitt",
    "gulsott",
    "artralgi",
-   "myalgi"
+   "myalgi",
+   "hodepine"
   ],
   "lookupOnly": true,
   "note": "Neotigason 10 og 25 mg. Felles liste fra kliniske studier og rapporter etter markedsføring med acitretin. Barn omtales separat.",
@@ -4101,6 +4137,12 @@
     9,
     "Vanlige",
     "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "hodepine",
+    8,
+    "Vanlige",
+    "Nevrologiske sykdommer"
    ]
   ],
   "urls": {
@@ -9694,7 +9736,8 @@
    "hematuri",
    "proteinuri",
    "hypofosfatemi",
-   "hypokalemi"
+   "hypokalemi",
+   "hypomagnesemi"
   ],
   "lookupOnly": true,
   "note": "Zoledronic Acid Oresund Pharma. Tabell 2 bygger på kliniske studier og rapporter etter markedsføring, hovedsakelig ved kronisk behandling med 4 mg zoledronsyre.",
@@ -9821,6 +9864,12 @@
    ],
    [
     "hypokalemi",
+    8,
+    "Mindre vanlige",
+    "Undersøkelser"
+   ],
+   [
+    "hypomagnesemi",
     8,
     "Mindre vanlige",
     "Undersøkelser"
@@ -12431,6 +12480,31 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-13882.pdf": "2026-12-13"
   }
  },
+ "2d827b9a116b7f2200ea9cfbdad6a2b2184a5b6ddfad83bd6e46f855d88b3e24": {
+  "lines": [
+   "infeksjon",
+   "furunkel"
+  ],
+  "lookupOnly": true,
+  "note": "Mometason Glenmark 1 mg/g krem. Tabell 1 oppgir «Ikke kjent» for infeksjon og furunkel. Follikulitt har en egen rad.",
+  "rows": [
+   [
+    "infeksjon",
+    3,
+    "Ikke kjent",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "furunkel",
+    3,
+    "Ikke kjent",
+    "Infeksiøse og parasittære sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/09-6644.pdf": "2026-12-13"
+  }
+ },
  "2e2a53e39beefed3f84c81924b7d625b4ef256589180ecab0dc02fdcd511bb72": {
   "lines": [
    "angioødem",
@@ -13671,7 +13745,15 @@
    "bronkospasme",
    "pruritus",
    "urtikaria",
-   "dermatitt"
+   "dermatitt",
+   "takykardi",
+   "kvalme",
+   "oppkast",
+   "pyreksi",
+   "tremor",
+   "forvirring",
+   "hallusinasjoner",
+   "urinretensjon"
   ],
   "lookupOnly": true,
   "note": "Atarax 25 mg. Felles liste med 10 mg. Den separate omtalen av reaksjoner sett med cetirizin er holdt utenfor.",
@@ -13801,6 +13883,54 @@
     5,
     "Sjeldne",
     "Hud- og underhudssykdommer"
+   ],
+   [
+    "takykardi",
+    5,
+    "Sjeldne",
+    "Hjertesykdommer"
+   ],
+   [
+    "kvalme",
+    5,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "oppkast",
+    5,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "pyreksi",
+    5,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "tremor",
+    5,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "forvirring",
+    5,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "hallusinasjoner",
+    5,
+    "Sjeldne",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "urinretensjon",
+    5,
+    "Sjeldne",
+    "Sykdommer i nyre og urinveier"
    ]
   ],
   "urls": {
@@ -17991,7 +18121,8 @@
    "miose",
    "takykardi",
    "hypertensjon",
-   "blekhet"
+   "blekhet",
+   "hypotensjon"
   ],
   "lookupOnly": true,
   "note": "Sufenta og Sufenta Forte. Tabell 1 fra studier og bruk etter markedsføring. I studiene fikk 78 personer intravenøs anestesi ved større kirurgi og 572 epidural behandling etter operasjon eller ved fødsel. Ingen separat frekvens per administrasjonsvei.",
@@ -18046,6 +18177,12 @@
    ],
    [
     "blekhet",
+    8,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "hypotensjon",
     8,
     "Vanlige",
     "Karsykdommer"
@@ -19564,7 +19701,11 @@
    "diaré",
    "forstoppelse",
    "hudutslett",
-   "dyspné"
+   "dyspné",
+   "hodepine",
+   "takykardi",
+   "munntørrhet",
+   "kvalme"
   ],
   "lookupOnly": true,
   "note": "Clemastine Macure 1 mg/ml injeksjonsvæske. Frekvenslisten skiller ut enkelte reaksjoner spesielt hos barn. Disse radene er utelatt her.",
@@ -19634,6 +19775,30 @@
     3,
     "Mindre vanlige",
     "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "hodepine",
+    3,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "takykardi",
+    3,
+    "Svært sjeldne",
+    "Hjertesykdommer"
+   ],
+   [
+    "munntørrhet",
+    3,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "kvalme",
+    3,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
    ]
   ],
   "urls": {
@@ -20501,7 +20666,8 @@
    "anoreksi",
    "munntørrhet",
    "urininkontinens",
-   "urinretensjon"
+   "urinretensjon",
+   "tåkesyn"
   ],
   "lookupOnly": true,
   "note": "Clozapin Hexal 25 og 100 mg. Tabell 6 viser estimert frekvens under behandling ut fra spontanrapporter og rapporter fra kliniske studier.",
@@ -20559,6 +20725,12 @@
     17,
     "Vanlige",
     "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "tåkesyn",
+    16,
+    "Vanlige",
+    "Øyesykdommer"
    ]
   ],
   "urls": {
@@ -20750,7 +20922,9 @@
    "nokturi",
    "glykosuri",
    "polyuri",
-   "menoragi"
+   "menoragi",
+   "somnolens",
+   "svimmelhet"
   ],
   "lookupOnly": true,
   "note": "Varenicline Orion. Felles tabell for reaksjoner som forekom hyppigere enn med placebo. Røykeavvenning kan i seg selv gi symptomer. Ingen separat frekvens per styrke.",
@@ -20922,6 +21096,18 @@
     7,
     "Mindre vanlige",
     "Lidelser i kjønnsorganer og brystsykdommer"
+   ],
+   [
+    "somnolens",
+    6,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "svimmelhet",
+    6,
+    "Vanlige",
+    "Nevrologiske sykdommer"
    ]
   ],
   "urls": {
@@ -23527,7 +23713,9 @@
    "aspirasjonspneumoni",
    "pankreatitt",
    "priapisme",
-   "utmattelse"
+   "utmattelse",
+   "tåkesyn",
+   "diplopi"
   ],
   "lookupOnly": true,
   "note": "Kliniske studier og bruk etter markedsføring av aripiprazol. Spontanrapporter angis som «Ikke kjent». Ungdom omtales også separat.",
@@ -23621,6 +23809,18 @@
     9,
     "Vanlige",
     "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "tåkesyn",
+    9,
+    "Vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "diplopi",
+    9,
+    "Mindre vanlige",
+    "Øyesykdommer"
    ]
   ],
   "urls": {
@@ -24595,7 +24795,8 @@
    "pollakiuri",
    "tørst",
    "pyreksi",
-   "vektøkning"
+   "vektøkning",
+   "svimmelhet"
   ],
   "lookupOnly": true,
   "note": "Femar 2,5 mg. Tabell 1 gjelder kliniske studier og erfaring etter markedsføring. Rader med fotnote om behandling av metastaser er utelatt her.",
@@ -24701,6 +24902,12 @@
     5,
     "Vanlige",
     "Undersøkelser"
+   ],
+   [
+    "svimmelhet",
+    5,
+    "Vanlige",
+    "Nevrologiske sykdommer"
    ]
   ],
   "urls": {
@@ -25499,7 +25706,8 @@
    "konstipasjon",
    "pankreatitt",
    "glositt",
-   "stomatitt"
+   "stomatitt",
+   "ledningsforstyrrelser"
   ],
   "lookupOnly": true,
   "note": "Carbamazepine Essential Pharma stikkpiller. Felles tabell 1 fra kliniske studier for 125 og 250 mg. Spontanrapporter og funn i litteraturen behandles separat.",
@@ -25539,6 +25747,12 @@
     12,
     "Svært sjeldne",
     "Gastrointestinale sykdommer"
+   ],
+   [
+    "ledningsforstyrrelser",
+    12,
+    "Sjeldne",
+    "Hjertesykdommer"
    ]
   ],
   "urls": {
@@ -29464,12 +29678,45 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/13-9653.pdf": "2026-12-13"
   }
  },
+ "66009979233e9af4df345920e46156b0ea04785593b2a72a7f4a2f43a2a76f7e": {
+  "lines": [
+   "flatulens",
+   "diarre",
+   "magesmerter"
+  ],
+  "lookupOnly": true,
+  "note": "Calcium-Sandoz 500 mg brusetabletter. Frekvensene står i listen etter organklasse. Kildens stavemåte «diarre» er beholdt.",
+  "rows": [
+   [
+    "flatulens",
+    3,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "diarre",
+    3,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "magesmerter",
+    3,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-04875.pdf": "2026-12-26"
+  }
+ },
  "6688b86a29366414eebb0776b403a61b657bd5a4bae566cd277601c20c50a713": {
   "lookup": {
    "lines": [
     "abdominalsmerter",
     "utslett",
-    "pruritus"
+    "pruritus",
+    "kvalme"
    ],
    "lookupOnly": true,
    "note": "Tabell 1 gjelder kliniske forsøk og bivirkningsovervåking etter markedsføring.",
@@ -29491,6 +29738,12 @@
      5,
      "Mindre vanlige",
      "Hud- og underhudssykdommer"
+    ],
+    [
+     "kvalme",
+     5,
+     "Mindre vanlige",
+     "Gastrointestinale sykdommer"
     ]
    ],
    "urls": {
@@ -31010,7 +31263,9 @@
    "somnolens",
    "pyreksi",
    "insomni",
-   "hepatitt"
+   "hepatitt",
+   "hodepine",
+   "smerter"
   ],
   "lookupOnly": true,
   "note": "Strefen munnspray med honning- og sitronsmak. Listen gjelder reseptfri korttidsbruk av flurbiprofen. Generell omtale av overfølsomhet ved NSAID-bruk er holdt utenfor.",
@@ -31038,10 +31293,40 @@
     7,
     "Ikke kjent",
     "Sykdommer i lever og galleveier"
+   ],
+   [
+    "hodepine",
+    6,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "smerter",
+    6,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
    ]
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/18-12411.pdf": "2026-12-13"
+  }
+ },
+ "6c5c6571d584b113c83a79dc7d47560bbc2f7cde8a1a718274b58c89eb4b1f67": {
+  "lines": [
+   "hodepine"
+  ],
+  "lookupOnly": true,
+  "note": "Taptiqom i endosebeholder. Gjelder kombinasjonen av tafluprost og timolol i kliniske studier. Tilleggslisten for enkeltstoffene er utelatt.",
+  "rows": [
+   [
+    "hodepine",
+    6,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/13-9628.pdf": "2026-12-13"
   }
  },
  "6ccf506c780565729e6dfbfcc60ada8f07b4a5500448fcaa9df3f35e4dd1b085": {
@@ -33165,7 +33450,8 @@
    "hypersensitivitetsreaksjoner",
    "dehydrering",
    "uvelhet",
-   "kvalme"
+   "kvalme",
+   "diaré"
   ],
   "lookupOnly": true,
   "note": "Dulcolax 5 mg enterotabletter. Egen frekvensliste for denne preparatomtalen. «Ikke kjent» brukes bare der listen angir det.",
@@ -33196,6 +33482,12 @@
    ],
    [
     "kvalme",
+    3,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "diaré",
     3,
     "Vanlige",
     "Gastrointestinale sykdommer"
@@ -34209,7 +34501,9 @@
    "arytmi",
    "myokardiskemi",
    "hjerneblødning",
-   "muskelsvakhet"
+   "muskelsvakhet",
+   "hodepine",
+   "refleksbradykardi"
   ],
   "lookupOnly": true,
   "note": "Fenylefrin Unimedic. Felles liste for injeksjonsvæske 0,05 og 0,1 mg/ml. «Ikke kjent» er oppgitt i selve listen. Hypertensjon forekommer oftere ved høye doser.",
@@ -34297,6 +34591,18 @@
     5,
     "Ikke kjent",
     "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "hodepine",
+    4,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "refleksbradykardi",
+    4,
+    "Ikke kjent",
+    "Hjertesykdommer"
    ]
   ],
   "urls": {
@@ -35527,7 +35833,10 @@
    "frykt",
    "tremor",
    "hypersalivasjon",
-   "palpitasjoner"
+   "palpitasjoner",
+   "hypertensjon",
+   "takykardi",
+   "hypokalemi"
   ],
   "lookupOnly": true,
   "note": "Efedrin Aguettant 3 mg/ml. Gjelder frekvenslisten for injeksjonsvæske i ferdigfylt sprøyte.",
@@ -35555,6 +35864,24 @@
     4,
     "Vanlige",
     "Hjertesykdommer"
+   ],
+   [
+    "hypertensjon",
+    4,
+    "Vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "takykardi",
+    4,
+    "Vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "hypokalemi",
+    4,
+    "Ikke kjent",
+    "Undersøkelser"
    ]
   ],
   "urls": {
@@ -36518,7 +36845,9 @@
    "hypogonadisme",
    "amenoré",
    "asteni",
-   "fatigue"
+   "fatigue",
+   "søvnighet",
+   "miose"
   ],
   "lookupOnly": true,
   "note": "Oxycodone Hameln. Felles liste for injeksjon og infusjon med 10 og 50 mg/ml. Grunnlaget er kliniske studier og spontanrapportering. Kilden gir ingen separat frekvens per styrke.",
@@ -36762,6 +37091,18 @@
     10,
     "Vanlige",
     "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "søvnighet",
+    9,
+    "Svært vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "miose",
+    9,
+    "Mindre vanlige",
+    "Øyesykdommer"
    ]
   ],
   "urls": {
@@ -37256,7 +37597,8 @@
    "konstipasjon",
    "pankreatitt",
    "glositt",
-   "stomatitt"
+   "stomatitt",
+   "ledningsforstyrrelser"
   ],
   "lookupOnly": true,
   "note": "Carbamazepine Essential Pharma stikkpiller. Felles tabell 1 fra kliniske studier for 125 og 250 mg. Spontanrapporter og funn i litteraturen behandles separat.",
@@ -37296,6 +37638,12 @@
     12,
     "Svært sjeldne",
     "Gastrointestinale sykdommer"
+   ],
+   [
+    "ledningsforstyrrelser",
+    12,
+    "Sjeldne",
+    "Hjertesykdommer"
    ]
   ],
   "urls": {
@@ -38892,7 +39240,8 @@
    "hyperhidrose",
    "muskelkramper",
    "ryggsmerter",
-   "kolecystitt"
+   "kolecystitt",
+   "svimmelhet"
   ],
   "lookupOnly": true,
   "note": "Eplerenon Krka. Tabell 2 gjelder EPHESUS og EMPHASIS-HF. Samlet forekomst var lik placebo. Kilden oppgir antatt behandlingsrelaterte hendelser uten tilfeller med placebo, alvorlige hendelser med signifikant høyere forekomst eller observasjoner etter markedsføring.",
@@ -39034,6 +39383,12 @@
     7,
     "Mindre vanlige",
     "Sykdommer i lever og galleveier"
+   ],
+   [
+    "svimmelhet",
+    7,
+    "Vanlige",
+    "Nevrologiske sykdommer"
    ]
   ],
   "urls": {
@@ -40099,6 +40454,59 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/09-6704.pdf": "2026-12-20"
   }
  },
+ "85b3af2bc3e4f9808c33eb188f981bb5974b334aef7c04c934c16f156cab7d08": {
+  "lines": [
+   "leukopeni",
+   "trombocytopeni",
+   "depresjon",
+   "stupor",
+   "angst",
+   "hypofosfatemi"
+  ],
+  "lookupOnly": true,
+  "note": "Taloxa 600 mg. Frekvensene gjelder den felles tabellen. Opplysningene om monoterapi og den særskilte omtalen av barn er holdt utenfor.",
+  "rows": [
+   [
+    "leukopeni",
+    6,
+    "Sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "trombocytopeni",
+    6,
+    "Sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "depresjon",
+    7,
+    "Sjeldne",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "stupor",
+    7,
+    "Sjeldne",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "angst",
+    7,
+    "Sjeldne",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "hypofosfatemi",
+    7,
+    "Sjeldne",
+    "Endokrine sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-08224.pdf": "2026-12-28"
+  }
+ },
  "85d170f16f83111716e0ecdc9c7f9ffdc056e74a0ad31360a649997a24d385ae": {
   "lookupOnly": true,
   "note": "Tabell 2 for bosutinib gitt alene til 1 372 pasienter med leukemi. Flere sykdomsfaser, doser og tidligere behandlinger er samlet.",
@@ -40286,7 +40694,14 @@
    "bronkospasme",
    "pruritus",
    "urtikaria",
-   "dermatitt"
+   "dermatitt",
+   "takykardi",
+   "kvalme",
+   "oppkast",
+   "pyreksi",
+   "tremor",
+   "forvirring",
+   "hallusinasjoner"
   ],
   "lookupOnly": true,
   "note": "Atarax 10 mg. Felles liste med 25 mg. Den separate omtalen av reaksjoner sett med cetirizin er holdt utenfor.",
@@ -40422,6 +40837,48 @@
     5,
     "Sjeldne",
     "Hud- og underhudssykdommer"
+   ],
+   [
+    "takykardi",
+    5,
+    "Sjeldne",
+    "Hjertesykdommer"
+   ],
+   [
+    "kvalme",
+    5,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "oppkast",
+    5,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "pyreksi",
+    5,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "tremor",
+    5,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "forvirring",
+    5,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "hallusinasjoner",
+    5,
+    "Sjeldne",
+    "Psykiatriske lidelser"
    ]
   ],
   "urls": {
@@ -46183,7 +46640,9 @@
    "osteopeni",
    "osteoporose",
    "rabdomyolyse",
-   "vektøkning"
+   "vektøkning",
+   "agitasjon",
+   "hypotensjon"
   ],
   "lookupOnly": true,
   "note": "Solian. Felles liste for 50 og 200 mg tabletter og 400 mg filmdrasjerte tabletter. Ingen egen frekvens per styrke.",
@@ -46265,6 +46724,18 @@
     6,
     "Vanlige",
     "Undersøkelser"
+   ],
+   [
+    "agitasjon",
+    5,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "hypotensjon",
+    5,
+    "Vanlige",
+    "Karsykdommer"
    ]
   ],
   "urls": {
@@ -46311,7 +46782,8 @@
    "palpitasjoner",
    "arytmier",
    "hypotensjon",
-   "urinretensjon"
+   "urinretensjon",
+   "hypertensjon"
   ],
   "lookupOnly": true,
   "note": "Marzine 50 mg. Frekvensen «Ikke kjent» står i hver av disse radene i preparatomtalen.",
@@ -46357,6 +46829,12 @@
     3,
     "Ikke kjent",
     "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "hypertensjon",
+    3,
+    "Ikke kjent",
+    "Karsykdommer"
    ]
   ],
   "urls": {
@@ -50688,7 +51166,8 @@
    "hypotensjon",
    "mageknip",
    "eksantem",
-   "urtikaria"
+   "urtikaria",
+   "brekninger"
   ],
   "lookupOnly": true,
   "note": "Abboticin granulat til mikstur 40 og 100 mg/ml. Felles liste. Kilden omtaler magesmerter, kvalme og diaré særlig ved høye doser. Den samlede prosentopplysningen er ikke en frekvens for hvert symptom.",
@@ -50722,6 +51201,12 @@
     7,
     "Mindre vanlige",
     "Hud- og underhudssykdommer"
+   ],
+   [
+    "brekninger",
+    6,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
    ]
   ],
   "urls": {
@@ -52921,7 +53406,8 @@
  "b51b742c180dc146b97598195272e1d67edcf8fb2ea94bb3c7ce10f44e6be434": {
   "lines": [
    "uvelhet",
-   "kvalme"
+   "kvalme",
+   "diaré"
   ],
   "lookupOnly": true,
   "note": "Dulcolax 10 mg stikkpiller. Frekvenslisten i preparatomtalen for stikkpiller.",
@@ -52934,6 +53420,12 @@
    ],
    [
     "kvalme",
+    3,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "diaré",
     3,
     "Vanlige",
     "Gastrointestinale sykdommer"
@@ -56135,7 +56627,8 @@
    "kløe",
    "urtikaria",
    "purpura",
-   "myalgi"
+   "myalgi",
+   "døsighet"
   ],
   "lookupOnly": true,
   "note": "Caloket 30 mg/ml. Tabellen gjelder pasienter behandlet med injeksjons- eller infusjonsvæsken. Det er ikke oppgitt separate frekvenser per administrasjonsmåte.",
@@ -56253,6 +56746,12 @@
     10,
     "Mindre vanlige",
     "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "døsighet",
+    9,
+    "Vanlige",
+    "Psykiatriske lidelser"
    ]
   ],
   "urls": {
@@ -57935,7 +58434,8 @@
  "c45675ee7b2d5c0b96f6a8aa41ee99e93e9d2e2d596e40b893eb576b0eb6c19b": {
   "lines": [
    "follikulitt",
-   "hypersensitivitetsreaksjoner"
+   "hypersensitivitetsreaksjoner",
+   "hudirritasjon"
   ],
   "lookupOnly": true,
   "note": "Calcipotriol Sandoz 50 mikrogram/g salve. Frekvensen står i listen etter organklasse. Risikoen for systemiske reaksjoner øker hvis anbefalt totaldose overskrides.",
@@ -57951,6 +58451,12 @@
     4,
     "Mindre vanlige",
     "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "hudirritasjon",
+    4,
+    "Svært vanlige",
+    "Hud- og underhudssykdommer"
    ]
   ],
   "urls": {
@@ -58795,7 +59301,10 @@
    "vertigo",
    "miose",
    "svette",
-   "ansiktsrødme"
+   "ansiktsrødme",
+   "eufori",
+   "sedasjon",
+   "hypotensjon"
   ],
   "lookupOnly": true,
   "note": "Metadon dne mikstur. Felles liste for 1, 2 og 5 mg/ml. Kilden presiserer at bivirkningene ses oftere hos personer uten opioidtoleranse.",
@@ -58826,6 +59335,24 @@
    ],
    [
     "ansiktsrødme",
+    8,
+    "Mindre vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "eufori",
+    8,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "sedasjon",
+    8,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hypotensjon",
     8,
     "Mindre vanlige",
     "Karsykdommer"
@@ -60271,7 +60798,8 @@
    "takykardi",
    "hypertensjon",
    "blekhet",
-   "kløe"
+   "kløe",
+   "hypotensjon"
   ],
   "lookupOnly": true,
   "note": "Sufentanil hameln. Tabellen omfatter kliniske studier og erfaring etter markedsføring. I seks studier fikk 78 personer intravenøs og 572 epidural behandling. Ingen egen kategori for hver administrasjonsvei eller for barn.",
@@ -60335,6 +60863,12 @@
     9,
     "Svært vanlige",
     "Hud- og underhudssykdommer"
+   ],
+   [
+    "hypotensjon",
+    9,
+    "Vanlige",
+    "Karsykdommer"
    ]
   ],
   "urls": {
@@ -61450,7 +61984,8 @@
    "utslett",
    "pruritus",
    "alopesi",
-   "gynekomasti"
+   "gynekomasti",
+   "svimmelhet"
   ],
   "lookupOnly": true,
   "note": "Simvastatin Bluefish 10–80 mg. Felles liste fra studier og bruk etter markedsføring, vurdert blant annet mot HPS og 4S. Ved forekomst høyst som ved placebo og samme sannsynlige sammenheng ved spontanrapportering brukte kilden «sjeldne».",
@@ -61568,6 +62103,12 @@
     13,
     "Svært sjeldne",
     "Lidelser i kjønnsorganer og brystsykdommer"
+   ],
+   [
+    "svimmelhet",
+    13,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
    ]
   ],
   "urls": {
@@ -61767,7 +62308,8 @@
    "blodtrykkskrise",
    "kortpustethet",
    "lungeødem",
-   "muskelsvakhet"
+   "muskelsvakhet",
+   "hodeverk"
   ],
   "lookupOnly": true,
   "note": "Fenylefrin Aguettant 100 mikrogram/ml til injeksjon eller infusjon. Listen angir «Ikke kjent». Høyt blodtrykk forekommer oftere ved høye doser.",
@@ -61849,6 +62391,12 @@
     5,
     "Ikke kjent",
     "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "hodeverk",
+    4,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
    ]
   ],
   "urls": {
@@ -63660,7 +64208,8 @@
    "hodepine",
    "svimmelhet",
    "akne",
-   "polyuri"
+   "polyuri",
+   "forvirring"
   ],
   "lookupOnly": true,
   "note": "Carblit 300 mg. Bivirkninger er vanligvis knyttet til litiumkonsentrasjon i serum og er mindre vanlige ved plasmakonsentrasjon under 1,0 mmol/l. Tabellen gir ingen egen frekvens per konsentrasjon.",
@@ -63694,6 +64243,12 @@
     7,
     "Vanlige",
     "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "forvirring",
+    7,
+    "Vanlige",
+    "Psykiatriske lidelser"
    ]
   ],
   "urls": {
@@ -64541,7 +65096,11 @@
    "urtikaria",
    "dysuri",
    "enurese",
-   "vektøkning"
+   "vektøkning",
+   "forvirring",
+   "tremor",
+   "takykardi",
+   "pruritus"
   ],
   "lookupOnly": true,
   "note": "Cetimax 10 mg. Estimerte frekvenser fra erfaring etter markedsføring. Kilden viser kliniske studier separat.",
@@ -64689,6 +65248,30 @@
     5,
     "Sjeldne",
     "Undersøkelser"
+   ],
+   [
+    "forvirring",
+    5,
+    "Sjeldne",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "tremor",
+    5,
+    "Svært sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "takykardi",
+    5,
+    "Sjeldne",
+    "Hjertesykdommer"
+   ],
+   [
+    "pruritus",
+    5,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
    ]
   ],
   "urls": {
@@ -66375,7 +66958,8 @@
    "munntørrhet",
    "tørste",
    "hepatitt",
-   "gulsott"
+   "gulsott",
+   "hodepine"
   ],
   "lookupOnly": true,
   "note": "Acitretin Orifarm 10 og 25 mg. Felles liste over rapporterte bivirkninger ved behandling med acitretin. Barn omtales separat.",
@@ -66409,6 +66993,12 @@
     8,
     "Svært sjeldne",
     "Sykdommer i lever og galleveier"
+   ],
+   [
+    "hodepine",
+    8,
+    "Vanlige",
+    "Nevrologiske sykdommer"
    ]
   ],
   "urls": {
@@ -70645,7 +71235,8 @@
    "blodtrykkskrise",
    "kortpustethet",
    "lungeødem",
-   "muskelsvakhet"
+   "muskelsvakhet",
+   "hodeverk"
   ],
   "lookupOnly": true,
   "note": "Fenylefrin Aguettant 50 mikrogram/ml i ferdigfylt sprøyte. Listen angir «Ikke kjent». Høyt blodtrykk forekommer oftere ved høye doser.",
@@ -70727,6 +71318,12 @@
     5,
     "Ikke kjent",
     "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "hodeverk",
+    4,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
    ]
   ],
   "urls": {
