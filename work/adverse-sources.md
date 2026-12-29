@@ -487,3 +487,11 @@ Ved endret fil, utgått kontroll, tvetydig side eller manglende grunnlag beholde
 - Listen fortsetter etter et trykt komma i samme kolonne på samme side. Kategorien, organklassen og neste rad er kontrollert sammen med begge tekstlinjene. Både synlig skrift og ordrekkefølge må stemme.
 - For Mysildecard og Granpidam gjelder tabell 1 for voksne. Hver av de to utgavene er kontrollert separat. Det er ikke overført ordlyd fra den ene til den andre.
 - For Sinalfa gjelder frekvenslisten før avsnittet om hendelser uten klar sammenheng med terazosin. For Ethosuximide Orifarm er stjernemerkede reaksjoner utelatt.
+
+## Kontroll av tegn ved linjeskift · 29.12.2026
+
+53 nye koblinger i 7 utgaver på 10 adresser. Opplysningene vises kun i «Alle SPC-er». Utprøvingsvarselet og pasientoppslagene er uendret.
+
+- Bokstaver i raden over kan gå inn i kanten av et tekstutsnitt. For hvert nytt uttrykk er hele ordlyden kontrollert på nytt i begge tekstlagene og visuelt med to gjengivelsesmotorer. Ekstra bokstaver må være gjenfunnet med riktig posisjon på raden over.
+- Telmisartan Actavis har en felles tabell for flere styrker og studiegrunnlag. Dukoral skiller kliniske forsøk fra etterfølgende rapportering. IXIARO gjelder bare delen om voksne og eldre voksne.
+- Pazenir er utelatt der kolonnen for behandlingsgruppe mangler egen overskrift på siden. Ingen ny pasientkobling.

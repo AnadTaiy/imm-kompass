@@ -16852,6 +16852,101 @@
    "https://www.ema.europa.eu/no/documents/product-information/vabysmo-epar-product-information_no.pdf": "2026-12-23"
   }
  },
+ "3baa908dba8dcd52f8bdce421e8c00737057c3df2370bf97376056c941bbcf08": {
+  "lines": [
+   "anemi",
+   "synkope",
+   "vertigo",
+   "dyspné",
+   "hoste",
+   "magesmerter",
+   "diaré",
+   "dyspepsi",
+   "flatulens",
+   "oppkast",
+   "pruritus",
+   "utslett"
+  ],
+  "lookupOnly": true,
+  "note": "Telmisartan Actavis 20, 40 og 80 mg. Felles tabell fra hypertensjonsstudier og bruk etter markedsføring. Omfatter også alvorlige bivirkninger og bivirkninger som førte til behandlingsstans i tre langtidsstudier med 21 642 pasienter behandlet for å redusere kardiovaskulær sykelighet og dødelighet i opptil seks år. Ingen separat frekvens per indikasjon eller styrke.",
+  "rows": [
+   [
+    "anemi",
+    8,
+    "Mindre vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "synkope",
+    8,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "vertigo",
+    8,
+    "Mindre vanlige",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "dyspné",
+    9,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "hoste",
+    9,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "magesmerter",
+    9,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "diaré",
+    9,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "dyspepsi",
+    9,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "flatulens",
+    9,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "oppkast",
+    9,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "pruritus",
+    9,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "utslett",
+    9,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/telmisartan-actavis-epar-product-information_no.pdf": "2026-12-22"
+  }
+ },
  "3bbbe4802088d324d7975a5fbf575264d806b19419a3775d448cc7cd79769b74": {
   "lookupOnly": true,
   "note": "Tabell 4 for pasienter med myomer eller endometriose. Begge indikasjoner inngår.",
@@ -32029,7 +32124,8 @@
    "konsentrasjonsvansker",
    "hjerneslag",
    "legemiddelutslett",
-   "nyreskade"
+   "nyreskade",
+   "akkommodasjonsvansker"
   ],
   "lookupOnly": true,
   "note": "Attentin. Publiserte kliniske studier, metaanalyser og sikkerhetsinformasjon fra MHRA.",
@@ -32159,6 +32255,12 @@
     13,
     "Ikke kjent",
     "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "akkommodasjonsvansker",
+    12,
+    "Sjeldne",
+    "Øyesykdommer"
    ]
   ],
   "urls": {
@@ -35904,7 +36006,23 @@
    "palpitasjoner",
    "hypertensjon",
    "takykardi",
-   "hypokalemi"
+   "hypokalemi",
+   "hypersensitivitet",
+   "forvirring",
+   "angst",
+   "depresjon",
+   "nervøsitet",
+   "rastløshet",
+   "svakhet",
+   "insomnia",
+   "hodepine",
+   "svetting",
+   "refleksbradykardi",
+   "hjertestans",
+   "hypotensjon",
+   "hjerneblødning",
+   "dyspnoe",
+   "lungeødem"
   ],
   "lookupOnly": true,
   "note": "Efedrin Aguettant 3 mg/ml. Gjelder frekvenslisten for injeksjonsvæske i ferdigfylt sprøyte.",
@@ -35950,6 +36068,102 @@
     4,
     "Ikke kjent",
     "Undersøkelser"
+   ],
+   [
+    "hypersensitivitet",
+    4,
+    "Ikke kjent",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "forvirring",
+    4,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "angst",
+    4,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "depresjon",
+    4,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "nervøsitet",
+    4,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "rastløshet",
+    4,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "svakhet",
+    4,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "insomnia",
+    4,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hodepine",
+    4,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "svetting",
+    4,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "refleksbradykardi",
+    4,
+    "Ikke kjent",
+    "Hjertesykdommer"
+   ],
+   [
+    "hjertestans",
+    4,
+    "Ikke kjent",
+    "Hjertesykdommer"
+   ],
+   [
+    "hypotensjon",
+    4,
+    "Ikke kjent",
+    "Hjertesykdommer"
+   ],
+   [
+    "hjerneblødning",
+    4,
+    "Ikke kjent",
+    "Karsykdommer"
+   ],
+   [
+    "dyspnoe",
+    4,
+    "Vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "lungeødem",
+    4,
+    "Ikke kjent",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
    ]
   ],
   "urls": {
@@ -45637,6 +45851,60 @@
    "https://www.ema.europa.eu/no/documents/product-information/evkeeza-epar-product-information_no.pdf": "2026-12-26"
   }
  },
+ "9785fbad0cbb290fac2e715b98bb1d1a536540401d9ea573490f88d3403000ae": {
+  "lines": [
+   "pyelonefritt",
+   "infeksjon",
+   "faryngitt",
+   "søvnløshet",
+   "utslett",
+   "kløe"
+  ],
+  "lookupOnly": true,
+  "note": "Eplerenon Medical Valley 25 og 50 mg. I EPHESUS og EMPHASIS-HF var samlet forekomst på nivå med placebo. Tabell 2 omfatter hendelser med mistenkt behandlingstilknytning og høyere forekomst enn med placebo, alvorlige hendelser med betydelig høyere forekomst eller meldinger etter markedsføring.",
+  "rows": [
+   [
+    "pyelonefritt",
+    6,
+    "Mindre vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "infeksjon",
+    6,
+    "Mindre vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "faryngitt",
+    6,
+    "Mindre vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "søvnløshet",
+    7,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "utslett",
+    7,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "kløe",
+    7,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/14-10124.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/14-10125.pdf": "2026-12-23"
+  }
+ },
  "97c882660213ed18e6f6afa4c889955543f0f99f55ea34a7feba42a8465bdc09": {
   "lookupOnly": true,
   "note": "Tabell 2 gjelder kliniske studier og erfaring etter markedsføring av palopegteriparatid.",
@@ -46809,7 +47077,10 @@
  "9af91e0a2c763efe15b5bdd34fbde4a3af7c6c5caad0bf5f01f615462f2b9e83": {
   "lines": [
    "dyspné",
-   "hyperhidrose"
+   "hyperhidrose",
+   "trombocyttopeni",
+   "migrene",
+   "svimmelhet"
   ],
   "lookupOnly": true,
   "note": "IXIARO. Frekvensen gjelder listen for voksne og eldre voksne (>65 år). I studiene deltok 5 021 friske voksne fra ikke-endemiske land. Barn og ungdom har separat omtale.",
@@ -46825,6 +47096,24 @@
     6,
     "Mindre vanlige",
     "Hud- og underhudssykdommer"
+   ],
+   [
+    "trombocyttopeni",
+    6,
+    "Sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "migrene",
+    6,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "svimmelhet",
+    6,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
    ]
   ],
   "urls": {
@@ -74541,6 +74830,115 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/16-11416.pdf": "2026-12-13"
   }
  },
+ "f8a3e7007261b838b916a7e87ed9f6fbca0c68e75d903345aedfc46421462643": {
+  "lines": [
+   "dehydrering",
+   "hodepine",
+   "svimmelhet",
+   "utmattethet",
+   "søvnløshet",
+   "besvimelse",
+   "magekramper",
+   "mageubehag",
+   "dyspepsi",
+   "svette",
+   "utslett",
+   "leddsmerter",
+   "feber",
+   "uvelhet"
+  ],
+  "lookupOnly": true,
+  "note": "Dukoral. Kliniske forsøk med voksne og barn fra 2 år, over 94 000 doser. Metode, symptomdefinisjoner og oppfølgingstid varierte. De fleste studiene brukte passiv overvåking. De hyppigst rapporterte bivirkningene, blant annet mage- og tarmsymptomer, forekom omtrent like ofte med vaksine og placebo. Meldinger etter markedsføring står separat.",
+  "rows": [
+   [
+    "dehydrering",
+    5,
+    "Svært sjeldne",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "hodepine",
+    5,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "svimmelhet",
+    5,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "utmattethet",
+    5,
+    "Svært sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "søvnløshet",
+    5,
+    "Svært sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "besvimelse",
+    5,
+    "Svært sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "magekramper",
+    5,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "mageubehag",
+    5,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "dyspepsi",
+    5,
+    "Svært sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "svette",
+    5,
+    "Svært sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "utslett",
+    5,
+    "Svært sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "leddsmerter",
+    5,
+    "Svært sjeldne",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "feber",
+    5,
+    "Sjeldne",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "uvelhet",
+    5,
+    "Sjeldne",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/dukoral-epar-product-information_no.pdf": "2026-12-26"
+  }
+ },
  "f91af048da5dcfff87529275c518a37c3859d6699f53bc01692e299556f43ac8": {
   "lookupOnly": true,
   "note": "Imatinib Krka d.d. Tabell 1 omfatter flere indikasjoner. Preparatomtalen beskriver blant annet forskjeller ved KML og GIST for myelosuppresjon og blødning. Frekvensene her gjelder tabellen samlet, uten fordeling på indikasjon eller aldersgruppe.",
@@ -74902,6 +75300,24 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/16-11463.pdf": "2026-12-13"
+  }
+ },
+ "fa411d9920206f85ed1f2ab3964a0730cec37f3ad08d930965120d8d088364b6": {
+  "lines": [
+   "hodepine"
+  ],
+  "lookupOnly": true,
+  "note": "Cholestagel 625 mg. Felles oversikt fra kontrollerte kliniske studier med omkring 1 400 pasienter og bruk etter godkjenning. Hodepine står uten fotnote.",
+  "rows": [
+   [
+    "hodepine",
+    6,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/cholestagel-epar-product-information_no.pdf": "2026-12-25"
   }
  },
  "fa513bba53eae1ef7275eae9ec8a589c063690f8ac0ad06ad43d7d09ca590f9d": {
