@@ -447,3 +447,11 @@ Ved endret fil, utgått kontroll, tvetydig side eller manglende grunnlag beholde
 - For Inspra er utvalget i tabell 2 skilt fra den samlede forekomsten mot placebo. Simvastatin Bluefish har egne klassifiseringsvilkår i studiene. Leponex har estimater i tabell 6.
 - Fenylefrin Unimedic og de to utgavene av Fenylefrin Aguettant har eksplisitt «Ikke kjent» på de viste linjene. Hver utgave har egne kildehenvisninger. To uavklarte skrivemåter holdes utenfor.
 - Diklofenaklister som også omfatter andre formuleringer, og opplysninger fra enkeltstoffer etter en kombinasjonstabell, gir ingen nye treff.
+
+## Avgrensning av frekvenser etter studie og administrasjonsmåte · 29.12.2026
+
+241 nye koblinger i 48 utgaver på 56 adresser. Opplysningene vises kun i «Alle SPC-er». Utprøvingsvarselet og pasientoppslagene er uendret.
+
+- Oxytocin Orifarm viser bare tabell 1 for mor. Tall og reaksjoner hos foster eller nyfødte er holdt separat. For Fendrix er bare entydige oppføringer for friske etter primærvaksinasjon tatt med.
+- For Sufenta og Sufenta Forte fremgår begge administrasjonsveiene og utvalget i studiene. For Deflazacort XGX Pharma er den egne studien på gutter holdt utenfor. Naratriptan har forbehold om migrenesymptomer.
+- Egne norske utgaver er kontrollert hver for seg, også der styrkene har lik tekst. Kolonner for enkeltstoffer gir ingen kategori for kombinasjonen. En kildeoppgitt kategori står uendret selv når treffet bare gjelder en avgrenset studie eller periode.
