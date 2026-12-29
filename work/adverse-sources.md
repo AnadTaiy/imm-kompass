@@ -479,3 +479,11 @@ Ved endret fil, utgått kontroll, tvetydig side eller manglende grunnlag beholde
 - Hvert nytt uttrykk er kontrollert innenfor punkt 4.8. Ord som også forekommer i et annet avsnitt på samme sidesett er skilt ved hjelp av ordets plassering. Uklare eller flere forekomster i punkt 4.8 er utelatt.
 - For Calcium-Sandoz, Taloxa og Mometason Glenmark er nummeret i punkt 8 kontrollert med to tekstlesere. Kategori og organklasse er kontrollert mot den trykte raden i punkt 4.8.
 - Taptiqom gjelder kombinasjonen i endosebeholder. Opplysninger fra enkeltstoffer og andre formuleringer er holdt utenfor. For Atarax er den separate omtalen av cetirizin utelatt.
+
+## Kontroll av tabellrader over to linjer · 29.12.2026
+
+30 nye koblinger i 7 utgaver på 11 adresser. Opplysningene vises kun i «Alle SPC-er». Utprøvingsvarselet og pasientoppslagene er uendret.
+
+- Listen fortsetter etter et trykt komma i samme kolonne på samme side. Kategorien, organklassen og neste rad er kontrollert sammen med begge tekstlinjene. Både synlig skrift og ordrekkefølge må stemme.
+- For Mysildecard og Granpidam gjelder tabell 1 for voksne. Hver av de to utgavene er kontrollert separat. Det er ikke overført ordlyd fra den ene til den andre.
+- For Sinalfa gjelder frekvenslisten før avsnittet om hendelser uten klar sammenheng med terazosin. For Ethosuximide Orifarm er stjernemerkede reaksjoner utelatt.

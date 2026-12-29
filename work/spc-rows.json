@@ -3999,7 +3999,11 @@
    "blodtrykksøkning",
    "rastløshet",
    "tåkesyn",
-   "mydriasis"
+   "mydriasis",
+   "leukopeni",
+   "agranulocytose",
+   "trombocytopeni",
+   "svimmelhet"
   ],
   "lookupOnly": true,
   "note": "Anafranil 10 og 25 mg. Tabell 1 bygger på kliniske studier og rapporter etter markedsføring. Det kan være vanskelig å skille uønskede effekter fra sykdomssymptomer.",
@@ -4075,6 +4079,30 @@
     9,
     "Vanlige",
     "Øyesykdommer"
+   ],
+   [
+    "leukopeni",
+    8,
+    "Svært sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "agranulocytose",
+    8,
+    "Svært sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "trombocytopeni",
+    8,
+    "Svært sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "svimmelhet",
+    9,
+    "Svært vanlige",
+    "Nevrologiske sykdommer"
    ]
   ],
   "urls": {
@@ -18995,6 +19023,25 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/11-8799.pdf": "2026-12-22"
   }
  },
+ "4059a5279d198264298cc4b5c99ba9eca4cb984e9bd002dcd1f5f6cb033bb4ab": {
+  "lines": [
+   "palpitasjoner"
+  ],
+  "lookupOnly": true,
+  "note": "Sinalfa 1, 2, 5 og 10 mg. Felles liste i punkt 4.8 uten separat frekvens per styrke. Tilleggslisten med uavklart sammenheng med terazosin er utelatt.",
+  "rows": [
+   [
+    "palpitasjoner",
+    5,
+    "Vanlige",
+    "Hjertesykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-08259.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1997-00243.pdf": "2026-12-28"
+  }
+ },
  "408c8879732d20e94d2b8694cc48224b55579059b54992021630c140875cb41d": {
   "lookupOnly": true,
   "note": {
@@ -20924,7 +20971,10 @@
    "polyuri",
    "menoragi",
    "somnolens",
-   "svimmelhet"
+   "svimmelhet",
+   "hjerteinfarkt",
+   "takykardi",
+   "palpitasjoner"
   ],
   "lookupOnly": true,
   "note": "Varenicline Orion. Felles tabell for reaksjoner som forekom hyppigere enn med placebo. Røykeavvenning kan i seg selv gi symptomer. Ingen separat frekvens per styrke.",
@@ -21108,6 +21158,24 @@
     6,
     "Vanlige",
     "Nevrologiske sykdommer"
+   ],
+   [
+    "hjerteinfarkt",
+    6,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "takykardi",
+    6,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "palpitasjoner",
+    6,
+    "Mindre vanlige",
+    "Hjertesykdommer"
    ]
   ],
   "urls": {
@@ -38083,7 +38151,15 @@
    "hodepine",
    "parestesier",
    "tåkesyn",
-   "synssvekkelse"
+   "synssvekkelse",
+   "forstoppelse",
+   "abdominalsmerte",
+   "flatulens",
+   "dyspepsi",
+   "diaré",
+   "kvalme",
+   "oppkast",
+   "pankreatitt"
   ],
   "lookupOnly": true,
   "note": "Studier og meldinger etter markedsføring, kategorisert ved hjelp av blant annet HPS og 4S. Ved insidens som ved placebo eller lavere og omtrent like mange sannsynlig relaterte spontanmeldinger brukte kilden kategorien sjeldne.",
@@ -38153,6 +38229,54 @@
     13,
     "Sjeldne",
     "Øyesykdommer"
+   ],
+   [
+    "forstoppelse",
+    13,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "abdominalsmerte",
+    13,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "flatulens",
+    13,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "dyspepsi",
+    13,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "diaré",
+    13,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "kvalme",
+    13,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "oppkast",
+    13,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "pankreatitt",
+    13,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
    ]
   ],
   "urls": {
@@ -41471,6 +41595,31 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/12-9070.pdf": "2026-12-13"
   }
  },
+ "892267af1f00627e76cd57eee0e90e60ac3676520cd9975eea8bb22594a7c122": {
+  "lines": [
+   "cellulitt",
+   "sinusitt"
+  ],
+  "lookupOnly": true,
+  "note": "Granpidam. Tabell 1 for voksne med pulmonal arteriell hypertensjon. Studiedelen gjelder sildenafil 20, 40 eller 80 mg tre ganger daglig, hos over 1 % og med over 1 % forskjell mot placebo i hovedstudien eller samlet. Tabellen omfatter også erfaring etter markedsføring.",
+  "rows": [
+   [
+    "cellulitt",
+    11,
+    "Vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "sinusitt",
+    11,
+    "Vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/granpidam-epar-product-information_no.pdf": "2026-12-27"
+  }
+ },
  "892658678e8840c1cadf5ee63cc72f1d62b5f82b12307a7a65ad08c15cea4d34": {
   "lookup": {
    "lookupOnly": true,
@@ -43621,7 +43770,15 @@
    "vertigo",
    "alopeci",
    "erytem",
-   "myalgi"
+   "myalgi",
+   "cellulitt",
+   "sinusitt",
+   "retinablødning",
+   "synssvekkelse",
+   "lysømfintlighet",
+   "kromatopsi",
+   "cyanopsi",
+   "øyeirritasjon"
   ],
   "lookupOnly": true,
   "note": "Mysildecard. Tabell 1 for voksne med pulmonal arteriell hypertensjon. Studiedelen gjelder sildenafil 20, 40 eller 80 mg tre ganger daglig, hos over 1 % og med over 1 % forskjell mot placebo i hovedstudien eller samlet. Tabellen omfatter også erfaring etter markedsføring.",
@@ -43661,6 +43818,54 @@
     11,
     "Vanlige",
     "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "cellulitt",
+    11,
+    "Vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "sinusitt",
+    11,
+    "Vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "retinablødning",
+    11,
+    "Vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "synssvekkelse",
+    11,
+    "Vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "lysømfintlighet",
+    11,
+    "Vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "kromatopsi",
+    11,
+    "Vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "cyanopsi",
+    11,
+    "Vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "øyeirritasjon",
+    11,
+    "Vanlige",
+    "Øyesykdommer"
    ]
   ],
   "urls": {
@@ -48094,7 +48299,11 @@
    "døsighet",
    "svimmelhet",
    "utslett",
-   "urtikaria"
+   "urtikaria",
+   "tilbaketrekking",
+   "angst",
+   "søvnforstyrrelser",
+   "psykose"
   ],
   "lookupOnly": true,
   "note": "Ethosuximide Orifarm 250 mg. Frekvenslisten for myke kapsler. Merknaden om doseuavhengig virkning gjelder bare stjernemerkede reaksjoner, som er utelatt her.",
@@ -48122,6 +48331,30 @@
     5,
     "Vanlige",
     "Hud- og underhudssykdommer"
+   ],
+   [
+    "tilbaketrekking",
+    4,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "angst",
+    4,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "søvnforstyrrelser",
+    4,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "psykose",
+    4,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
    ]
   ],
   "urls": {

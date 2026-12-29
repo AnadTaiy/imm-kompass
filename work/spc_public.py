@@ -208,7 +208,7 @@ def pack(values):
     return base64.b64encode(output).decode('ascii')
 
 
-TABLE_HASH = 'ad1bacb517abd676555430881f154f7e1a58d3805f8407ccf8748be3eb9bcd67'
+TABLE_HASH = 'bcd5e2984d0e8f60b2e629d8349402f044d84985dfe0984ef8a60aca82e104a2'
 CATEGORIES = {'Svært vanlige','Vanlige','Mindre vanlige','Sjeldne','Svært sjeldne','Ikke kjent'}
 
 
