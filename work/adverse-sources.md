@@ -422,3 +422,11 @@ Ved endret fil, utgått kontroll, tvetydig side eller manglende grunnlag beholde
 - Hvert nytt uttrykk står på en avgrenset linje med egen frekvens i den kontrollerte utgaven av punkt 4.8. Lesemåten er kontrollert mot synlige tegn, organklasse og sammenheng med listen som allerede har en kildeavgrensning. Ingen ny frekvens arves fra en annen linje.
 - For deksmedetomidin gjelder de viste linjene tabell 1 for intensivbehandling. For Sandostatin er opplysningene fra studier i tabell 1, og for OncoTICE fra overvåking etter markedsføring. Ulike utgaver er kontrollert separat.
 - Ved forskjell mellom behandlingsgrunnlaget i listen og merknaden er tillegget holdt tilbake. Dette gjelder blant annet Telfast og reaksjoner etter markedsføring. Avvikende stavemåter er ikke rettet eller overført.
+
+## Egne overskrifter på tidligere udekkede sider · 29.12.2026
+
+94 nye koblinger i 24 utgaver på 33 adresser. Opplysningene vises kun i «Alle SPC-er». Utprøvingsvarselet og pasientoppslagene er uendret.
+
+- Hvert tillegg har organklasse, frekvens og eget bivirkningsfelt på samme side. Egen tabelloverskrift og avgrensning i punkt 4.8 er kontrollert for hver utgave.
+- For eltrombopag gjelder de nye treffene bare ITP-studiepopulasjonen. Egen omtale ved hepatitt C og aplastisk anemi er ikke tatt med. For Eligard gjelder tabellen i studier av 45 mg.
+- Lister for enkeltstoffer er holdt utenfor kombinasjonspreparatets treff. Det er heller ikke overført opplysninger mellom behandlingsområder eller fra barn til voksne.

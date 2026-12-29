@@ -7733,6 +7733,12 @@
     12,
     "Ikke kjent",
     "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "levkocytose",
+    10,
+    "Ikke kjent",
+    "Sykdommer i blod og lymfatiske organer"
    ]
   ],
   "urls": {
@@ -12398,7 +12404,8 @@
     "forstørrede spyttkjertler",
     "paralytisk ileus",
     "erektil dysfunksjon",
-    "økt intraokulært trykk"
+    "økt intraokulært trykk",
+    "nedsatt appetitt"
    ],
    "rows": [
     [
@@ -12580,6 +12587,48 @@
      10,
      "Mindre vanlige",
      "Undersøkelser"
+    ],
+    [
+     "beinmargsdepresjon",
+     8,
+     "Sjeldne",
+     "Sykdommer i blod og lymfatiske organer"
+    ],
+    [
+     "agranulocytose",
+     8,
+     "Sjeldne",
+     "Sykdommer i blod og lymfatiske organer"
+    ],
+    [
+     "leukopeni",
+     8,
+     "Sjeldne",
+     "Sykdommer i blod og lymfatiske organer"
+    ],
+    [
+     "trombocytopeni",
+     8,
+     "Sjeldne",
+     "Sykdommer i blod og lymfatiske organer"
+    ],
+    [
+     "nedsatt appetitt",
+     8,
+     "Sjeldne",
+     "Stoffskifte- og ernæringsbetingede sykdommer"
+    ],
+    [
+     "aggresjon",
+     8,
+     "Svært vanlige",
+     "Psykiatriske lidelser"
+    ],
+    [
+     "forvirringstilstand",
+     8,
+     "Vanlige",
+     "Psykiatriske lidelser"
     ]
    ],
    "urls": {
@@ -17968,6 +18017,74 @@
   }
  },
  "42b51cb40d33450f32ed9edc3ee0e5921a8388c45b631fa2b740970e3d6675c8": {
+  "lookup": {
+   "lookupOnly": true,
+   "note": "Rapportert ved bruk av Atrovent i kliniske studier og etter markedsføring.",
+   "phrases": [
+    "anafylaktisk reaksjon",
+    "økt hjertefrekvens",
+    "tørr hals"
+   ],
+   "rows": [
+    [
+     "anafylaktisk reaksjon",
+     3,
+     "Mindre vanlige",
+     "Forstyrrelser i immunsystemet"
+    ],
+    [
+     "hypersensitivitet",
+     3,
+     "Mindre vanlige",
+     "Forstyrrelser i immunsystemet"
+    ],
+    [
+     "palpitasjoner",
+     3,
+     "Mindre vanlige",
+     "Hjertesykdommer"
+    ],
+    [
+     "økt hjertefrekvens",
+     3,
+     "Sjeldne",
+     "Hjertesykdommer"
+    ],
+    [
+     "atrieflimmer",
+     3,
+     "Sjeldne",
+     "Hjertesykdommer"
+    ],
+    [
+     "halsirritasjon",
+     3,
+     "Vanlige",
+     "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+    ],
+    [
+     "laryngospasme",
+     3,
+     "Mindre vanlige",
+     "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+    ],
+    [
+     "farynksødem",
+     3,
+     "Mindre vanlige",
+     "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+    ],
+    [
+     "tørr hals",
+     3,
+     "Mindre vanlige",
+     "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+    ]
+   ],
+   "urls": {
+    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06443.pdf": "2026-12-20"
+   }
+  },
   "note": "Rapportert ved bruk av Atrovent i kliniske studier og etter markedsføring.",
   "rows": [
    [
@@ -18312,6 +18429,9 @@
  "46872cfeab062de512ef5ad515ce750240cd2b0a8c44e6220ccf1bc5e036a116": {
   "lookupOnly": true,
   "note": "Observert og rapportert hos 282 voksne pasienter under behandling med nafarelinacetat.",
+  "phrases": [
+   "nedsatt østrogenproduksjon"
+  ],
   "rows": [
    [
     "rhinitt",
@@ -18324,6 +18444,12 @@
     7,
     "Svært vanlige",
     "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "nedsatt østrogenproduksjon",
+    6,
+    "Vanlige",
+    "Endokrine sykdommer"
    ]
   ],
   "urls": {
@@ -19877,7 +20003,8 @@
    "uklart syn",
    "optisk nevritt",
    "venøs tromboembolisme",
-   "økte leverenzymer"
+   "økte leverenzymer",
+   "unormal spermatogenese"
   ],
   "rows": [
    [
@@ -20089,6 +20216,12 @@
     9,
     "Ikke kjent",
     "Sykdommer i lever og galleveier"
+   ],
+   [
+    "unormal spermatogenese",
+    10,
+    "Mindre vanlige",
+    "Lidelser i kjønnsorganer og brystsykdommer"
    ]
   ],
   "urls": {
@@ -32509,6 +32642,36 @@
     14,
     "Mindre vanlige",
     "Hud- og underhudssykdommer"
+   ],
+   [
+    "pneumoni",
+    13,
+    "Vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "sinusitt",
+    13,
+    "Vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "tonsillitt",
+    13,
+    "Vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "gingivitt",
+    13,
+    "Vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "hudinfeksjon",
+    13,
+    "Mindre vanlige",
+    "Infeksiøse og parasittære sykdommer"
    ]
   ],
   "urls": {
@@ -33720,7 +33883,10 @@
    "phrases": [
     "allergiske reaksjoner",
     "perifer nevropati",
-    "ekstrapyramidale symptomer"
+    "ekstrapyramidale symptomer",
+    "toksisk epidermal nekrolyse",
+    "nattlig vannlating",
+    "økt vannlatingsfrekvens"
    ],
    "rows": [
     [
@@ -33770,6 +33936,144 @@
      5,
      "Mindre vanlige",
      "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+    ],
+    [
+     "alopesi",
+     6,
+     "Mindre vanlige",
+     "Hud- og underhudssykdommer"
+    ],
+    [
+     "purpura",
+     6,
+     "Mindre vanlige",
+     "Hud- og underhudssykdommer"
+    ],
+    [
+     "hudmisfarging",
+     6,
+     "Mindre vanlige",
+     "Hud- og underhudssykdommer"
+    ],
+    [
+     "hyperhidrose",
+     6,
+     "Mindre vanlige",
+     "Hud- og underhudssykdommer"
+    ],
+    [
+     "kløe",
+     6,
+     "Mindre vanlige",
+     "Hud- og underhudssykdommer"
+    ],
+    [
+     "utslett",
+     6,
+     "Mindre vanlige",
+     "Hud- og underhudssykdommer"
+    ],
+    [
+     "eksantem",
+     6,
+     "Mindre vanlige",
+     "Hud- og underhudssykdommer"
+    ],
+    [
+     "urtikaria",
+     6,
+     "Mindre vanlige",
+     "Hud- og underhudssykdommer"
+    ],
+    [
+     "toksisk epidermal nekrolyse",
+     6,
+     "Ikke kjent",
+     "Hud- og underhudssykdommer"
+    ],
+    [
+     "muskelkramper",
+     6,
+     "Vanlige",
+     "Sykdommer i muskler, bindevev og skjelett"
+    ],
+    [
+     "artralgi",
+     6,
+     "Mindre vanlige",
+     "Sykdommer i muskler, bindevev og skjelett"
+    ],
+    [
+     "myalgi",
+     6,
+     "Mindre vanlige",
+     "Sykdommer i muskler, bindevev og skjelett"
+    ],
+    [
+     "ryggsmerter",
+     6,
+     "Mindre vanlige",
+     "Sykdommer i muskler, bindevev og skjelett"
+    ],
+    [
+     "vannlatingsforstyrrelse",
+     6,
+     "Mindre vanlige",
+     "Sykdommer i nyre og urinveier"
+    ],
+    [
+     "nattlig vannlating",
+     6,
+     "Mindre vanlige",
+     "Sykdommer i nyre og urinveier"
+    ],
+    [
+     "økt vannlatingsfrekvens",
+     6,
+     "Mindre vanlige",
+     "Sykdommer i nyre og urinveier"
+    ],
+    [
+     "impotens",
+     6,
+     "Mindre vanlige",
+     "Lidelser i kjønnsorganer og brystsykdommer"
+    ],
+    [
+     "gynekomasti",
+     6,
+     "Mindre vanlige",
+     "Lidelser i kjønnsorganer og brystsykdommer"
+    ],
+    [
+     "asteni",
+     6,
+     "Vanlige",
+     "Generelle lidelser og reaksjoner på administrasjonsstedet"
+    ],
+    [
+     "brystsmerter",
+     6,
+     "Mindre vanlige",
+     "Generelle lidelser og reaksjoner på administrasjonsstedet"
+    ],
+    [
+     "smerte",
+     6,
+     "Mindre vanlige",
+     "Generelle lidelser og reaksjoner på administrasjonsstedet"
+    ],
+    [
+     "utilpasshet",
+     6,
+     "Mindre vanlige",
+     "Generelle lidelser og reaksjoner på administrasjonsstedet"
+    ],
+    [
+     "vektøkning",
+     6,
+     "Mindre vanlige",
+     "Undersøkelser"
     ]
    ],
    "urls": {
@@ -40870,7 +41174,9 @@
    "submandibulær oppsamling",
    "perifert ødem",
    "atypiske lymfocytter",
-   "redusert antall blodplater"
+   "redusert antall blodplater",
+   "overfølsomhet overfor legemidler",
+   "unormale drømmer"
   ],
   "rows": [
    [
@@ -41130,6 +41436,24 @@
     12,
     "Mindre vanlige",
     "Undersøkelser"
+   ],
+   [
+    "overfølsomhet overfor legemidler",
+    10,
+    "Mindre vanlige",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "unormale drømmer",
+    10,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "mareritt",
+    10,
+    "Vanlige",
+    "Psykiatriske lidelser"
    ]
   ],
   "urls": {
@@ -41531,6 +41855,12 @@
     10,
     "Ikke kjent",
     "Nevrologiske sykdommer"
+   ],
+   [
+    "priapisme",
+    11,
+    "Ikke kjent",
+    "Lidelser i kjønnsorganer og brystsykdommer"
    ]
   ],
   "urls": {
@@ -44100,6 +44430,12 @@
      7,
      "Ikke kjent",
      "Nevrologiske sykdommer"
+    ],
+    [
+     "angioødem",
+     6,
+     "Svært sjeldne",
+     "Forstyrrelser i immunsystemet"
     ]
    ],
    "urls": {
@@ -44985,6 +45321,18 @@
      9,
      "Vanlige",
      "Hud- og underhudssykdommer"
+    ],
+    [
+     "fatigue",
+     10,
+     "Vanlige",
+     "Generelle lidelser og reaksjoner på administrasjonsstedet"
+    ],
+    [
+     "feber",
+     10,
+     "Vanlige",
+     "Generelle lidelser og reaksjoner på administrasjonsstedet"
     ]
    ],
    "urls": {
@@ -45144,7 +45492,8 @@
    "note": "Generell pasientpopulasjon behandlet med trimetoprim og sulfametoksazol. Risikoen varierer med dose og behandlingstid. Kilden omtaler økt frekvens hos eldre og HIV-infiserte.",
    "phrases": [
     "forhøyet serumkreatinin",
-    "interstitiell nefritt"
+    "interstitiell nefritt",
+    "polyarteritis nodosa"
    ],
    "rows": [
     [
@@ -45188,6 +45537,12 @@
      6,
      "Sjeldne",
      "Sykdommer i nyre og urinveier"
+    ],
+    [
+     "polyarteritis nodosa",
+     7,
+     "Sjeldne",
+     "Karsykdommer"
     ]
    ],
    "urls": {
@@ -48952,7 +49307,8 @@
    "erektil dysfunksjon",
    "forverret hyppig vannlating",
    "redusert penisstørrelse",
-   "hematologiske endringer"
+   "hematologiske endringer",
+   "forverret diabetes mellitus"
   ],
   "rows": [
    [
@@ -49080,6 +49436,12 @@
     5,
     "Vanlige",
     "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "forverret diabetes mellitus",
+    4,
+    "Mindre vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
    ]
   ],
   "urls": {
@@ -49093,7 +49455,10 @@
    "phrases": [
     "allergiske reaksjoner",
     "perifer nevropati",
-    "ekstrapyramidale symptomer"
+    "ekstrapyramidale symptomer",
+    "toksisk epidermal nekrolyse",
+    "nattlig vannlating",
+    "økt vannlatingsfrekvens"
    ],
    "rows": [
     [
@@ -49143,6 +49508,144 @@
      5,
      "Mindre vanlige",
      "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+    ],
+    [
+     "alopesi",
+     6,
+     "Mindre vanlige",
+     "Hud- og underhudssykdommer"
+    ],
+    [
+     "purpura",
+     6,
+     "Mindre vanlige",
+     "Hud- og underhudssykdommer"
+    ],
+    [
+     "hudmisfarging",
+     6,
+     "Mindre vanlige",
+     "Hud- og underhudssykdommer"
+    ],
+    [
+     "hyperhidrose",
+     6,
+     "Mindre vanlige",
+     "Hud- og underhudssykdommer"
+    ],
+    [
+     "kløe",
+     6,
+     "Mindre vanlige",
+     "Hud- og underhudssykdommer"
+    ],
+    [
+     "utslett",
+     6,
+     "Mindre vanlige",
+     "Hud- og underhudssykdommer"
+    ],
+    [
+     "eksantem",
+     6,
+     "Mindre vanlige",
+     "Hud- og underhudssykdommer"
+    ],
+    [
+     "urtikaria",
+     6,
+     "Mindre vanlige",
+     "Hud- og underhudssykdommer"
+    ],
+    [
+     "toksisk epidermal nekrolyse",
+     6,
+     "Ikke kjent",
+     "Hud- og underhudssykdommer"
+    ],
+    [
+     "muskelkramper",
+     6,
+     "Vanlige",
+     "Sykdommer i muskler, bindevev og skjelett"
+    ],
+    [
+     "artralgi",
+     6,
+     "Mindre vanlige",
+     "Sykdommer i muskler, bindevev og skjelett"
+    ],
+    [
+     "myalgi",
+     6,
+     "Mindre vanlige",
+     "Sykdommer i muskler, bindevev og skjelett"
+    ],
+    [
+     "ryggsmerter",
+     6,
+     "Mindre vanlige",
+     "Sykdommer i muskler, bindevev og skjelett"
+    ],
+    [
+     "vannlatingsforstyrrelse",
+     6,
+     "Mindre vanlige",
+     "Sykdommer i nyre og urinveier"
+    ],
+    [
+     "nattlig vannlating",
+     6,
+     "Mindre vanlige",
+     "Sykdommer i nyre og urinveier"
+    ],
+    [
+     "økt vannlatingsfrekvens",
+     6,
+     "Mindre vanlige",
+     "Sykdommer i nyre og urinveier"
+    ],
+    [
+     "impotens",
+     6,
+     "Mindre vanlige",
+     "Lidelser i kjønnsorganer og brystsykdommer"
+    ],
+    [
+     "gynekomasti",
+     6,
+     "Mindre vanlige",
+     "Lidelser i kjønnsorganer og brystsykdommer"
+    ],
+    [
+     "asteni",
+     6,
+     "Vanlige",
+     "Generelle lidelser og reaksjoner på administrasjonsstedet"
+    ],
+    [
+     "brystsmerter",
+     6,
+     "Mindre vanlige",
+     "Generelle lidelser og reaksjoner på administrasjonsstedet"
+    ],
+    [
+     "smerte",
+     6,
+     "Mindre vanlige",
+     "Generelle lidelser og reaksjoner på administrasjonsstedet"
+    ],
+    [
+     "utilpasshet",
+     6,
+     "Mindre vanlige",
+     "Generelle lidelser og reaksjoner på administrasjonsstedet"
+    ],
+    [
+     "vektøkning",
+     6,
+     "Mindre vanlige",
+     "Undersøkelser"
     ]
    ],
    "urls": {
@@ -49597,12 +50100,27 @@
  "bad36355098cbcb044043a64321c38d2353ca78c89dc0ca1bf0dd0429ed46a28": {
   "lookupOnly": true,
   "note": "Gjelder kombinasjonen tobramycin og deksametason ved bruk i øyet. Frekvens for overfølsomhet er ukjent.",
+  "phrases": [
+   "hovent ansikt"
+  ],
   "rows": [
    [
     "overfølsomhet",
     4,
     "Ikke kjent",
     "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "utslett",
+    5,
+    "Ikke kjent",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "hovent ansikt",
+    5,
+    "Ikke kjent",
+    "Hud- og underhudssykdommer"
    ]
   ],
   "urls": {
@@ -49746,6 +50264,21 @@
   }
  },
  "bb9716c37519b0b1e581c4f7ba68fd32390bf0ad31e692b4e63c8fbcbaaa1c04": {
+  "lookup": {
+   "lookupOnly": true,
+   "note": "Noen av symptomene kan være relatert til selve migreneanfallet.",
+   "rows": [
+    [
+     "vannlatingstrang",
+     6,
+     "Svært sjeldne",
+     "Sykdommer i nyre og urinveier"
+    ]
+   ],
+   "urls": {
+    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/04-2978.pdf": "2026-12-13"
+   }
+  },
   "note": "Noen av symptomene kan være relatert til selve migreneanfallet.",
   "rows": [
    [
@@ -50029,6 +50562,12 @@
     8,
     "Svært vanlige",
     "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "nervøsitet",
+    7,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
    ]
   ],
   "urls": {
@@ -50054,12 +50593,21 @@
   "lookup": {
    "lookupOnly": true,
    "note": "Kliniske studier og erfaring etter markedsføring. De fleste bivirkningene er doseavhengige.",
+   "phrases": [
+    "anafylaktisk reaksjon"
+   ],
    "rows": [
     [
      "galleveispasme",
      6,
      "Mindre vanlige",
      "Sykdommer i lever og galleveier"
+    ],
+    [
+     "anafylaktisk reaksjon",
+     5,
+     "Ikke kjent",
+     "Forstyrrelser i immunsystemet"
     ]
    ],
    "urls": {
@@ -50408,6 +50956,10 @@
   "lookup": {
    "lookupOnly": true,
    "note": "Rapportert ved bruk av Atrovent i kliniske studier og etter markedsføring.",
+   "phrases": [
+    "anafylaktisk reaksjon",
+    "økt hjertefrekvens"
+   ],
    "rows": [
     [
      "diaré",
@@ -50432,6 +50984,36 @@
      4,
      "Mindre vanlige",
      "Gastrointestinale sykdommer"
+    ],
+    [
+     "anafylaktisk reaksjon",
+     3,
+     "Mindre vanlige",
+     "Forstyrrelser i immunsystemet"
+    ],
+    [
+     "hypersensitivitet",
+     3,
+     "Mindre vanlige",
+     "Forstyrrelser i immunsystemet"
+    ],
+    [
+     "palpitasjoner",
+     3,
+     "Mindre vanlige",
+     "Hjertesykdommer"
+    ],
+    [
+     "økt hjertefrekvens",
+     3,
+     "Sjeldne",
+     "Hjertesykdommer"
+    ],
+    [
+     "atrieflimmer",
+     3,
+     "Sjeldne",
+     "Hjertesykdommer"
     ]
    ],
    "urls": {
@@ -51276,7 +51858,8 @@
   "phrases": [
    "angina pectoris",
    "koronar vasospasme",
-   "lett blodtrykksstigning"
+   "lett blodtrykksstigning",
+   "trengende vannlating"
   ],
   "rows": [
    [
@@ -51326,6 +51909,12 @@
     6,
     "Vanlige",
     "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "trengende vannlating",
+    7,
+    "Svært sjeldne",
+    "Sykdommer i nyre og urinveier"
    ]
   ],
   "urls": {
@@ -52732,6 +53321,12 @@
      5,
      "Vanlige",
      "Hud- og underhudssykdommer"
+    ],
+    [
+     "tretthet",
+     6,
+     "Svært sjeldne",
+     "Generelle lidelser og reaksjoner på administrasjonsstedet"
     ]
    ],
    "urls": {
@@ -60404,6 +60999,21 @@
   }
  },
  "df5f75fb447dfb5b526818c176918a6710bb02602c5432452dc3465590ebba80": {
+  "lookup": {
+   "lookupOnly": true,
+   "note": "Noen av symptomene kan være relatert til selve migreneanfallet.",
+   "rows": [
+    [
+     "vannlatingstrang",
+     6,
+     "Svært sjeldne",
+     "Sykdommer i nyre og urinveier"
+    ]
+   ],
+   "urls": {
+    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/04-2979.pdf": "2026-12-13"
+   }
+  },
   "note": "Noen av symptomene kan være relatert til selve migreneanfallet.",
   "rows": [
    [
@@ -64883,6 +65493,12 @@
      8,
      "Mindre vanlige",
      "Øyesykdommer"
+    ],
+    [
+     "agitasjon",
+     7,
+     "Sjeldne",
+     "Psykiatriske lidelser"
     ]
    ],
    "urls": {
@@ -66180,12 +66796,21 @@
   "lookup": {
    "lookupOnly": true,
    "note": "Kilden oppgir at sjeldne og svært sjeldne bivirkninger generelt er fastslått fra spontane data.",
+   "phrases": [
+    "kutane hypersensitivitetsreaksjoner"
+   ],
    "rows": [
     [
      "kontusjoner",
      9,
      "Vanlige",
      "Hud- og underhudssykdommer"
+    ],
+    [
+     "kutane hypersensitivitetsreaksjoner",
+     8,
+     "Mindre vanlige",
+     "Forstyrrelser i immunsystemet"
     ]
    ],
    "urls": {
