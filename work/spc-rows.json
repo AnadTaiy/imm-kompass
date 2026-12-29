@@ -4746,6 +4746,262 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/10-7697.pdf": "2026-12-23"
   }
  },
+ "18bc5998c3311321521d6b9ed80013151164300a640516e76ae5cb57652dd682": {
+  "lines": [
+   "trombocytopeni",
+   "overfølsomhet",
+   "forvirring",
+   "desorientering",
+   "hallusinasjoner",
+   "aggresjon",
+   "depresjon",
+   "tics",
+   "sedasjon",
+   "svimmelhet",
+   "søvnløshet",
+   "tremor",
+   "akkommodasjonsforstyrrelser",
+   "tåkesyn",
+   "hjertestans",
+   "ventrikkelflimmer",
+   "ventrikkeltakykardi",
+   "hypotensjon",
+   "bronkospasme",
+   "kvalme",
+   "forstoppelse",
+   "oppkast",
+   "diaré",
+   "hepatitt",
+   "kløe",
+   "erytem",
+   "urticaria",
+   "dermatitt",
+   "urinretensjon",
+   "dysuri",
+   "enurese",
+   "sykdomsfølelse",
+   "pyreksi",
+   "asteni",
+   "ødem"
+  ],
+  "lookupOnly": true,
+  "note": "Hydroxyzine Bluefish. Kun del B med anslått frekvens etter markedsføring. Preparatomtalen gir en felles liste for 10 og 25 mg. Se del A for den separate sammenligningen med placebo.",
+  "rows": [
+   [
+    "trombocytopeni",
+    6,
+    "Ikke kjent",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "overfølsomhet",
+    6,
+    "Sjeldne",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "forvirring",
+    6,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "desorientering",
+    6,
+    "Sjeldne",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "hallusinasjoner",
+    6,
+    "Sjeldne",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "aggresjon",
+    6,
+    "Ikke kjent",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "depresjon",
+    6,
+    "Ikke kjent",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "tics",
+    6,
+    "Ikke kjent",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "sedasjon",
+    6,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "svimmelhet",
+    6,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "søvnløshet",
+    6,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "tremor",
+    6,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "akkommodasjonsforstyrrelser",
+    7,
+    "Sjeldne",
+    "Øyesykdommer"
+   ],
+   [
+    "tåkesyn",
+    7,
+    "Sjeldne",
+    "Øyesykdommer"
+   ],
+   [
+    "hjertestans",
+    7,
+    "Sjeldne",
+    "Hjertesykdommer"
+   ],
+   [
+    "ventrikkelflimmer",
+    7,
+    "Sjeldne",
+    "Hjertesykdommer"
+   ],
+   [
+    "ventrikkeltakykardi",
+    7,
+    "Sjeldne",
+    "Hjertesykdommer"
+   ],
+   [
+    "hypotensjon",
+    7,
+    "Sjeldne",
+    "Karsykdommer"
+   ],
+   [
+    "bronkospasme",
+    7,
+    "Svært sjeldne",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "kvalme",
+    7,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "forstoppelse",
+    7,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "oppkast",
+    7,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "diaré",
+    7,
+    "Ikke kjent",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "hepatitt",
+    7,
+    "Ikke kjent",
+    "Sykdommer i lever og galleveier"
+   ],
+   [
+    "kløe",
+    7,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "erytem",
+    7,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "urticaria",
+    7,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "dermatitt",
+    7,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "urinretensjon",
+    7,
+    "Sjeldne",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "dysuri",
+    7,
+    "Ikke kjent",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "enurese",
+    7,
+    "Ikke kjent",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "sykdomsfølelse",
+    7,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "pyreksi",
+    7,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "asteni",
+    7,
+    "Ikke kjent",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "ødem",
+    7,
+    "Ikke kjent",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/15-10657.pdf": "2026-12-21"
+  }
+ },
  "194b24e678ff53f550e3408dd7f2cc6c673f7c698b34de3bf43a8f49cb1dc576": {
   "lookupOnly": true,
   "note": "Tabell 3 omfatter kliniske studier og rapporter etter markedsføring. Samlet grunnlag for nilotinib hos voksne og barn med Philadelphia-kromosompositiv KML ved godkjente indikasjoner. Ikke aldersspesifikke tall.",
@@ -8677,6 +8933,164 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/06-4271.pdf": "2026-12-26"
   }
  },
+ "2440e3af70318c04b1eda0eb7653cf2a474455cb584388e76781bd0424a53cb8": {
+  "lines": [
+   "anemi",
+   "trombocytopeni",
+   "leukopeni",
+   "pancytopeni",
+   "overfølsomhetsreaksjon",
+   "angioødem",
+   "angst",
+   "søvnforstyrrelser",
+   "forvirring",
+   "konjunktivitt",
+   "uveitt",
+   "episkleritt",
+   "dyspné",
+   "hoste",
+   "bronkokonstriksjon",
+   "bensmerte",
+   "muskelspasmer",
+   "hematuri",
+   "proteinuri",
+   "hypofosfatemi",
+   "hypokalemi"
+  ],
+  "lookupOnly": true,
+  "note": "Zoledronic Acid Oresund Pharma. Tabell 2 bygger på kliniske studier og rapporter etter markedsføring, hovedsakelig ved kronisk behandling med 4 mg zoledronsyre.",
+  "rows": [
+   [
+    "anemi",
+    7,
+    "Vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "trombocytopeni",
+    7,
+    "Mindre vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "leukopeni",
+    7,
+    "Mindre vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "pancytopeni",
+    7,
+    "Sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "overfølsomhetsreaksjon",
+    7,
+    "Mindre vanlige",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "angioødem",
+    7,
+    "Sjeldne",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "angst",
+    7,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "søvnforstyrrelser",
+    7,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "forvirring",
+    7,
+    "Sjeldne",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "konjunktivitt",
+    7,
+    "Vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "uveitt",
+    7,
+    "Sjeldne",
+    "Øyesykdommer"
+   ],
+   [
+    "episkleritt",
+    7,
+    "Svært sjeldne",
+    "Øyesykdommer"
+   ],
+   [
+    "dyspné",
+    7,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "hoste",
+    7,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "bronkokonstriksjon",
+    7,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "bensmerte",
+    7,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "muskelspasmer",
+    7,
+    "Mindre vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "hematuri",
+    7,
+    "Mindre vanlige",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "proteinuri",
+    7,
+    "Mindre vanlige",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "hypofosfatemi",
+    8,
+    "Svært vanlige",
+    "Undersøkelser"
+   ],
+   [
+    "hypokalemi",
+    8,
+    "Mindre vanlige",
+    "Undersøkelser"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/15-10548.pdf": "2026-12-23"
+  }
+ },
  "24691a7c90b8e1607c18c5e403265110a7312012a175a93d44f9eb135753abcf": {
   "lines": [
    "depresjon",
@@ -9873,6 +10287,192 @@
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/03-2053.pdf": "2026-12-13",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/03-2054.pdf": "2026-12-26"
+  }
+ },
+ "29a0491a1e07544120f06081797661655325289d0b60637ac66f88959f333bba": {
+  "lines": [
+   "pneumoni",
+   "leukopeni",
+   "anemi",
+   "trombocytopeni",
+   "hypokalsemi",
+   "hypokalemi",
+   "hyperurikemi",
+   "hyperkalemi",
+   "hypomagnesemi",
+   "angst",
+   "svimmelhet",
+   "hodepine",
+   "tremor",
+   "hypertensjon",
+   "hypotensjon",
+   "hoste",
+   "dyspné",
+   "diaré",
+   "akne",
+   "kløe",
+   "alopesi",
+   "myalgi",
+   "asteni",
+   "fatigue",
+   "pyreksi"
+  ],
+  "lookupOnly": true,
+  "note": "Myfortic 180 mg. Tabell 1 omfatter mulige bivirkninger hos nyretransplanterte behandlet med 1440 mg daglig sammen med ciklosporin mikroemulsjon og kortikosteroider i 12 måneder, eller erfaring etter markedsføring.",
+  "rows": [
+   [
+    "pneumoni",
+    8,
+    "Vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "leukopeni",
+    8,
+    "Svært vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "anemi",
+    8,
+    "Vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "trombocytopeni",
+    8,
+    "Vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "hypokalsemi",
+    8,
+    "Svært vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "hypokalemi",
+    8,
+    "Svært vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "hyperurikemi",
+    8,
+    "Svært vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "hyperkalemi",
+    8,
+    "Vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "hypomagnesemi",
+    8,
+    "Vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "angst",
+    8,
+    "Svært vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "svimmelhet",
+    8,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hodepine",
+    8,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "tremor",
+    8,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hypertensjon",
+    8,
+    "Svært vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "hypotensjon",
+    8,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "hoste",
+    9,
+    "Vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "dyspné",
+    9,
+    "Vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "diaré",
+    9,
+    "Svært vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "akne",
+    9,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "kløe",
+    9,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "alopesi",
+    9,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "myalgi",
+    9,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "asteni",
+    9,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "fatigue",
+    9,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "pyreksi",
+    9,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/03-2258.pdf": "2026-12-13"
   }
  },
  "29ce20d32ff28ba5fc71e982ec3b66a5463650447005679656103ba0fa170fa5": {
@@ -14646,6 +15246,144 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07543.pdf": "2026-12-13"
   }
  },
+ "3b4c14c566f51174452d1e35b922452e96b4b37ca479d4dfad29e5a70312a1ce": {
+  "lines": [
+   "urinveisinfeksjon",
+   "anoreksi",
+   "dehydrering",
+   "angst",
+   "depresjon",
+   "agitasjon",
+   "aggresjon",
+   "hallusinasjoner",
+   "rastløshet",
+   "mareritt",
+   "hodepine",
+   "svimmelhet",
+   "bradykardi",
+   "atrieflimmer",
+   "takykardi",
+   "hypertensjon",
+   "hepatitt",
+   "urininkontinens"
+  ],
+  "lookupOnly": true,
+  "note": "Rivastor. Tabell 1 bygger på studier med depotplaster hos 1 670 pasienter med Alzheimers demens i 24–48 uker og på data etter markedsføring. Studiene var randomiserte, dobbeltblinde og placebo- og aktivkontrollerte.",
+  "rows": [
+   [
+    "urinveisinfeksjon",
+    6,
+    "Vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "anoreksi",
+    6,
+    "Vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "dehydrering",
+    6,
+    "Mindre vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "angst",
+    6,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "depresjon",
+    6,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "agitasjon",
+    6,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "aggresjon",
+    6,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "hallusinasjoner",
+    6,
+    "Ikke kjent",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "rastløshet",
+    6,
+    "Ikke kjent",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "mareritt",
+    6,
+    "Ikke kjent",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "hodepine",
+    6,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "svimmelhet",
+    6,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "bradykardi",
+    6,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "atrieflimmer",
+    6,
+    "Ikke kjent",
+    "Hjertesykdommer"
+   ],
+   [
+    "takykardi",
+    6,
+    "Ikke kjent",
+    "Hjertesykdommer"
+   ],
+   [
+    "hypertensjon",
+    6,
+    "Ikke kjent",
+    "Karsykdommer"
+   ],
+   [
+    "hepatitt",
+    7,
+    "Ikke kjent",
+    "Sykdommer i lever og galleveier"
+   ],
+   [
+    "urininkontinens",
+    7,
+    "Vanlige",
+    "Sykdommer i nyre og urinveier"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/11-8391.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/11-8392.pdf": "2026-12-18"
+  }
+ },
  "3b90bfbf732c10187d5966108a0752621dd39193a6ac166deebe00198bf655bb": {
   "lookupOnly": true,
   "note": "Tabell 1 gjelder kliniske studier eller overvåkning etter markedsføring av Vabysmo.",
@@ -18456,6 +19194,215 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07669.pdf": "2026-12-13"
   }
  },
+ "46d4d5420a9f9a8fd67b9d14b6d27a1d23372f9a9fb2d23a546bf8195957c89e": {
+  "lines": [
+   "nasofaryngitt",
+   "bronkitt",
+   "sinusitt",
+   "hodepine",
+   "dysgeusi",
+   "krampeanfall",
+   "tremor",
+   "letargi",
+   "hypoestesi",
+   "konjunktivitt",
+   "øyesmerter",
+   "tinnitus",
+   "utslett",
+   "kløe",
+   "erytem",
+   "akne",
+   "hyperhidrose",
+   "nattesvette",
+   "artralgi",
+   "myalgi",
+   "ryggsmerter",
+   "leddstivhet",
+   "kostokondritt",
+   "pollakisuri",
+   "nokturi",
+   "glykosuri",
+   "polyuri",
+   "menoragi"
+  ],
+  "lookupOnly": true,
+  "note": "Varenicline Orion. Felles tabell for reaksjoner som forekom hyppigere enn med placebo. Røykeavvenning kan i seg selv gi symptomer. Ingen separat frekvens per styrke.",
+  "rows": [
+   [
+    "nasofaryngitt",
+    5,
+    "Svært vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "bronkitt",
+    5,
+    "Vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "sinusitt",
+    5,
+    "Vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "hodepine",
+    6,
+    "Svært vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "dysgeusi",
+    6,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "krampeanfall",
+    6,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "tremor",
+    6,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "letargi",
+    6,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hypoestesi",
+    6,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "konjunktivitt",
+    6,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "øyesmerter",
+    6,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "tinnitus",
+    6,
+    "Mindre vanlige",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "utslett",
+    6,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "kløe",
+    6,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "erytem",
+    6,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "akne",
+    6,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "hyperhidrose",
+    6,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "nattesvette",
+    6,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "artralgi",
+    7,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "myalgi",
+    7,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "ryggsmerter",
+    7,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "leddstivhet",
+    7,
+    "Sjeldne",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "kostokondritt",
+    7,
+    "Sjeldne",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "pollakisuri",
+    7,
+    "Mindre vanlige",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "nokturi",
+    7,
+    "Mindre vanlige",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "glykosuri",
+    7,
+    "Sjeldne",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "polyuri",
+    7,
+    "Sjeldne",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "menoragi",
+    7,
+    "Mindre vanlige",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/24-16190.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/24-16191.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/24-16192.pdf": "2026-12-13"
+  }
+ },
  "4714850c054522122d64e64d857b5ff24133e440d36aa6f9a6fef503fe78b4ec": {
   "lines": [
    "hodepine",
@@ -21900,6 +22847,136 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/07-4837.pdf": "2026-12-13"
+  }
+ },
+ "560835fb589f546128ba898513f6a692269dc6015136a9838067143075c135c1": {
+  "lines": [
+   "leukopeni",
+   "depresjon",
+   "hodepine",
+   "katarakt",
+   "tåkesyn",
+   "hetetokt",
+   "lungeemboli",
+   "dyspné",
+   "hoste",
+   "hyperbilirubinemi",
+   "gulsott",
+   "hepatitt",
+   "hyperhidrose",
+   "pollakiuri",
+   "tørst",
+   "pyreksi",
+   "vektøkning"
+  ],
+  "lookupOnly": true,
+  "note": "Femar 2,5 mg. Tabell 1 gjelder kliniske studier og erfaring etter markedsføring. Rader med fotnote om behandling av metastaser er utelatt her.",
+  "rows": [
+   [
+    "leukopeni",
+    4,
+    "Mindre vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "depresjon",
+    4,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "hodepine",
+    5,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "katarakt",
+    5,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "tåkesyn",
+    5,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "hetetokt",
+    5,
+    "Svært vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "lungeemboli",
+    5,
+    "Sjeldne",
+    "Karsykdommer"
+   ],
+   [
+    "dyspné",
+    5,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "hoste",
+    5,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "hyperbilirubinemi",
+    5,
+    "Mindre vanlige",
+    "Sykdommer i lever og galleveier"
+   ],
+   [
+    "gulsott",
+    5,
+    "Mindre vanlige",
+    "Sykdommer i lever og galleveier"
+   ],
+   [
+    "hepatitt",
+    5,
+    "Ikke kjent",
+    "Sykdommer i lever og galleveier"
+   ],
+   [
+    "hyperhidrose",
+    5,
+    "Svært vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "pollakiuri",
+    5,
+    "Mindre vanlige",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "tørst",
+    5,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "pyreksi",
+    5,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "vektøkning",
+    5,
+    "Vanlige",
+    "Undersøkelser"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1996-01423.pdf": "2026-12-13"
   }
  },
  "56affeeda55c6ae61a6c0dbc62bed8adb15d14acb20711f35d72a9545f2ab548": {
@@ -32348,6 +33425,45 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13474.pdf": "2026-12-13"
   }
  },
+ "78944fd30996c1130bf398d9b1c827e4bf0ba91057c7b53b5952e5c4a810c8ff": {
+  "lines": [
+   "frykt",
+   "tremor",
+   "hypersalivasjon",
+   "palpitasjoner"
+  ],
+  "lookupOnly": true,
+  "note": "Efedrin Aguettant 3 mg/ml. Gjelder frekvenslisten for injeksjonsvæske i ferdigfylt sprøyte.",
+  "rows": [
+   [
+    "frykt",
+    4,
+    "Ikke kjent",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "tremor",
+    4,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hypersalivasjon",
+    4,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "palpitasjoner",
+    4,
+    "Vanlige",
+    "Hjertesykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/10-7981.pdf": "2026-12-23"
+  }
+ },
  "78c5c8ecfddce86aec88445ea0da8769c6d196e1398c18113fe3af69935af1ed": {
   "note": "Rapportert etter markedsføring. Hudreaksjonene kan også være symptomer på overfølsomhet.",
   "rows": [
@@ -33262,6 +34378,298 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/23-15244.pdf": "2026-12-13"
+  }
+ },
+ "7be60dfd00ba1f93fa52b4b8abb817f8bd2b0f770aa75670b09380f87b267c13": {
+  "lines": [
+   "overfølsomhetsreaksjoner",
+   "dehydrering",
+   "vektendringer",
+   "angst",
+   "forvirring",
+   "depresjon",
+   "søvnløshet",
+   "nervøsitet",
+   "hodepine",
+   "lakrimasjonsforstyrrelser",
+   "tinnitus",
+   "vasodilatasjon",
+   "ansiktsrødme",
+   "dyspné",
+   "bronkospasme",
+   "åndedrettshemming",
+   "hikke",
+   "rhinitt",
+   "epistakse",
+   "stemmeforandring",
+   "magesmerte",
+   "diaré",
+   "dyspepsi",
+   "dysfagi",
+   "flatulens",
+   "ileus",
+   "gastritt",
+   "munnsår",
+   "stomatitt",
+   "karies",
+   "kolestase",
+   "kløe",
+   "utslett",
+   "elveblest",
+   "urinveislidelser",
+   "urinretensjon",
+   "hypogonadisme",
+   "amenoré",
+   "asteni",
+   "fatigue"
+  ],
+  "lookupOnly": true,
+  "note": "Oxycodone Hameln. Felles liste for injeksjon og infusjon med 10 og 50 mg/ml. Grunnlaget er kliniske studier og spontanrapportering. Kilden gir ingen separat frekvens per styrke.",
+  "rows": [
+   [
+    "overfølsomhetsreaksjoner",
+    9,
+    "Mindre vanlige",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "dehydrering",
+    9,
+    "Mindre vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "vektendringer",
+    9,
+    "Mindre vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "angst",
+    9,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "forvirring",
+    9,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "depresjon",
+    9,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "søvnløshet",
+    9,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "nervøsitet",
+    9,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "hodepine",
+    9,
+    "Svært vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "lakrimasjonsforstyrrelser",
+    9,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "tinnitus",
+    9,
+    "Mindre vanlige",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "vasodilatasjon",
+    9,
+    "Mindre vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "ansiktsrødme",
+    9,
+    "Mindre vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "dyspné",
+    9,
+    "Vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "bronkospasme",
+    9,
+    "Vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "åndedrettshemming",
+    9,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "hikke",
+    9,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "rhinitt",
+    9,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "epistakse",
+    9,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "stemmeforandring",
+    9,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "magesmerte",
+    10,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "diaré",
+    10,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "dyspepsi",
+    10,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "dysfagi",
+    10,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "flatulens",
+    10,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "ileus",
+    10,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "gastritt",
+    10,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "munnsår",
+    10,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "stomatitt",
+    10,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "karies",
+    10,
+    "Ikke kjent",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "kolestase",
+    10,
+    "Ikke kjent",
+    "Sykdommer i lever og galleveier"
+   ],
+   [
+    "kløe",
+    10,
+    "Svært vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "utslett",
+    10,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "elveblest",
+    10,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "urinveislidelser",
+    10,
+    "Vanlige",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "urinretensjon",
+    10,
+    "Mindre vanlige",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "hypogonadisme",
+    10,
+    "Mindre vanlige",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ],
+   [
+    "amenoré",
+    10,
+    "Ikke kjent",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ],
+   [
+    "asteni",
+    10,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "fatigue",
+    10,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/17-11701.pdf": "2026-12-27",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/17-11702.pdf": "2026-12-28"
   }
  },
  "7c13f21e391ed763ff48ef119802fa82d0ea1559d6893d5d4647501089d5fd8b": {
@@ -35099,6 +36507,179 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/03-2076.pdf": "2026-12-13",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/03-2077.pdf": "2026-12-13",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/03-2078.pdf": "2026-12-13"
+  }
+ },
+ "813a099d359855fa5e4ee4e1bf41b8851b241921c3888f520473cb1116764617": {
+  "lines": [
+   "pyelonefritt",
+   "infeksjon",
+   "faryngitt",
+   "eosinofili",
+   "hypotyreoidisme",
+   "insomni",
+   "synkope",
+   "hodepine",
+   "hypoestesi",
+   "atrieflimmer",
+   "takykardi",
+   "diaré",
+   "kvalme",
+   "forstoppelse",
+   "oppkast",
+   "flatulens",
+   "utslett",
+   "kløe",
+   "angioødem",
+   "hyperhidrose",
+   "muskelkramper",
+   "ryggsmerter",
+   "kolecystitt"
+  ],
+  "lookupOnly": true,
+  "note": "Eplerenon Krka. Tabell 2 gjelder EPHESUS og EMPHASIS-HF. Samlet forekomst var lik placebo. Kilden oppgir antatt behandlingsrelaterte hendelser uten tilfeller med placebo, alvorlige hendelser med signifikant høyere forekomst eller observasjoner etter markedsføring.",
+  "rows": [
+   [
+    "pyelonefritt",
+    7,
+    "Mindre vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "infeksjon",
+    7,
+    "Mindre vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "faryngitt",
+    7,
+    "Mindre vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "eosinofili",
+    7,
+    "Mindre vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "hypotyreoidisme",
+    7,
+    "Mindre vanlige",
+    "Endokrine sykdommer"
+   ],
+   [
+    "insomni",
+    7,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "synkope",
+    7,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hodepine",
+    7,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hypoestesi",
+    7,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "atrieflimmer",
+    7,
+    "Vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "takykardi",
+    7,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "diaré",
+    7,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "kvalme",
+    7,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "forstoppelse",
+    7,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "oppkast",
+    7,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "flatulens",
+    7,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "utslett",
+    7,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "kløe",
+    7,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "angioødem",
+    7,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "hyperhidrose",
+    7,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "muskelkramper",
+    7,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "ryggsmerter",
+    7,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "kolecystitt",
+    7,
+    "Mindre vanlige",
+    "Sykdommer i lever og galleveier"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/17-11561.pdf": "2026-12-28",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/17-11562.pdf": "2026-12-23"
   }
  },
  "8144ea976f8d21e07676b70d42987aab63056bf5fa70321c6f96af9dfc4e69bf": {
@@ -58585,6 +60166,185 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/23-15435.pdf": "2026-12-18"
   }
  },
+ "d940682404ff07863fe5a4c9d06bc5b53f13bbda6a5348df3a05db8a32eab1ab": {
+  "lines": [
+   "trombocytopeni",
+   "overfølsomhet",
+   "agitasjon",
+   "aggresjon",
+   "depresjon",
+   "hallusinasjoner",
+   "insomni",
+   "selvmordstanker",
+   "parestesi",
+   "kramper",
+   "dysgeusi",
+   "synkope",
+   "dystoni",
+   "dyskinesi",
+   "amnesi",
+   "akkommodasjonsforstyrrelser",
+   "tåkesyn",
+   "okulogyrasjon",
+   "vertigo",
+   "utslett",
+   "urtikaria",
+   "dysuri",
+   "enurese",
+   "vektøkning"
+  ],
+  "lookupOnly": true,
+  "note": "Cetimax 10 mg. Estimerte frekvenser fra erfaring etter markedsføring. Kilden viser kliniske studier separat.",
+  "rows": [
+   [
+    "trombocytopeni",
+    5,
+    "Svært sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "overfølsomhet",
+    5,
+    "Sjeldne",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "agitasjon",
+    5,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "aggresjon",
+    5,
+    "Sjeldne",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "depresjon",
+    5,
+    "Sjeldne",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "hallusinasjoner",
+    5,
+    "Sjeldne",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "insomni",
+    5,
+    "Sjeldne",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "selvmordstanker",
+    5,
+    "Ikke kjent",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "parestesi",
+    5,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "kramper",
+    5,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "dysgeusi",
+    5,
+    "Svært sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "synkope",
+    5,
+    "Svært sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "dystoni",
+    5,
+    "Svært sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "dyskinesi",
+    5,
+    "Svært sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "amnesi",
+    5,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "akkommodasjonsforstyrrelser",
+    5,
+    "Svært sjeldne",
+    "Øyesykdommer"
+   ],
+   [
+    "tåkesyn",
+    5,
+    "Svært sjeldne",
+    "Øyesykdommer"
+   ],
+   [
+    "okulogyrasjon",
+    5,
+    "Svært sjeldne",
+    "Øyesykdommer"
+   ],
+   [
+    "vertigo",
+    5,
+    "Ikke kjent",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "utslett",
+    5,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "urtikaria",
+    5,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "dysuri",
+    5,
+    "Svært sjeldne",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "enurese",
+    5,
+    "Svært sjeldne",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "vektøkning",
+    5,
+    "Sjeldne",
+    "Undersøkelser"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/09-7018.pdf": "2026-12-13"
+  }
+ },
  "d98c37e6e4aeba4f1bd6ae5e8fe265de829c75616eae4db3cde5f22d6896e781": {
   "lookupOnly": true,
   "note": "Levosert. Tabell 3 bygger på kliniske studier. Ingen individuell risikoberegning.",
@@ -68403,6 +70163,199 @@
   ],
   "urls": {
    "https://www.ema.europa.eu/no/documents/product-information/tavlesse-epar-product-information_no.pdf": "2026-12-22"
+  }
+ },
+ "ffc1a09d154e8f810a1bf6398078f1dba8ccc367089ad5395b54131d3c658beb": {
+  "lines": [
+   "pneumoni",
+   "leukopeni",
+   "anemi",
+   "trombocytopeni",
+   "hypokalsemi",
+   "hypokalemi",
+   "hyperurikemi",
+   "hyperkalemi",
+   "hypomagnesemi",
+   "angst",
+   "svimmelhet",
+   "hodepine",
+   "tremor",
+   "takykardi",
+   "hypertensjon",
+   "hypotensjon",
+   "hoste",
+   "dyspné",
+   "diaré",
+   "akne",
+   "kløe",
+   "alopesi",
+   "myalgi",
+   "asteni",
+   "fatigue",
+   "pyreksi"
+  ],
+  "lookupOnly": true,
+  "note": "Myfortic 360 mg. Tabell 1 gjelder mulige bivirkninger i studier hos nyretransplanterte med 1440 mg daglig sammen med ciklosporin mikroemulsjon og kortikosteroider i 12 måneder, eller erfaring etter markedsføring.",
+  "rows": [
+   [
+    "pneumoni",
+    8,
+    "Vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "leukopeni",
+    8,
+    "Svært vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "anemi",
+    8,
+    "Vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "trombocytopeni",
+    8,
+    "Vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "hypokalsemi",
+    8,
+    "Svært vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "hypokalemi",
+    8,
+    "Svært vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "hyperurikemi",
+    8,
+    "Svært vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "hyperkalemi",
+    8,
+    "Vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "hypomagnesemi",
+    8,
+    "Vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "angst",
+    8,
+    "Svært vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "svimmelhet",
+    9,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hodepine",
+    9,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "tremor",
+    9,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "takykardi",
+    9,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "hypertensjon",
+    9,
+    "Svært vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "hypotensjon",
+    9,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "hoste",
+    9,
+    "Vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "dyspné",
+    9,
+    "Vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "diaré",
+    9,
+    "Svært vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "akne",
+    9,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "kløe",
+    9,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "alopesi",
+    9,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "myalgi",
+    9,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "asteni",
+    9,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "fatigue",
+    9,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "pyreksi",
+    9,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/03-2259.pdf": "2026-12-13"
   }
  },
  "ffcf08b99267994bdf5c4de9f993fd4695d711fedbaaabadc7119dcc4ee8c6de": {

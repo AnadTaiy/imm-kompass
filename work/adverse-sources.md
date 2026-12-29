@@ -430,3 +430,12 @@ Ved endret fil, utgått kontroll, tvetydig side eller manglende grunnlag beholde
 - Hvert tillegg har organklasse, frekvens og eget bivirkningsfelt på samme side. Egen tabelloverskrift og avgrensning i punkt 4.8 er kontrollert for hver utgave.
 - For eltrombopag gjelder de nye treffene bare ITP-studiepopulasjonen. Egen omtale ved hepatitt C og aplastisk anemi er ikke tatt med. For Eligard gjelder tabellen i studier av 45 mg.
 - Lister for enkeltstoffer er holdt utenfor kombinasjonspreparatets treff. Det er heller ikke overført opplysninger mellom behandlingsområder eller fra barn til voksne.
+
+## Frekvenslister med egen organklasse · 29.12.2026
+
+261 nye koblinger i 11 utgaver på 16 adresser. Opplysningene vises kun i «Alle SPC-er». Utprøvingsvarselet og pasientoppslagene er uendret.
+
+- Hver linje er knyttet til den aktuelle norske preparatomtalen, en uttrykkelig kategori og den trykte organklassen. Organklasser med avsluttende kolon er kontrollert mot selve tegnene. Nye rader vises bare i kildesøket.
+- Hydroxyzine Bluefish og Cetimax viser her anslåtte frekvenser fra erfaring etter markedsføring. De separate placebosammenligningene inngår ikke i disse kategoriene. For Varenicline Orion gjelder tabellen høyere forekomst enn med placebo.
+- For Myfortic 180 og 360 mg er tabell 1 kontrollert mot hver sin original, med kombinasjonsbehandling, døgndose og behandlingstid i merknaden. For Rivastor vises studiegrunnlaget for depotplaster og opplysning om overvåking etter markedsføring.
+- Uavklarte overganger fra kombinasjon til enkeltstoff, fra et enkeltpreparat til en hel klasse eller mellom formuleringer er holdt utenfor.
