@@ -525,3 +525,11 @@ Ved endret fil, utgått kontroll, tvetydig side eller manglende grunnlag beholde
 
 - Dotarem 279,3 mg/ml har en egen linje med «Svært sjeldne» i hudtabellen på side 5. Den påfølgende raden om nefrogen systemisk fibrose er holdt utenfor på grunn av forbehold i brødteksten om samtidig bruk av andre kontrastmidler.
 - Cilox øyedråper og øyesalve har hver sin kontroll av kategorien «Sjeldne» på side 4 for diaré og magesmerter ved bruk i øyet. Disse funnene gjelder bare de to angitte utgavene. Ord, avsnittsgrenser og alle tre linjene er kontrollert for hver kilde.
+
+## Siste tabellrad før ny overskrift, fotnote eller avsnitt · 29.12.2026
+
+51 nye koblinger i 47 utgaver på 65 adresser. Opplysningene vises kun i «Alle SPC-er». Utprøvingsvarselet og pasientoppslagene er uendret.
+
+- Hver frekvens står under en egen overskrift eller i sin egen rad i punkt 4.8. Siste celle er kontrollert mot tabellens synlige kant, to gjengivelser av originalen og starten på det som følger. Et ufullstendig uttrykk ved sideskift gir ingen egen frekvens.
+- For Sarotex gjelder «tørre øyne» den felles tabellen for 10 og 25 mg. For Opdualag beholdes avgrensningen til CA224047 og hendelser av alle årsaker. Namuscla viser «utilpasshet» fra MYOMEX. For Bramitob er grensen satt før omtalen av andre inhalerte legemidler.
+- For kloramfenikol er øyedråper og øyesalve kontrollert separat. Merknaden om manglende frekvensanslag er presisert for kolonnen «Ikke kjent». Ingen skrivemåte er overført mellom formene.

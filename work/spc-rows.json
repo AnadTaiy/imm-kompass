@@ -417,6 +417,12 @@
     5,
     "Sjeldne",
     "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "eksantem",
+    5,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
    ]
   ],
   "urls": {
@@ -875,6 +881,12 @@
      "neseirritasjon",
      4,
      "Vanlige",
+     "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+    ],
+    [
+     "nesesår",
+     4,
+     "Ikke kjent",
      "Sykdommer i respirasjonsorganer, thorax og mediastinum"
     ]
    ],
@@ -2446,6 +2458,12 @@
     6,
     "Mindre vanlige",
     "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "hypoparatyreoidisme",
+    5,
+    "Mindre vanlige",
+    "Endokrine sykdommer"
    ]
   ],
   "urls": {
@@ -4902,6 +4920,9 @@
  "150a8f4d8a1a4adf8628468cc189e72c1194e7e3e0d7e243792191f5cbd9c5ba": {
   "lookupOnly": true,
   "note": "Tabell 3 gjelder levosimendan. Kilden bruker høyeste observerte forekomst ved forskjeller mellom studier og oppgir også erfaring etter markedsføring.",
+  "phrases": [
+   "redusert hemoglobin"
+  ],
   "rows": [
    [
     "overfølsomhet",
@@ -4920,6 +4941,12 @@
     6,
     "Vanlige",
     "Psykiatriske lidelser"
+   ],
+   [
+    "redusert hemoglobin",
+    6,
+    "Vanlige",
+    "Undersøkelser"
    ]
   ],
   "urls": {
@@ -9176,6 +9203,24 @@
   }
  },
  "22c4d95e6e84229400abe2ec819ac4c9632dea39dc370297e74b1d37d4a14276": {
+  "lookup": {
+   "lookupOnly": true,
+   "note": "Observert og rapportert under behandling med Conludag.",
+   "phrases": [
+    "ømme bryster"
+   ],
+   "rows": [
+    [
+     "ømme bryster",
+     4,
+     "Svært vanlige",
+     "Lidelser i kjønnsorganer og brystsykdommer"
+    ]
+   ],
+   "urls": {
+    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-05652.pdf": "2026-12-13"
+   }
+  },
   "note": "Observert og rapportert under behandling med Conludag.",
   "rows": [
    [
@@ -11774,7 +11819,8 @@
    "paralytisk ileus",
    "erektil dysfunksjon",
    "nedsatt appetitt",
-   "akutt glaukom"
+   "akutt glaukom",
+   "tørre øyne"
   ],
   "rows": [
    [
@@ -11979,6 +12025,12 @@
     "akutt glaukom",
     8,
     "Svært sjeldne",
+    "Øyesykdommer"
+   ],
+   [
+    "tørre øyne",
+    8,
+    "Ikke kjent",
     "Øyesykdommer"
    ]
   ],
@@ -12914,6 +12966,12 @@
      3,
      "Ikke kjent",
      "Infeksiøse og parasittære sykdommer"
+    ],
+    [
+     "kontakteksem",
+     3,
+     "Ikke kjent",
+     "Hud- og underhudssykdommer"
     ]
    ],
    "urls": {
@@ -14352,6 +14410,24 @@
   }
  },
  "32f158e20014a69c94de4749a661a2e3f923c49d328f966aa38889a74e6a2d2b": {
+  "lookup": {
+   "lookupOnly": true,
+   "note": "Rapportert etter markedsføring.",
+   "phrases": [
+    "økt ionisert kalsium"
+   ],
+   "rows": [
+    [
+     "økt ionisert kalsium",
+     5,
+     "Ikke kjent",
+     "Undersøkelser"
+    ]
+   ],
+   "urls": {
+    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/02-1624.pdf": "2026-12-22"
+   }
+  },
   "note": "Rapportert etter markedsføring.",
   "rows": [
    [
@@ -15056,6 +15132,9 @@
  "3423410e9f1f36ccb9151348b1d2817af737923feb3be2614ea4c08095f82556": {
   "lookupOnly": true,
   "note": "Fem fase III-studier av Qlaira ved oral prevensjon eller ved kraftige blødninger uten organisk patologi hos kvinner som ønsket oral prevensjon. Ingen separat frekvens per indikasjon.",
+  "phrases": [
+   "unormalt cervixutstryk"
+  ],
   "rows": [
    [
     "muskelspasmer",
@@ -15073,6 +15152,12 @@
     "vektøkning",
     18,
     "Vanlige",
+    "Undersøkelser"
+   ],
+   [
+    "unormalt cervixutstryk",
+    18,
+    "Sjeldne",
     "Undersøkelser"
    ]
   ],
@@ -15403,7 +15488,7 @@
  },
  "35ef1718c014cdd77b62e0ec274cae6b50c0f02bf3bc6c6a31d78e7e245a6400": {
   "lookupOnly": true,
-  "note": "Kloramfenikol 5 mg/ml øyedråper. Tabellen oppgir at frekvensen ikke kan anslås ut fra tilgjengelige data.",
+  "note": "Kloramfenikol 5 mg/ml øyedråper. «Ikke kjent» gjelder bare uttrykkene i kolonnen der frekvensen ikke kan anslås ut fra tilgjengelige data.",
   "rows": [
    [
     "øyesmerte",
@@ -15415,6 +15500,18 @@
     "øyeirritasjon",
     2,
     "Ikke kjent",
+    "Øyesykdommer"
+   ],
+   [
+    "superinfeksjoner",
+    2,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "optikusnevritt",
+    2,
+    "Sjeldne",
     "Øyesykdommer"
    ]
   ],
@@ -19151,6 +19248,12 @@
      12,
      "Ikke kjent",
      "Sykdommer i muskler, bindevev og skjelett"
+    ],
+    [
+     "cellulitis",
+     12,
+     "Ikke kjent",
+     "Infeksiøse og parasittære sykdommer"
     ]
    ],
    "urls": {
@@ -20139,6 +20242,12 @@
     10,
     "Vanlige",
     "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "skrotumødem",
+    10,
+    "Mindre vanlige",
+    "Lidelser i kjønnsorganer og brystsykdommer"
    ]
   ],
   "urls": {
@@ -21141,6 +21250,12 @@
     4,
     "Sjeldne",
     "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "eksantem",
+    4,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
    ]
   ],
   "urls": {
@@ -22468,7 +22583,8 @@
    "toksisk epidermal nekrolyse",
    "lichenoid keratose",
    "tørr hud",
-   "influensalignende sykdom"
+   "influensalignende sykdom",
+   "infusjonsrelatert reaksjon"
   ],
   "rows": [
    [
@@ -22728,6 +22844,18 @@
     12,
     "Sjeldne",
     "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "pemfigoid",
+    11,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "infusjonsrelatert reaksjon",
+    12,
+    "Vanlige",
+    "Skader, forgiftninger og komplikasjoner ved medisinske prosedyrer"
    ]
   ],
   "urls": {
@@ -22775,6 +22903,12 @@
     6,
     "Ikke kjent",
     "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "muskelatrofi",
+    6,
+    "Ikke kjent",
+    "Sykdommer i muskler, bindevev og skjelett"
    ]
   ],
   "urls": {
@@ -24326,6 +24460,12 @@
     4,
     "Mindre vanlige",
     "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "uvelhet",
+    4,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
    ]
   ],
   "urls": {
@@ -25043,7 +25183,8 @@
     "perifert ødem",
     "økte leverenzymer",
     "økt blodurea",
-    "økt blodkreatinkinase"
+    "økt blodkreatinkinase",
+    "økt blodkreatinin"
    ],
    "rows": [
     [
@@ -25104,6 +25245,12 @@
      "økt blodkreatinkinase",
      9,
      "Vanlige",
+     "Undersøkelser"
+    ],
+    [
+     "økt blodkreatinin",
+     9,
+     "Sjeldne",
      "Undersøkelser"
     ]
    ],
@@ -25712,6 +25859,12 @@
     7,
     "Vanlige",
     "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "vektendringer",
+    7,
+    "Vanlige",
+    "Undersøkelser"
    ]
   ],
   "urls": {
@@ -28261,6 +28414,12 @@
     5,
     "Vanlige",
     "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "leverfunksjonsforstyrrelser",
+    5,
+    "Ikke kjent",
+    "Undersøkelser"
    ]
   ],
   "urls": {
@@ -29167,6 +29326,12 @@
      9,
      "Svært sjeldne",
      "Sykdommer i lever og galleveier"
+    ],
+    [
+     "asteni",
+     9,
+     "Vanlige",
+     "Generelle lidelser og reaksjoner på administrasjonsstedet"
     ]
    ],
    "urls": {
@@ -30060,7 +30225,8 @@
   "lookupOnly": true,
   "note": "Colpermin. Tabellen omfatter studier, spontanrapporter og litteratur. «Ikke kjent» står i den aktuelle raden. Omtalen av overfølsomhet for mentol er separat.",
   "phrases": [
-   "perianal smerte"
+   "perianal smerte",
+   "unormal urinlukt"
   ],
   "rows": [
    [
@@ -30080,6 +30246,12 @@
     3,
     "Ikke kjent",
     "Gastrointestinale sykdommer"
+   ],
+   [
+    "unormal urinlukt",
+    3,
+    "Ikke kjent",
+    "Sykdommer i nyre og urinveier"
    ]
   ],
   "urls": {
@@ -32615,6 +32787,12 @@
      3,
      "Mindre vanlige",
      "Øyesykdommer"
+    ],
+    [
+     "malaise",
+     3,
+     "Ikke kjent",
+     "Generelle lidelser og reaksjoner på administrasjonsstedet"
     ]
    ],
    "urls": {
@@ -32865,7 +33043,8 @@
    "lookupOnly": true,
    "note": "Bivirkningstabellen for Movicol.",
    "phrases": [
-    "abdominal distensjon"
+    "abdominal distensjon",
+    "perifert ødem"
    ],
    "rows": [
     [
@@ -32897,6 +33076,12 @@
      4,
      "Vanlige",
      "Gastrointestinale sykdommer"
+    ],
+    [
+     "perifert ødem",
+     4,
+     "Ikke kjent",
+     "Generelle lidelser og reaksjoner på administrasjonsstedet"
     ]
    ],
    "urls": {
@@ -33565,7 +33750,8 @@
    "økte leverenzymer",
    "tørr hud",
    "erektil dysfunksjon",
-   "perifert ødem"
+   "perifert ødem",
+   "neonatalt legemiddelseponeringssyndrom"
   ],
   "rows": [
    [
@@ -33885,6 +34071,12 @@
     8,
     "Ikke kjent",
     "Sykdommer i lever og galleveier"
+   ],
+   [
+    "neonatalt legemiddelseponeringssyndrom",
+    9,
+    "Ikke kjent",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
    ]
   ],
   "urls": {
@@ -34613,7 +34805,8 @@
   "lookupOnly": true,
   "note": "Propofol-Lipuro 10 mg/ml ved anestesi eller sedasjon. Kilden angir «Svært sjeldne» som <1/10 000. Pasientens tilstand og typen inngrep eller behandling kan ha betydning.",
   "phrases": [
-   "seksuell disinhibering"
+   "seksuell disinhibering",
+   "postoperativ feber"
   ],
   "rows": [
    [
@@ -34633,6 +34826,12 @@
     8,
     "Svært sjeldne",
     "Gastrointestinale sykdommer"
+   ],
+   [
+    "postoperativ feber",
+    8,
+    "Svært sjeldne",
+    "Skader, forgiftninger og komplikasjoner ved medisinske prosedyrer"
    ]
   ],
   "urls": {
@@ -37307,7 +37506,8 @@
   "lookupOnly": true,
   "note": "Bramitob. Kun første tabell på side 5 fra fire kontrollerte og én ukontrollert studie med 565 behandlede pasienter. Annen nebulisert tobramycin og rapporter etter markedsføring er utelatt.",
   "phrases": [
-   "tørre slimhinner"
+   "tørre slimhinner",
+   "forhøyede transaminaser"
   ],
   "rows": [
    [
@@ -37327,6 +37527,12 @@
     5,
     "Mindre vanlige",
     "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "forhøyede transaminaser",
+    5,
+    "Mindre vanlige",
+    "Undersøkelser"
    ]
   ],
   "urls": {
@@ -37377,6 +37583,9 @@
  "7ac098f00322952da0b10fe93d407610c5f7793f5d6e5da6e2187477ff39dabb": {
   "lookupOnly": true,
   "note": "Propofol ved anestesi eller sedasjon. Type, alvorlighetsgrad og forekomst kan også henge sammen med pasientens tilstand og kirurgiske eller terapeutiske prosedyrer.",
+  "phrases": [
+   "postoperativ feber"
+  ],
   "rows": [
    [
     "lungeødem",
@@ -37395,6 +37604,12 @@
     12,
     "Ikke kjent",
     "Lidelser i kjønnsorganer og brystsykdommer"
+   ],
+   [
+    "postoperativ feber",
+    12,
+    "Svært sjeldne",
+    "Skader, forgiftninger og komplikasjoner ved medisinske prosedyrer"
    ]
   ],
   "urls": {
@@ -40418,7 +40633,8 @@
     "perifert ødem",
     "ortostatisk hypotensjon",
     "økte leverenzymer",
-    "erektil dysfunksjon"
+    "erektil dysfunksjon",
+    "neonatalt legemiddelseponeringssyndrom"
    ],
    "rows": [
     [
@@ -40630,6 +40846,12 @@
      9,
      "Ikke kjent",
      "Lidelser i kjønnsorganer og brystsykdommer"
+    ],
+    [
+     "neonatalt legemiddelseponeringssyndrom",
+     9,
+     "Ikke kjent",
+     "Generelle lidelser og reaksjoner på administrasjonsstedet"
     ]
    ],
    "urls": {
@@ -42194,7 +42416,8 @@
     "uklart syn",
     "gastrointestinal kandida",
     "mikroskopisk kolitt",
-    "perifere ødemer"
+    "perifere ødemer",
+    "økt svetting"
    ],
    "rows": [
     [
@@ -42261,6 +42484,12 @@
      "perifere ødemer",
      9,
      "Mindre vanlige",
+     "Generelle lidelser og reaksjoner på administrasjonsstedet"
+    ],
+    [
+     "økt svetting",
+     9,
+     "Sjeldne",
      "Generelle lidelser og reaksjoner på administrasjonsstedet"
     ]
    ],
@@ -42487,7 +42716,8 @@
     "eksfoliativ dermatitt",
     "quinckes ødem",
     "toksisk epidermal nekrolyse",
-    "økt vannlatingsfrekvens"
+    "økt vannlatingsfrekvens",
+    "gingival hyperplasi"
    ],
    "rows": [
     [
@@ -42639,6 +42869,12 @@
      6,
      "Mindre vanlige",
      "Generelle lidelser og reaksjoner på administrasjonsstedet"
+    ],
+    [
+     "gingival hyperplasi",
+     5,
+     "Svært sjeldne",
+     "Gastrointestinale sykdommer"
     ]
    ],
    "urls": {
@@ -43673,6 +43909,24 @@
   }
  },
  "8d88f80ac6702d63a40afa3d9209a8fbe09da74a18dcd0da30218b6d732a5d18": {
+  "lookup": {
+   "lookupOnly": true,
+   "note": "Gentamicin. Bivirkningene er som regel doseavhengige.",
+   "phrases": [
+    "forhøyet urea"
+   ],
+   "rows": [
+    [
+     "forhøyet urea",
+     8,
+     "Vanlige",
+     "Sykdommer i nyre og urinveier"
+    ]
+   ],
+   "urls": {
+    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/23-15853.pdf": "2026-12-13"
+   }
+  },
   "note": "Gentamicin. Bivirkningene er som regel doseavhengige.",
   "rows": [
    [
@@ -43811,7 +44065,10 @@
  },
  "8e81d582a838a7ca9db84a9f11b53e86649b5d567c6eee518b3f38d89b4016fc": {
   "lookupOnly": true,
-  "note": "Kloramfenikol 10 mg/g øyesalve. Tabellen oppgir at frekvensen ikke kan anslås ut fra tilgjengelige data.",
+  "note": "Kloramfenikol 10 mg/g øyesalve. «Ikke kjent» gjelder bare uttrykkene i kolonnen der frekvensen ikke kan anslås ut fra tilgjengelige data.",
+  "phrases": [
+   "konjunktival hyperemi"
+  ],
   "rows": [
    [
     "øyesmerte",
@@ -43821,6 +44078,24 @@
    ],
    [
     "øyeirritasjon",
+    2,
+    "Ikke kjent",
+    "Øyesykdommer"
+   ],
+   [
+    "superinfeksjoner",
+    2,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "optikusnevritt",
+    2,
+    "Sjeldne",
+    "Øyesykdommer"
+   ],
+   [
+    "konjunktival hyperemi",
     2,
     "Ikke kjent",
     "Øyesykdommer"
@@ -45107,6 +45382,12 @@
     9,
     "Vanlige",
     "Hud- og underhudssykdommer"
+   ],
+   [
+    "utilpasshet",
+    9,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
    ]
   ],
   "urls": {
@@ -48062,7 +48343,8 @@
   "lookupOnly": true,
   "note": "Profast ved anestesi og sedasjon. Pasientens tilstand, inngrep og behandling påvirker bivirkningsbildet.",
   "phrases": [
-   "ufrivillige bevegelser"
+   "ufrivillige bevegelser",
+   "postoperativ feber"
   ],
   "rows": [
    [
@@ -48088,6 +48370,12 @@
     11,
     "Ikke kjent",
     "Lidelser i kjønnsorganer og brystsykdommer"
+   ],
+   [
+    "postoperativ feber",
+    11,
+    "Svært sjeldne",
+    "Skader, forgiftninger og komplikasjoner ved medisinske prosedyrer"
    ]
   ],
   "urls": {
@@ -53502,7 +53790,8 @@
   "note": "Propofol ved anestesi og sedasjon. Pasientens tilstand, inngrep og behandling kan påvirke forekomsten.",
   "phrases": [
    "seksuell disinhibering",
-   "postoperativ bevisstløshet"
+   "postoperativ bevisstløshet",
+   "postoperativ feber"
   ],
   "rows": [
    [
@@ -53528,6 +53817,12 @@
     6,
     "Svært sjeldne",
     "Nevrologiske sykdommer"
+   ],
+   [
+    "postoperativ feber",
+    7,
+    "Svært sjeldne",
+    "Skader, forgiftninger og komplikasjoner ved medisinske prosedyrer"
    ]
   ],
   "urls": {
@@ -54497,6 +54792,12 @@
    ],
    [
     "stiv nakke",
+    5,
+    "Ikke kjent",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "artralgi",
     5,
     "Ikke kjent",
     "Sykdommer i muskler, bindevev og skjelett"
@@ -56984,6 +57285,12 @@
    ],
    [
     "hovent ansikt",
+    5,
+    "Ikke kjent",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "kløe",
     5,
     "Ikke kjent",
     "Hud- og underhudssykdommer"
@@ -60521,6 +60828,12 @@
      6,
      "Svært sjeldne",
      "Generelle lidelser og reaksjoner på administrasjonsstedet"
+    ],
+    [
+     "sykdomsfølelse",
+     6,
+     "Svært sjeldne",
+     "Generelle lidelser og reaksjoner på administrasjonsstedet"
     ]
    ],
    "urls": {
@@ -63733,7 +64046,8 @@
    "lookupOnly": true,
    "note": "Bivirkninger forbundet med efedrin.",
    "phrases": [
-    "psykotiske tilstander"
+    "psykotiske tilstander",
+    "redusert matlyst"
    ],
    "rows": [
     [
@@ -63801,6 +64115,12 @@
      4,
      "Ikke kjent",
      "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+    ],
+    [
+     "redusert matlyst",
+     4,
+     "Ikke kjent",
+     "Gastrointestinale sykdommer"
     ]
    ],
    "urls": {
@@ -64244,6 +64564,12 @@
     "fatigue",
     5,
     "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "tørst",
+    5,
+    "Ikke kjent",
     "Generelle lidelser og reaksjoner på administrasjonsstedet"
    ]
   ],
@@ -65693,7 +66019,8 @@
    "lookupOnly": true,
    "note": "Kliniske studier med Budenofalk 4 mg stikkpiller. Klassebivirkninger omtales separat.",
    "phrases": [
-    "uregelmessig menstruasjon"
+    "uregelmessig menstruasjon",
+    "nedsatt kortisol"
    ],
    "rows": [
     [
@@ -65725,6 +66052,12 @@
      5,
      "Mindre vanlige",
      "Lidelser i kjønnsorganer og brystsykdommer"
+    ],
+    [
+     "nedsatt kortisol",
+     5,
+     "Svært vanlige",
+     "Undersøkelser"
     ]
    ],
    "urls": {
@@ -66672,6 +67005,12 @@
    ],
    [
     "konsentrasjonsvansker",
+    5,
+    "Ikke kjent",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "aggresivitet",
     5,
     "Ikke kjent",
     "Generelle lidelser og reaksjoner på administrasjonsstedet"
@@ -67765,6 +68104,12 @@
     8,
     "Mindre vanlige",
     "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "kontusjon",
+    8,
+    "Vanlige",
+    "Skader, forgiftninger og komplikasjoner ved medisinske prosedyrer"
    ]
   ],
   "urls": {
@@ -69881,7 +70226,8 @@
     "økte leverenzymer",
     "tørr hud",
     "erektil dysfunksjon",
-    "perifert ødem"
+    "perifert ødem",
+    "neonatalt legemiddelseponeringssyndrom"
    ],
    "rows": [
     [
@@ -70093,6 +70439,12 @@
      9,
      "Ikke kjent",
      "Sykdommer i lever og galleveier"
+    ],
+    [
+     "neonatalt legemiddelseponeringssyndrom",
+     10,
+     "Ikke kjent",
+     "Generelle lidelser og reaksjoner på administrasjonsstedet"
     ]
    ],
    "urls": {
@@ -73726,6 +74078,12 @@
     4,
     "Ikke kjent",
     "Hud- og underhudssykdommer"
+   ],
+   [
+    "uvelhet",
+    4,
+    "Ikke kjent",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
    ]
   ],
   "urls": {
@@ -73735,6 +74093,9 @@
  "edcca17afb76adca7a5c50fed20e65838c653772c26aeb77b0f4986398a79398": {
   "lookupOnly": true,
   "note": "Gjelder dienogest og etinyløstradiol brukt som oral prevensjon i kliniske studier.",
+  "phrases": [
+   "økt appetitt"
+  ],
   "rows": [
    [
     "anemi",
@@ -73759,6 +74120,12 @@
     13,
     "Sjeldne",
     "Endokrine sykdommer"
+   ],
+   [
+    "økt appetitt",
+    13,
+    "Mindre vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
    ]
   ],
   "urls": {
@@ -76852,6 +77219,12 @@
      10,
      "Ikke kjent",
      "Sykdommer i nyre og urinveier"
+    ],
+    [
+     "muskelstivhet",
+     9,
+     "Ikke kjent",
+     "Sykdommer i muskler, bindevev og skjelett"
     ]
    ],
    "urls": {
