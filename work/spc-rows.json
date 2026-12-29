@@ -4659,6 +4659,38 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1999-00317.pdf": "2026-12-26"
   }
  },
+ "15046fb21ba9aced17cdb93a6d8675861dac81f6211258a4476679ddfc792401": {
+  "lines": [
+   "depresjon",
+   "søvnforstyrrelser",
+   "sinusbradykardi"
+  ],
+  "lookupOnly": true,
+  "note": "Clotaxip 150 mikrogram/ml injeksjonsvæske. Tabellen oppgir bivirkninger sett med klonidin. Kilden angir at de fleste er milde og vanligvis avtar ved fortsatt behandling.",
+  "rows": [
+   [
+    "depresjon",
+    4,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "søvnforstyrrelser",
+    4,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "sinusbradykardi",
+    4,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13571.pdf": "2026-12-23"
+  }
+ },
  "150a8f4d8a1a4adf8628468cc189e72c1194e7e3e0d7e243792191f5cbd9c5ba": {
   "lookupOnly": true,
   "note": "Tabell 3 gjelder levosimendan. Kilden bruker høyeste observerte forekomst ved forskjeller mellom studier og oppgir også erfaring etter markedsføring.",
@@ -7409,6 +7441,9 @@
  },
  "1c9d274535196a259d73d8c6cf7858d77e0437878afc0d80f7797d2a415538ab": {
   "lookup": {
+   "lines": [
+    "hepatitt"
+   ],
    "lookupOnly": true,
    "note": "Felles tabell for 1,25 mg, 2,5 mg, 5 mg og 10 mg. Enkelte andre rader skiller mellom indikasjoner.",
    "rows": [
@@ -7417,6 +7452,12 @@
      6,
      "Sjeldne",
      "Psykiatriske lidelser"
+    ],
+    [
+     "hepatitt",
+     7,
+     "Sjeldne",
+     "Sykdommer i lever og galleveier"
     ]
    ],
    "urls": {
@@ -10323,6 +10364,24 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/09-7121.pdf": "2026-12-19"
   }
  },
+ "272ec8165c45208062b5cb4a2fe5b6777244dd51839b8cb6345561ac420667ea": {
+  "lines": [
+   "humørsvingninger"
+  ],
+  "lookupOnly": true,
+  "note": "Elonva. Tabellen gjelder voksne i kliniske studier og ved overvåking etter markedsføring. Sammendraget beskriver 2 397 kvinner i studier. Ingen egen kategori per styrke.",
+  "rows": [
+   [
+    "humørsvingninger",
+    8,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/elonva-epar-product-information_no.pdf": "2026-12-26"
+  }
+ },
  "2750ab8dfdea1638a7e1b5b1049023843d67d12f8f93b41d49aa8d6ce0f36095": {
   "lines": [
    "bradykardi",
@@ -10634,6 +10693,45 @@
   ],
   "urls": {
    "https://www.ema.europa.eu/no/documents/product-information/junod-epar-product-information_no.pdf": "2026-12-28"
+  }
+ },
+ "27f91711aecba1d490216247cfff9e113025703ce79d0d2bb4c27dbcd0a20712": {
+  "lines": [
+   "svimmelhet",
+   "parestesi",
+   "palpitasjoner",
+   "cyanose"
+  ],
+  "lookupOnly": true,
+  "note": "Alutard SQ Timotei. Gjelder bare den egne tabellen med erfaring etter markedsføring. «Ikke kjent» står på hver av de viste radene. Det gis ingen separat frekvens per konsentrasjon.",
+  "rows": [
+   [
+    "svimmelhet",
+    9,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "parestesi",
+    9,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "palpitasjoner",
+    9,
+    "Ikke kjent",
+    "Hjertesykdommer"
+   ],
+   [
+    "cyanose",
+    9,
+    "Ikke kjent",
+    "Hjertesykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/13-9581.pdf": "2026-12-24"
   }
  },
  "27fc499e67edb02fc8fdc409326b623353b5f0cddb0496e6389d671dfcaca9e2": {
@@ -13089,6 +13187,13 @@
   }
  },
  "304fdce63e51d41853500ebe6857b433314ba4e01600b909a2ed8c33415ddbc3": {
+  "lines": [
+   "akkommodasjonsforstyrrelser",
+   "tåkesyn",
+   "hjertestans",
+   "ventrikkelflimmer",
+   "ventrikkeltakykardi"
+  ],
   "lookupOnly": true,
   "note": "Del B gjelder erfaring etter markedsføring av hydroksyzin.",
   "rows": [
@@ -13115,6 +13220,36 @@
     7,
     "Ikke kjent",
     "Undersøkelser"
+   ],
+   [
+    "akkommodasjonsforstyrrelser",
+    7,
+    "Sjeldne",
+    "Øyesykdommer"
+   ],
+   [
+    "tåkesyn",
+    7,
+    "Sjeldne",
+    "Øyesykdommer"
+   ],
+   [
+    "hjertestans",
+    7,
+    "Sjeldne",
+    "Hjertesykdommer"
+   ],
+   [
+    "ventrikkelflimmer",
+    7,
+    "Sjeldne",
+    "Hjertesykdommer"
+   ],
+   [
+    "ventrikkeltakykardi",
+    7,
+    "Sjeldne",
+    "Hjertesykdommer"
    ]
   ],
   "urls": {
@@ -22297,6 +22432,45 @@
   }
  },
  "4c750e45f77950ae4ef8ba907f9ea89f556c9c252575d4414cfdd9a54481f6e6": {
+  "lookup": {
+   "lines": [
+    "rødme",
+    "abdominalsmerter",
+    "utslett",
+    "pruritus"
+   ],
+   "lookupOnly": true,
+   "note": "Kliniske forsøk og bivirkningsovervåking etter markedsføring.",
+   "rows": [
+    [
+     "rødme",
+     4,
+     "Vanlige",
+     "Karsykdommer"
+    ],
+    [
+     "abdominalsmerter",
+     4,
+     "Mindre vanlige",
+     "Gastrointestinale sykdommer"
+    ],
+    [
+     "utslett",
+     4,
+     "Mindre vanlige",
+     "Hud- og underhudssykdommer"
+    ],
+    [
+     "pruritus",
+     4,
+     "Mindre vanlige",
+     "Hud- og underhudssykdommer"
+    ]
+   ],
+   "urls": {
+    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/07-4992.pdf": "2026-12-13"
+   }
+  },
   "note": "Kliniske forsøk og bivirkningsovervåking etter markedsføring.",
   "rows": [
    [
@@ -29032,6 +29206,24 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-14954.pdf": "2026-12-25"
   }
  },
+ "654c2f534dc22be10088b64fff07c687ed2c9dffae48a903f144f9e411fd8716": {
+  "lines": [
+   "depresjon"
+  ],
+  "lookupOnly": true,
+  "note": "Bicalutamide Bluefish 150 mg. Tabell 1 i preparatomtalen for 150 mg. Rader med egne fotnoter er holdt utenfor.",
+  "rows": [
+   [
+    "depresjon",
+    4,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/07-5471.pdf": "2026-12-25"
+  }
+ },
  "6562b7961dba9a5ace4f58ae0ac5e107ae8ca5803f9d6e9e64b94793df0cd3c5": {
   "lookup": {
    "lookupOnly": true,
@@ -29273,6 +29465,39 @@
   }
  },
  "6688b86a29366414eebb0776b403a61b657bd5a4bae566cd277601c20c50a713": {
+  "lookup": {
+   "lines": [
+    "abdominalsmerter",
+    "utslett",
+    "pruritus"
+   ],
+   "lookupOnly": true,
+   "note": "Tabell 1 gjelder kliniske forsøk og bivirkningsovervåking etter markedsføring.",
+   "rows": [
+    [
+     "abdominalsmerter",
+     5,
+     "Mindre vanlige",
+     "Gastrointestinale sykdommer"
+    ],
+    [
+     "utslett",
+     5,
+     "Mindre vanlige",
+     "Hud- og underhudssykdommer"
+    ],
+    [
+     "pruritus",
+     5,
+     "Mindre vanlige",
+     "Hud- og underhudssykdommer"
+    ]
+   ],
+   "urls": {
+    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07571.pdf": "2026-12-13",
+    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07572.pdf": "2026-12-13"
+   }
+  },
   "note": "Tabell 1 gjelder kliniske forsøk og bivirkningsovervåking etter markedsføring.",
   "rows": [
    [
@@ -40259,6 +40484,73 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/18-12179.pdf": "2026-12-25"
   }
  },
+ "875e1a342f813b477e3367b741b4b9c721c926b4db93f6e83fe9ca51a52a403e": {
+  "lines": [
+   "hypersensitivitet",
+   "depresjon",
+   "angst",
+   "insomni",
+   "hodepine",
+   "vertigo",
+   "tinnitus",
+   "palpitasjoner"
+  ],
+  "lookupOnly": true,
+  "note": "Travatan 40 mikrogram/ml øyedråper. Frekvenslisten bygger på kliniske studier og data etter markedsføring.",
+  "rows": [
+   [
+    "hypersensitivitet",
+    6,
+    "Mindre vanlige",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "depresjon",
+    6,
+    "Ikke kjent",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "angst",
+    6,
+    "Ikke kjent",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "insomni",
+    6,
+    "Ikke kjent",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "hodepine",
+    6,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "vertigo",
+    6,
+    "Ikke kjent",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "tinnitus",
+    6,
+    "Ikke kjent",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "palpitasjoner",
+    6,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/travatan-epar-product-information_no.pdf": "2026-12-23"
+  }
+ },
  "878bb5f1691dda18bb25d9aa2d826fdd9bbb1efbe65396df4cccf3311e2682d2": {
   "lookupOnly": true,
   "note": "Mulig eller sannsynlig sammenheng med cidofovir i studier og rapporter etter markedsføring.",
@@ -43491,6 +43783,24 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/17-11496.pdf": "2026-12-13"
   }
  },
+ "9338bc9555ece05ba3b6cafbcca32586d28fe01acb7a0c6640773c50c4670b43": {
+  "lines": [
+   "ekstrasystole"
+  ],
+  "lookupOnly": true,
+  "note": "Daptomycin hameln 500 mg. Tabell 1 bygger på studier og rapporter etter markedsføring. Studiene omfattet 2 011 voksne og 372 barn og ungdom. Samlet bivirkningsfrekvens var lik den ved sammenligningsbehandling. Ingen egen frekvens per aldersgruppe eller dose.",
+  "rows": [
+   [
+    "ekstrasystole",
+    9,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-14217.pdf": "2026-12-13"
+  }
+ },
  "9363e3e186acaa09541a872cb6be12eec56c61236cf4e65ded2c748683e60c5b": {
   "lookupOnly": true,
   "note": {
@@ -43519,6 +43829,11 @@
   }
  },
  "9388d8b4866e157183d6d12ec57992d653765534163e6da7f372ea87042a67a2": {
+  "lines": [
+   "hyperhidrose",
+   "pruritus",
+   "alopesi"
+  ],
   "lookupOnly": true,
   "note": "Tabell 1 for fast naltrekson/bupropion. Forekomst i studier på minst 0,1 % og det dobbelte av placebo og/eller funn etter markedsføring.",
   "rows": [
@@ -43677,6 +43992,24 @@
     12,
     "Mindre vanlige",
     "Gastrointestinale sykdommer"
+   ],
+   [
+    "hyperhidrose",
+    13,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "pruritus",
+    13,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "alopesi",
+    13,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
    ]
   ],
   "urls": {
@@ -45968,6 +46301,66 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13339.pdf": "2026-12-26"
+  }
+ },
+ "9b6250b67530f8496412c9f46cfffa6d32baeb4e6d4431f3faa40d5724f74e49": {
+  "lines": [
+   "tåkesyn",
+   "tinnitus",
+   "takykardi",
+   "palpitasjoner",
+   "arytmier",
+   "hypotensjon",
+   "urinretensjon"
+  ],
+  "lookupOnly": true,
+  "note": "Marzine 50 mg. Frekvensen «Ikke kjent» står i hver av disse radene i preparatomtalen.",
+  "rows": [
+   [
+    "tåkesyn",
+    3,
+    "Ikke kjent",
+    "Øyesykdommer"
+   ],
+   [
+    "tinnitus",
+    3,
+    "Ikke kjent",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "takykardi",
+    3,
+    "Ikke kjent",
+    "Hjertesykdommer"
+   ],
+   [
+    "palpitasjoner",
+    3,
+    "Ikke kjent",
+    "Hjertesykdommer"
+   ],
+   [
+    "arytmier",
+    3,
+    "Ikke kjent",
+    "Hjertesykdommer"
+   ],
+   [
+    "hypotensjon",
+    3,
+    "Ikke kjent",
+    "Karsykdommer"
+   ],
+   [
+    "urinretensjon",
+    3,
+    "Ikke kjent",
+    "Sykdommer i nyre og urinveier"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-04388.pdf": "2026-12-29"
   }
  },
  "9b6c4b91eb399525e6726a7dd445c4d45d5a4dc0baaadd99339490976f97d48f": {
@@ -52224,6 +52617,45 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13739.pdf": "2026-12-13"
   }
  },
+ "b45ef04720bfdbe9908be5a5599340a9ed076d54779d75048da433b0fe7bdd48": {
+  "lines": [
+   "svimmelhet",
+   "parestesi",
+   "palpitasjoner",
+   "cyanose"
+  ],
+  "lookupOnly": true,
+  "note": "Alutard SQ Timotei. Gjelder bare den egne tabellen med erfaring etter markedsføring. «Ikke kjent» står på hver av de viste radene. Det gis ingen separat frekvens per konsentrasjon.",
+  "rows": [
+   [
+    "svimmelhet",
+    9,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "parestesi",
+    9,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "palpitasjoner",
+    9,
+    "Ikke kjent",
+    "Hjertesykdommer"
+   ],
+   [
+    "cyanose",
+    9,
+    "Ikke kjent",
+    "Hjertesykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06959.pdf": "2026-12-13"
+  }
+ },
  "b48b18ad73fac924f8ae993c80be0c6865e75d15807661ce2f73bb0426b03d10": {
   "lookupOnly": true,
   "note": "Enkelte rapporterte bivirkninger kan være symptomer på selve migrenen.",
@@ -55122,6 +55554,31 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/15-10631.pdf": "2026-12-13"
+  }
+ },
+ "bcd2254fd0b553f265c16cc6b5d435f8e0af66b62b63b0a4644e9c2ba16bd324": {
+  "lines": [
+   "depresjon",
+   "svimmelhet"
+  ],
+  "lookupOnly": true,
+  "note": "Bicalutamide Bluefish 50 mg. Tabell 1 i preparatomtalen for 50 mg. Rader med fotnoter om kombinasjonsbehandling er ikke inkludert her.",
+  "rows": [
+   [
+    "depresjon",
+    4,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "svimmelhet",
+    4,
+    "Svært vanlige",
+    "Nevrologiske sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/07-5470.pdf": "2026-12-13"
   }
  },
  "bd712d2f5455f42cc982a1b747348d4a200ea135389f7d24cf3967013f6d78d0": {
@@ -58238,6 +58695,45 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/14-10204.pdf": "2026-12-13"
   }
  },
+ "c8268da11ad519f3791b1493460a48520bc5328c9f8fe49b5ffed36567799fbb": {
+  "lines": [
+   "influensa",
+   "nasofaryngitt",
+   "anemi",
+   "søvnløshet"
+  ],
+  "lookupOnly": true,
+  "note": "Zoledronsyre SUN PHARMA 5 mg/100 ml. Gjelder tabell 1. Influensa er en egen oppføring. Andelen med influensalignende sykdom etter første infusjon og rader med merknad om Pagets bensykdom er holdt utenfor.",
+  "rows": [
+   [
+    "influensa",
+    6,
+    "Mindre vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "nasofaryngitt",
+    6,
+    "Mindre vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "anemi",
+    6,
+    "Mindre vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "søvnløshet",
+    6,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/23-15250.pdf": "2026-12-18"
+  }
+ },
  "c888c163a1c8067868c986cc2683ec70b7c1f2a001c7729452bedd8cd977973b": {
   "lookup": {
    "lookupOnly": true,
@@ -58291,6 +58787,54 @@
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/11-8186.pdf": "2026-12-13",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/11-8187.pdf": "2026-12-22"
+  }
+ },
+ "c8b4c561a2d28e2779710d98f2fdfc592ad050058aafd6456c03c27c3eaec7b5": {
+  "lines": [
+   "hallusinasjoner",
+   "vertigo",
+   "miose",
+   "svette",
+   "ansiktsrødme"
+  ],
+  "lookupOnly": true,
+  "note": "Metadon dne mikstur. Felles liste for 1, 2 og 5 mg/ml. Kilden presiserer at bivirkningene ses oftere hos personer uten opioidtoleranse.",
+  "rows": [
+   [
+    "hallusinasjoner",
+    8,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "vertigo",
+    8,
+    "Vanlige",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "miose",
+    8,
+    "Vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "svette",
+    8,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "ansiktsrødme",
+    8,
+    "Mindre vanlige",
+    "Karsykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/04-2423.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/04-2424.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/11-8175.pdf": "2026-12-13"
   }
  },
  "c9690a9dcb7a78af7212b71b4f52c68dd0136f688b5ec3812e4510900a959038": {
@@ -59722,6 +60266,13 @@
   }
  },
  "ccc106240901b6ce585a02adf2c6cb29d5808d7aa3cc53622786bdd31a74be27": {
+  "lines": [
+   "hypersensitivitet",
+   "takykardi",
+   "hypertensjon",
+   "blekhet",
+   "kløe"
+  ],
   "lookupOnly": true,
   "note": "Sufentanil hameln. Tabellen omfatter kliniske studier og erfaring etter markedsføring. I seks studier fikk 78 personer intravenøs og 572 epidural behandling. Ingen egen kategori for hver administrasjonsvei eller for barn.",
   "rows": [
@@ -59754,6 +60305,36 @@
     9,
     "Vanlige",
     "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "hypersensitivitet",
+    8,
+    "Mindre vanlige",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "takykardi",
+    9,
+    "Vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "hypertensjon",
+    9,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "blekhet",
+    9,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "kløe",
+    9,
+    "Svært vanlige",
+    "Hud- og underhudssykdommer"
    ]
   ],
   "urls": {
@@ -60095,6 +60676,45 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07405.pdf": "2026-12-13"
+  }
+ },
+ "cebae9c801d0f9bf82525a1791374855c0c93d3669b3e3c66bf3caddd68ce154": {
+  "lines": [
+   "angst",
+   "dysgeusi",
+   "øyekløe",
+   "kløe"
+  ],
+  "lookupOnly": true,
+  "note": "Aitmyte 300 RI. Tabellen gjelder 1 583 voksne og ungdom med husstøvmiddindusert allergisk rhinitt i gruppen som fikk 300 RI. 909 (57 %) rapporterte bivirkninger samlet. Ingen frekvens er overført til 100 RI.",
+  "rows": [
+   [
+    "angst",
+    6,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "dysgeusi",
+    6,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "øyekløe",
+    6,
+    "Vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "kløe",
+    7,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13439.pdf": "2026-12-20"
   }
  },
  "cf0de1ff0fad5e6598a12272d8723267eff429a79bbb3c52ba5f823de40146af": {
@@ -63792,6 +64412,9 @@
   }
  },
  "d8802d6d2b12aeb21b1c5f49da6cb31d0f648c2691929111a64842c90debd113": {
+  "lines": [
+   "smaksforstyrrelser"
+  ],
   "lookupOnly": true,
   "note": "Pentamidin. Gjelder bare parenteral administrasjon. Inhalasjonsbehandling har en egen tabell.",
   "rows": [
@@ -63806,6 +64429,12 @@
     6,
     "Svært vanlige",
     "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "smaksforstyrrelser",
+    6,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
    ]
   ],
   "urls": {
@@ -71172,6 +71801,24 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/13-9746.pdf": "2026-12-25"
+  }
+ },
+ "ef4ef9d7d3c2e60493a3bf4cfeddd8de679f4be8a40c3ae13b3b2d0115c8ead8": {
+  "lines": [
+   "hodepine"
+  ],
+  "lookupOnly": true,
+  "note": "Ganirelix Orifarm. Tabellen gjelder kvinner som fikk ganireliks ved ovarialstimulering med rekombinant FSH. Kildens forventning ved bruk av korifollitropin alfa er ikke et separat frekvensgrunnlag.",
+  "rows": [
+   [
+    "hodepine",
+    4,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13591.pdf": "2026-12-22"
   }
  },
  "eff808f2263d03a061760d1e6976a51300a7d31099f931eb904ce1312d02bb01": {

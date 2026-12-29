@@ -463,3 +463,11 @@ Ved endret fil, utgått kontroll, tvetydig side eller manglende grunnlag beholde
 - Atarax 10 og 25 mg har hver sin kildekontroll. Den separate omtalen av cetirizin er utelatt. For Letrozol Accord gjengir merknaden grunnlaget som angitt i innledningen til tabell 1.
 - Doxorubicin Accord beholder samme avgrensning til «Svært vanlige» på grunn av overlapp i andre frekvensintervaller. Tillegget gjelder kardiotoksisitet. For Zoledo vises grunnlaget i tabell 2.
 - Atorvastatinpreparatene er kontrollert hver for seg. Ordlyden fra den enkelte listen er beholdt, også forskjellen på muskelspasmer og muskelkramper. Nye opplysninger har ingen virkning på pasientoppslag.
+
+## Kildekontroll av tre felt på samme linje · 29.12.2026
+
+67 nye koblinger i 20 utgaver på 28 adresser. Opplysningene vises kun i «Alle SPC-er». Utprøvingsvarselet og pasientoppslagene er uendret.
+
+- Organklasse, frekvens og reaksjon er bekreftet i tre separate felt på samme linje. Punkt 4.8 og neste rad er kontrollert for hver oppføring. Ingen ny pasientkobling.
+- Bare Aitmyte 300 RI har fått frekvenser fra gruppen med 1 583 deltakere. De er holdt utenfor startpakningen og 100 RI. For Alutard SQ Timotei gjelder tilleggene kun den separate tabellen fra erfaring etter markedsføring.
+- Mysimba gjelder fast kombinasjon i tabell 1. Enkeltstoffene i tabell 2 er utelatt. For pentamidin beholdes skillet mellom parenteral bruk og inhalasjon.
