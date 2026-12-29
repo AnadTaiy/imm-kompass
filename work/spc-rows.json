@@ -7625,6 +7625,42 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13705.pdf": "2026-12-25"
   }
  },
+ "27dfbc7abfe11145b199aa3268a2b20c33d8130982c67e4ecf6906bc21c0599d": {
+  "lookupOnly": true,
+  "note": "Junod 60 mg. Tabell 1 omfatter fase II- og III-studier hos pasienter med osteoporose og hormonbehandlede pasienter med brystkreft eller prostatakreft, og/eller spontane rapporter.",
+  "rows": [
+   [
+    "isjas",
+    7,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/junod-epar-product-information_no.pdf": "2026-12-28"
+  }
+ },
+ "27fc499e67edb02fc8fdc409326b623353b5f0cddb0496e6389d671dfcaca9e2": {
+  "lookupOnly": true,
+  "note": "Fulvestrant Accord 250 mg. Tabell 1 gjelder monoterapi med 500 mg. Samlet analyse mot 250 mg eller FALCON mot anastrozol 1 mg. Ved avvik brukes høyeste frekvens, uavhengig av vurdert årsakssammenheng.",
+  "rows": [
+   [
+    "urinveisinfeksjoner",
+    5,
+    "Vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "hodepine",
+    5,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/18-12327.pdf": "2026-12-13"
+  }
+ },
  "281fd9921876fc67949323a692b21d43e9d6a4911a9fad1378044c9510953fee": {
   "lookupOnly": true,
   "note": "Bare tabell 3 for immunmediert trombocytopeni (ITP). Omfatter voksne og barn. Tabellene for hepatitt C og aplastisk anemi er utelatt.",
@@ -7839,6 +7875,146 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/17-11815.pdf": "2026-12-20"
+  }
+ },
+ "2ad8048952eddc499e0107aecb43cd54c66c09bbb210551d28e7f04e857b44cc": {
+  "lookupOnly": true,
+  "note": "Sarotex 10 mg og 25 mg. Felles tabell for amitriptylin. Enkelte bivirkninger i tabellen kan også være symptomer på depresjon.",
+  "phrases": [
+   "atrioventrikulært blokk",
+   "torsades de pointes",
+   "myokarditt grunnet overfølsomhet",
+   "ortostatisk hypotensjon",
+   "tørr munn",
+   "forstørret spyttkjertel",
+   "paralytisk ileus",
+   "erektil dysfunksjon"
+  ],
+  "rows": [
+   [
+    "hjertebank",
+    9,
+    "Svært vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "atrioventrikulært blokk",
+    9,
+    "Vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "grenblokk",
+    9,
+    "Vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "arytmi",
+    9,
+    "Sjeldne",
+    "Hjertesykdommer"
+   ],
+   [
+    "kardiomyopatier",
+    9,
+    "Svært sjeldne",
+    "Hjertesykdommer"
+   ],
+   [
+    "torsades de pointes",
+    9,
+    "Svært sjeldne",
+    "Hjertesykdommer"
+   ],
+   [
+    "myokarditt grunnet overfølsomhet",
+    9,
+    "Ikke kjent",
+    "Hjertesykdommer"
+   ],
+   [
+    "ortostatisk hypotensjon",
+    9,
+    "Svært vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "hypertermi",
+    9,
+    "Ikke kjent",
+    "Karsykdommer"
+   ],
+   [
+    "tørr munn",
+    9,
+    "Svært vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "forstørret spyttkjertel",
+    9,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "paralytisk ileus",
+    9,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "gulsott",
+    9,
+    "Sjeldne",
+    "Sykdommer i lever og galleveier"
+   ],
+   [
+    "hepatitt",
+    9,
+    "Ikke kjent",
+    "Sykdommer i lever og galleveier"
+   ],
+   [
+    "vannlatingsforstyrrelser",
+    9,
+    "Vanlige",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "erektil dysfunksjon",
+    9,
+    "Vanlige",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ],
+   [
+    "gynekomasti",
+    9,
+    "Sjeldne",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ],
+   [
+    "tretthet",
+    9,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "tørste",
+    9,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "pyreksi",
+    9,
+    "Sjeldne",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-04327.pdf": "2026-12-23",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-04328.pdf": "2026-12-13"
   }
  },
  "2b31eeca9a4318583c816ba885ca755d2ce3ef5cd6d7073e9f5daf6ff4f8f520": {
@@ -18940,6 +19116,24 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/06-4486.pdf": "2026-12-23"
   }
  },
+ "5cf6115fa63e0456491b3ff08f2409c99179b5539c1d03295069bdf4c82dcec0": {
+  "lookupOnly": true,
+  "note": "Melatonin Pharma Nord 3 mg. Generelle rapporter fra kliniske studier eller spontane kasus. Kategorien gjelder tabellen for melatonin, uten egen frekvens for kortvarig bruk ved jetlag.",
+  "phrases": [
+   "økte leverenzymer"
+  ],
+  "rows": [
+   [
+    "økte leverenzymer",
+    6,
+    "Sjeldne",
+    "Undersøkelser"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/24-15978.pdf": "2026-12-13"
+  }
+ },
  "5d08fb8c02fc017d4732270629c1f8c4cc4a1180c58d172af90bfc99d9bb2cf0": {
   "lookupOnly": true,
   "note": {
@@ -19081,6 +19275,36 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/06-4263.pdf": "2026-12-20",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/06-4264.pdf": "2026-12-26",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/06-4265.pdf": "2026-12-13"
+  }
+ },
+ "5d9da78dd3c278238917236874463ecfbef57d57d971b10aec5cd8152d6e9dd7": {
+  "lookupOnly": true,
+  "note": "Fulvestrant EVER Pharma 250 mg. Tabell 1 gjelder monoterapi med 500 mg. Samlet analyse mot 250 mg eller FALCON mot anastrozol 1 mg. Ved avvik brukes høyeste frekvens, uavhengig av vurdert årsakssammenheng.",
+  "phrases": [
+   "anafylaktiske reaksjoner"
+  ],
+  "rows": [
+   [
+    "urinveisinfeksjoner",
+    4,
+    "Vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "anafylaktiske reaksjoner",
+    4,
+    "Mindre vanlige",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "hodepine",
+    4,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13363.pdf": "2026-12-19"
   }
  },
  "5e4c5dc1ad86d0a4ff78654920d82081fc269f2a7f2b427cab10f4b6d4793bce": {
@@ -25015,6 +25239,36 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13410.pdf": "2026-12-13"
   }
  },
+ "741319873d515a9d9143980a432079880d2556fc66322a99efc4e3eded3421db": {
+  "lookupOnly": true,
+  "note": "Propofol-Lipuro 10 mg/ml ved anestesi eller sedasjon. Kilden angir «Svært sjeldne» som <1/10 000. Pasientens tilstand og typen inngrep eller behandling kan ha betydning.",
+  "phrases": [
+   "seksuell disinhibering"
+  ],
+  "rows": [
+   [
+    "seksuell disinhibering",
+    7,
+    "Svært sjeldne",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "lungeødem",
+    8,
+    "Svært sjeldne",
+    "Hjertesykdommer"
+   ],
+   [
+    "pankreatitt",
+    8,
+    "Svært sjeldne",
+    "Gastrointestinale sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/2001-08317.pdf": "2026-12-23"
+  }
+ },
  "7499588c13d342391952c57de801a46dd6cc71d55c5c8b5706911af4b6439027": {
   "lookup": {
    "lookupOnly": true,
@@ -25581,6 +25835,158 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1999-04197.pdf": "2026-12-13"
+  }
+ },
+ "774dcf50d77ed028893eb3a861518bc499a857d1069baa577fa866940568826a": {
+  "lookupOnly": true,
+  "note": "Dexamethasone Orifarm 4 mg. Kilden mangler nyere klinisk dokumentasjon for vurdering av frekvens. Dose, doseringsintervall, varighet og individuell følsomhet har betydning.",
+  "phrases": [
+   "hypokalemisk alkalose",
+   "negativ nitrogenbalanse",
+   "nedsatt karbohydrattoleranse"
+  ],
+  "rows": [
+   [
+    "overfølsomhetsreaksjoner",
+    5,
+    "Mindre vanlige",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "hypokalemisk alkalose",
+    5,
+    "Ikke kjent",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "vertigo",
+    5,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hodepine",
+    5,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "chorioretinopati",
+    5,
+    "Ikke kjent",
+    "Øyesykdommer"
+   ],
+   [
+    "tåkesyn",
+    5,
+    "Ikke kjent",
+    "Øyesykdommer"
+   ],
+   [
+    "hjertesvikt",
+    5,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "trombose",
+    5,
+    "Mindre vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "hypertensjon",
+    5,
+    "Mindre vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "embolisme",
+    5,
+    "Ikke kjent",
+    "Karsykdommer"
+   ],
+   [
+    "akne",
+    5,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "hirsutisme",
+    5,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "petekkier",
+    5,
+    "Ikke kjent",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "erytem",
+    5,
+    "Ikke kjent",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "ekkymose",
+    5,
+    "Ikke kjent",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "hyperhidrose",
+    5,
+    "Ikke kjent",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "muskelatrofi",
+    5,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "osteoporose",
+    5,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "seneruptur",
+    5,
+    "Sjeldne",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "menstruasjonsforstyrrelser",
+    5,
+    "Ikke kjent",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ],
+   [
+    "negativ nitrogenbalanse",
+    6,
+    "Vanlige",
+    "Undersøkelser"
+   ],
+   [
+    "vektøkning",
+    6,
+    "Mindre vanlige",
+    "Undersøkelser"
+   ],
+   [
+    "nedsatt karbohydrattoleranse",
+    6,
+    "Ikke kjent",
+    "Undersøkelser"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-14352.pdf": "2026-12-13"
   }
  },
  "776d8bf7993ad21b38574c6f78730ea8e6deca6f5c815eca65fb087c33af372d": {
@@ -28373,6 +28779,24 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-08025.pdf": "2026-12-13"
+  }
+ },
+ "810f57c94e1884c3a7a903cc6b12b5d1a1ecc9913d0aeaa4d282ee3d2d6fa6f2": {
+  "lookupOnly": true,
+  "note": "Certican tabletter. Tabell 4 omfatter mulige eller trolige bivirkninger i fase III hos voksne transplanterte. Grunnlaget er 12 måneders analyser ved kombinasjon med en kalsineurinhemmer og kortikosteroider. Regimet kan påvirke forekomsten.",
+  "rows": [
+   [
+    "ikterus",
+    12,
+    "Mindre vanlige",
+    "Sykdommer i lever og galleveier"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/03-2075.pdf": "2026-12-26",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/03-2076.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/03-2077.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/03-2078.pdf": "2026-12-13"
   }
  },
  "8144ea976f8d21e07676b70d42987aab63056bf5fa70321c6f96af9dfc4e69bf": {
@@ -31981,6 +32405,30 @@
    "https://www.ema.europa.eu/no/documents/product-information/sunosi-epar-product-information_no.pdf": "2026-12-22"
   }
  },
+ "91ef2b0f179a12c411f9de83b4756eef459d5836305dafefc56eaf66816bddb4": {
+  "lookupOnly": true,
+  "note": "Namuscla. Tabell 2 for meksiletin. «Vanlige» bygger på MYOMEX. «Ikke kjent» står uttrykkelig i tabellen. Kilden omtaler barn og ungdom separat.",
+  "phrases": [
+   "eksfoliativ dermatitt"
+  ],
+  "rows": [
+   [
+    "eksfoliativ dermatitt",
+    9,
+    "Ikke kjent",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "asteni",
+    9,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/namuscla-epar-product-information_no.pdf": "2026-12-29"
+  }
+ },
  "922b1d6882f285b3023ee36ec6520196eeeed8beb9eb2fe5e4098aab6dc9efec": {
   "lookupOnly": true,
   "note": "Methylthioninium chloride Proveblue 5 mg/ml. Tabellen gjelder intravenøs bruk hos voksne og hos barn og ungdom (0–17 år). Når frekvens er angitt, bygger den på svært få personer.",
@@ -34270,6 +34718,54 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/16-11421.pdf": "2026-12-13"
+  }
+ },
+ "9d3296d79c09f80f9b7ff2caa39d7c99da340fbe1df1fe1afe3f6cff36890e22": {
+  "lookupOnly": true,
+  "note": "Differin 1 mg/g gel. Hudreaksjoner i tabellen. Vanlige er oppgitt som ≥1/100 til <1/10 og mindre vanlige som ≥1/1000 til <1/100.",
+  "phrases": [
+   "tørr hud"
+  ],
+  "rows": [
+   [
+    "tørr hud",
+    3,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "hudirritasjon",
+    3,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "erytem",
+    3,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "solforbrenning",
+    3,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "pruritus",
+    3,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "akne",
+    3,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1996-00867.pdf": "2026-12-13"
   }
  },
  "9d8d185d0b7f4977a21e22311be79727ed440e7f63df901ef6e765b09e820cc7": {
@@ -44490,6 +44986,30 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/09-7087.pdf": "2026-12-13"
+  }
+ },
+ "c7d046498bdf5a6ff5627b3cb3cc2326a3b7e9fa2eb739a055ecb5d7d4fd14b1": {
+  "lookupOnly": true,
+  "note": "Tisseel. Disse radene i tabell 1 gjelder kliniske studier i kirurgi. Oppføringene merket P etter markedsføring og de separate klassereaksjonene er utelatt.",
+  "phrases": [
+   "postoperativ sårinfeksjon"
+  ],
+  "rows": [
+   [
+    "postoperativ sårinfeksjon",
+    6,
+    "Vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "serom",
+    7,
+    "Svært vanlige",
+    "Skader, forgiftninger og komplikasjoner ved medisinske prosedyrer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/09-6772.pdf": "2026-12-20"
   }
  },
  "c807dcc3c71b6473f62c30e4fd7bb6438d8f5be835b70d5967253e95040bff07": {
@@ -54853,6 +55373,24 @@
    "https://www.ema.europa.eu/no/documents/product-information/takhzyro-epar-product-information_no.pdf": "2026-12-18"
   }
  },
+ "f345ca60ac14e0fef5ef256173eef82417bd41d65048cdb0b4734364fe4f09a3": {
+  "lookupOnly": true,
+  "note": "Ivermectin Glenmark 3 mg. Tabell 1. Kilden knytter reaksjoner til mikrofilarietettheten. Forekomst og alvorlighetsgrad kan øke ved samtidig infeksjon med flere parasitter.",
+  "phrases": [
+   "toksisk epidermal nekrolyse"
+  ],
+  "rows": [
+   [
+    "toksisk epidermal nekrolyse",
+    6,
+    "Svært sjeldne",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/23-15564.pdf": "2026-12-13"
+  }
+ },
  "f433e19cd4afd6b958cdd4f798c0c5abd5fb158b120eba4159efa241e442717a": {
   "lookupOnly": true,
   "note": "Extraneal. Tabellen omfatter studier og rapporter etter markedsføring. Frekvens for tåkesyn er ukjent.",
@@ -55392,6 +55930,55 @@
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/13-9819.pdf": "2026-12-13",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/13-9820.pdf": "2026-12-19"
+  }
+ },
+ "f7d2cf995348b75d541b6ce16e08b3eba21401fa442ed8fed35deabd2bfe9f90": {
+  "lookupOnly": true,
+  "note": "Allopurinol Sandoz 100 mg og 300 mg. Felles tabell 1. Frekvensene er estimater med begrenset dokumentasjon. Administrert dose og andre legemidler kan ha betydning. Nedsatt nyre- eller leverfunksjon gir høyere forekomst.",
+  "phrases": [
+   "lichenoid legemiddelreaksjon"
+  ],
+  "rows": [
+   [
+    "furunkel",
+    8,
+    "Svært sjeldne",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "depresjon",
+    8,
+    "Svært sjeldne",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "hypertensjon",
+    9,
+    "Svært sjeldne",
+    "Karsykdommer"
+   ],
+   [
+    "lichenoid legemiddelreaksjon",
+    9,
+    "Ikke kjent",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "muskelsmerter",
+    9,
+    "Svært sjeldne",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "urolithiasis",
+    9,
+    "Sjeldne",
+    "Sykdommer i nyre og urinveier"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/15-10739.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/15-10740.pdf": "2026-12-13"
   }
  },
  "f7eb96f3f5bfaabad5aa9c78e714cf6977dd0109e308f81b7bf257383443be86": {

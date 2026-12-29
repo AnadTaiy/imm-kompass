@@ -350,3 +350,11 @@ Ved endret fil, utgått kontroll, tvetydig side eller manglende grunnlag beholde
 - Niferex bruker ordlyden «Ukjent frekvens». Overskriften for gastrointestinale sykdommer står på side 4. Magesmerter står før neste organklasse på side 5.
 - Åtte separate sikkerhetsomtaler har også egne rapporterte andeler. For Blincyto gjelder de bare alvorlige hendelser i den pediatriske studien MT103-205. For Enhertu er utvalget begrenset til grad 3 eller 4 ved monoterapi med 6,4 mg/kg. I de to åpne studiene med Lokelma kan årsakssammenheng ikke fastslås.
 - En andel vises bare med riktig studiegrunnlag og kildeutgave i «Alle SPC-er». Ingen frekvenskategori utledes av prosent. Symptomer som bare gjelder gruppen som utviklet cytokinfrigjøringssyndrom, er ikke brukt som egne bivirkninger for hele behandlingsgruppen.
+
+## Kontrollen av egne frekvenskolonner og organklasser · 29.12.2026
+
+71 nye koblinger i 13 utgaver på 18 adresser. Opplysningene vises kun i «Alle SPC-er». Utprøvingsvarselet og pasientoppslagene er uendret.
+
+- Frekvensordet må stå i en fysisk avgrenset celle for den aktuelle raden eller kolonnen. Ved en egen organklasse over flere rader kontrolleres alle mellomliggende etiketter. Intervallene erstatter aldri kategoriordet.
+- Fulvestrant EVER Pharma og Fulvestrant Accord er lest hver for seg. Begge kildene oppgir monoterapi med 500 mg i tabell 1. Pakningsstyrken er 250 mg. Kombinasjonstabellene er utelatt.
+- For Dexamethasone Orifarm og Allopurinol Sandoz vises kildenes forbehold om begrenset dokumentasjon. For Tisseel er bare utvalgte reaksjoner fra kliniske studier med. Ingen overføring av spontanrapporter eller separate klassereaksjoner.
