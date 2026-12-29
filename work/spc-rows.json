@@ -6562,6 +6562,82 @@
    "https://www.ema.europa.eu/no/documents/product-information/mirvaso-epar-product-information_no.pdf": "2026-12-29"
   }
  },
+ "23bd16239a7e32bf733c996d4ed509cbf7f9ad7dd4ae72bf8755b24c65afea04": {
+  "lookupOnly": true,
+  "note": "Everolimus tabletter. Tabell 4 omfatter mulige eller sannsynlige bivirkninger i fase III. Grunnlaget er 12 måneders analyser hos voksne transplanterte som fikk everolimus med kalsineurinhemmere og kortikosteroider. Frekvensene gjelder samlet, med unntak angitt i fotnotene. Tabell 5 om spontanrapporter og litteratur er utelatt.",
+  "phrases": [
+   "venøse trombotiske hendelser",
+   "nedsatt tilheling"
+  ],
+  "rows": [
+   [
+    "sepsis",
+    11,
+    "Vanlige",
+    "Infeksiøse og infestasjoner"
+   ],
+   [
+    "sårinfeksjon",
+    11,
+    "Vanlige",
+    "Infeksiøse og infestasjoner"
+   ],
+   [
+    "angst",
+    11,
+    "Svært vanlige",
+    "Psykiske tilstander"
+   ],
+   [
+    "venøse trombotiske hendelser",
+    11,
+    "Svært vanlige",
+    "Vaskulære tilstander"
+   ],
+   [
+    "magesmerter",
+    11,
+    "Svært vanlige",
+    "Mage-tarmkanalen"
+   ],
+   [
+    "diaré",
+    11,
+    "Svært vanlige",
+    "Mage-tarmkanalen"
+   ],
+   [
+    "oppkast",
+    11,
+    "Svært vanlige",
+    "Mage-tarmkanalen"
+   ],
+   [
+    "gulsott",
+    11,
+    "Mindre vanlige",
+    "Lever og galleveier"
+   ],
+   [
+    "nedsatt tilheling",
+    12,
+    "Svært vanlige",
+    "Generelle symptomer og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "pyreksi",
+    12,
+    "Svært vanlige",
+    "Generelle symptomer og reaksjoner på administrasjonsstedet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/26-17666.pdf": "2026-12-18",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/26-17667.pdf": "2026-12-21",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/26-17668.pdf": "2026-12-25",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/26-17669.pdf": "2026-12-13"
+  }
+ },
  "24365ac87889a0255bf16c828690174ec335ec6989694f5d9bfb48264b4f5dbe": {
   "lines": [
    "hallusinasjoner",
@@ -10293,6 +10369,9 @@
    "10": "Side 10. Elahere 5 mg/ml. Tabell 4 samler alle grader i fire studier med 682 pasienter med epitelial eggstokk-, eggleder- eller primær bukhinnekreft. Dosen var 6 mg/kg AIBW hver tredje uke. Hendelser av alle årsaker inngår for reaksjoner med minst en rimelig mulighet for årsakssammenheng.",
    "9": "Side 9. Elahere 5 mg/ml. Tabell 4 samler alle grader i fire studier med 682 pasienter med epitelial eggstokk-, eggleder- eller primær bukhinnekreft. Dosen var 6 mg/kg AIBW hver tredje uke. Hendelser av alle årsaker inngår for reaksjoner med minst en rimelig mulighet for årsakssammenheng."
   },
+  "phrases": [
+   "økt aspartataminotransferase"
+  ],
   "rows": [
    [
     "urinveisinfeksjon",
@@ -10347,6 +10426,36 @@
     10,
     "Vanlige",
     "Gastrointestinale sykdommer"
+   ],
+   [
+    "hypomagnesemi",
+    9,
+    "Svært vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "myalgi",
+    10,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "ryggsmerter",
+    10,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "muskelspasmer",
+    10,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "økt aspartataminotransferase",
+    10,
+    "Svært vanlige",
+    "Undersøkelser"
    ]
   ],
   "urls": {
@@ -11359,6 +11468,51 @@
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-15075.pdf": "2026-12-13",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-15076.pdf": "2026-12-13"
+  }
+ },
+ "3b2d4522042b5897c9be4ecdcd68d8614a10b8a60485dd201643c7cb6f9d5b00": {
+  "lookupOnly": true,
+  "note": "Cefazolin PANPHARMA 2 g. Tabellen skiller frekvensene fra omtalen av alvorlig og vedvarende diaré.",
+  "rows": [
+   [
+    "hyperglykemi",
+    7,
+    "Sjeldne",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "hypoglykemi",
+    7,
+    "Sjeldne",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "kvalme",
+    7,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "oppkast",
+    7,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "malaise",
+    7,
+    "Sjeldne",
+    "Generelle lidelser og reaksjoner på administrasjons-stedet"
+   ],
+   [
+    "fatigue",
+    7,
+    "Sjeldne",
+    "Generelle lidelser og reaksjoner på administrasjons-stedet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-15031.pdf": "2026-12-13"
   }
  },
  "3b458fba6b0b08c1510658cc80fd3db44341d8056e2b393a4f7a261b9c71579b": {
@@ -13705,6 +13859,9 @@
   "note": {
    "6": "Opfolda 65 mg sammen med cipaglukosidase alfa. Tabell 1 bygger på en samlet analyse av tre kliniske studier med gjennomsnittlig eksponering på 28,0 måneder. Kategorien gjelder kombinasjonen."
   },
+  "phrases": [
+   "perifer hevelse"
+  ],
   "rows": [
    [
     "overfølsomhet",
@@ -13783,6 +13940,30 @@
     6,
     "Mindre vanlige",
     "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "tretthet",
+    6,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "pyreksi",
+    6,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "frysninger",
+    6,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "perifer hevelse",
+    6,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
    ]
   ],
   "urls": {
@@ -17561,6 +17742,18 @@
     6,
     "Ikke kjent",
     "Karsykdommer"
+   ],
+   [
+    "hjerterytmeforstyrrelser",
+    6,
+    "Ikke kjent",
+    "Hjertesykdommer"
+   ],
+   [
+    "palpitasjoner",
+    6,
+    "Ikke kjent",
+    "Hjertesykdommer"
    ]
   ],
   "urls": {
@@ -19537,6 +19730,42 @@
     5,
     "Mindre vanlige",
     "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "influensa",
+    4,
+    "Vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "anoreksi",
+    4,
+    "Mindre vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "vektøkning",
+    4,
+    "Mindre vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "vekttap",
+    4,
+    "Mindre vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "asteni",
+    5,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "bekkensmerter",
+    5,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
    ]
   ],
   "urls": {
@@ -22395,6 +22624,15 @@
   "note": {
    "5": "Opatanol 1 mg/ml øyedråper. Behandlingsrelaterte bivirkninger fra kliniske studier og etter markedsføring. Studiene omfattet bruk alene eller som tillegg til loratadin 10 mg."
   },
+  "phrases": [
+   "rennende øyne",
+   "redusert synsskarphet",
+   "konjunktivale follikler",
+   "konjunktivale forandringer",
+   "økt tåreflom",
+   "okulær hyperemi",
+   "tørr hud"
+  ],
   "rows": [
    [
     "rhinitt",
@@ -22449,6 +22687,174 @@
     5,
     "Ikke kjent",
     "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "hypersensitivitet",
+    5,
+    "Ikke kjent",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "hodepine",
+    5,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "smaksforandringer",
+    5,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "svimmelhet",
+    5,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hypoestesi",
+    5,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "øyeirritasjon",
+    5,
+    "Vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "hornhinneerosjon",
+    5,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "punktkeratitt",
+    5,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "keratitt",
+    5,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "rennende øyne",
+    5,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "lysskyhet",
+    5,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "tåkesyn",
+    5,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "redusert synsskarphet",
+    5,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "blefarospasmer",
+    5,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "konjunktivale follikler",
+    5,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "konjunktivale forandringer",
+    5,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "økt tåreflom",
+    5,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "øyelokkødem",
+    5,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "øyelokkforstyrrelser",
+    5,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "okulær hyperemi",
+    5,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "hornhinneødem",
+    5,
+    "Ikke kjent",
+    "Øyesykdommer"
+   ],
+   [
+    "øyeødem",
+    5,
+    "Ikke kjent",
+    "Øyesykdommer"
+   ],
+   [
+    "konjunktivitt",
+    5,
+    "Ikke kjent",
+    "Øyesykdommer"
+   ],
+   [
+    "mydriase",
+    5,
+    "Ikke kjent",
+    "Øyesykdommer"
+   ],
+   [
+    "kvalme",
+    5,
+    "Ikke kjent",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "oppkast",
+    5,
+    "Ikke kjent",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "kontaktdermatitt",
+    5,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "tørr hud",
+    5,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
    ]
   ],
   "urls": {
@@ -23664,6 +24070,18 @@
     6,
     "Ikke kjent",
     "Karsykdommer"
+   ],
+   [
+    "hypoksi",
+    6,
+    "Ikke kjent",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "takypné",
+    6,
+    "Ikke kjent",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
    ]
   ],
   "urls": {
@@ -28331,6 +28749,87 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1996-03616.pdf": "2026-12-25"
+  }
+ },
+ "81a15be216a9acaf8355ffc39eb5c13e0815fce5be5ee87494b76d578ec5525d": {
+  "lookupOnly": true,
+  "note": "Fomepizole Serb 5 mg/ml. Kategoriene står i høyre kolonne i oversikten over rapporterte bivirkninger.",
+  "rows": [
+   [
+    "hypereosinofili",
+    5,
+    "Vanlige",
+    "Blod og lymfesystem"
+   ],
+   [
+    "anemi",
+    5,
+    "Vanlige",
+    "Blod og lymfesystem"
+   ],
+   [
+    "rastløshet",
+    5,
+    "Vanlige",
+    "Psykiske tilstander"
+   ],
+   [
+    "anfall",
+    5,
+    "Vanlige",
+    "Nervesystemet"
+   ],
+   [
+    "bradykardi",
+    5,
+    "Vanlige",
+    "Hjerte"
+   ],
+   [
+    "takykardi",
+    5,
+    "Vanlige",
+    "Hjerte"
+   ],
+   [
+    "oppkast",
+    5,
+    "Vanlige",
+    "Mage-tarmkanalen"
+   ],
+   [
+    "diaré",
+    5,
+    "Vanlige",
+    "Mage-tarmkanalen"
+   ],
+   [
+    "dyspepsi",
+    5,
+    "Vanlige",
+    "Mage-tarmkanalen"
+   ],
+   [
+    "hikke",
+    5,
+    "Vanlige",
+    "Mage-tarmkanalen"
+   ],
+   [
+    "kløe",
+    5,
+    "Vanlige",
+    "Hud og subkutant vev"
+   ],
+   [
+    "utslett",
+    5,
+    "Vanlige",
+    "Hud og subkutant vev"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/2001-06270.pdf": "2026-12-13"
   }
  },
  "833c3eae1cc12a69173eb5518e760d57f94370db179b55bbd9169841f7be1c42": {
@@ -33308,7 +33807,9 @@
   },
   "phrases": [
    "økt blodkreatinin",
-   "mukosal inflammasjon"
+   "mukosal inflammasjon",
+   "tett nese",
+   "redusert vekt"
   ],
   "rows": [
    [
@@ -33382,6 +33883,18 @@
     9,
     "Vanlige",
     "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "tett nese",
+    9,
+    "Vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "redusert vekt",
+    9,
+    "Vanlige",
+    "Undersøkelser"
    ]
   ],
   "urls": {
@@ -37428,6 +37941,24 @@
     11,
     "Vanlige",
     "Gastrointestinale sykdommer"
+   ],
+   [
+    "dysartri",
+    11,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "afasi",
+    11,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hukommelsesvekkelse",
+    11,
+    "Vanlige",
+    "Nevrologiske sykdommer"
    ]
   ],
   "urls": {
@@ -38605,6 +39136,72 @@
     5,
     "Vanlige",
     "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "parestesi",
+    5,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hypoestesi",
+    5,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "diaré",
+    5,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "kvalme",
+    5,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "abdominalsmerte",
+    5,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "forstoppelse",
+    5,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "munntørrhet",
+    5,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "dyspepsi",
+    5,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "muskelspasmer",
+    5,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "myalgi",
+    5,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "torticollis",
+    5,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
    ]
   ],
   "urls": {
@@ -40484,6 +41081,28 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-14768.pdf": "2026-12-13"
+  }
+ },
+ "ba11891b53c0f19f510cff94f61f60244c1e40daa4421b9ce9313345711f8588": {
+  "lookupOnly": true,
+  "note": "Meropenem B. Braun 500 mg og 1 g har felles tabell. Det oppgis ingen egen frekvens for hver styrke. Data for barn omtales separat og er begrensede.",
+  "rows": [
+   [
+    "kløe",
+    7,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "tromboflebitt",
+    7,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-14929.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-14930.pdf": "2026-12-13"
   }
  },
  "ba87c9a4b00486b5da7900c2a82ed9d0c1dfce47df45d6ce17c2f04b89b97223": {
@@ -43152,6 +43771,21 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/11-8522.pdf": "2026-12-13"
   }
  },
+ "c4411aba58f34cb14765282c5c3fa8396a83da08fd0144c395451a0f0c09a07b": {
+  "lookupOnly": true,
+  "note": "Veoza 45 mg. Tabell 1 omfatter kliniske studier og spontane rapporter. Fase 3-studiene omfattet 2 203 kvinner med vasomotoriske symptomer forbundet med menopause.",
+  "rows": [
+   [
+    "magesmerter",
+    6,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/veoza-epar-product-information_no.pdf": "2026-12-23"
+  }
+ },
  "c45675ee7b2d5c0b96f6a8aa41ee99e93e9d2e2d596e40b893eb576b0eb6c19b": {
   "lines": [
    "follikulitt",
@@ -44650,6 +45284,62 @@
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/06-4159.pdf": "2026-12-25",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/06-4161.pdf": "2026-12-19"
+  }
+ },
+ "cb42ab5baa8d21df7c2380f0914b75dc2a67d84866300a714714851db845dff9": {
+  "lookupOnly": true,
+  "note": "Ameluz 78 mg/g gel. Tabell 1 gjelder fotodynamisk behandling. Grunnlaget er 624 pasienter i kliniske studier. Tabellen inkluderer også alvorlige bivirkninger meldt etter markedsføring, merket med stjerne.",
+  "phrases": [
+   "nedsatt syn",
+   "tørr hud",
+   "stram hud"
+  ],
+  "rows": [
+   [
+    "øyelokkødem",
+    7,
+    "Mindre vanlige",
+    "Øye"
+   ],
+   [
+    "tåkesyn",
+    7,
+    "Mindre vanlige",
+    "Øye"
+   ],
+   [
+    "nedsatt syn",
+    7,
+    "Mindre vanlige",
+    "Øye"
+   ],
+   [
+    "blemme",
+    7,
+    "Mindre vanlige",
+    "Hud og subkutant vev"
+   ],
+   [
+    "tørr hud",
+    7,
+    "Mindre vanlige",
+    "Hud og subkutant vev"
+   ],
+   [
+    "petekkier",
+    7,
+    "Mindre vanlige",
+    "Hud og subkutant vev"
+   ],
+   [
+    "stram hud",
+    7,
+    "Mindre vanlige",
+    "Hud og subkutant vev"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/ameluz-epar-product-information_no.pdf": "2026-12-24"
   }
  },
  "cbb4ef9641ada74fdf9700ac2d582a99fbae2c6eea8f2901bfb89933b9566035": {
@@ -53070,6 +53760,37 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/07-5460.pdf": "2026-12-13"
+  }
+ },
+ "ee58e99f094da70f107cdf3f661df425af3b13a8e59b3737164c900c3137b09d": {
+  "lookupOnly": true,
+  "note": "Ivermectin Medical Valley 3 mg. Tabell 1. Disse oppføringene har ingen henvisning til en bestemt parasittinfeksjon. Forekomst og alvorlighetsgrad kan være høyere ved samtidig infeksjon med flere parasitter.",
+  "phrases": [
+   "akutt hepatitt",
+   "toksisk epidermal nekrolyse"
+  ],
+  "rows": [
+   [
+    "akutt hepatitt",
+    5,
+    "Ikke kjent",
+    "Sykdommer i lever og galleganger"
+   ],
+   [
+    "hyperbilirubinemi",
+    5,
+    "Ikke kjent",
+    "Sykdommer i lever og galleganger"
+   ],
+   [
+    "toksisk epidermal nekrolyse",
+    5,
+    "Svært sjeldne",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-13986.pdf": "2026-12-29"
   }
  },
  "ef02505d5d63bac41c8a1bdb7746a9da7679c3565ab83eaf5e79094f984c81dd": {

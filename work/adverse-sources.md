@@ -334,3 +334,11 @@ Ved endret fil, utgått kontroll, tvetydig side eller manglende grunnlag beholde
 - Kilderegisteret skiller tilleggsradene i `lookup` fra de tidligere radene. De kontrolleres mot samme utgave, adresser, dato, merknad og avsnitt. Kildeord, organklasse, frekvens og side kontrolleres per oppføring. Ved en eventuell endring i originalen faller begge visningene bort.
 - «Alle SPC-er» krever ett entydig sidetreff og kontrollerer både opprinnelig tabell og tillegg. Verken enkeltord i en frase eller fravær av en opplysning gir i seg selv en frekvens.
 - For eksempel gjelder studiene med vareniklin høyere forekomst enn med placebo. Røykeslutt kan også gi symptomer. Form, dose, administrasjonsvei og pasientgruppe avgrenses av den enkelte kilden. Merknader og øvrig innhold i punkt 4.8 må leses i originalen.
+
+## Kontrollen av opplistinger i samme tabellcelle · 29.12.2026
+
+104 koblinger i 16 utgaver på 20 adresser. Bare «Alle SPC-er» viser disse opplysningene. Pasientoppslag og utprøvingsvarsel er uendret.
+
+- I en opplisting krever hvert enkelt uttrykk egen avgrensning og en entydig frekvens og organklasse i samme rad. En fotnote for et annet felt, et eksempel eller et løsrevet ord gir ingen kategori.
+- For everolimus hos voksne transplanterte brukes utvalgte rader fra tabell 4. Spontanrapportene fra tabell 5 er utelatt. For Minjuvi er bare DLBCL-gruppen i tabell 2 med. Ameluz gjelder fotodynamisk behandling.
+- Ved motstrid mellom omtale og tabell beholder vi bare sidehenvisningen for uttrykket. Dette gjelder blant annet øyesmerter i Opatanol. Ingen kategori er beregnet fra en prosent.
