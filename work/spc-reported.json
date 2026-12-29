@@ -1,4 +1,17 @@
 {
+ "039072c9dd66a96f66b5ed8afaf02302e4572aab5f10eadf3f2999ce75275b96": {
+  "date": "2026-12-15",
+  "kind": "summary",
+  "lookupOnly": true,
+  "note": "Kisplyx med pembrolizumab ved nyrecellekarsinom (RCC). Andelen gjelder alvorlige bivirkninger av grad 3 eller høyere i de samlede dataene for 497 pasienter, inkludert CLEAR. Andre kombinasjoner har eget grunnlag.",
+  "origin": "https://www.ema.europa.eu/no/documents/product-information/kisplyx-epar-product-information_no.pdf",
+  "page": 11,
+  "values": {
+   "vektreduksjon": [
+    "7,2 %"
+   ]
+  }
+ },
  "22279cf98e23077e25a73c3208f54a7876b77755a8c5bc594ce10df63854cdc8": {
   "date": "2026-12-13",
   "kind": "trial",
@@ -59,6 +72,51 @@
    ]
   }
  },
+ "4417eddc0eebd096219fb33f4de9e428fa161385b35a889c60d34dcfc3fc7cbe": {
+  "date": "2026-12-19",
+  "kind": "summary",
+  "lookupOnly": true,
+  "note": "Blincyto. Alvorlige bivirkninger i den enarmede studien MT103-205 hos 70 barn og ungdommer fra 7 måneder til 17 år med residiverende eller refraktær B-celleprekursor-ALL. De fikk anbefalt doseringsregime.",
+  "origin": "https://www.ema.europa.eu/no/documents/product-information/blincyto-epar-product-information_no.pdf",
+  "page": 22,
+  "values": {
+   "hypoksi": [
+    "2,9 %"
+   ],
+   "konvulsjon": [
+    "2,9 %"
+   ],
+   "multiorgansvikt": [
+    "2,9 %"
+   ]
+  }
+ },
+ "7c9049c490782106a90f98c1680aa8675f8f2faae294c3f226fc4f2ae81d363f": {
+  "date": "2026-12-23",
+  "kind": "summary",
+  "lookupOnly": true,
+  "note": "Trecondi. Fem studier med totalt 613 voksne undersøkte treosulfan kombinert med fludarabin som forbehandling før allogen stamcelletransplantasjon. Treosulfan ble gitt i doser på 10–14 g/m² i tre påfølgende dager. Hjertesykdommer ble observert hos 21 pasienter (3,4 %). Se også side 6.",
+  "origin": "https://www.ema.europa.eu/no/documents/product-information/trecondi-epar-product-information_no.pdf",
+  "page": 10,
+  "values": {
+   "sinustakykardi": [
+    "0,8 %"
+   ]
+  }
+ },
+ "9779374892c7ece45dd60e2c438137afb9c09da7475f49edfeb6c479b4542510": {
+  "date": "2026-12-17",
+  "kind": "summary",
+  "lookupOnly": true,
+  "note": "Lenvima som monoterapi ved hepatocellulært karsinom (HCC). Andelen gjelder alvorlige bivirkninger i denne gruppen. Sikkerhetsgrunnlaget for HCC omfatter 496 pasienter. Andre indikasjoner omtales separat.",
+  "origin": "https://www.ema.europa.eu/no/documents/product-information/lenvima-epar-product-information_no.pdf",
+  "page": 14,
+  "values": {
+   "hjerneblødning": [
+    "0,6 %"
+   ]
+  }
+ },
  "9dda595f904517ed08af4d55d5cea27b54e96270eb1f1961bd8361c1df0f25bf": {
   "date": "2026-12-22",
   "kind": "comparison",
@@ -77,6 +135,31 @@
    ]
   }
  },
+ "ab82078519297aef62119adfc2272940582346bbab74e2ddf7acb470832cd383": {
+  "date": "2026-12-17",
+  "kind": "summary",
+  "lookupOnly": true,
+  "note": "Lokelma. To åpne studier med 874 deltakere og eksponering i opptil ett år. Utprøverne rapporterte milde til moderate hendelser. Ingen ble rapportert som alvorlige, og de bedret seg generelt ved fortsatt behandling. Studiedesignet gjør at årsakssammenheng ikke kan fastslås.",
+  "origin": "https://www.ema.europa.eu/no/documents/product-information/lokelma-epar-product-information_no.pdf",
+  "page": 5,
+  "values": {
+   "diaré": [
+    "0,9 %"
+   ],
+   "kløe": [
+    "0,1 %"
+   ],
+   "kvalme": [
+    "1,6 %"
+   ],
+   "oppkast": [
+    "0,5 %"
+   ],
+   "utslett": [
+    "0,3 %"
+   ]
+  }
+ },
  "ac263fbf05a40046d24f2519d8403eb7fda8980fb41c6aa6f85fc9e052b67ede": {
   "date": "2026-12-18",
   "kind": "summary",
@@ -87,6 +170,45 @@
   "values": {
    "hodepine": [
     "15,8 %"
+   ]
+  }
+ },
+ "b1393160b4a6923f811c0e6e346efb7f6050914f20ab9cb80b60e3d4d1518f07": {
+  "date": "2026-12-26",
+  "kind": "summary",
+  "lookupOnly": true,
+  "note": "Enhertu som monoterapi, 6,4 mg/kg. Bare grad 3 eller 4 i den samlede gruppen på 1 133 pasienter som fikk minst én dose på tvers av flere tumortyper. Median behandlingsvarighet var 5,1 måneder. Dosen 5,4 mg/kg og kombinasjonsbehandling omtales separat.",
+  "origin": "https://www.ema.europa.eu/no/documents/product-information/enhertu-epar-product-information_no.pdf",
+  "page": 10,
+  "values": {
+   "abdominalsmerter": [
+    "1,5 %"
+   ]
+  }
+ },
+ "b80c7bd895234bf2b1b6f4b87cf63f6d3cf01a3b2cfe36936fa7835defa3688b": {
+  "date": "2026-12-13",
+  "kind": "summary",
+  "lookupOnly": true,
+  "note": "Adalat Oros 30 mg. Preparatomtalen viser til placebokontrollerte studier av nifedipin. I studiedatabasen per 22. februar 2006 fikk 2 661 nifedipin og 1 486 placebo. I ACTION var det henholdsvis 3 825 og 3 840. Avsnittet oppgir ingen separat placeboandel for ødemer.",
+  "origin": "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07755.pdf",
+  "page": 7,
+  "values": {
+   "ødemer": [
+    "9,9 %"
+   ]
+  }
+ },
+ "c96b4702c9565b969b0afd35df7c6b56887485dae1347c8cbfdff97d3e9c4e33": {
+  "date": "2026-12-19",
+  "kind": "summary",
+  "lookupOnly": true,
+  "note": "Roflumilast Accord 500 mikrogram. Sammendraget oppgir ingen nevner for denne andelen. Bivirkningene oppsto hovedsakelig i de første ukene og opphørte som regel ved fortsatt behandling.",
+  "origin": "https://produktinformasjon.legemiddelsok.no/preparatomtaler/18-12625.pdf",
+  "page": 4,
+  "values": {
+   "magesmerte": [
+    "1,9 %"
    ]
   }
  }

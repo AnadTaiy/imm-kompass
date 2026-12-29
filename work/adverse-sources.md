@@ -342,3 +342,11 @@ Ved endret fil, utgått kontroll, tvetydig side eller manglende grunnlag beholde
 - I en opplisting krever hvert enkelt uttrykk egen avgrensning og en entydig frekvens og organklasse i samme rad. En fotnote for et annet felt, et eksempel eller et løsrevet ord gir ingen kategori.
 - For everolimus hos voksne transplanterte brukes utvalgte rader fra tabell 4. Spontanrapportene fra tabell 5 er utelatt. For Minjuvi er bare DLBCL-gruppen i tabell 2 med. Ameluz gjelder fotodynamisk behandling.
 - Ved motstrid mellom omtale og tabell beholder vi bare sidehenvisningen for uttrykket. Dette gjelder blant annet øyesmerter i Opatanol. Ingen kategori er beregnet fra en prosent.
+
+## Gjennomgangen av frekvensetiketter · 29.12.2026
+
+Én kobling i én utgave på én adresse. Bare «Alle SPC-er» viser disse opplysningene. Pasientoppslag og utprøvingsvarsel er uendret.
+
+- Niferex bruker ordlyden «Ukjent frekvens». Overskriften for gastrointestinale sykdommer står på side 4. Magesmerter står før neste organklasse på side 5.
+- Åtte separate sikkerhetsomtaler har også egne rapporterte andeler. For Blincyto gjelder de bare alvorlige hendelser i den pediatriske studien MT103-205. For Enhertu er utvalget begrenset til grad 3 eller 4 ved monoterapi med 6,4 mg/kg. I de to åpne studiene med Lokelma kan årsakssammenheng ikke fastslås.
+- En andel vises bare med riktig studiegrunnlag og kildeutgave i «Alle SPC-er». Ingen frekvenskategori utledes av prosent. Symptomer som bare gjelder gruppen som utviklet cytokinfrigjøringssyndrom, er ikke brukt som egne bivirkninger for hele behandlingsgruppen.

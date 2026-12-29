@@ -7856,6 +7856,24 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/09-6987.pdf": "2026-12-13"
   }
  },
+ "2b4bb4f695368138c50108f950e0e111a6a1c564c7c6863a43132108d0dd2382": {
+  "lines": [
+   "magesmerter"
+  ],
+  "lookupOnly": true,
+  "note": "Niferex 100 mg enterokapsler. Listen under gastrointestinale sykdommer begynner på side 4. På side 5 står det «Ukjent frekvens» for magesmerter ved bruk av jernglysinsulfat.",
+  "rows": [
+   [
+    "magesmerter",
+    5,
+    "Ukjent frekvens",
+    "Gastrointestinale sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/2001-12059.pdf": "2026-12-13"
+  }
+ },
  "2b4e79b7750d599b8e5a8ba4a64f0d3e549d6ed0387109d1d488b744bbe0122b": {
   "lookupOnly": true,
   "note": "Seks farmakokinetiske studier hos 86 friske frivillige. Meldinger etter markedsføring har ukjent frekvens. Ved kombinasjonsbehandling er det ofte vanskelig å skille virkninger av mesna fra samtidige cytostatika.",
