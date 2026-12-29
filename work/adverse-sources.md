@@ -406,3 +406,11 @@ Ved endret fil, utgått kontroll, tvetydig side eller manglende grunnlag beholde
 - Ruter med tidligere usikker kant er undersøkt fra originalen med to uavhengige posisjonsavlesninger, synlige tegn, vektorer og gjengitte tabellstreker. Hver valgt rute med slikt avvik har sammenhengende kant i alle de fire kontrollerte utsnittene. Avvik i tekst eller andre uavklarte felt gir ingen kategori.
 - Somavert omfatter både studier og spontane meldinger. Fotivda gjelder monoterapi. Cotellic gjelder kombinasjonen med vemurafenib i GO28141. Ved Opdualag er myositt fortsatt utelatt.
 - Sarotex har en felles tabell for to styrker med forbehold om symptomer på depresjon. For Namuscla vises nye treff kun med «Vanlige» fra MYOMEX eller «Ikke kjent» fra en uttrykkelig rad. På side 8 i begge kilder er tabellstart, kategori og organklasse kontrollert på selve siden, uavhengig av tidligere oppføringer på side 9.
+
+## Utvidelsen i tidligere avgrensede tabeller · 29.12.2026
+
+311 nye koblinger i 60 utgaver på 93 adresser. Opplysningene vises kun i «Alle SPC-er». Utprøvingsvarselet og pasientoppslagene er uendret.
+
+- Tidligere utelatte enkeltuttrykk er kontrollert på nytt med egen celle, trykt kategori, organklasse og minst én tidligere bekreftet oppføring i samme fysiske tabell. Pasientlistene er uendret.
+- Eltrombopag gjelder bare deltabellene for immunmediert trombocytopeni. For Xeomin gjelder spastisk torticollis. Visipaque gjelder intravaskulær administrasjon. Separate oversikter for andre bruksområder er holdt utenfor.
+- For Havrix gjelder overvåking etter markedsføring. For Varilrix gjelder studiene der vaksinen ble gitt alene. Hver preparatomtale er kontrollert separat. Rader med uavklart kontekst eller merknad er holdt tilbake.
