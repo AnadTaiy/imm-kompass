@@ -1839,6 +1839,9 @@
  "0c777674cda10f2739a802679a281061a523e1c45857c87e1d09e70e7182691e": {
   "lookupOnly": true,
   "note": "Tabell 3 gjelder parikalsitol i kapsler. Studier omfatter voksne med kronisk nyresykdom i stadium 3–5. Frekvens etter markedsføring kan ikke anslås. Barn omtales særskilt.",
+  "phrases": [
+   "gastrointestinal reflukssykdom"
+  ],
   "rows": [
    [
     "pneumoni",
@@ -1914,6 +1917,12 @@
    ],
    [
     "oppkast",
+    6,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "gastrointestinal reflukssykdom",
     6,
     "Mindre vanlige",
     "Gastrointestinale sykdommer"
@@ -2867,7 +2876,8 @@
    "lookupOnly": true,
    "note": "Rapportert i kliniske studier eller etter markedsføring.",
    "phrases": [
-    "okulær kløe"
+    "okulær kløe",
+    "toksisk epidermal nekrolyse"
    ],
    "rows": [
     [
@@ -2908,6 +2918,12 @@
     ],
     [
      "kontaktdermatitt",
+     4,
+     "Sjeldne",
+     "Hud- og underhudssykdommer"
+    ],
+    [
+     "toksisk epidermal nekrolyse",
      4,
      "Sjeldne",
      "Hud- og underhudssykdommer"
@@ -4342,7 +4358,8 @@
    "legemiddelindusert hudreaksjon",
    "oppsvulmet ansikt",
    "dermale cyster",
-   "erythema multiforme"
+   "erythema multiforme",
+   "periorbitalt ødem"
   ],
   "rows": [
    [
@@ -4938,6 +4955,12 @@
     15,
     "Mindre vanlige",
     "Lidelser i kjønnsorganer og brystsykdommer"
+   ],
+   [
+    "periorbitalt ødem",
+    14,
+    "Mindre vanlige",
+    "Øyesykdommer"
    ]
   ],
   "urls": {
@@ -7404,7 +7427,8 @@
    "seboreisk dermatitt",
    "tørr hud",
    "unormal holdning",
-   "unormal følelse"
+   "unormal følelse",
+   "unormalt elektrokardiogram"
   ],
   "rows": [
    [
@@ -7808,6 +7832,12 @@
     13,
     "Mindre vanlige",
     "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "unormalt elektrokardiogram",
+    12,
+    "Mindre vanlige",
+    "Hjertesykdommer"
    ]
   ],
   "urls": {
@@ -11706,7 +11736,8 @@
    "9": "Side 9. Elahere 5 mg/ml. Tabell 4 samler alle grader i fire studier med 682 pasienter med epitelial eggstokk-, eggleder- eller primær bukhinnekreft. Dosen var 6 mg/kg AIBW hver tredje uke. Hendelser av alle årsaker inngår for reaksjoner med minst en rimelig mulighet for årsakssammenheng."
   },
   "phrases": [
-   "økt aspartataminotransferase"
+   "økt aspartataminotransferase",
+   "redusert vekt"
   ],
   "rows": [
    [
@@ -11791,6 +11822,12 @@
     "økt aspartataminotransferase",
     10,
     "Svært vanlige",
+    "Undersøkelser"
+   ],
+   [
+    "redusert vekt",
+    10,
+    "Vanlige",
     "Undersøkelser"
    ]
   ],
@@ -13671,7 +13708,8 @@
    "legemiddelindusert hudreaksjon",
    "oppsvulmet ansikt",
    "dermale cyster",
-   "erythema multiforme"
+   "erythema multiforme",
+   "periorbitalt ødem"
   ],
   "rows": [
    [
@@ -14267,6 +14305,12 @@
     15,
     "Mindre vanlige",
     "Lidelser i kjønnsorganer og brystsykdommer"
+   ],
+   [
+    "periorbitalt ødem",
+    14,
+    "Mindre vanlige",
+    "Øyesykdommer"
    ]
   ],
   "urls": {
@@ -14556,7 +14600,8 @@
   "lookupOnly": true,
   "note": "Tabell 1 gjelder observerte reaksjoner hos kvinner behandlet med Sequidot. Klasseeffekter og risikotabeller for hormonbehandling er omtalt separat.",
   "phrases": [
-   "uterin leiomyom"
+   "uterin leiomyom",
+   "kolestatisk ikterus"
   ],
   "rows": [
    [
@@ -14678,6 +14723,12 @@
     8,
     "Sjeldne",
     "Lidelser i kjønnsorganer og bryst- sykdommer"
+   ],
+   [
+    "kolestatisk ikterus",
+    8,
+    "Svært sjeldne",
+    "Sykdommer i lever og galleveier"
    ]
   ],
   "urls": {
@@ -15198,7 +15249,8 @@
    "rektal blødning",
    "gingival hyperplasi",
    "misfarget avføring",
-   "atrofisk vulvovaginitt"
+   "atrofisk vulvovaginitt",
+   "gastroduodenale sår"
   ],
   "rows": [
    [
@@ -15728,6 +15780,12 @@
     10,
     "Mindre vanlige",
     "Lidelser i kjønnsorganer og brystsykdommer"
+   ],
+   [
+    "gastroduodenale sår",
+    10,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
    ]
   ],
   "urls": {
@@ -17144,7 +17202,8 @@
    "lookupOnly": true,
    "note": "Tabellen gjelder bivirkninger på applikasjonsstedet.",
    "phrases": [
-    "tørr hud"
+    "tørr hud",
+    "irritativ kontaktdermatitt"
    ],
    "rows": [
     [
@@ -17157,6 +17216,12 @@
      "solbrenthet",
      3,
      "Mindre vanlige",
+     "Hud- og underhudssykdommer"
+    ],
+    [
+     "irritativ kontaktdermatitt",
+     3,
+     "Vanlige",
      "Hud- og underhudssykdommer"
     ]
    ],
@@ -20245,7 +20310,8 @@
    "akutt nyresvikt",
    "nefrotisk syndrom",
    "renal tubulær acidose",
-   "torsades de pointes"
+   "torsades de pointes",
+   "ventrikulær arytmi"
   ],
   "rows": [
    [
@@ -20598,6 +20664,12 @@
    ],
    [
     "torsades de pointes",
+    7,
+    "Ikke kjent",
+    "Hjertesykdommer"
+   ],
+   [
+    "ventrikulær arytmi",
     7,
     "Ikke kjent",
     "Hjertesykdommer"
@@ -26034,7 +26106,8 @@
     "konjunktivale follikler",
     "konjunktivale sykdommer",
     "okulær hyperemi",
-    "tørr hud"
+    "tørr hud",
+    "redusert synsskarphet"
    ],
    "rows": [
     [
@@ -26168,6 +26241,12 @@
      3,
      "Mindre vanlige",
      "Hud- og underhudssykdommer"
+    ],
+    [
+     "redusert synsskarphet",
+     3,
+     "Mindre vanlige",
+     "Øyesykdommer"
     ]
    ],
    "urls": {
@@ -26465,7 +26544,8 @@
     "perifert ødem",
     "uklart syn",
     "tørt øye",
-    "okulært ubehag"
+    "okulært ubehag",
+    "redusert synsskarphet"
    ],
    "rows": [
     [
@@ -26578,6 +26658,12 @@
     ],
     [
      "astenopi",
+     6,
+     "Mindre vanlige",
+     "Øyesykdommer"
+    ],
+    [
+     "redusert synsskarphet",
      6,
      "Mindre vanlige",
      "Øyesykdommer"
@@ -28864,7 +28950,10 @@
    "gastroøsofageal reflukssykdom",
    "peroral smerte",
    "oral parestesi",
-   "tørr munn"
+   "tørr munn",
+   "faryngeal erytem",
+   "oralt slimhinneerytem",
+   "forstørret spyttkjertel"
   ],
   "rows": [
    [
@@ -29028,6 +29117,24 @@
     5,
     "Mindre vanlige",
     "Hud og underhuds- sykdommer"
+   ],
+   [
+    "faryngeal erytem",
+    5,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "oralt slimhinneerytem",
+    5,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "forstørret spyttkjertel",
+    5,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
    ]
   ],
   "urls": {
@@ -29055,7 +29162,9 @@
    "inflammatorisk tarmsykdom",
    "økte leverenzymer",
    "erektil dysfunksjon",
-   "seksuell dysfunksjon"
+   "seksuell dysfunksjon",
+   "uregelmessig menstruasjon",
+   "forstørrete bryster"
   ],
   "rows": [
    [
@@ -29504,6 +29613,18 @@
    ],
    [
     "seksuell dysfunksjon",
+    15,
+    "Mindre vanlige",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ],
+   [
+    "uregelmessig menstruasjon",
+    15,
+    "Mindre vanlige",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ],
+   [
+    "forstørrete bryster",
     15,
     "Mindre vanlige",
     "Lidelser i kjønnsorganer og brystsykdommer"
@@ -37620,7 +37741,9 @@
    "menopausale symptomer",
    "nervøs skjelving",
    "submandibulær oppsamling",
-   "perifert ødem"
+   "perifert ødem",
+   "atypiske lymfocytter",
+   "redusert antall blodplater"
   ],
   "rows": [
    [
@@ -37865,6 +37988,18 @@
    ],
    [
     "vektøkning",
+    12,
+    "Mindre vanlige",
+    "Undersøkelser"
+   ],
+   [
+    "atypiske lymfocytter",
+    12,
+    "Vanlige",
+    "Undersøkelser"
+   ],
+   [
+    "redusert antall blodplater",
     12,
     "Mindre vanlige",
     "Undersøkelser"
@@ -41742,6 +41877,9 @@
   "lookup": {
    "lookupOnly": true,
    "note": "Generell pasientpopulasjon behandlet med trimetoprim og sulfametoksazol. Risikoen varierer med dose og behandlingstid. Kilden omtaler økt frekvens hos eldre og HIV-infiserte.",
+   "phrases": [
+    "forhøyet serumkreatinin"
+   ],
    "rows": [
     [
      "glossitt",
@@ -41760,6 +41898,12 @@
      6,
      "Sjeldne",
      "Undersøkelser"
+    ],
+    [
+     "forhøyet serumkreatinin",
+     6,
+     "Vanlige",
+     "Sykdommer i nyre og urinveier"
     ]
    ],
    "urls": {
@@ -45368,7 +45512,9 @@
   "note": "Gjelder kliniske studier med Eligard 45 mg hos pasienter med prostatakarsinom.",
   "phrases": [
    "infrekvent vannlating",
-   "erektil dysfunksjon"
+   "erektil dysfunksjon",
+   "forverret hyppig vannlating",
+   "redusert penisstørrelse"
   ],
   "rows": [
    [
@@ -45457,6 +45603,18 @@
    ],
    [
     "erektil dysfunksjon",
+    5,
+    "Vanlige",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ],
+   [
+    "forverret hyppig vannlating",
+    5,
+    "Mindre vanlige",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "redusert penisstørrelse",
     5,
     "Vanlige",
     "Lidelser i kjønnsorganer og brystsykdommer"
@@ -46546,7 +46704,8 @@
    "sår på injeksjonsstedet",
    "nekrose på injeksjonsstedet",
    "hematologiske endringer",
-   "erektil dysfunksjon"
+   "erektil dysfunksjon",
+   "redusert penisstørrelse"
   ],
   "rows": [
    [
@@ -46617,6 +46776,12 @@
    ],
    [
     "erektil dysfunksjon",
+    6,
+    "Vanlige",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ],
+   [
+    "redusert penisstørrelse",
     6,
     "Vanlige",
     "Lidelser i kjønnsorganer og brystsykdommer"
@@ -49104,7 +49269,8 @@
   "lookupOnly": true,
   "note": "Tisseel. Disse radene i tabell 1 gjelder kliniske studier i kirurgi. Oppføringene merket P etter markedsføring og de separate klassereaksjonene er utelatt.",
   "phrases": [
-   "postoperativ sårinfeksjon"
+   "postoperativ sårinfeksjon",
+   "sensorisk forstyrrelse"
   ],
   "rows": [
    [
@@ -49118,6 +49284,12 @@
     7,
     "Svært vanlige",
     "Skader, forgiftninger og komplikasjoner ved medisinske prosedyrer"
+   ],
+   [
+    "sensorisk forstyrrelse",
+    6,
+    "Vanlige",
+    "Nevrologiske sykdommer"
    ]
   ],
   "urls": {
@@ -52566,7 +52738,8 @@
    "seboreisk dermatitt",
    "abdominal smerte",
    "unormal holdning",
-   "unormal følelse"
+   "unormal følelse",
+   "unormalt elektrokardiogram"
   ],
   "rows": [
    [
@@ -52898,6 +53071,12 @@
     11,
     "Mindre vanlige",
     "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "unormalt elektrokardiogram",
+    10,
+    "Mindre vanlige",
+    "Hjertesykdommer"
    ]
   ],
   "urls": {
@@ -52913,7 +53092,8 @@
   "phrases": [
    "abdominal distensjon",
    "epigastrisk ubehag",
-   "redusert arterielt middelblodtrykk"
+   "redusert arterielt middelblodtrykk",
+   "økte blodtriglycerider"
   ],
   "rows": [
    [
@@ -52956,6 +53136,12 @@
     "redusert arterielt middelblodtrykk",
     6,
     "Vanlige",
+    "Undersøkelser"
+   ],
+   [
+    "økte blodtriglycerider",
+    6,
+    "Mindre vanlige",
     "Undersøkelser"
    ]
   ],

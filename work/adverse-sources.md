@@ -390,3 +390,11 @@ Ved endret fil, utgått kontroll, tvetydig side eller manglende grunnlag beholde
 - Ved orddeling i en organklasse er hvert trykte tegn og plasseringen av bindestreken på slutten av linjen sammenlignet med PDF-leserens egen markering. Denne kontrollen gjelder bare organklassen. Uttrykket og kategorien må kunne leses entydig hver for seg.
 - For Nevolat gjelder tabell 4 for voksne. For Bortezomib STADA gjelder tabell 7 på side 16 med den eksisterende avgrensningen for multippelt myelom og meldinger etter markedsføring. Hver Furix-utgave er kontrollert separat.
 - Samme side og tabell som tidligere dokumenterte oppføringer er kontrollert i tillegg til den enkelte ruten. Ingen overføring mellom preparater eller pasientgrupper.
+
+## Kontrollen av uttrykk over linjeskift · 29.12.2026
+
+26 nye koblinger i 21 utgaver på 27 adresser. Opplysningene vises kun i «Alle SPC-er». Utprøvingsvarselet og pasientoppslagene er uendret.
+
+- Hvert nytt uttrykk har egen avgrensning i én celle. Begge linjene er kontrollert i hele cellen mot originalens synlige tegn, to tekstlesere og kolonne- eller radgrensene. Oppføringen gjelder den oppgitte utgaven og den samme avgrensningen som de andre treffene i tabellen.
+- For Eligard er 22,5 mg og 45 mg kontrollert i hver sin kilde. Tisseel gjelder oppføring fra kliniske studier i kirurgi. For Virafosc står «Ikke kjent» uttrykkelig i tabellen.
+- Flere mulige reaksjoner uten tydelig skilletegn, oppdelte enkeltord og eksempler som kan miste forbehold er utelatt.
