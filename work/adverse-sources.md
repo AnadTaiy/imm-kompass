@@ -278,3 +278,16 @@ Nye frekvenser finnes bare i «Alle SPC-er». Kontrolldatoene for EMA gjelder de
 ## Losartan og hydroklortiazid · 29.12.2026
 
 DMP bekreftet uendrede filer på 05-3718 og 07-5209. For hver utgave er navn, styrke, MT-nummer, ordlyd i tre lesere, synlig tekst og PDF-struktur kontrollert separat. Begge har en beskrivelse av svimmelhet i kontrollerte studier av kombinasjonen ved essensiell hypertensjon på side 9. Nedre grense «1 % eller mer» og sammenligningen med placebo beholdes. Tallet uttrykker ingen differanse i prosentpoeng. Side 10 og 12 er øvrige ordtreff. Ingen av kategoriene i tabellene med overlappende grenser er brukt.
+
+## Enkeltuttrykk i norske preparatomtaler · 29.12.2026
+
+I «Alle SPC-er» gir 17 tidligere rene sidetreff nå 165 koblinger mellom uttrykk og kategori. Tretti av uttrykkene krever treff på hele frasen. «Ikke kjent» står uttrykkelig ved 47 oppføringer. De nye kategoriene er sperret ved pasientsøk. Behold varslet om utprøving.
+
+Hver rad er bundet til norsk originaladresse, filens SHA-256, dato, side, organklasse og ordlyd i punkt 4.8. Kontrollen omfatter tittel og MT-nummer, avgrenset ordtreff i tre PDF-lesere og synlige tegn i feltene for organklasse, frekvens og bivirkning. En ordliste som går over flere linjer er ikke i seg selv en frase. Tall om alle hendelser samlet er ikke brukt til å anslå kategorier. Kontrolldatoen gjelder siste samsvarende filobservasjon for hver adresse.
+
+- DMP 0000-02854, 14-9996, 0000-05882, 0000-06932 og 22-14885. For Probecid beholdes preparatomtalens egen grense for sjeldne reaksjoner. Solvezink skiller hudreaksjoner fra samlet andel bivirkninger. Instillido skiller bivirkningstabellen fra akutt toksisitet.
+- DMP 1999-00143, 07-5016, 05-3774, 23-15435 og 22-15042. Metronidazole Braun har et eget forbehold om dose og varighet. Rapydan gjelder kliniske studier av plasteret. Zopitin skiller bivirkninger fra seponering. Ethosuximide Strides har et samlet anslag som ikke kan fordeles på symptomer. Amifampridine Accord har egne data for friske frivillige som er utelatt her.
+- Ery-Max 100 mg/ml, DMP 0000-07982, og 200 mg i dosepose, DMP 26-17693. Tabellen på side 6 er lest separat i hver fil. «Bilirubinstigning» og «økt bilirubin» er to ulike søkeuttrykk.
+- EMA 29069, 31488, 59296, 27052 og 18763. Elmiron beholder sammenligningen med placebo og usikkerheten om årsak. Lamzede oppgir flere rapporteringskilder. Opfolda gjelder bare kombinasjonsbehandling. Galafold skiller tabellen fra omtalen av ungdom. Firdapse viser bare utvalgte rader uten fotnoten om enkeltdoser hos friske frivillige.
+
+Ved endret fil, utgått kontroll, tvetydig side eller manglende grunnlag beholdes sperrene. Videre kontroll prioriterer entydige uttrykk i resten av samlingen før de 108 særtilfellene og 18 adresseavvikene vurderes på nytt.

@@ -6777,6 +6777,24 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-03866.pdf": "2026-12-26"
   }
  },
+ "339a10ab4f21679d7ba51fe68bfd7e56bd730b6a54e17fbcdf52494b0947895c": {
+  "lines": [
+   "overfølsomhetsreaksjoner"
+  ],
+  "lookupOnly": true,
+  "note": "Lecrolyn sine 40 mg/ml øyedråper. Frekvensen kan ikke anslås ut fra tilgjengelige data.",
+  "rows": [
+   [
+    "overfølsomhetsreaksjoner",
+    2,
+    "Ikke kjent",
+    "Forstyrrelser i immunsystemet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/14-9996.pdf": "2026-12-26"
+  }
+ },
  "33e294ea01fe1bcb1275b9f4a3e4d3f8778faa50815adebca812fd88a7532a5c": {
   "note": "Enkelte bivirkninger i listen kan også være symptomer på depresjon.",
   "rows": [
@@ -9053,6 +9071,95 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/08-6404.pdf": "2026-12-13"
+  }
+ },
+ "41c7bbe7a50bcd85b7fe55952908502b0292157d1a8229eae74b27eb211b40ac": {
+  "lookupOnly": true,
+  "note": {
+   "6": "Opfolda 65 mg sammen med cipaglukosidase alfa. Tabell 1 bygger på en samlet analyse av tre kliniske studier med gjennomsnittlig eksponering på 28,0 måneder. Kategorien gjelder kombinasjonen."
+  },
+  "rows": [
+   [
+    "overfølsomhet",
+    6,
+    "Mindre vanlige",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "tremor",
+    6,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "dysgeusi",
+    6,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hypotensjon",
+    6,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "dyspné",
+    6,
+    "Vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "astma",
+    6,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "muskelkramper",
+    6,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "myalgi",
+    6,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "artralgi",
+    6,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "muskelsvakhet",
+    6,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "flankesmerter",
+    6,
+    "Mindre vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "muskeltretthet",
+    6,
+    "Mindre vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "muskelskjelettstivhet",
+    6,
+    "Mindre vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/opfolda-epar-product-information_no.pdf": "2026-12-29"
   }
  },
  "41cdf18c6b4ba9fc0bcd9bd08ff3e484f2d27722b4efcfcc7de9c3ee6906d1d6": {
@@ -11355,6 +11462,69 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/2002-00220.pdf": "2026-12-21"
   }
  },
+ "570c3c960274c3d17955827225a44b69bf4b16b9046c7ca9b4a33987aa21b762": {
+  "lookupOnly": true,
+  "note": {
+   "6": "Firdapse 10 mg. Tabell 1 for amifampridin. Intensitet og hyppighet er doseavhengig for de fleste bivirkningene. Radene fra enkeltdosestudien hos friske frivillige er utelatt her."
+  },
+  "phrases": [
+   "uklart syn",
+   "raynauds syndrom"
+  ],
+  "rows": [
+   [
+    "kramper",
+    6,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "chorea",
+    6,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "myokloni",
+    6,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "svakhet",
+    6,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "fatigue",
+    6,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hodepine",
+    6,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "uklart syn",
+    6,
+    "Ikke kjent",
+    "Øyesykdommer"
+   ],
+   [
+    "raynauds syndrom",
+    6,
+    "Ikke kjent",
+    "Karsykdommer"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/firdapse-epar-product-information_no.pdf": "2026-12-27"
+  }
+ },
  "572dcc328f0f046bc1b11b313c1a1bc337fe0eb0651c653bd0d7c0880bf74555": {
   "note": "Rapportert etter markedsføring.",
   "rows": [
@@ -12400,6 +12570,187 @@
   ],
   "urls": {
    "https://www.ema.europa.eu/no/documents/product-information/biktarvy-epar-product-information_no.pdf": "2026-12-19"
+  }
+ },
+ "5fb7158e8980fb0d062186f72c95052b9ebfa8ddbc762ce3811aa648c0a20587": {
+  "lookupOnly": true,
+  "note": {
+   "4": "Side 4. Elmiron 100 mg. Litteratur og kliniske studier av pentosanpolysulfatnatrium. Publikasjonene drøftet ikke årsakssammenheng. Rapportene var sammenlignbare med placebo i type og antall.",
+   "5": "Side 5. Elmiron 100 mg. Litteratur og kliniske studier av pentosanpolysulfatnatrium. Publikasjonene drøftet ikke årsakssammenheng. Rapportene var sammenlignbare med placebo i type og antall."
+  },
+  "phrases": [
+   "allergiske reaksjoner",
+   "økt svetting",
+   "oppblåst mage",
+   "perifert ødem",
+   "økt føflekkstørrelse"
+  ],
+  "rows": [
+   [
+    "anemi",
+    4,
+    "Mindre vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "ekkymose",
+    4,
+    "Mindre vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "leukopeni",
+    4,
+    "Mindre vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "trombocytopeni",
+    4,
+    "Mindre vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "koagulasjonsforstyrrelser",
+    4,
+    "Ikke kjent",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "lysfølsomhet",
+    4,
+    "Mindre vanlige",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "allergiske reaksjoner",
+    4,
+    "Ikke kjent",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "økt svetting",
+    4,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "søvnløshet",
+    4,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hyperkinesi",
+    4,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "parestesi",
+    4,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "tåreflod",
+    4,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "amblyopi",
+    4,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "dyspepsi",
+    5,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "oppblåst mage",
+    5,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "fordøyelsesbesvær",
+    5,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "oppkast",
+    5,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "munnsår",
+    5,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "flatulens",
+    5,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "forstoppelse",
+    5,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "perifert ødem",
+    5,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "alopesi",
+    5,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "utslett",
+    5,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "økt føflekkstørrelse",
+    5,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "ryggsmerter",
+    5,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "myalgi",
+    5,
+    "Mindre vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "artralgi",
+    5,
+    "Mindre vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/elmiron-epar-product-information_no.pdf": "2026-12-26"
   }
  },
  "608da52e83463c780b3353428866993e60e17c244190f6eb22280d1165f808d1": {
@@ -15542,6 +15893,38 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/16-11148.pdf": "2026-12-13"
   }
  },
+ "75436ba11a1d0221c46be61f0b9c1e4b3c8dc05130f1575025a78c7c5f763669": {
+  "lines": [
+   "pruritus",
+   "kontaktdermatitt",
+   "urtikaria"
+  ],
+  "lookupOnly": true,
+  "note": "Rapydan 70 mg/70 mg medisinert plaster. Rapportert i kliniske studier av plasteret.",
+  "rows": [
+   [
+    "pruritus",
+    3,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "kontaktdermatitt",
+    3,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "urtikaria",
+    3,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/07-5016.pdf": "2026-12-28"
+  }
+ },
  "75c285ac2d7e7b1ff6ea1bf6d5ba3978af1872efa6e4ce4a5682c1f0bebf549d": {
   "lines": [
    "artralgi",
@@ -16618,6 +17001,136 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1997-03945.pdf": "2026-12-21"
+  }
+ },
+ "7c57ffd203a13bb83670be1a15e63bba3118692a6f6678fd7353bf5738af5574": {
+  "lines": [
+   "svimmelhet",
+   "ataksi",
+   "parestesi",
+   "kramper",
+   "hodepine",
+   "encefalopati",
+   "glossitt",
+   "epigastralgi",
+   "kvalme",
+   "oppkast",
+   "diaré",
+   "smaksendringer",
+   "gulsott",
+   "urtikaria",
+   "eksantem",
+   "pruritus",
+   "flushing"
+  ],
+  "lookupOnly": true,
+  "note": "Metronidazole Braun 5 mg/ml infusjonsvæske. Høye doser og lang behandlingstid øker risikoen for bivirkninger. Se også omtalen av leverpåvirkning ved Cockaynes syndrom.",
+  "rows": [
+   [
+    "svimmelhet",
+    4,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "ataksi",
+    4,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "parestesi",
+    4,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "kramper",
+    4,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hodepine",
+    4,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "encefalopati",
+    4,
+    "Svært sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "glossitt",
+    5,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "epigastralgi",
+    5,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "kvalme",
+    5,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "oppkast",
+    5,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "diaré",
+    5,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "smaksendringer",
+    5,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "gulsott",
+    5,
+    "Sjeldne",
+    "Sykdommer i lever og galleveier"
+   ],
+   [
+    "urtikaria",
+    5,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "eksantem",
+    5,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "pruritus",
+    5,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "flushing",
+    5,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1999-00143.pdf": "2026-12-13"
   }
  },
  "7c83c316907cd3842618666d90bf3aa9e71d9bbe86128060091cef65424e5d74": {
@@ -18060,6 +18573,60 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/14-10100.pdf": "2026-12-13"
   }
  },
+ "88387b834891ee04de86874e90dd48ea08b64246fc347c96fe3cf6868642eb0e": {
+  "lookupOnly": true,
+  "note": {
+   "6": "Ery-Max 100 mg/ml granulat til mikstur. Kategorien gjelder oppføringen i tabellen. Den samlede andelen for mageplager gjelder andre oppføringer."
+  },
+  "phrases": [
+   "anafylaktiske reaksjoner",
+   "reversibel nedsatt hørsel",
+   "forhøyede leverenzymverdier",
+   "hepatittlignende symptomer",
+   "intrahepatisk gallestase"
+  ],
+  "rows": [
+   [
+    "anafylaktiske reaksjoner",
+    6,
+    "Sjeldne",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "reversibel nedsatt hørsel",
+    6,
+    "Sjeldne",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "forhøyede leverenzymverdier",
+    6,
+    "Sjeldne",
+    "Sykdommer i lever og galleveier"
+   ],
+   [
+    "bilirubinstigning",
+    6,
+    "Sjeldne",
+    "Sykdommer i lever og galleveier"
+   ],
+   [
+    "hepatittlignende symptomer",
+    6,
+    "Sjeldne",
+    "Sykdommer i lever og galleveier"
+   ],
+   [
+    "intrahepatisk gallestase",
+    6,
+    "Sjeldne",
+    "Sykdommer i lever og galleveier"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07982.pdf": "2026-12-22"
+  }
+ },
  "8838a57791ddccfc7ed3279c06357968888a3a37300351c13e7174b5d9655794": {
   "note": "Identifisert eller mistenkt i studier med omeprazol og etter markedsføring. Barn omtales separat.",
   "rows": [
@@ -19025,6 +19592,294 @@
   ],
   "urls": {
    "https://www.ema.europa.eu/no/documents/product-information/scemblix-epar-product-information_no.pdf": "2026-12-22"
+  }
+ },
+ "8f17d6081f515a76ee1dfff3ac8ead910b98dbf8af28966cd80e80000bf5301b": {
+  "lookupOnly": true,
+  "note": {
+   "6": "Side 6. Lamzede 10 mg ved alfa-mannosidose. Tabell 1 viser data fra kliniske studier med 38 pasienter, sikkerhetsstudier etter godkjenning og spontane rapporter. Ingen egen frekvens for aldersgrupper.",
+   "7": "Side 7. Lamzede 10 mg ved alfa-mannosidose. Tabell 1 viser data fra kliniske studier med 38 pasienter, sikkerhetsstudier etter godkjenning og spontane rapporter. Ingen egen frekvens for aldersgrupper."
+  },
+  "phrases": [
+   "redusert appetitt",
+   "psykotisk atferd",
+   "psykotisk lidelse",
+   "forvirret tilstand",
+   "nevrologisk sykdom",
+   "okulær hyperemi",
+   "økt tåresekresjon",
+   "skjøre blodkar",
+   "stive ledd",
+   "prosedyrerelatert hodepine"
+  ],
+  "rows": [
+   [
+    "endokarditt",
+    6,
+    "Ikke kjent",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "furunkel",
+    6,
+    "Ikke kjent",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "stafylokokkinfeksjon",
+    6,
+    "Ikke kjent",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "redusert appetitt",
+    6,
+    "Ikke kjent",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "psykotisk atferd",
+    6,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "innsovningsvansker",
+    6,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "agitasjon",
+    6,
+    "Ikke kjent",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "enkoprese",
+    6,
+    "Ikke kjent",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "psykotisk lidelse",
+    6,
+    "Ikke kjent",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "nervøsitet",
+    6,
+    "Ikke kjent",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "tremor",
+    6,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "forvirret tilstand",
+    6,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "besvimelse",
+    6,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "svimmelhet",
+    6,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "ataksi",
+    6,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "nevrologisk sykdom",
+    6,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "somnolens",
+    6,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "øyelokksødem",
+    6,
+    "Vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "øyeirritasjon",
+    6,
+    "Vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "okulær hyperemi",
+    6,
+    "Vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "økt tåresekresjon",
+    6,
+    "Ikke kjent",
+    "Øyesykdommer"
+   ],
+   [
+    "døvhet",
+    6,
+    "Ikke kjent",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "bradykardi",
+    6,
+    "Vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "aortainsuffisiens",
+    6,
+    "Ikke kjent",
+    "Hjertesykdommer"
+   ],
+   [
+    "palpitasjoner",
+    6,
+    "Ikke kjent",
+    "Hjertesykdommer"
+   ],
+   [
+    "takykardi",
+    6,
+    "Ikke kjent",
+    "Hjertesykdommer"
+   ],
+   [
+    "hypotensjon",
+    6,
+    "Ikke kjent",
+    "Karsykdommer"
+   ],
+   [
+    "skjøre blodkar",
+    6,
+    "Ikke kjent",
+    "Karsykdommer"
+   ],
+   [
+    "epistaksis",
+    6,
+    "Vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "orofarynkssmerter",
+    6,
+    "Ikke kjent",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "farynksødem",
+    6,
+    "Ikke kjent",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "hvesing",
+    6,
+    "Ikke kjent",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "abdominalsmerter",
+    6,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "refluksgastritt",
+    6,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "odynofagi",
+    6,
+    "Ikke kjent",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "angioødem",
+    7,
+    "Ikke kjent",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "erytem",
+    7,
+    "Ikke kjent",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "utslett",
+    7,
+    "Ikke kjent",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "stive ledd",
+    7,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "myalgi",
+    7,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "ryggsmerter",
+    7,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "fatigue",
+    7,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "asteni",
+    7,
+    "Ikke kjent",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "prosedyrerelatert hodepine",
+    7,
+    "Vanlige",
+    "Skader, forgiftninger og komplikasjoner ved medisinske prosedyrer"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/lamzede-epar-product-information_no.pdf": "2026-12-28"
   }
  },
  "8f354dd97cc2ce95f75cbab6308fdf0ae1ef158b30179d7b833da47c59b360f0": {
@@ -20449,6 +21304,35 @@
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/02-1323.pdf": "2026-12-13",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/02-1324.pdf": "2026-12-26"
+  }
+ },
+ "99efa6fab6f2414fc9a4b89f3d94c3182d9c82fd1e9401fbcba627710e314349": {
+  "lookupOnly": true,
+  "note": {
+   "2": "Solvezink 45 mg brusetablett. Kategorien gjelder hudreaksjonen. Andelen på 5–15 % i teksten gjelder bivirkninger samlet."
+  },
+  "rows": [
+   [
+    "urticaria",
+    2,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "eksantem",
+    2,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "kløe",
+    2,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-05882.pdf": "2026-12-13"
   }
  },
  "9a0b5b5a81c7e8452eb9ea1e62998b36ad613cbd8aca0218afe309940c7a767e": {
@@ -24037,6 +24921,88 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-05726.pdf": "2026-12-25"
   }
  },
+ "b33ff0db5fc54833145eda14fa04314440256f2405a2b18676166bdbdc78245c": {
+  "lookupOnly": true,
+  "note": {
+   "2": "Probecid 500 mg. Her definerer preparatomtalen «Sjeldne» som under 1/1 000."
+  },
+  "rows": [
+   [
+    "exantem",
+    2,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-02854.pdf": "2026-12-26"
+  }
+ },
+ "b39c7c895102df8c8186f2bf6d6b2b3c80cd6f3684d69a70c6c8f70c4d8ba302": {
+  "lookupOnly": true,
+  "note": {
+   "5": "Galafold 123 mg. Tabell 1 oppgir frekvensene samlet. Ungdom omtales separat i punkt 4.8."
+  },
+  "rows": [
+   [
+    "depresjon",
+    5,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "vertigo",
+    5,
+    "Vanlige",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "palpitasjoner",
+    5,
+    "Vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "dyspné",
+    5,
+    "Vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "epistaksis",
+    5,
+    "Vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "utslett",
+    5,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "pruritus",
+    5,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "proteinuri",
+    5,
+    "Vanlige",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "utmattelse",
+    5,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/galafold-epar-product-information_no.pdf": "2026-12-27"
+  }
+ },
  "b3f41ded7ec8162bfdeecac1ca659aa13751ffc725f5c367305ba0e034c302e8": {
   "lines": [
    "døsighet",
@@ -24284,6 +25250,45 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13468.pdf": "2026-12-25"
+  }
+ },
+ "b4b434db834a39a53ce6afeb25af66a94a7208ace4361cf7d47c84c038b7d0ea": {
+  "lookupOnly": true,
+  "note": {
+   "6": "Instillido 20 mg/ml gel. Bivirkninger er lite sannsynlige ved anbefalt bruk og nødvendige forholdsregler. Omtalen av akutt toksisitet står separat."
+  },
+  "phrases": [
+   "anafylaktiske reaksjoner",
+   "irritasjon på administrasjonsstedet"
+  ],
+  "rows": [
+   [
+    "overfølsomhet",
+    6,
+    "Sjeldne",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "anafylaktiske reaksjoner",
+    6,
+    "Sjeldne",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "kontaktdermatitt",
+    6,
+    "Sjeldne",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "irritasjon på administrasjonsstedet",
+    6,
+    "Svært sjeldne",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-14885.pdf": "2026-12-19"
   }
  },
  "b4d895b24e7b291e94540b009ebfbdf18a33cae868eef5860bed860a201b9a09": {
@@ -25329,6 +26334,54 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/23-15384.pdf": "2026-12-22"
   }
  },
+ "ba94258c18d22fbc3578a2c1e02825f178397d41f365ee485bc07692c2bb9bab": {
+  "lookupOnly": true,
+  "note": {
+   "6": "Ery-Max 200 mg i dosepose. Kategorien gjelder oppføringen i tabellen. Anslaget på 5–15 % gjelder bivirkninger samlet."
+  },
+  "phrases": [
+   "anafylaktiske reaksjoner",
+   "reversibel nedsatt hørsel",
+   "intrahepatisk gallestase",
+   "forhøyede leverenzymverdier",
+   "økt bilirubin"
+  ],
+  "rows": [
+   [
+    "anafylaktiske reaksjoner",
+    6,
+    "Sjeldne",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "reversibel nedsatt hørsel",
+    6,
+    "Sjeldne",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "intrahepatisk gallestase",
+    6,
+    "Sjeldne",
+    "Sykdommer i lever og galleveier"
+   ],
+   [
+    "forhøyede leverenzymverdier",
+    6,
+    "Sjeldne",
+    "Sykdommer i lever og galleveier"
+   ],
+   [
+    "økt bilirubin",
+    6,
+    "Sjeldne",
+    "Undersøkelser"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/26-17693.pdf": "2026-12-25"
+  }
+ },
  "ba9ddb4e8b7f79e64404a446cb45d2f52706cf2c110d73f557addc88889725b2": {
   "note": "Kliniske studier med 592 pasienter og erfaring etter markedsføring.",
   "rows": [
@@ -25532,6 +26585,53 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/04-2978.pdf": "2026-12-13"
+  }
+ },
+ "bbc3879a7a44a81846f6886958dbe5fe8a7aba1b21402327acb7ed6d9bef2a3f": {
+  "lookupOnly": true,
+  "note": {
+   "4": "Amifampridine Accord 10 mg. Tabell 1 for amifampridin. Intensitet og hyppighet er doseavhengig for de fleste bivirkningene. Oppføringene fra enkeltdosestudien hos friske frivillige er utelatt her."
+  },
+  "rows": [
+   [
+    "kramper",
+    4,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "chorea",
+    4,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "myokloni",
+    4,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "svakhet",
+    4,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "fatigue",
+    4,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hodepine",
+    4,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-15042.pdf": "2026-12-26"
   }
  },
  "bc2cfa4340a40b24250b3a9f44a5b192b273928d5ce492d6eacf6b2784682159": {
@@ -25750,6 +26850,23 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/11-8775.pdf": "2026-12-24"
+  }
+ },
+ "bf3614d9137fb933c93fdaff39fd629faee09ee6054778498b971177fbf65bf0": {
+  "lookupOnly": true,
+  "note": {
+   "3": "Novaluzid tyggetabletter. Tabellen oppgir uttrykkelig «Ikke kjent» for buksmerter."
+  },
+  "rows": [
+   [
+    "buksmerter",
+    3,
+    "Ikke kjent",
+    "Gastrointestinale sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06932.pdf": "2026-12-26"
   }
  },
  "c04e981fdefa5ae52c012f2a141c5f10ed7970345ffb03ab19d200c51a6651fa": {
@@ -29725,6 +30842,81 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/23-15249.pdf": "2026-12-20"
   }
  },
+ "d8ede23b728f77c8efa7830054c66aa99bd4b25f13cead615a64682bbe5ef7ab": {
+  "lookupOnly": true,
+  "note": {
+   "4": "Side 4. Ethosuximide Strides 250 mg. Tabellen beskriver mulige bivirkninger. Anslaget på ca. 1/6 i innledningen gjelder bivirkninger samlet innenfor det terapeutiske doseområdet.",
+   "5": "Side 5. Ethosuximide Strides 250 mg. Tabellen beskriver mulige bivirkninger. Anslaget på ca. 1/6 i innledningen gjelder bivirkninger samlet innenfor det terapeutiske doseområdet."
+  },
+  "phrases": [
+   "alvorlig hodepine"
+  ],
+  "rows": [
+   [
+    "vekttap",
+    4,
+    "Mindre vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "appetittap",
+    4,
+    "Mindre vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "tilbaketrekking",
+    4,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "angst",
+    4,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "søvnforstyrrelser",
+    4,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "alvorlig hodepine",
+    5,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "sløvhet",
+    5,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "myopi",
+    5,
+    "Ikke kjent",
+    "Øyesykdommer"
+   ],
+   [
+    "nattskrekk",
+    5,
+    "Ikke kjent",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "konsentrasjonsvansker",
+    5,
+    "Ikke kjent",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/23-15435.pdf": "2026-12-18"
+  }
+ },
  "d98c37e6e4aeba4f1bd6ae5e8fe265de829c75616eae4db3cde5f22d6896e781": {
   "lookupOnly": true,
   "note": "Levosert. Tabell 3 bygger på kliniske studier. Ingen individuell risikoberegning.",
@@ -32177,6 +33369,66 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06572.pdf": "2026-12-13"
+  }
+ },
+ "e68264a32b6dc8ef9145c400c0872452767ca14003f22d6d586a22b3f4fbf7d6": {
+  "lines": [
+   "uvelhet",
+   "oppkast",
+   "dyspepsi",
+   "kvalme",
+   "fordøyelsesbesvær",
+   "eksantem",
+   "kløe"
+  ],
+  "lookupOnly": true,
+  "note": "Zopitin 7,5 mg tabletter. Frekvensene gjelder rapporterte bivirkninger. Se også egen omtale av avhengighet og seponering.",
+  "rows": [
+   [
+    "uvelhet",
+    4,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "oppkast",
+    4,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "dyspepsi",
+    4,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "kvalme",
+    4,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "fordøyelsesbesvær",
+    4,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "eksantem",
+    4,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "kløe",
+    4,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/05-3774.pdf": "2026-12-27"
   }
  },
  "e6c1fe23fd2bd9888937e0ec2004d1d6edccc3313a8ec04be7503370658925e5": {
