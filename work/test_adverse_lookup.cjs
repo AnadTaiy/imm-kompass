@@ -182,6 +182,36 @@ console.log('PASS: symptom overview, exact source wording, age gate, manual LRP 
 
 // Use a real attested row, freeze its observation date and mutate the guards individually.
 const tableData=JSON.parse(read('spc-rows.json'));
+// A document can contain both older rows and a separate lookup-only addition.
+{
+ const samples=Object.entries(tableData).filter(([,v])=>v.lookup);
+ assert(samples.length>0);
+ for(const [edition,t] of samples){
+  const [origin,date]=Object.entries(t.urls)[0],x=t.lookup;
+  const pages=t.rows.concat(x.rows).map(r=>r[1]);
+  const src={sha256:edition,url:origin,page:Math.min(...pages),last:Math.max(...pages),
+   table:{edition,origin,date,note:t.note,rows:t.rows,lines:t.lines},
+   lookup:{edition,origin,date,note:x.note,rows:x.rows,lines:x.lines,lookupOnly:true}};
+  if(origin.startsWith('https://www.ema.europa.eu/')){delete src.url;src.slug=origin.split('/').pop().split('_no.pdf')[0]}
+  context.isolatedSource=src;
+  run("Date.now=()=>Date.parse(isolatedSource.table.date+'T01:00:00Z');DATA.spcBlocked=[]");
+  const probe=(patch,word,pg,all)=>{context.testPatch=patch;context.probeTerm=word;context.probePages=pg;
+   return run('spcExtract(testPatch,probePages,probeTerm,'+all+')')};
+  for(const [word,page,label] of x.rows){
+   assert(probe(src,word,[page],true).includes('<b>'+label+'</b>'));
+   assert.equal(probe(src,word,[page],false),'');
+   assert.equal(probe(src,word,[page],undefined),'');
+   assert.equal(probe(src,word,[page,page+1],true),'');
+   for(const patch of [{lookupOnly:false},{edition:''},{date:'2000-01-01'},{origin:''},{note:''}])
+    assert.equal(probe({...src,lookup:{...src.lookup,...patch}},word,[page],true),'');
+   assert.equal(probe({...src,changed:true},word,[page],true),'');
+   assert.equal(probe({...src,table:null},word,[page],true),'');
+  }
+  for(const [word,page] of t.rows)for(const all of [true,false])
+   assert.equal(probe(src,word,[page],all),probe({...src,lookup:null},word,[page],all));
+ }
+ console.log('PASS: unchanged prior rows and independent source-only additions',samples.length);
+}
 // The separate paediatric table and the injection footnote never supply a patient result.
 for(const [ending,approved,withheld] of [
  ['/1996-02608.pdf',['hikke','metabolsk acidose','svimmelhet ved intravenøs administrasjon'],['svimmelhet','krampeanfall','acidose','smerte','ødem','hypotermi']],

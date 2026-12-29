@@ -92,6 +92,28 @@ class VersionChecks(unittest.TestCase):
         self.assertEqual(diff['unseenUrls'],[other])
         self.assertEqual(diff['mismatched'],['ID'])
 
+    def test_independent_lookup_rows_preserve_the_primary_scope(self):
+        doc = dict(url=URL, sha256=HASH, page=2, last=4)
+        base = dict(urls={URL:ROW['date']}, rows=[['ord', 3, 'Vanlige', 'S']], note='Kilde')
+        extra = dict(base, rows=[['uttrykk', 2, 'Ikke kjent', 'S']], lookupOnly=True)
+        index = {'ord':[3], 'uttrykk':[2]}
+        original = doc.copy()
+        attach_tables([original], index, {HASH:base})
+        result = doc.copy()
+        attach_tables([result], index, {HASH:dict(base, lookup=extra)})
+        self.assertEqual(original['table'], result['table'])
+        self.assertTrue(result['lookup']['lookupOnly'])
+        for patch in [dict(lookupOnly=False), dict(urls={}), dict(note='Endret'),
+                      dict(rows=base['rows']), dict(rows=[['uttrykk', 3, 'Vanlige', 'S']])]:
+            with self.assertRaises(ValueError):
+                attach_tables([doc.copy()], index, {HASH:dict(base, lookup={**extra, **patch})})
+        for blocked in [dict(changed=True), dict(linkOnly=True)]:
+            result = {**doc, **blocked}
+            attach_tables([result], index, {HASH:dict(base, lookup=extra)})
+            self.assertNotIn('lookup', result)
+        with self.assertRaises(ValueError):
+            attach_tables([doc.copy()], dict(index, uttrykk=[2, 3]), {HASH:dict(base, lookup=extra)})
+
     def test_source_table_bound_to_word_page_and_edition(self):
         doc = dict(url=URL,sha256=HASH,page=2,last=5)
         table = {HASH:dict(urls={URL:ROW['date']},rows=[['ord',3,'Vanlige','S']],note='')}

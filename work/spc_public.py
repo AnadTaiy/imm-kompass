@@ -208,7 +208,7 @@ def pack(values):
     return base64.b64encode(output).decode('ascii')
 
 
-TABLE_HASH = '0634a7992e81638515ea1addb59fb8d31b14be2fd83ca3efe907f30bf86eba40'
+TABLE_HASH = 'e9167918d745c55f0ee52dcbdfeb9dc35be08517f7adc9bc4c98a99de9f259ba'
 CATEGORIES = {'Svært vanlige','Vanlige','Mindre vanlige','Sjeldne','Svært sjeldne','Ikke kjent'}
 
 
@@ -360,6 +360,29 @@ def validate_rows(table):
 
 
 def attach_tables(docs, index, tables):
+    # Validate additions independently. They must never become ordinary rows,
+    # including when an outdated client reads a newer set of source files.
+    additions = {}
+    for sha, parent in tables.items():
+        if 'lookup' not in parent:
+            continue
+        extra = parent['lookup']
+        if (not isinstance(extra, dict) or set(extra) - {'lookupOnly', 'rows', 'urls', 'note', 'lines', 'phrases'}
+                or extra.get('lookupOnly') is not True or extra.get('urls') != parent['urls']
+                or extra.get('note') != parent['note'] or not isinstance(parent['note'], str)
+                or not parent['note'].strip() or parent.get('lookupOnly')
+                or any(k in parent for k in ('sections', 'pairedPages', 'footnotePage', 'phrases'))):
+            raise ValueError('Invalid separate lookup context')
+        known = {r[0] for r in parent['rows']}
+        if any(word in known for row in extra['rows'] for word in row[0].split()):
+            raise ValueError('Lookup overlaps an existing entry')
+        additions[sha] = extra
+    _attach_tables(docs, index, tables, 'table')
+    if additions:
+        _attach_tables(docs, index, additions, 'lookup')
+
+
+def _attach_tables(docs, index, tables, field):
     # Public projections have no patient flags, severity or extracted prose.
     # Replacing the document or losing the word/page can never carry a grade.
     positions = {official(d):i for i,d in enumerate(docs)}
@@ -384,6 +407,11 @@ def attach_tables(docs, index, tables):
                 raise ValueError('Document-only source cannot carry a frequency')
             if d.get('linkOnly') or d.get('changed'):
                 continue
+            if field == 'lookup':
+                if (not d.get('table') or d['table'].get('lookupOnly') or d.get('spans')
+                        or any((lo, hi, seq) != (d['page'], d['last'], 1)
+                               for _, lo, hi, seq in d.get('bindings', ()))):
+                    raise ValueError('Missing single primary section')
             spans = table.get('sections', [])
             if spans:
                 if spans[0][0] != d['page'] or spans[-1][1] != d['last']:
@@ -408,7 +436,7 @@ def attach_tables(docs, index, tables):
                         for word in term.split(' ')))
                     if d.get('bindings') or pages != {page}:
                         raise ValueError('Source phrase needs one independently indexed page')
-                elif isinstance(table['note'], dict):
+                elif field == 'lookup' or isinstance(table['note'], dict):
                     exact = [p % 512 for p in index.get(term, ()) if p // 512 == i]
                     if exact != [page]:
                         raise ValueError('Treatment term must be unique to the specified page')
@@ -431,14 +459,14 @@ def attach_tables(docs, index, tables):
                 if ((category not in CATEGORIES and not literal_unknown and not literal_rare
                      and not literal_fosaprepitant) or not system):
                     raise ValueError('Invalid source label or system')
-            d['table'] = dict(edition=sha, origin=url, date=max(date,d.get('checked',date)),
+            d[field] = dict(edition=sha, origin=url, date=max(date,d.get('checked',date)),
                               note=table['note'], rows=rows)
             if table.get('lookupOnly'):
                 if table['lookupOnly'] is not True or (isinstance(table['note'], str) and not table['note'].strip()):
                     raise ValueError('Missing source limitation')
-                d['table']['lookupOnly'] = True
+                d[field]['lookupOnly'] = True
                 if 'pairedPages' in table:
-                    d['table']['pairedPages'] = table['pairedPages']
+                    d[field]['pairedPages'] = table['pairedPages']
             if 'footnotePage' in table:
                 if (sha != '32a2a986873d72026af9d4cdcf15b503d8033f58bf85261db9a38818c4b5ea8a'
                         or not url.endswith('/1996-02608.pdf') or table['footnotePage'] != 21
@@ -446,9 +474,9 @@ def attach_tables(docs, index, tables):
                         or not all('fotnote 2' in text and 'side 21' in text for text in table['note'].values())
                         or not d['page'] <= 19 < 21 <= d['last']):
                     raise ValueError('Unverified injection footnote')
-                d['table']['footnotePage'] = table['footnotePage']
+                d[field]['footnotePage'] = table['footnotePage']
             if table.get('lines'):
-                d['table']['lines'] = table['lines']
+                d[field]['lines'] = table['lines']
 
 
 def concordance(sync=False):

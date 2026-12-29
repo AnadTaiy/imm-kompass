@@ -120,7 +120,16 @@ function spcSummary(d,t,pages,key,all){
 // Literal categories describe the matching source statement. Search aliases,
 // other pages and old or changed editions receive no category.
 function spcTableRow(d,pages,key,all=false){
- const t=d.summary||d.table||d.reported;
+ let t=d.summary||d.table||d.reported;
+ if(all===true&&d.lookup&&t===d.table&&t&&!d.reported&&!d.spans){
+  const extra=d.lookup;
+  if(extra.lookupOnly===true&&Array.isArray(extra.rows)&&extra.rows.some(r=>r[0]===key)){
+   if(t.lookupOnly||pages.length!==1||t.rows.some(r=>r[0]===key)||t.note!==extra.note||
+      t.origin!==extra.origin||t.edition!==extra.edition||t.date!==extra.date||
+      d.bindings?.some(([,lo,hi,n])=>lo!==d.page||hi!==d.last||n!==1))return '';
+   t=extra;
+  }
+ }
  if(d.manualNote||!t||(t.lookupOnly&&all!==true)||d.linkOnly||d.changed||t.edition!==d.sha256||!t.origin||t.origin!==spcOriginal(d)||
     !adverseFresh(t.date)||DATA.spcBlocked?.includes(d.sha256)||
     (Object.hasOwn(DATA.adverseChecks||{},d.sha256)&&DATA.adverseChecks[d.sha256]!=='verified'))return '';

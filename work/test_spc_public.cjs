@@ -254,6 +254,26 @@ for (const file of ['spc-pages.json', 'spc-ema.json.gz', 'spc-dmp.json.gz']) {
         }
       }
     }
+    if(table?.lookup&&checked&&!built.linkOnly){
+      const x=table.lookup;
+      assert(!table.lookupOnly && x.lookupOnly===true && x.note===table.note && x.note.trim());
+      assert.deepEqual(x.urls,table.urls);
+      assert(!d.spans&&!d.bindings?.some(([,lo,hi,n])=>lo!==d.page||hi!==d.last||n!==1));
+      target.lookup={edition:d.sha256,origin:url,date:target.table.date,note:x.note,rows:x.rows,lookupOnly:true};
+      if(x.lines)target.lookup.lines=x.lines;
+      const old=new Set(table.rows.map(r=>r[0]));
+      assert.equal(new Set(x.rows.map(r=>r[0])).size,x.rows.length);
+      for(const [term,pg,grade,system] of x.rows){
+        assert(pg>=d.page&&pg<=d.last&&system);
+        assert(['Svært vanlige','Vanlige','Mindre vanlige','Sjeldne','Svært sjeldne','Ikke kjent'].includes(grade));
+        const tokens=term.split(' ');
+        assert(tokens.every(t=>!old.has(t)));
+        if(tokens.length>1)assert(!d.bindings&&!x.lines&&x.phrases.includes(term));
+        const pages=tokens.map(t=>source.words[t].filter(([j])=>j===i).map(([,p])=>p));
+        assert.deepEqual(pages[0].filter(p=>pages.every(list=>list.includes(p))),[pg]);
+        rowCount++;
+      }
+    }
     const observed=reported.get(d.sha256);
     if(observed?.origin===url){
       reported.delete(d.sha256);

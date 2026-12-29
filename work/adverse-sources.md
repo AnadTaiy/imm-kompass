@@ -326,3 +326,11 @@ Ved endret fil, utgått kontroll, tvetydig side eller manglende grunnlag beholde
 - Hver kategori er lest fra kildens egen frekvensetikett. Et tidligere kontrollert treff på samme side brukes til å bekrefte hvilken tabell eller sammenhengende liste opplysningen tilhører. Treff i en annen tabell på samme side er utilstrekkelig.
 - Avgrensningene er uendret. Virafosc beholder forbeholdene om pasientgruppen, hydrering og elektrolyttbalanse. Dasatinib gjelder monoterapi. Nilotinib har et samlet grunnlag for voksne og barn, uten egne tall per aldersgruppe.
 - Frasene vises bare ved treff på hele uttrykket. Rader med uklare fortsettelser over sideskift, uavklarte markører eller uforenlige forbehold holdes utenfor.
+
+## Egen frekvensvisning i «Alle SPC-er» · 29.12.2026
+
+1 097 ekstra koblinger i 144 dokumenter på 213 adresser ligger i et eget felt som bare leses i «Alle SPC-er». Pasientoppslag bruker de samme radene som før. Utvalget omfatter 288 hele fraser og 184 uttrykk med eksplisitt «Ikke kjent».
+
+- Kilderegisteret skiller tilleggsradene i `lookup` fra de tidligere radene. De kontrolleres mot samme utgave, adresser, dato, merknad og avsnitt. Kildeord, organklasse, frekvens og side kontrolleres per oppføring. Ved en eventuell endring i originalen faller begge visningene bort.
+- «Alle SPC-er» krever ett entydig sidetreff og kontrollerer både opprinnelig tabell og tillegg. Verken enkeltord i en frase eller fravær av en opplysning gir i seg selv en frekvens.
+- For eksempel gjelder studiene med vareniklin høyere forekomst enn med placebo. Røykeslutt kan også gi symptomer. Form, dose, administrasjonsvei og pasientgruppe avgrenses av den enkelte kilden. Merknader og øvrig innhold i punkt 4.8 må leses i originalen.
