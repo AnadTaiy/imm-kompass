@@ -309,7 +309,8 @@ assert.equal(run("multiDoc.table.rows=multiDoc.table.rows.map(r=>r[1]===multiPag
   for(const [origin,date] of Object.entries(urls)){
    const d=origin.includes('legemiddelsok.no')?{url:origin}:
     {slug:origin.split('/').pop().slice(0,-7),ema:origin.includes('stalevo')?'8314':'26427'};
-   const [page,last]=d.ema==='8314'?[8,10]:d.ema==='26427'?[6,7]:origin.endsWith('/21-14255.pdf')?[5,7]:[9,14];
+   const [page,last]=d.ema==='8314'?[8,10]:d.ema==='26427'?[6,7]:origin.endsWith('/21-14255.pdf')?[5,7]:
+    origin.endsWith('/05-3718.pdf')?[9,12]:origin.endsWith('/07-5209.pdf')?[8,12]:[9,14];
    context.reviewedDoc={...d,sha256:edition,page,last,summary:{origin,edition,date,lookupOnly,groups,matches}};
    run("Date.now=()=>Date.parse(reviewedDoc.summary.date+'T01:00:00Z');DATA.spcBlocked=[]");
    for(const [word,refs] of Object.entries(matches)){
@@ -331,6 +332,10 @@ assert.equal(run("multiDoc.table.rows=multiDoc.table.rows.map(r=>r[1]===multiPag
        "groups:reviewedDoc.summary.groups.map(g=>({...g,note:' '}))","groups:reviewedDoc.summary.groups.slice(0,-1)",
        "groups:reviewedDoc.summary.groups.map(g=>({...g,values:{}}))"])
      assert.equal(call('summary:{...reviewedDoc.summary,'+patch+'}'),'');
+    if(word==='svimmelhet'){
+     assert.equal(call("summary:{...reviewedDoc.summary,groups:reviewedDoc.summary.groups.map(g=>({...g,values:{svimmelhet:'1 %'}}))}"),'');
+     assert.equal(call("summary:{...reviewedDoc.summary,groups:reviewedDoc.summary.groups.map(g=>({...g,note:g.note.replace('placebo','')}))}"),'');
+    }
     if(groups.length===2){
      assert.equal(call('summary:{...reviewedDoc.summary,groups:reviewedDoc.summary.groups.slice().reverse()}'),'');
      assert.equal(call('summary:{...reviewedDoc.summary,groups:reviewedDoc.summary.groups.map(g=>({...g,note:reviewedDoc.summary.groups[0].note}))}'),'');
@@ -344,7 +349,7 @@ assert.equal(run("multiDoc.table.rows=multiDoc.table.rows.map(r=>r[1]===multiPag
    }
   }
  }
- assert.equal(tested,12);
+ assert.equal(tested,14);
  console.log('PASS: exact summary pages, paired observations, populations, dates and scope.');
 }
 

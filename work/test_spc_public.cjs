@@ -296,6 +296,12 @@ for (const file of ['spc-pages.json', 'spc-ema.json.gz', 'spc-dmp.json.gz']) {
         assert.equal(groups[0].values.kromaturi,'ca. 10 %');
         assert.equal(groups[0].values.kvalme,'Kvalme og diaré, henholdsvis ca. 15 % og 12 %');
         assert.equal(groups[0].values.kvalme,groups[0].values['diaré']);
+      }else if(url.endsWith('/05-3718.pdf')||url.endsWith('/07-5209.pdf')){
+        assert.deepEqual(matches,{svimmelhet:[9,10,12]});
+        assert.equal(groups.length,1);
+        assert.equal(groups[0].page,9);
+        assert.equal(groups[0].values.svimmelhet,'1 % eller mer');
+        assert.match(groups[0].note,/losartan og hydroklortiazid.*essensiell hypertensjon.*høyere forekomst enn ved placebo/);
       }else if(url.endsWith('/21-14255.pdf')){
         assert.equal(groups[0].page,5);
         assert.equal(groups[0].values.somnolens,'≥5 %');

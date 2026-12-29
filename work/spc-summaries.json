@@ -1,4 +1,26 @@
 {
+ "2efed912d277c67dbfcf86a5474ec2cea98e8c2d9d089f7a088aed5d44688ca9": {
+  "groups": [
+   {
+    "note": "Kontrollerte studier med losartan og hydroklortiazid ved essensiell hypertensjon. Ved denne grensen var svimmelhet den eneste bivirkningen rapportert som substansrelatert med høyere forekomst enn ved placebo. Ingen fordeling på styrker.",
+    "page": 9,
+    "values": {
+     "svimmelhet": "1 % eller mer"
+    }
+   }
+  ],
+  "lookupOnly": true,
+  "matches": {
+   "svimmelhet": [
+    9,
+    10,
+    12
+   ]
+  },
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/05-3718.pdf": "2026-12-29"
+  }
+ },
  "5e9c8f70c55b45ab499e2891c3a01b77c7806ec5c8fa8ce7809e0ea82f62a3f1": {
   "groups": [
    {
@@ -36,6 +58,28 @@
   },
   "urls": {
    "https://www.ema.europa.eu/no/documents/product-information/stalevo-epar-product-information_no.pdf": "2026-12-13"
+  }
+ },
+ "b091f51d7d93f0a5d3a7869c9da1f1fffe79524bc0bc3263d6e128b2845fabe5": {
+  "groups": [
+   {
+    "note": "Kontrollerte studier med losartan og hydroklortiazid ved essensiell hypertensjon. Ved denne grensen var svimmelhet den eneste bivirkningen rapportert som substansrelatert med høyere forekomst enn ved placebo. Ingen fordeling på styrker.",
+    "page": 9,
+    "values": {
+     "svimmelhet": "1 % eller mer"
+    }
+   }
+  ],
+  "lookupOnly": true,
+  "matches": {
+   "svimmelhet": [
+    9,
+    10,
+    12
+   ]
+  },
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/07-5209.pdf": "2026-12-29"
   }
  },
  "dce14f2b8a41f511026e96e05548603b9d826a082c8ab93e062bad976d26fbac": {

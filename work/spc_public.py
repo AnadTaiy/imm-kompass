@@ -215,7 +215,7 @@ CATEGORIES = {'Svært vanlige','Vanlige','Mindre vanlige','Sjeldne','Svært sjel
 REPORTED_HASH = 'c4e540d8e8ec7d1abbc305ea8c42ebdacb5282ea1252e7b69bf573f24ee69579'
 
 
-SUMMARY_HASH = '37beb93e99140ff41d6faa62bd8f88ad84b75dc1eb3680876b8a66a7f64ab45f'
+SUMMARY_HASH = '5ab583cdf6511660d27166b9e3e1c5848bed2504d9f3b34c0822f11fc5929b9a'
 
 
 def attach_summaries(docs, index, sources):
@@ -232,7 +232,12 @@ def attach_summaries(docs, index, sources):
                     or type(g['page']) is not int or set(g['values']) != set(matches)):
                 raise ValueError('Incomplete study summary')
             for word, value in g['values'].items():
-                if value == pair:
+                if value == '1 % eller mer':
+                    if (word != 'svimmelhet' or g['page'] != 9 or 'placebo' not in g['note']
+                            or 'essensiell hypertensjon' not in g['note']
+                            or not all(u.endswith(('/05-3718.pdf', '/07-5209.pdf')) for u in source['urls'])):
+                        raise ValueError('Check treatment, threshold and comparator')
+                elif value == pair:
                     if (word not in ('kvalme', 'diaré') or sha != '5e9c8f70c55b45ab499e2891c3a01b77c7806ec5c8fa8ce7809e0ea82f62a3f1'
                             or not all(g['values'].get(k) == pair for k in ('kvalme', 'diaré'))):
                         raise ValueError('Keep both amounts and their original order')

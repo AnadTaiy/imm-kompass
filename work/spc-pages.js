@@ -105,7 +105,10 @@ function spcSummary(d,t,pages,key,all){
    if((!last&&(g.page!==10||!g.note.startsWith('Voksne med leukemi.')))||
       (last&&(g.page!==12||!g.note.startsWith('Barn fra 1 år.'))))return '';
   }
-  if(paired){
+  if(t.origin.endsWith('/05-3718.pdf')||t.origin.endsWith('/07-5209.pdf')){
+   if(key!=='svimmelhet'||g.page!==9||rate!=='1 % eller mer'||
+      !g.note.includes('essensiell hypertensjon')||!g.note.includes('høyere forekomst enn ved placebo'))return '';
+  }else if(paired){
    if(d.ema!=='8314'||!['kvalme','diaré'].includes(key)||g.values.kvalme!==pair||g.values['diaré']!==pair)return '';
   }else if(typeof rate!=='string'||!/^(?:ca[.] |≥)?[1-9][0-9]?(?:,[0-9])? %$/.test(rate))return '';
   last=g.page;

@@ -274,3 +274,7 @@ Av 117 dokumenter var 115 fortsatt aktuelle for 157 adresser. Tre lesere bekreft
 - Bosutinib Zentiva, 22-15217, 22-15218 og 22-15219. Samme filutgave for alle tre. Hodepine og pyreksi har separate andeler for de voksne i sammendraget på side 9–10 og barna i BCHILD på side 12. Ingen omregning til kategorier, gradering etter toksisitet eller fordeling på styrker. Tabell 3 er fremdeles utelatt.
 
 Nye frekvenser finnes bare i «Alle SPC-er». Kontrolldatoene for EMA gjelder den lagrede utgaven. For de fem DMP-adressene svarte utgiver 29.12 at filene var uendret ved betinget kontroll. Tallene sier ikke noe om risiko for en bestemt pasient. Se også avgrensningene i originalene.
+
+## Losartan og hydroklortiazid · 29.12.2026
+
+DMP bekreftet uendrede filer på 05-3718 og 07-5209. For hver utgave er navn, styrke, MT-nummer, ordlyd i tre lesere, synlig tekst og PDF-struktur kontrollert separat. Begge har en beskrivelse av svimmelhet i kontrollerte studier av kombinasjonen ved essensiell hypertensjon på side 9. Nedre grense «1 % eller mer» og sammenligningen med placebo beholdes. Tallet uttrykker ingen differanse i prosentpoeng. Side 10 og 12 er øvrige ordtreff. Ingen av kategoriene i tabellene med overlappende grenser er brukt.
