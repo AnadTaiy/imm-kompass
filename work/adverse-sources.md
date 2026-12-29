@@ -366,3 +366,11 @@ Ved endret fil, utgått kontroll, tvetydig side eller manglende grunnlag beholde
 - Hver ny oppføring må ha dokumentert organklasse, frekvens og eget uttrykk i samme utgave. I tillegg er siden, tabellen og avgrensningen sammenholdt med tidligere kontrollerte treff før utvidelsen. Eksisterende pasientrader er identiske.
 - Ved eltrombopag gjelder tilleggene ITP. For Visipaque er bare tabellen for intravaskulær administrasjon brukt. For Mysimba er tabellen for enkeltstoffer utelatt.
 - «Lepper» i en opplisting av steder med hevelse gir ingen egen kategori. For Toredin og Optamont er øyesmerter holdt tilbake på grunn av ulik angivelse i sammendraget og tabellen.
+
+## Kontrollen av orddeling i tabelloverskriftene · 29.12.2026
+
+216 nye koblinger i 29 utgaver på 45 adresser. Opplysningene vises kun i «Alle SPC-er». Utprøvingsvarselet og pasientoppslagene er uendret.
+
+- Ved orddeling i «Organklassesystem» krever kontrollen samsvar mellom det trykte tegnet, linjebruddet og leserens egne flagg. Alle frekvensord, reaksjoner og organklasser er kontrollert separat uten slik omtolkning.
+- For Desmopressin Sandoz vises studiegrunnlag for voksne på side 5 og for barn og ungdom på side 6 før den enkelte kategorien. Depo-Provera gjelder antikonsepsjon. Melatonin Orion Pharma gjelder voksentabellen.
+- For Copemyl 20 mg/ml følger opplysningen om forskjell mot placebo fra fotnoten med de utvalgte uttrykkene. Det gis ingen overføring til 40 mg/ml.
