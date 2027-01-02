@@ -209,6 +209,80 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/09-7266.pdf": "2026-12-28"
   }
  },
+ "00af4a7e8a695637a3ad47342f79bda0a8bf97fc6e1052589fc825f1cf41199a": {
+  "lines": [
+   "hyperkalsiuri",
+   "obstipasjon",
+   "dyspepsi",
+   "flatulens",
+   "magesmerter",
+   "diaré",
+   "kløe",
+   "utslett",
+   "urticaria"
+  ],
+  "lookupOnly": true,
+  "note": "Calcigran Forte 1000 mg/800 IE tyggetabletter med jordbær/vannmelonsmak. Punkt 4.8 omtaler særskilt risiko for hyperfosfatemi, nefrolitiasis og nefrokalsinose ved nedsatt nyrefunksjon.",
+  "rows": [
+   [
+    "hyperkalsiuri",
+    3,
+    "Mindre vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "obstipasjon",
+    3,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "dyspepsi",
+    3,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "flatulens",
+    3,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "magesmerter",
+    3,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "diaré",
+    3,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "kløe",
+    3,
+    "Svært sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "utslett",
+    3,
+    "Svært sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "urticaria",
+    3,
+    "Svært sjeldne",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/24-16483.pdf": "2026-12-13"
+  }
+ },
  "0137b01a012f2134a81f52d60377dce7ce29233c0c497190658ac65df9f777d7": {
   "lines": [
    "hodepine",
@@ -4824,6 +4898,80 @@
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-14527.pdf": "2026-12-24",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-14528.pdf": "2026-12-21"
+  }
+ },
+ "0edd4c9ed78d6dbf28789fa7f9150e6b806bc9b493d862363f2f5e7211485d3e": {
+  "lines": [
+   "hyperkalsiuri",
+   "obstipasjon",
+   "dyspepsi",
+   "flatulens",
+   "magesmerter",
+   "diaré",
+   "kløe",
+   "utslett",
+   "urticaria"
+  ],
+  "lookupOnly": true,
+  "note": "Calcigran Forte 1000 mg/800 IE tyggetabletter med appelsinsmak. Punkt 4.8 omtaler særskilt risiko for hyperfosfatemi, nefrolitiasis og nefrokalsinose ved nedsatt nyrefunksjon.",
+  "rows": [
+   [
+    "hyperkalsiuri",
+    3,
+    "Mindre vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "obstipasjon",
+    3,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "dyspepsi",
+    3,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "flatulens",
+    3,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "magesmerter",
+    3,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "diaré",
+    3,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "kløe",
+    3,
+    "Svært sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "utslett",
+    3,
+    "Svært sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "urticaria",
+    3,
+    "Svært sjeldne",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/24-16482.pdf": "2026-12-24"
   }
  },
  "0f28f5cf941470781e95eca6d135ba92a5ad9a56541af8003bee9d4b08ce3587": {
@@ -11395,6 +11543,24 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/16-11174.pdf": "2026-12-13"
   }
  },
+ "20b5de285d1ebf909ceac3306f9a20c56b0020ed555a10269c7bda42204824a9": {
+  "lines": [
+   "dermatitt"
+  ],
+  "lookupOnly": true,
+  "note": "Cetraxal 2 mg/ml øredråper oppløsning. Behandlingsrelaterte bivirkninger i en fase III-studie med 319 pasienter. Organklassen er gjengitt slik den står i originalen.",
+  "rows": [
+   [
+    "dermatitt",
+    4,
+    "Mindre vanlige",
+    "Hud- og underhudsykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/12-9143.pdf": "2026-12-13"
+  }
+ },
  "20ec62edbc0ccd690f79ab3d026d800a0ffe82a71f605e74c7d886afe4f0a0bd": {
   "lines": [
    "bronkospasme",
@@ -13390,6 +13556,80 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/05-3312.pdf": "2026-12-22"
+  }
+ },
+ "24ab2570fa982541ecce08feb7a93a4dab50b14e61f28aef62001ab7d19b702b": {
+  "lines": [
+   "hyperkalsiuri",
+   "obstipasjon",
+   "dyspepsi",
+   "flatulens",
+   "magesmerter",
+   "diaré",
+   "kløe",
+   "utslett",
+   "urticaria"
+  ],
+  "lookupOnly": true,
+  "note": "Calcigran Forte 1000 mg/800 IE tyggetabletter. Punkt 4.8 omtaler særskilt risiko for hyperfosfatemi, nefrolitiasis og nefrokalsinose ved nedsatt nyrefunksjon.",
+  "rows": [
+   [
+    "hyperkalsiuri",
+    3,
+    "Mindre vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "obstipasjon",
+    3,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "dyspepsi",
+    3,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "flatulens",
+    3,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "magesmerter",
+    3,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "diaré",
+    3,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "kløe",
+    3,
+    "Svært sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "utslett",
+    3,
+    "Svært sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "urticaria",
+    3,
+    "Svært sjeldne",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/07-5272.pdf": "2026-12-13"
   }
  },
  "24e68b102271544b808ada556a834582ef33ec72f5bce22fa5a0cd9de74a1873": {
@@ -33350,6 +33590,129 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/2001-08305.pdf": "2026-12-13"
   }
  },
+ "53341afdbfd7f5ff88663ea4567f4b37d962c9175b8f9b4983cbb67a408b9cfd": {
+  "lines": [
+   "krampe",
+   "parestesi",
+   "svimmelhet",
+   "synkope",
+   "tremor",
+   "dysgeusi",
+   "vertigo",
+   "palpitasjoner",
+   "takykardi",
+   "dyspné",
+   "kvalme",
+   "hepatitt",
+   "dysuri",
+   "urinretensjon",
+   "myalgi",
+   "artralgi"
+  ],
+  "lookupOnly": true,
+  "note": "Xyzal 5 mg filmdrasjerte tabletter. Gjelder erfaring etter markedsføring. Frekvensen er uttrykkelig angitt som «Ikke kjent». De kliniske studiene omtales separat.",
+  "rows": [
+   [
+    "krampe",
+    5,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "parestesi",
+    5,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "svimmelhet",
+    5,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "synkope",
+    5,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "tremor",
+    5,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "dysgeusi",
+    5,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "vertigo",
+    5,
+    "Ikke kjent",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "palpitasjoner",
+    5,
+    "Ikke kjent",
+    "Hjertesykdommer"
+   ],
+   [
+    "takykardi",
+    5,
+    "Ikke kjent",
+    "Hjertesykdommer"
+   ],
+   [
+    "dyspné",
+    5,
+    "Ikke kjent",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "kvalme",
+    5,
+    "Ikke kjent",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "hepatitt",
+    5,
+    "Ikke kjent",
+    "Sykdommer i lever og galleveier"
+   ],
+   [
+    "dysuri",
+    5,
+    "Ikke kjent",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "urinretensjon",
+    5,
+    "Ikke kjent",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "myalgi",
+    5,
+    "Ikke kjent",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "artralgi",
+    5,
+    "Ikke kjent",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/2001-04669.pdf": "2026-12-13"
+  }
+ },
  "538bbad8431071cf40fb4d3c65a552235db6bd9973b7d91abc3fa7da6e121578": {
   "note": "Frekvens beregnet fra data fra kliniske studier.",
   "rows": [
@@ -48851,6 +49214,98 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/10-7981.pdf": "2026-12-23"
   }
  },
+ "78a227c0fec89ec3c823f883996164a08de466099aff7675919708c95041a0eb": {
+  "lines": [
+   "urinretensjon"
+  ],
+  "lookupOnly": true,
+  "note": "Robinul-Neostigmin 0,5 mg/ml + 2,5 mg/ml injeksjonsvæske, oppløsning. Frekvensen står i oversikten for kombinasjonspreparatet. Punkt 4.8 omtaler også enkeltkomponentene.",
+  "rows": [
+   [
+    "urinretensjon",
+    3,
+    "Mindre vanlige",
+    "Sykdommer i nyre og urinveier"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07472.pdf": "2026-12-13"
+  }
+ },
+ "78ba367e3689d47b415ff66d7c63987d9f690284aa5ef2b1fa55c4b052c5e2d6": {
+  "lines": [
+   "hyperkalsiuri",
+   "obstipasjon",
+   "dyspepsi",
+   "flatulens",
+   "magesmerter",
+   "diaré",
+   "kløe",
+   "utslett",
+   "urticaria"
+  ],
+  "lookupOnly": true,
+  "note": "Calcigran Forte 500 mg/800 IE tyggetabletter med sitronsmak / Calcigran Forte 500 mg/800 IE tyggetabletter med appelsinsmak. Punkt 4.8 omtaler særskilt risiko for hyperfosfatemi, nefrolitiasis og nefrokalsinose ved nedsatt nyrefunksjon.",
+  "rows": [
+   [
+    "hyperkalsiuri",
+    3,
+    "Mindre vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "obstipasjon",
+    3,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "dyspepsi",
+    3,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "flatulens",
+    3,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "magesmerter",
+    3,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "diaré",
+    3,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "kløe",
+    3,
+    "Svært sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "utslett",
+    3,
+    "Svært sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "urticaria",
+    3,
+    "Svært sjeldne",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/09-6985.pdf": "2026-12-19"
+  }
+ },
  "78c5c8ecfddce86aec88445ea0da8769c6d196e1398c18113fe3af69935af1ed": {
   "note": "Rapportert etter markedsføring. Hudreaksjonene kan også være symptomer på overfølsomhet.",
   "rows": [
@@ -58167,6 +58622,24 @@
   ],
   "urls": {
    "https://www.ema.europa.eu/no/documents/product-information/mysildecard-epar-product-information_no.pdf": "2026-12-29"
+  }
+ },
+ "90338855e18ba82500e1dd0ec5e22fc682b69ee7914ec97a58bd8d0eedabb110": {
+  "lines": [
+   "leukopeni"
+  ],
+  "lookupOnly": true,
+  "note": "Furosemide Kalceks 10 mg/ml injeksjons-/infusjonsvæske, oppløsning. Frekvensene bygger på studier med i alt 1 387 pasienter som fikk ulike doser av furosemid ved ulike indikasjoner.",
+  "rows": [
+   [
+    "leukopeni",
+    6,
+    "Sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13749.pdf": "2026-12-18"
   }
  },
  "906942329c45ae76a64d006de53d36fd190e8eb8cb80fc2586923fe0c62ff40a": {
@@ -67864,6 +68337,80 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/10-7572.pdf": "2026-12-26",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/10-7573.pdf": "2026-12-13",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/10-7574.pdf": "2026-12-29"
+  }
+ },
+ "a90b3d50ade61c28b165092378052b69d007c4cd51ae4cbf1b0b8f08769a6f81": {
+  "lines": [
+   "hyperkalsiuri",
+   "obstipasjon",
+   "dyspepsi",
+   "oppblåsthet",
+   "magesmerter",
+   "diaré",
+   "kløe",
+   "utslett",
+   "urticaria"
+  ],
+  "lookupOnly": true,
+  "note": "Nycoplus Calcigran Forte 500 mg/400 IE tyggetabletter med spearmintsmak. Punkt 4.8 omtaler særskilt risiko for hyperfosfatemi, nefrolitiasis og nefrokalsinose ved nedsatt nyrefunksjon.",
+  "rows": [
+   [
+    "hyperkalsiuri",
+    3,
+    "Mindre vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "obstipasjon",
+    3,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "dyspepsi",
+    3,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "oppblåsthet",
+    3,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "magesmerter",
+    3,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "diaré",
+    3,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "kløe",
+    3,
+    "Svært sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "utslett",
+    3,
+    "Svært sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "urticaria",
+    3,
+    "Svært sjeldne",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/04-2980.pdf": "2026-12-29"
   }
  },
  "a9685fb7564ca4b4688e42160f9ee184bcdb07d01ac58b5bdf02452e34892046": {
@@ -77859,6 +78406,88 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/17-11624.pdf": "2026-12-13"
   }
  },
+ "c6b533cb849745e2dc37c636e1f1b91364fee06908852f4faee1252a64384375": {
+  "lines": [
+   "hyperkalsemi",
+   "hyperkalsiuri",
+   "forstoppelse",
+   "flatulens",
+   "kvalme",
+   "abdominalsmerter",
+   "diaré",
+   "kløe",
+   "utslett",
+   "urtikaria"
+  ],
+  "lookupOnly": true,
+  "note": "D-Calsor 500 mg/400 IE filmdrasjerte tabletter / D-Calsor 500 mg/800 IE filmdrasjerte tabletter. Ved nedsatt nyrefunksjon omtales en potensiell risiko for hyperfosfatemi, nyresten og nefrokalsinose.",
+  "rows": [
+   [
+    "hyperkalsemi",
+    4,
+    "Mindre vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "hyperkalsiuri",
+    4,
+    "Mindre vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "forstoppelse",
+    4,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "flatulens",
+    4,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "kvalme",
+    4,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "abdominalsmerter",
+    4,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "diaré",
+    4,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "kløe",
+    4,
+    "Sjeldne",
+    "Hud- og underhudsykdommer"
+   ],
+   [
+    "utslett",
+    4,
+    "Sjeldne",
+    "Hud- og underhudsykdommer"
+   ],
+   [
+    "urtikaria",
+    4,
+    "Sjeldne",
+    "Hud- og underhudsykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/23-15842.pdf": "2026-12-24",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/23-15843.pdf": "2026-12-26"
+  }
+ },
  "c6c741fd4e2e4267b07083f5ae7c1dc1459a1aecbbe14a914475137912dfe919": {
   "lookupOnly": true,
   "note": "Lithionit. Kategorien for ødem er hentet fra den generelle tabellen, uten egen tidsangivelse.",
@@ -78711,6 +79340,80 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/14-10009.pdf": "2026-12-13"
+  }
+ },
+ "c9accf444980f063d0c41849e2fa2edb2147c7f10fd06f6a8dd8cce6f24540f5": {
+  "lines": [
+   "hyperkalsiuri",
+   "obstipasjon",
+   "dyspepsi",
+   "oppblåsthet",
+   "magesmerter",
+   "diaré",
+   "kløe",
+   "utslett",
+   "urticaria"
+  ],
+  "lookupOnly": true,
+  "note": "Calcigran Forte 500 mg/400 IE tyggetabletter. Punkt 4.8 omtaler særskilt risiko for hyperfosfatemi, nefrolitiasis og nefrokalsinose ved nedsatt nyrefunksjon.",
+  "rows": [
+   [
+    "hyperkalsiuri",
+    3,
+    "Mindre vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "obstipasjon",
+    3,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "dyspepsi",
+    3,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "oppblåsthet",
+    3,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "magesmerter",
+    3,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "diaré",
+    3,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "kløe",
+    3,
+    "Svært sjeldne",
+    "Hud - og underhudssykdommer"
+   ],
+   [
+    "utslett",
+    3,
+    "Svært sjeldne",
+    "Hud - og underhudssykdommer"
+   ],
+   [
+    "urticaria",
+    3,
+    "Svært sjeldne",
+    "Hud - og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1997-01657.pdf": "2026-12-27"
   }
  },
  "c9b27c0b21f412d92e4567943969aefbf35e53df682abe92f59aeef30da3652f": {
@@ -94627,6 +95330,24 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/23-15360.pdf": "2026-12-13"
   }
  },
+ "ed1b067509eb007861aa3b61ac21d79b43284cc7c8fdf5eb65141ee978930805": {
+  "lines": [
+   "hematuri"
+  ],
+  "lookupOnly": true,
+  "note": "Hiprex 1g tabletter / Hiprex 1g pulver i dosepose. Gjelder den felles listen i punkt 4.8 for tabletter og pulver i dosepose.",
+  "rows": [
+   [
+    "hematuri",
+    3,
+    "Sjeldne",
+    "Urogenitale sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06418.pdf": "2026-12-25"
+  }
+ },
  "ed3cd977a412a818e3a584ef6779588da370451c8aa2e1ce9ceb4025af5a7b35": {
   "lookupOnly": true,
   "note": "Desirett 75 mikrogram filmdrasjert tablett. Kliniske studier med Desirett. Blødningsmønster er omtalt særskilt i punkt 4.8.",
@@ -95624,6 +96345,24 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/18-12151.pdf": "2026-12-18"
+  }
+ },
+ "f0427124ef81c19d15ca571e0f2c782a102098eca112ee5e035be57045a7013e": {
+  "lines": [
+   "hematuri"
+  ],
+  "lookupOnly": true,
+  "note": "Hiprex 1g tabletter / Hiprex 1g pulver i dosepose. Gjelder den felles listen i punkt 4.8 for tabletter og pulver i dosepose.",
+  "rows": [
+   [
+    "hematuri",
+    3,
+    "Sjeldne",
+    "Urogenitale sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-05634.pdf": "2026-12-13"
   }
  },
  "f094513092218b905f445aa635176ce8391c7c0a67b2850e8fd589fbbb085e5d": {

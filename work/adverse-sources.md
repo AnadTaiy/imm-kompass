@@ -618,3 +618,10 @@ Ved endret utgave, sperre eller utløpt kontroll holdes frekvensene tilbake.
 
 - Hver frekvens krever det eksakte uttrykket, utgaven, siden og kildekonteksten. Et sideskift eller en ny overskrift kan endre hvilken behandling tallene gjelder.
 - For Zonisamid Desitin brukes bare de aktuelle radene etter overskriften til tabell 6. For Verzenios inngår fotnote a i avgrensningen til endokrin kombinasjonsbehandling. Avastin viser høyeste forekomst på tvers av indikasjoner fra tabell 1.
+
+## Avgrensede frekvenslister i punkt 4.8 · 02.01.2027
+
+85 nye koblinger i 13 utgaver på 14 adresser. Ved oppramsinger med «og» kreves en fullstendig, ordrett kontrollert linje for hvert preparat. Alle nye koblinger vises kun i «Alle SPC-er». Kontrollene av dokument, sidetall og utgave gjelder fortsatt.
+
+- Hver organklasse og den tilhørende linjen har tre separate tekstkontroller. Det kreves ett treff i avsnittet og en entydig kildehenvisning. Gjentatte ord er utelatt.
+- «Ikke kjent» vises bare når det står i originalen. Opplysningene er avgrenset til kildesøket.
