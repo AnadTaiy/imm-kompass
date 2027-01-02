@@ -105,16 +105,41 @@ def cache_copy(source,destination):
   p=source/name
   if p.is_file():
    d=destination/name;d.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(p,d)
+def restore_catalog(source,work):
+ # A new code edition must not roll an independently updated FEST feed back.
+ folder=work/'catalog'
+ cached=read_json(source/'catalog/catalog.json')
+ seed=read_json(folder/'catalog.json')
+ prior,current=cached['meta'],seed['meta']
+ if prior['festExtracted']<current['festExtracted']:return False
+ refresh=any(cached[k]!=seed[k] for k in ('meds','atc'))
+ if prior['diagnosisYear']>=current['diagnosisYear']:
+  cache_copy(source,work)
+  return refresh
+ # Preserve the verified annual pair including its own aliases and file hashes.
+ fest=source/'catalog/fest.zip'
+ if hashlib.sha256(fest.read_bytes()).hexdigest()!=prior['hashes']['fest.zip']:
+  raise ValueError('Cached FEST archive does not match the catalog')
+ for filename in ('icd.xlsx','icpc.xlsx'):
+  if hashlib.sha256((folder/filename).read_bytes()).hexdigest()!=current['hashes'][filename]:
+   raise ValueError('Annual code workbook does not match the catalog')
+  prior['hashes'][filename]=current['hashes'][filename]
+  prior['sources'][filename]=current['sources'][filename]
+ for key in ('diagnosisYear','diagnosisReference'):
+  prior[key]=current[key]
+ cached['diagnoses']=seed['diagnoses']
+ shutil.copy2(fest,folder/'fest.zip')
+ write_json(folder/'catalog.json',cached)
+ write_json(folder/'download_sources.json',prior['sources'])
+ write_json(folder/'refresh-meta.json',{'downloaded':prior['downloaded'],'diagnosisYear':prior['diagnosisYear']})
+ return refresh
 def main():
  parser=argparse.ArgumentParser();parser.add_argument('--sync',action='store_true');args=parser.parse_args()
  stats=stats_site()
  OUT.mkdir(exist_ok=True);SITE.mkdir(exist_ok=True);(SITE/'assets').mkdir(exist_ok=True)
  refresh_product_ids=False
  if args.sync and (ROOT/'.state/catalog/catalog.json').exists():
-  cached=read_json(ROOT/'.state/catalog/catalog.json');seed=read_json(W/'catalog/catalog.json')
-  if cached['meta']['festExtracted']>=seed['meta']['festExtracted'] and cached['meta']['diagnosisYear']>=seed['meta']['diagnosisYear']:
-   refresh_product_ids=any(cached[k]!=seed[k] for k in ('meds','atc'))
-   cache_copy(ROOT/'.state',W)
+  refresh_product_ids=restore_catalog(ROOT/'.state',W)
  # Upgrade locally cached reference parsing even when network data are unchanged.
  old_catalog=read_json(W/'catalog/catalog.json')
  if old_catalog['meta'].get('parserVersion',0)<5 or old_catalog['meta'].get('diagnosisReference',{}).get('sha256')!=read_json(W/'diagnosis-reference.json')['sha256']:
@@ -174,7 +199,8 @@ def main():
  html=html.replace('</head>',stats_tags+'</head>')
  (SITE/'index.html').write_text(html,encoding='utf-8');(SITE/'.nojekyll').touch()
  status=read_json(W/'sync-status.json',{'phase':'waiting'});status.update(service='IMM-Kompass-sync',revision=revision);write_json(SITE/'version.json',status)
- about=template('about.template.html').replace('/*STYLE*/',style)
+ from datetime import date
+ about=template('about.template.html').replace('{{YEAR}}',str(date.today().year)).replace('/*STYLE*/',style)
  about=about.replace('<!--FAVICON-->',re.search(r'<link\b[^>]*rel=["\']icon["\'][^>]*>',html)[0])
  about=about.replace('</head>',stats_tags+'</head>').replace('<!--VISIT_PRIVACY-->',stats_privacy)
  (SITE/'om-meg.html').write_text(about,encoding='utf-8')

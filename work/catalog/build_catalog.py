@@ -72,12 +72,24 @@ diagnoses=[]
 for row in xlsx('icd.xlsx'):
  c=row['A'];c=c[:3]+'.'+c[3:] if len(c)>3 and '.' not in c else c
  diagnoses.append(['ICD-10',c,row['B']])
-for row in xlsx('icpc.xlsx'):diagnoses.append(['ICPC-2',row['A'],row['B']])
+for row in xlsx('icpc.xlsx'):diagnoses.append(['ICPC-2',row['A'].strip(),row['B']])
 diagnoses,diagnosis_reference=extend_diagnoses(diagnoses,P.parent)
 sources=json.loads((P/'download_sources.json').read_text())
 publication=re.search(r'(\d{4})(\d{2})(\d{2})',z.namelist()[0])
 publication='-'.join(publication.groups()) if publication else root.findtext('HentetDato','')[:10]
-provenance=json.loads((P/'refresh-meta.json').read_text()) if (P/'refresh-meta.json').exists() else {'downloaded':'2026-10-21','diagnosisYear':2026}
+# Keep the annual code edition independent from the build date and the FEST extraction.
+if (P/'refresh-meta.json').exists():
+ provenance=json.loads((P/'refresh-meta.json').read_text())
+else:
+ provenance={'downloaded':'2027-01-02','diagnosisYear':2027}
+from urllib.parse import unquote
+for file in ('icd.xlsx','icpc.xlsx'):
+ url=unquote(sources[file])
+ if str(provenance['diagnosisYear']) not in url.split('/')[-1]:
+  raise ValueError('Workbook year disagrees with source')
+ pin=re.search(r':([0-9a-f]{40})/',url)
+ if pin and hashlib.sha1((P/file).read_bytes()).hexdigest()!=pin[1]:
+  raise ValueError('Unexpected workbook content')
 data={'meta':{'parserVersion':5,'downloaded':provenance['downloaded'],'festPublication':publication,'festExtracted':root.findtext('HentetDato'),'diagnosisYear':provenance['diagnosisYear'],'diagnosisReference':diagnosis_reference,
  'sources':sources,'coverage':'Alle aktive humane merkevareoppføringer i FEST Rekvirent 2.5.1. ATC omfatter humane koder som brukes i FEST og deres overordnede nivåer, ikke hele WHOs internasjonale register. Godkjente preparater som ikke er markedsført kan mangle.',
  'hashes':{f:hashlib.sha256((P/f).read_bytes()).hexdigest() for f in ['fest.zip','icd.xlsx','icpc.xlsx']}},

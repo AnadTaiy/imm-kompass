@@ -2,8 +2,8 @@
   "checked": "2026-11-30",
   "source": "https://fat.kote.helsedirektoratet.no/api/code-systems/",
   "icdCategories": 1593,
-  "icpcTerms": 17681,
-  "sha256": "4569cc9c4ddcb7dbc18f216cbd507829ea92d478bf818641ccfc91671dff821a",
+  "icpcTerms": 17686,
+  "sha256": "a680b4ef9399fb30a074938dbea91fac3c8159a9cf7206022dcecf1ce7cec4ba",
   "files": [
     "diagnosis-icd-categories.json",
     "diagnosis-icpc-terms-1.json",
@@ -11,5 +11,17 @@
     "diagnosis-icpc-terms-3.json",
     "diagnosis-icpc-terms-4.json",
     "diagnosis-icpc-terms-5.json"
+  ],
+  "icpcChecked": "2027-01-02",
+  "icpcYear": 2027,
+  "icpcSources": [
+    {
+      "url": "https://www.helsedirektoratet.no/digitalisering-og-e-helse/helsefaglige-kodeverk/icpc/_/attachment/inline/cef6cc54-0992-4e6f-9682-84baa43342bb:dad3aaed68404a94090cc62996f74ea31e2e2061/Fil%202%202027%20-%20ICPC-2%20teknisk%20koderegister%20med%20prosesskoder,%20fulltekst%20og%2060%20tegn%20tekst%20(kun%20en%20linje%20per%20kode)%20(Excel).xlsx",
+      "sha256": "c4325dbcb45b6153538b7dd3086b7a2cb6aa34b3ba1473ec9503fd4d98ece984"
+    },
+    {
+      "url": "https://www.helsedirektoratet.no/digitalisering-og-e-helse/helsefaglige-kodeverk/icpc/_/attachment/inline/396dc686-9930-429a-8af7-9546d908da86:76beb8722f6880ed12ca81b4cb89a82e9661ead0/Fil%205%202027%20-%20ICPC-2B%20(beriket)%20koderegister%20(Excel).xlsx",
+      "sha256": "f3dd9af5f2147fbb6634fb5f928260c5758e082abd668edebc78b175fa40c3b0"
+    }
   ]
 }

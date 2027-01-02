@@ -1,5 +1,7 @@
 # Pasientoversikt og kilder · 02.01.2027
 
+Diagnosesøket bruker årsfilene for ICD-10 og ICPC-2 i 2027. Supplerende ICPC-2B-ID-er har kontrollert foreldrekode. Katalogen har 39 223 rader. FinnKode-hierarkiet har egen kildedato. Se work/diagnosis-sources.md og testene for katalog, søk og årsskifte. Årsbytte skal beholde et nyere FEST-uttrekk.
+
 Bivirkningssøket er under utprøving. Ny gjennomgang er tom. Åtte kalibreringsprofiler er flyttet til kalkulatortesten. Pasientfeltene bruker feltveiledning uten foreslåtte målinger eller legemiddellister. Verken søk eller klikk på en kilde endrer legemiddellisten. «Vurder i LRP» åpner et redigerbart skjema med kilde for ett preparat, med eksplisitt lagring.
 
 4 139 av 4 157 adresser har sidetreff, til sammen 1 622 997 sidehenvisninger. De 40 særskilt avgrensede dokumentene kan bare søkes opp i «Alle SPC-er». Irbesartan Zentiva og Mavenclad har synlige forbehold om ATC-koder. Av de 18 uten sidetreff har én motstridende MT-nummer, ni er i karantene og åtte har andre kildeavvik. Levopidon mikstur i 15 styrker har 258 henvisninger per adresse på side 10–11. For «kvalme» vises både omtalen på side 10 og tabellen på side 11. Dolcontin i seks styrker har 323 henvisninger per adresse på side 6–8. Søket utelater begge gamle filversjoner på samtlige adresser. Søket kontrollerer sidegrensene for hver henvisning, også ved alternative skrivemåter og søk med flere ord. Køen i laben er pauset.

@@ -6,9 +6,9 @@ import xml.etree.ElementTree as E
 from pathlib import Path
 from urllib.request import Request,urlopen
 from urllib.error import HTTPError
-from urllib.parse import urljoin,urlparse,unquote
+from urllib.parse import urlparse,unquote
 from contextlib import contextmanager
-from refresh_lists import validate_catalog
+from refresh_lists import select_code_url,validate_catalog
 from runtime_support import node_executable,python_executable,process_options
 
 SERVICE='https://fest.legemiddelverket.no/Fest/FestService251.svc'
@@ -109,12 +109,6 @@ def update_fest(path,cache,source,known_cursor=None):
   if cursor and datetime.datetime.fromisoformat(loaded.findtext('HentetDato'))<datetime.datetime.fromisoformat(cursor):
    raise ValueError('Full snapshot older than staged incremental data') from error
   return {'changed':changed,'mode':'snapshot','bytes':total+n,'cursor':loaded.findtext('HentetDato'),'fallback':type(error).__name__}
-def select_code_url(system,year,content,page):
- links=list(dict.fromkeys(urljoin(page,html.unescape(u)) for u in re.findall(r'href=["\']([^"\']+)["\']',content)))
- links=[u for u in links if re.search(r'(?<!\d)'+str(year)+r'(?!\d)',unquote(u)) and '.xlsx' in u.lower()]
- links=[u for u in links if ('kodeliste' in unquote(u).lower() if system=='icd' else 'utvidet' in unquote(u).lower() and 'flere' in unquote(u).lower())]
- if len(links)!=1:raise ValueError(f'{system}: current-year source is missing or ambiguous')
- return safe_url(links[0])
 def record_diff(old,new):
  result={}
  for key,identity in [('meds',lambda r:r['id']),('atc',lambda r:r[0]),('interactions',lambda r:r['id']),('diagnoses',lambda r:tuple(r))]:
@@ -200,7 +194,8 @@ def _sync_once(work,app,status):
   for name in ['fest.zip','icd.xlsx','icpc.xlsx']:shutil.copy2(work/'catalog'/name,cat/name)
   sources=read_json(work/'catalog/download_sources.json');fest=update_fest(cat/'fest.zip',cache,sources['fest.zip'],old['meta']['festExtracted']);changed=fest['changed'] or old['meta'].get('parserVersion',0)<5;received=fest['bytes']
   changed|=old['meta'].get('diagnosisReference',{}).get('sha256')!=read_json(work/'diagnosis-reference.json')['sha256']
-  year=datetime.datetime.now().year
+  year=datetime.datetime.now(datetime.timezone.utc).year
+  changed|=old['meta'].get('diagnosisYear')!=year
   for system in ['icd','icpc']:
    page='https://www.helsedirektoratet.no/digitalisering-og-e-helse/helsefaglige-kodeverk/'+system
    page_cache=work/'sync-cache'/(system+'.html');_,n=conditional(page,page_cache,cache);received+=n

@@ -1,6 +1,6 @@
 """Maintenance entry point. Never called by the patient-facing app.
-python work/refresh_lists.py --year 2026 [--apply]
-python work/refresh_lists.py --validate-local --year 2026
+python work/refresh_lists.py --year 2027 [--apply]
+python work/refresh_lists.py --validate-local --year 2027
 Stages all data, validates/builds/tests, and only then replaces the app atomically.
 Clinical sources, thresholds and manually curated rules require a separate evidence review.
 """
@@ -12,14 +12,27 @@ from urllib.parse import urljoin,urlparse,unquote
 W=Path(__file__).resolve().parent
 def fetch(url):
  with urlopen(Request(url,headers={'User-Agent':'IMM-Kompass local reference maintenance'}),timeout=60) as r:return r.read()
+def select_code_url(system,year,content,page):
+ # Inspect the basename, so a publication date or a directory cannot determine the edition.
+ if system not in ('icd','icpc') or not re.fullmatch(r'20\d\d',str(year)):
+  raise ValueError('Unknown code system or year')
+ formats={
+  'icd':rf'(?:Kodeliste ICD-10 {year}|ICD-10 {year} kodefil(?: publisert \d{{2}}\.\d{{2}}\.\d{{4}})?)\.xlsx',
+  'icpc':rf'Fil 1 {year} - ICPC-2 koderegister med utvidet termsett \(flere linjer per kode\)(?: \(Excel\))?\.xlsx'}
+ links=set()
+ for href in re.findall(r"""href=["']([^"']+)["']""",content,re.I):
+  url=urljoin(page,html.unescape(href))
+  parsed=urlparse(url)
+  name=' '.join(unquote(parsed.path.split('/')[-1]).split())
+  if not re.fullmatch(formats[system],name,re.I):continue
+  if parsed.scheme!='https' or parsed.netloc!='www.helsedirektoratet.no':
+   raise ValueError('Unexpected code source')
+  links.add(url)
+ if len(links)!=1:raise ValueError(f'{system}: current-year source is missing or ambiguous')
+ return links.pop()
 def discover(system,year):
  page='https://www.helsedirektoratet.no/digitalisering-og-e-helse/helsefaglige-kodeverk/'+system
- content=fetch(page).decode('utf-8');links=[urljoin(page,html.unescape(u)) for u in re.findall(r'href=["\']([^"\']+)["\']',content)]
- links=list(dict.fromkeys(u for u in links if str(year) in unquote(u) and '.xlsx' in u.lower()))
- if system=='icd':links=[u for u in links if 'kodeliste' in unquote(u).lower()]
- else:links=[u for u in links if 'utvidet' in unquote(u).lower() and 'flere' in unquote(u).lower()]
- if len(links)!=1:raise RuntimeError(f'{system}: expected one {year} source, found {len(links)}. Inspect the official page and supply a reviewed --manifest.')
- return links[0]
+ return select_code_url(system,year,fetch(page).decode('utf-8'),page)
 def validate_catalog(d,old):
  for key,minimum in [('meds',5000),('atc',4000),('diagnoses',20000),('interactions',8000)]:
   if len(d[key])<minimum or len(d[key])<len(old[key])*.85:raise RuntimeError(f'Unexpected data loss in {key}; inspect before applying.')

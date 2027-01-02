@@ -1,5 +1,13 @@
 # Diagnosekoder og berikede termer
 
+## Årsutgave 2027, kontrollert 02.01.2027
+
+[ICD-10](https://www.helsedirektoratet.no/digitalisering-og-e-helse/helsefaglige-kodeverk/icd) har 19 634 rapporterbare koder. Årets «kodefil» ble publisert i oktober 2026. Årstallet i filnavnets tittel avgjør utgaven. Endringsdokumenter og publiseringsdatoer gir ingen treff. Ved manglende eller tvetydig årsfil beholdes kontrollert katalog. De 1 593 ikke-rapporterbare kategoriene har fortsatt egen kontrollhistorikk fra FinnKode.
+
+Fra [ICPC-2](https://www.helsedirektoratet.no/digitalisering-og-e-helse/helsefaglige-kodeverk/icpc) brukes fil 1 for de 7 767 kodetekstene. Tillegget er erstattet med fil 2 for 1 389 tekniske koder og fil 5 for 16 297 ICPC-2B-termer. Originaladresser og kontrollsummer er registrert i download_sources.json og diagnosis-reference.json. Fil 5 må angi en kjent foreldrekode fra fil 2 som stemmer med prefikset til hver unik term-ID. Søket beholder ID-en, registreringen bruker foreldrekoden. A041.0001 er nå knyttet til A041. Eksisterende gjennomganger endres ikke.
+
+## Tidligere grunnlag
+
 Kontrollert 30.11.2026 mot Helsedirektoratets offisielle kodeverk. Dette er søke-/registreringsstøtte, ikke dokumentasjon på legemiddelindikasjon.
 
 - Årsfilene for 2026 fra [ICD-10](https://www.helsedirektoratet.no/digitalisering-og-e-helse/helsefaglige-kodeverk/icd) og [ICPC-2](https://www.helsedirektoratet.no/digitalisering-og-e-helse/helsefaglige-kodeverk/icpc) beholdes som grunnlag. En publisert 2027-fil tas ikke i bruk før gyldighetsåret.

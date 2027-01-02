@@ -403,7 +403,7 @@ function spcResultHtml(value,filter,all,offset,issuer='',gradedOnly=false){
  return '<section class="spc-refs" aria-label="Sidetreff i preparatomtaler"><h3 tabindex="-1">'+
   (query?'Ordtreff i punkt 4.8':'Norske preparatomtaler')+' · '+count+'</h3><p class="smalltext muted">'+hint+'</p>'+
   controls+empty+(body?'<ul>'+body+'</ul>':'')+pager+omitted+
-  '<p class="smalltext muted">Indeks oppdatert 29.12.2026. Kontroller preparat, styrke, form og side i originalen. Dokumentet kan være endret.</p></section>';
+  '<p class="smalltext muted">Sideindeks fra 29.12.2026. Kontroller preparat, styrke, form og side i originalen. Dokumentet kan være endret.</p></section>';
 }
 
 function spcCanDraft(term){

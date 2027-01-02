@@ -18,5 +18,13 @@ assert len(icd) == 1 and icd[0][1] == 'M81' and not icpc
 _, terms = reference_rows([], [{'codeValue':'L95.0003','nameNorwegian':'Test','active':True,
                               'validFrom':'2020-01-01','isEnrichedCode':True}], '2026-11-30')
 assert terms == [['ICPC-2','L95','Test','L95.0003']], 'Enriched term retains parent coding'
-assert meta['icdCategories'] == 1593 and meta['icpcTerms'] == 17681
+assert meta['icdCategories'] == 1593 and meta['icpcTerms'] == 17686
+assert meta['icpcYear'] == 2027 and catalog['meta']['diagnosisYear'] >= 2027
+assert all(d[1]==d[1].strip() for d in rows)
+assert any(d[:3]==['ICPC-2','R05','Kronisk hoste'] for d in rows)
+assert ['ICPC-2','A041','Myalgisk encefalomyelopati','A041.0001'] in rows
+assert ['ICPC-2','A04','Slapphet/tretthet','A04.0000'] in rows
+assert not any(d[1]=='A04' and 'encefalomyelopati' in d[2].lower() for d in rows)
+assert any(d[1:3]==['E50.2','A-vitaminmangel med hornhinnetørrhet'] for d in rows)
+assert not any(d[1]=='E50.2' and 'konjunktival' in d[2] for d in rows)
 print('PASS: diagnosis hierarchy, enriched terms, canonical coding, inactive/future exclusions and idempotent merge.')

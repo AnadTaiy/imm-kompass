@@ -23,6 +23,9 @@ run(`state=blank();state.profile.age='78';state.diagnosisList=[{text:'Lokalisert
 check('amlodipine does not inherit edema from patient background',`indicationOptions(norvasc,'').every(x=>x.origin==='product'&&!/ødem/i.test(x.text))`);
 
 const catalogBefore=JSON.stringify(DATA.catalog.diagnoses);
+check('current ICPC parent on a precise 2B search',"diagnosisSearch('A041.0001',10,'ICPC-2')[0].d[1]==='A041'");
+check('ME term no longer belongs to A04',"diagnosisSearch('myalgisk encefalomyelopati',Infinity,'ICPC-2').every(x=>x.d[1]==='A041')");
+check('ICD 2027 expression',"diagnosisSearch('hornhinnetørrhet',Infinity,'ICD-10').some(x=>x.d[1]==='E50.2')");
 check('broad edema starts with a general code',"diagnosisSearch('ødem')[0].d[1]==='R60'");
 check('unspecified edema precedes organ-specific diagnoses',"diagnosisSearch('ødem').findIndex(x=>x.d[1]==='R60.9')<diagnosisSearch('ødem',Infinity).findIndex(x=>x.d[1]==='G93.6')");
 check('general heart failure precedes hypertensive disease',"diagnosisSearch('hjertesvikt').slice(0,4).every(x=>['I50','I50.9','K77'].includes(x.d[1]))");
