@@ -562,3 +562,10 @@ Ved endret fil, utgått kontroll, tvetydig side eller manglende grunnlag beholde
 
 - Hver utgave er kontrollert mot preparatnavn, styrke, form, MT-nummer, kontrollsum, dato og side. Ordlyden er sammenholdt i tre lesere. To gjengivelser av samme side er brukt til å kontrollere de synlige cellegrensene for organklasse, kategori og uttrykk.
 - Kun entydige uttrykk på samme side som begge overskriftene er tatt med i denne utvidelsen. Fotnotemerker, bruddstykker og tvetydige forbindelser er holdt utenfor. Rapporterte tall brukes aldri til å tildele en kategori.
+
+## Datagrunnlag for det enkelte preparatet · 02.01.2027
+
+394 nye koblinger i 33 utgaver på 50 adresser. Treffene skiller mellom administrasjonsformer og oppgir studiedeltakere, sammenligningsgruppe eller andre avgrensninger der dette er nødvendig. For Aldurazyme fremgår det hvorfor én pasient er tilstrekkelig for kategorien vanlig i det lille utvalget. Alle nye koblinger vises kun i «Alle SPC-er». Kontrollene av dokument, sidetall og utgave gjelder fortsatt.
+
+- Hver utgave er kontrollert mot preparatnavn, styrke, form, MT-nummer, kontrollsum, dato og side. Ordlyden er sammenholdt i tre lesere. To gjengivelser av samme side er brukt til å kontrollere de synlige cellegrensene for organklasse, kategori og uttrykk.
+- Kun entydige uttrykk på samme side som begge overskriftene er tatt med i denne utvidelsen. Fotnotemerker, bruddstykker og tvetydige forbindelser er holdt utenfor. Rapporterte tall brukes aldri til å tildele en kategori.

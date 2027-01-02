@@ -2233,6 +2233,90 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1998-02831.pdf": "2026-12-13"
   }
  },
+ "081368bf19333c09e0bb622ad780eb977591b12c8293671c5ae5d0ed2f92eb69": {
+  "lookupOnly": true,
+  "note": "Duvyzat 8,86 mg/ml mikstur, suspensjon. Tabell 3 fra EPIDYS, 18 måneder. DMD fra 6 år med bevart gangfunksjon og samtidig kortikosteroidbehandling. 118 fikk givinostat og 61 fikk placebo. For utvalget angir SPC «med en hyppighet over 2 %, sammenlignet med placebobehandlede pasienter».",
+  "phrases": [
+   "nedsatt appetitt"
+  ],
+  "rows": [
+   [
+    "pyreksi",
+    7,
+    "Svært vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "gastroenteritt",
+    7,
+    "Vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "nedsatt appetitt",
+    7,
+    "Vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "angst",
+    7,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "hematom",
+    7,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "konstipasjon",
+    7,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "erytem",
+    7,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "utslett",
+    7,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "myalgi",
+    7,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "artralgi",
+    7,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "muskelsvakhet",
+    7,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "utmattelse",
+    7,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/duvyzat-epar-product-information_no.pdf": "2026-12-26"
+  }
+ },
  "083293c6e404b4206f36bf40c8e0a24f4f3419721d6f0f21dc91253d319f0e33": {
   "lookupOnly": true,
   "note": "Risperdal Consta 25, 37,5 og 50 mg pulver og væske til depotinjeksjonsvæske, suspensjon. Rapporter fra kliniske studier og etter markedsføring. Frekvensen er anslått fra kliniske studier med Risperdal Consta.",
@@ -3736,6 +3820,165 @@
   ],
   "urls": {
    "https://www.ema.europa.eu/no/documents/product-information/besremi-epar-product-information_no.pdf": "2026-12-16"
+  }
+ },
+ "0e2f465491a90fb56828570d209af5d78fb467532abc7cb96ed820548c5dedfd": {
+  "lookupOnly": true,
+  "note": "Lansoprazol Krka 15 og 30 mg enterokapsler, harde. Frekvensene er hentet fra bivirkningstabellen i den aktuelle utgaven av Lansoprazol Krka.",
+  "rows": [
+   [
+    "hodepine",
+    7,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "depresjon",
+    7,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "anemi",
+    7,
+    "Sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "søvnløshet",
+    7,
+    "Sjeldne",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "hallusinasjoner",
+    7,
+    "Sjeldne",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "forvirring",
+    7,
+    "Sjeldne",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "rastløshet",
+    7,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "parestesier",
+    7,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "skjelving",
+    7,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "synshallusinasjoner",
+    7,
+    "Ikke kjent",
+    "Psykiatriske lidelser"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/05-3362.pdf": "2026-12-13"
+  }
+ },
+ "0e5ecdee6adad646458a9c0ef51c7069333a17df983300707dac61262037a226": {
+  "lookupOnly": true,
+  "note": "Dalacin 100 mg vagitorier. Kliniske studier med vagitorier i tre dager. Tabellen gjelder reaksjoner vurdert som behandlingsrelaterte.",
+  "phrases": [
+   "vulvovaginal candida"
+  ],
+  "rows": [
+   [
+    "soppinfeksjon",
+    3,
+    "Vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "candidiasis",
+    3,
+    "Vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "vulvovaginal candida",
+    3,
+    "Vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "hodepine",
+    3,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "magesmerter",
+    3,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "kvalme",
+    3,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "pyelonefritt",
+    3,
+    "Mindre vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "vaginalinfeksjon",
+    3,
+    "Mindre vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "oppkast",
+    3,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "ryggsmerter",
+    3,
+    "Mindre vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "dysuri",
+    3,
+    "Mindre vanlige",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "menstruasjonsforstyrrelser",
+    3,
+    "Mindre vanlige",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ],
+   [
+    "utflod",
+    3,
+    "Mindre vanlige",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1999-03557.pdf": "2026-12-13"
   }
  },
  "0e6be238c11a8cd933bb9a950e7b9e0f2324037184777a4a6465410c042ce52c": {
@@ -9391,6 +9634,63 @@
    "https://www.ema.europa.eu/no/documents/product-information/galvus-epar-product-information_no.pdf": "2026-12-20"
   }
  },
+ "1d55f2cb5fe3500f2002229538399d502b4468ac4c595b72e67ea7ee71b16d7f": {
+  "lookupOnly": true,
+  "note": "Clopidogrel Medical Valley 75 mg filmdrasjerte tabletter. Kliniske studier og spontanrapportering. Sikkerheten ble evaluert hos over 44 000 pasienter, hvorav over 12 000 ble behandlet i minst ett år.",
+  "rows": [
+   [
+    "leukopeni",
+    9,
+    "Mindre vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "vertigo",
+    9,
+    "Sjeldne",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "hematom",
+    10,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "neseblod",
+    10,
+    "Vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "diaré",
+    10,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "dyspepsi",
+    10,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "hematuri",
+    10,
+    "Mindre vanlige",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "gynekomasti",
+    10,
+    "Sjeldne",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-13879.pdf": "2026-12-22"
+  }
+ },
  "1dc07cc934bd34884ef850df1681b55c2a2fd0522df0abb6d104598480cee0ba": {
   "lookupOnly": true,
   "note": "Kilden oppgir «Ikke kjent» i hovedtabellen. Moderne klinisk dokumentasjon om hyppighet mangler. Forekomsten kan variere med dose og andre behandlinger. Egen barnetabell er utelatt.",
@@ -9435,6 +9735,115 @@
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/25-17360.pdf": "2026-12-13",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/25-17361.pdf": "2026-12-18"
+  }
+ },
+ "1e1461587f2db38a9227478c55885f9506c79e2592272bc4b8c8de3f1c16a516": {
+  "lookupOnly": true,
+  "note": "Jylamvo 2 mg/ml mikstur, oppløsning. Hyppighet og alvorlighetsgrad vurderes vanligvis som doserelatert. Ved antineoplastisk behandling omtales myelosuppresjon og mukositt særskilt.",
+  "phrases": [
+   "diabetes mellitus",
+   "herpes zoster"
+  ],
+  "rows": [
+   [
+    "fatigue",
+    14,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "døsighet",
+    14,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "agranulocytose",
+    14,
+    "Mindre vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "frysninger",
+    14,
+    "Mindre vanlige",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "diabetes mellitus",
+    14,
+    "Mindre vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "depresjon",
+    14,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "kramper",
+    14,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "vertigo",
+    14,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "forvirring",
+    14,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "herpes zoster",
+    14,
+    "Sjeldne",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "hemiparese",
+    14,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "parese",
+    14,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "perikarditt",
+    14,
+    "Sjeldne",
+    "Hjertesykdommer"
+   ],
+   [
+    "søvnløshet",
+    14,
+    "Svært sjeldne",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "retinopati",
+    14,
+    "Svært sjeldne",
+    "Øyesykdommer"
+   ],
+   [
+    "konjunktivitt",
+    14,
+    "Svært sjeldne",
+    "Øyesykdommer"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/jylamvo-epar-product-information_no.pdf": "2026-12-28"
   }
  },
  "1e38120a2e1b17169a7b5e7658aa4fe84d07326b04c5aa5fb485c740bdb0cc37": {
@@ -15098,6 +15507,72 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/09-6644.pdf": "2026-12-13"
   }
  },
+ "2dcfb5d848181dc15710edc19f5f9c4a676147feb6db42ed9d8f408cbc6e9fc9": {
+  "lookupOnly": true,
+  "note": "Vincristine Pfizer 1 mg/ml injeksjonsvæske, oppløsning. Bivirkningstabell for vinkristin. Se også beskrivelsene av enkeltreaksjoner i punkt 4.8.",
+  "phrases": [
+   "endret bevissthet"
+  ],
+  "rows": [
+   [
+    "hypotensjon",
+    6,
+    "Mindre vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "depresjon",
+    6,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "agitasjon",
+    6,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "søvnløshet",
+    6,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hallusinasjoner",
+    6,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "endret bevissthet",
+    6,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "alopesi",
+    7,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "impotens",
+    7,
+    "Mindre vanlige",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ],
+   [
+    "feber",
+    7,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1994-00800.pdf": "2026-12-18"
+  }
+ },
  "2e2a53e39beefed3f84c81924b7d625b4ef256589180ecab0dc02fdcd511bb72": {
   "lines": [
    "angioødem",
@@ -15135,6 +15610,120 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-05636.pdf": "2026-12-13"
+  }
+ },
+ "2f2b728431918c43362fb923473e7fa9421d9782f2214f012ed3823dd0bfcf5a": {
+  "lookupOnly": true,
+  "note": "Atgam 50 mg/ml konsentrat til infusjonsvæske, oppløsning. Tabellen omfatter kliniske studier og erfaring etter markedsføring. Reaksjoner oppført med ukjent frekvens er fra bruk etter markedsføring.",
+  "phrases": [
+   "herpes simplex"
+  ],
+  "rows": [
+   [
+    "sepsis",
+    6,
+    "Vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "herpes simplex",
+    6,
+    "Vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "hemolyse",
+    6,
+    "Vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "leukopeni",
+    6,
+    "Vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "lymfadenopati",
+    6,
+    "Vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "hyperglykemi",
+    6,
+    "Vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "krampeanfall",
+    6,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "parestesi",
+    6,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "bradykardi",
+    6,
+    "Vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "takykardi",
+    6,
+    "Vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "hypotensjon",
+    6,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "tromboflebitt",
+    6,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "pleuraeffusjon",
+    6,
+    "Vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "dyspné",
+    6,
+    "Vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "neseblødning",
+    6,
+    "Vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "hoste",
+    6,
+    "Vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "agitasjon",
+    6,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13337.pdf": "2026-12-18"
   }
  },
  "2f31fecf0c0259d8e5ff1dbd0aacb9c803c94b75f6da3efcf8558db33809148f": {
@@ -15415,6 +16004,83 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/23-15721.pdf": "2026-12-13"
+  }
+ },
+ "2f559718f7fb991a7a632a4b62127e1a9803190041f26483b25b0694aa897d40": {
+  "lookupOnly": true,
+  "note": "Diflucan 50, 100, 150 og 200 mg kapsel, hard. Bivirkningstabell for Diflucan. Se også egen omtale av barn.",
+  "rows": [
+   [
+    "anemi",
+    15,
+    "Mindre vanlige",
+    "Blod og lymfesystem"
+   ],
+   [
+    "somnolens",
+    15,
+    "Mindre vanlige",
+    "Psykiske tilstander"
+   ],
+   [
+    "insomnia",
+    15,
+    "Mindre vanlige",
+    "Psykiske tilstander"
+   ],
+   [
+    "kramper",
+    15,
+    "Mindre vanlige",
+    "Nervesystemet"
+   ],
+   [
+    "parestesier",
+    15,
+    "Mindre vanlige",
+    "Nervesystemet"
+   ],
+   [
+    "dysgeusi",
+    15,
+    "Mindre vanlige",
+    "Nervesystemet"
+   ],
+   [
+    "agranulocytose",
+    15,
+    "Sjeldne",
+    "Blod og lymfesystem"
+   ],
+   [
+    "leukopeni",
+    15,
+    "Sjeldne",
+    "Blod og lymfesystem"
+   ],
+   [
+    "trombocytopeni",
+    15,
+    "Sjeldne",
+    "Blod og lymfesystem"
+   ],
+   [
+    "nøytropeni",
+    15,
+    "Sjeldne",
+    "Blod og lymfesystem"
+   ],
+   [
+    "tremor",
+    15,
+    "Sjeldne",
+    "Nervesystemet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07599.pdf": "2026-12-18",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07600.pdf": "2026-12-24",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07601.pdf": "2026-12-20"
   }
  },
  "2f7a469234aa300e2d0325df0fd5ad24c0304c69ea17592e39c842c60c39a0aa": {
@@ -18849,6 +19515,75 @@
   ],
   "urls": {
    "https://www.ema.europa.eu/no/documents/product-information/otezla-epar-product-information_no.pdf": "2026-12-15"
+  }
+ },
+ "37a45362e83f0cf05c171263406e6aa74fa9fad310a78ba08812a2f17366001d": {
+  "lookupOnly": true,
+  "note": "Lansoprazol Krka 15 og 30 mg enterokapsler, harde. Frekvensene er hentet fra bivirkningstabellen i den aktuelle utgaven av Lansoprazol Krka.",
+  "rows": [
+   [
+    "hodepine",
+    7,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "depresjon",
+    7,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "anemi",
+    7,
+    "Sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "søvnløshet",
+    7,
+    "Sjeldne",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "hallusinasjoner",
+    7,
+    "Sjeldne",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "forvirring",
+    7,
+    "Sjeldne",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "rastløshet",
+    7,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "parestesier",
+    7,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "skjelving",
+    7,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "synshallusinasjoner",
+    7,
+    "Ikke kjent",
+    "Psykiatriske lidelser"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/05-3361.pdf": "2026-12-21"
   }
  },
  "37c127f860691bb013cbead1aba9fe2ede2e841210d8b4329303ef9a1a2577dc": {
@@ -25694,6 +26429,72 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/04-2478.pdf": "2026-12-13"
   }
  },
+ "44cb0e1beef47268e6b28c16c0ed7344dd8ce3f1a1f37e0e10daaf02aec61d4b": {
+  "lookupOnly": true,
+  "note": "Buprenorphine Sandoz 2 og 8 mg sublingvaltabletter. Tabell 1 viser pivotale studier og forventede hendelser i minst 1 % av rapportene fra helsepersonell etter markedsføring. Hendelser uten rapporter i de pivotale studiene står med ukjent frekvens.",
+  "phrases": [
+   "nedsatt appetitt"
+  ],
+  "rows": [
+   [
+    "bronkitt",
+    8,
+    "Vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "infeksjon",
+    8,
+    "Vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "influensa",
+    8,
+    "Vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "faryngitt",
+    8,
+    "Vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "rhinitt",
+    8,
+    "Vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "lymfadenopati",
+    8,
+    "Vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "nedsatt appetitt",
+    8,
+    "Vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "angst",
+    8,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "hallusinasjoner",
+    8,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/09-7231.pdf": "2026-12-20"
+  }
+ },
  "459c3c097cd14224c0e4a03bcb032dba45a7efd161377ce43eaa90149d3f4411": {
   "lines": [
    "hodepine"
@@ -27262,6 +28063,92 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/12-8883.pdf": "2026-12-21"
+  }
+ },
+ "4b20f6c7a1b411a79ee6051ffed6dcf972cbd50f4cf2868984d33d8ab2d11de6": {
+  "lookupOnly": true,
+  "note": "Naproxen Orion 250 og 500 mg tabletter. Reaksjoner og symptomer rapportert under behandling med naproksen. Se særskilt omtale av alvorlige gastrointestinale reaksjoner.",
+  "phrases": [
+   "aseptisk meningitt",
+   "angionevrotisk ødem"
+  ],
+  "rows": [
+   [
+    "ekkymose",
+    9,
+    "Vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "søvnighet",
+    9,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "ørhet",
+    9,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "parestesi",
+    9,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "insomni",
+    9,
+    "Sjeldne",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "nervøsitet",
+    9,
+    "Sjeldne",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "eufori",
+    9,
+    "Sjeldne",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "hallusinasjoner",
+    9,
+    "Sjeldne",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "forvirring",
+    9,
+    "Sjeldne",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "aseptisk meningitt",
+    9,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "angionevrotisk ødem",
+    9,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "kramper",
+    9,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/15-11007.pdf": "2026-12-18",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/15-11008.pdf": "2026-12-13"
   }
  },
  "4b89cd87820ac7d1c004cd23d64231f585b17422a2a93305b9d370272650b8c9": {
@@ -28913,6 +29800,69 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/11-8677.pdf": "2026-12-18"
+  }
+ },
+ "4fd3540b720ef63d388ab80cca4d5bdad515b7492e41c7b56e85d08d86366ba5": {
+  "lookupOnly": true,
+  "note": "Kengrexal 50 mg pulver til konsentrat til injeksjons-/infusjonsvæske, oppløsning.. Tabell 1 gjelder samlede data fra alle CHAMPION-studiene.",
+  "rows": [
+   [
+    "anemi",
+    6,
+    "Sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "trombocytopeni",
+    6,
+    "Sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "epistakse",
+    7,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "hemoptyse",
+    7,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "sårblødning",
+    7,
+    "Sjeldne",
+    "Karsykdommer"
+   ],
+   [
+    "bekkenblødning",
+    7,
+    "Sjeldne",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ],
+   [
+    "støtskade",
+    7,
+    "Sjeldne",
+    "Skader, forgiftninger og komplikasjoner ved medisinske prosedyrer"
+   ],
+   [
+    "menoragi",
+    7,
+    "Svært sjeldne",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ],
+   [
+    "penisblødning",
+    7,
+    "Svært sjeldne",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/kengrexal-epar-product-information_no.pdf": "2026-12-28"
   }
  },
  "504e24aa24941de50778a49a0c6c4fadd226bb352016d1efa3a07fb3ec122912": {
@@ -31119,6 +32069,81 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/2002-00220.pdf": "2026-12-21"
   }
  },
+ "56c61f2476171219f8cbf9a354211da95ee5db2c48738aadf6be040a770d76c6": {
+  "lookupOnly": true,
+  "note": "Clopidogrel Accord 75 mg tabletter, filmdrasjerte. Kliniske studier og spontanrapportering. Sikkerheten ble evaluert hos over 44 000 pasienter, hvorav over 12 000 ble behandlet i minst ett år.",
+  "rows": [
+   [
+    "leukopeni",
+    9,
+    "Mindre vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "neutropeni",
+    9,
+    "Sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "hematom",
+    10,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "epistakse",
+    10,
+    "Vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "diaré",
+    10,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "magesmerter",
+    10,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "dyspepsi",
+    10,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "blåmerker",
+    10,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "hematuri",
+    10,
+    "Mindre vanlige",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "vertigo",
+    10,
+    "Sjeldne",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "gynekomasti",
+    10,
+    "Sjeldne",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/12-9273.pdf": "2026-12-18"
+  }
+ },
  "570c3c960274c3d17955827225a44b69bf4b16b9046c7ca9b4a33987aa21b762": {
   "lookupOnly": true,
   "note": {
@@ -31402,6 +32427,78 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/19-13211.pdf": "2026-12-13",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/19-13212.pdf": "2026-12-23",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/19-13213.pdf": "2026-12-13"
+  }
+ },
+ "577547c09f0b46e0f77fb542e385635425f39ca8002b2416eb6aacc10bdae32c": {
+  "lookupOnly": true,
+  "note": "Etoposid Ebewe 20 mg/ml konsentrat til infusjonsvæske, oppløsning.. Tabellen omfatter kliniske studier med etoposid og erfaring etter markedsføring.",
+  "phrases": [
+   "akutt leukemi"
+  ],
+  "rows": [
+   [
+    "akutt leukemi",
+    7,
+    "Vanlige",
+    "Godartede, ondartede og uspesifiserte svulster (inkludert cyster og polypper)"
+   ],
+   [
+    "angioødem",
+    7,
+    "Ikke kjent",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "svimmelhet",
+    8,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "blødninger",
+    8,
+    "Mindre vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "lungefibrose",
+    8,
+    "Sjeldne",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "dyspepsi",
+    8,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "dysgeusi",
+    8,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "pigmentering",
+    9,
+    "Svært vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "urtikaria",
+    9,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "infertilitet",
+    9,
+    "Ikke kjent",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/04-2479.pdf": "2026-12-13"
   }
  },
  "57b6f1fd50a60031590b53eac48d7a366d587febc25030c014b66a01bebb912c": {
@@ -36862,6 +37959,105 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13463.pdf": "2026-12-23"
   }
  },
+ "6469a82ad27bd891b66b6f382019de7eee0e53a751a54ad9b76c135112692ed2": {
+  "lookupOnly": true,
+  "note": "Stilnoct 5 og 10 mg tablett, filmdrasjert. Bivirkningene er doserelaterte, særlig enkelte CNS-bivirkninger. De forekommer oftest hos eldre pasienter.",
+  "rows": [
+   [
+    "diaré",
+    7,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "kvalme",
+    7,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "oppkast",
+    7,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "magesmerter",
+    7,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "ryggsmerter",
+    7,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "diplopi",
+    7,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "tåkesyn",
+    7,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "artralgi",
+    7,
+    "Mindre vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "myalgi",
+    7,
+    "Mindre vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "muskelkramper",
+    7,
+    "Mindre vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "nakkesmerter",
+    7,
+    "Mindre vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "muskelsvakhet",
+    7,
+    "Mindre vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "respirasjonsdepresjon",
+    7,
+    "Svært sjeldne",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "synssvekkelse",
+    7,
+    "Ikke kjent",
+    "Øyesykdommer"
+   ],
+   [
+    "angioødem",
+    7,
+    "Ikke kjent",
+    "Forstyrrelser i immunsystemet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-08202.pdf": "2026-12-13"
+  }
+ },
  "6487dbcb770b421736aae551f6af754ab6e8baa783d4f8a4bb044dfffc641efd": {
   "lookup": {
    "lookupOnly": true,
@@ -37572,6 +38768,104 @@
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07571.pdf": "2026-12-13",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07572.pdf": "2026-12-13"
+  }
+ },
+ "66b6750883c352ad529c0008e66796732c771f96b54cbe8a6a6726a5fe971f7f": {
+  "lookupOnly": true,
+  "note": "Ryaltris 25 mikrogram/dose + 600 mikrogram/dose nesespray, suspensjon. Bivirkninger rapportert i kliniske studier og etter markedsføring.",
+  "phrases": [
+   "bakteriell vaginose",
+   "tørre øyne",
+   "sår tunge"
+  ],
+  "rows": [
+   [
+    "hodepine",
+    5,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "munntørrhet",
+    5,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "kvalme",
+    5,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "bakteriell vaginose",
+    5,
+    "Sjeldne",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "angst",
+    5,
+    "Sjeldne",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "depresjon",
+    5,
+    "Sjeldne",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "insomni",
+    5,
+    "Sjeldne",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "migrene",
+    5,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "tåkesyn",
+    5,
+    "Sjeldne",
+    "Øyesykdommer"
+   ],
+   [
+    "tørre øyne",
+    5,
+    "Sjeldne",
+    "Øyesykdommer"
+   ],
+   [
+    "øresmerte",
+    5,
+    "Sjeldne",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "halsirritasjon",
+    5,
+    "Sjeldne",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "forstoppelse",
+    5,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "sår tunge",
+    5,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13278.pdf": "2026-12-29"
   }
  },
  "673c452d6f980e97cafa7a11d07da63627be1adb7d4757f96fcec650e0ea66b8": {
@@ -39274,6 +40568,85 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/18-12411.pdf": "2026-12-13"
   }
  },
+ "6c28de3c304983b25d926d81d2ef81a916aa0f969ac41ecf6fb95e5c748afc60": {
+  "lookupOnly": true,
+  "note": "Cerazette 75 mikrogram tablett, filmdrasjert. Kliniske studier med Cerazette. Blødningsmønster er omtalt særskilt i punkt 4.8.",
+  "phrases": [
+   "endret humør",
+   "nedsatt libido"
+  ],
+  "rows": [
+   [
+    "endret humør",
+    7,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "nedstemthet",
+    7,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "nedsatt libido",
+    7,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "hodepine",
+    7,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "amenorré",
+    7,
+    "Vanlige",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ],
+   [
+    "alopesi",
+    7,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "dysmenorré",
+    7,
+    "Mindre vanlige",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ],
+   [
+    "ovarialcyster",
+    7,
+    "Mindre vanlige",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ],
+   [
+    "tretthet",
+    7,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "utslett",
+    7,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "urtikaria",
+    7,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/2002-01079.pdf": "2026-12-26"
+  }
+ },
  "6c5c6571d584b113c83a79dc7d47560bbc2f7cde8a1a718274b58c89eb4b1f67": {
   "lines": [
    "hodepine"
@@ -39589,6 +40962,93 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/2001-08209.pdf": "2026-12-24"
+  }
+ },
+ "6d97d4f4d02fd84f59bd50f09249afbc9c1384272ea56c039b2373dc274cc78b": {
+  "lookupOnly": true,
+  "note": "Ceftriaxon Fresenius Kabi 1 g pulver til injeksjons-/infusjonsvæske, oppløsning / Ceftriaxon Fresenius Kabi 2 g pulver til infusjonsvæske, oppløsning. Frekvensene i tabellen er basert på kliniske forsøk med ceftriakson.",
+  "rows": [
+   [
+    "granulocytopeni",
+    10,
+    "Mindre vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "anemi",
+    10,
+    "Mindre vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "koagulopati",
+    10,
+    "Mindre vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "hodepine",
+    10,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "encefalopati",
+    10,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "flebitt",
+    11,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "pyreksi",
+    11,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "bronkospasme",
+    11,
+    "Sjeldne",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "urticaria",
+    11,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "hematuri",
+    11,
+    "Sjeldne",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "glykosuri",
+    11,
+    "Sjeldne",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "ødem",
+    11,
+    "Sjeldne",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "kuldegysninger",
+    11,
+    "Sjeldne",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/12-9161.pdf": "2026-12-13"
   }
  },
  "6e8771b2c2252842319c1cdb27a3b1d1a66bc5288583243b00e97b8af4f2f3ce": {
@@ -51832,6 +53292,117 @@
    "https://www.ema.europa.eu/no/documents/product-information/afinitor-epar-product-information_no.pdf": "2026-12-16"
   }
  },
+ "8c590aa1697f8510eecec2c367152d847cdf680459fab9cd7f94507ed968ce13": {
+  "lookupOnly": true,
+  "note": "Diza 28 0,03 mg/3 mg 28 filmdrasjerte tabletter. Rapportert ved bruk av Diza 28. Se også avsnittet om alvorlige bivirkninger ved kombinasjons-p-piller.",
+  "phrases": [
+   "økt libido",
+   "vaginal infeksjon",
+   "erythema nodosum",
+   "erythema multiforme"
+  ],
+  "rows": [
+   [
+    "nedstemthet",
+    17,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "hodepine",
+    17,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "migrene",
+    17,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "økt libido",
+    17,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "diaré",
+    17,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "akne",
+    17,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "eksem",
+    17,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "alopesi",
+    17,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "brystforstørrelse",
+    17,
+    "Mindre vanlige",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ],
+   [
+    "vaginal infeksjon",
+    17,
+    "Mindre vanlige",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ],
+   [
+    "overfølsomhet",
+    17,
+    "Sjeldne",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "astma",
+    17,
+    "Sjeldne",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "hypakusi",
+    17,
+    "Sjeldne",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "erythema nodosum",
+    17,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "erythema multiforme",
+    17,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "brystsekresjon",
+    17,
+    "Sjeldne",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/10-7515.pdf": "2026-12-13"
+  }
+ },
  "8c69e947845edefe4e44fd0697c337c840f0d7f5fbbcaef18b692fddb6745a0b": {
   "lookupOnly": true,
   "note": {
@@ -56000,6 +57571,116 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/24-16041.pdf": "2026-12-13"
   }
  },
+ "994a8894d12b56fb3a322259f870ea092fe076baa609d73d4dbb6f12f71aedd7": {
+  "lookupOnly": true,
+  "note": "Enalapril Krka 5, 10 og 20 mg tabletter. Felles tabell for enalapril i de angitte styrkene.",
+  "phrases": [
+   "redusert hemoglobin"
+  ],
+  "rows": [
+   [
+    "tåkesyn",
+    10,
+    "Svært vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "depresjon",
+    10,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "somnolens",
+    10,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "parestesi",
+    10,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "vertigo",
+    10,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "tinnitus",
+    10,
+    "Mindre vanlige",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "rødming",
+    10,
+    "Mindre vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "nøytropeni",
+    10,
+    "Sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "redusert hemoglobin",
+    10,
+    "Sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "trombocytopeni",
+    10,
+    "Sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "agranulocytose",
+    10,
+    "Sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "benmargsdepresjon",
+    10,
+    "Sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "pancytopeni",
+    10,
+    "Sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "lymfadenopati",
+    10,
+    "Sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "drømmeforstyrrelser",
+    10,
+    "Sjeldne",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "søvnforstyrrelser",
+    10,
+    "Sjeldne",
+    "Psykiatriske lidelser"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/04-3117.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/04-3118.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/04-3119.pdf": "2026-12-24"
+  }
+ },
  "996d8c5a2d5285854edf39f8facabb4099c3d42c4eeb8038ecbb4fd83396ee8a": {
   "lookupOnly": true,
   "note": "Tabellen omfatter funn utprøverne knyttet til raltegravir alene eller sammen med annen antiretroviral behandling, samt funn etter markedsføring.",
@@ -57051,6 +58732,76 @@
   ],
   "urls": {
    "https://www.ema.europa.eu/no/documents/product-information/bemfola-epar-product-information_no.pdf": "2026-12-13"
+  }
+ },
+ "9b77968be1b6fd3b934acd920b269992f0e0e8953297d59b8dd5f52d2a576503": {
+  "lookupOnly": true,
+  "note": "Lerkanidipin Actavis 10 og 20 mg filmdrasjerte tabletter. Reaksjoner med sannsynlig årsakssammenheng. Grunnlag ved 10–20 mg én gang daglig fra kontrollerte studier (1 200 med lerkanidipin, 603 med placebo), langtidsstudier (3 676 med hypertensjon) og erfaring etter markedsføring.",
+  "rows": [
+   [
+    "dyspepsi",
+    6,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "kvalme",
+    6,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "utslett",
+    6,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "kløe",
+    6,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "myalgi",
+    6,
+    "Mindre vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "hypersensitivitet",
+    6,
+    "Sjeldne",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "synkope",
+    6,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "oppkast",
+    6,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "diaré",
+    6,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "urtikaria",
+    6,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/08-5688.pdf": "2026-12-26",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/08-5689.pdf": "2026-12-23"
   }
  },
  "9be86f1399d34fe65e7340c6fe733efd5251163da11953c0e2c69fd2832f0c90": {
@@ -61637,6 +63388,114 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/10-7574.pdf": "2026-12-29"
   }
  },
+ "a9685fb7564ca4b4688e42160f9ee184bcdb07d01ac58b5bdf02452e34892046": {
+  "lookupOnly": true,
+  "note": "Azacitidine betapharm 25 mg/ml pulver til injeksjonsvæske, suspensjon. Tabell 1 gjelder behandling med azacitidin. Data fra hovedstudier ved MDS og AML samt overvåkning etter markedsføring.",
+  "phrases": [
+   "makuløst utslett"
+  ],
+  "rows": [
+   [
+    "anoreksi",
+    8,
+    "Svært vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "hypokalemi",
+    8,
+    "Svært vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "søvnløshet",
+    8,
+    "Svært vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "hodepine",
+    8,
+    "Svært vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "epistakse",
+    8,
+    "Svært vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "dehydrering",
+    8,
+    "Vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "øyeblødning",
+    8,
+    "Vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "pleuraeffusjon",
+    8,
+    "Vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "purpura",
+    8,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "alopeci",
+    8,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "urtikaria",
+    8,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "makuløst utslett",
+    8,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "muskelspasmer",
+    8,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "myalgi",
+    8,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "perikarditt",
+    8,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "vekttap",
+    9,
+    "Svært vanlige",
+    "Undersøkelser"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/azacitidine-betapharm-epar-product-information_no.pdf": "2026-12-24"
+  }
+ },
  "a9789bf2af26c624c74dd263fdcb1859ba8a1c690586e42bdc1978a1bf6aaef0": {
   "lookup": {
    "lookupOnly": true,
@@ -62241,6 +64100,78 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06986.pdf": "2026-12-13"
+  }
+ },
+ "ac2235dfd10a47ef8c50b3ffcc98152fc57686b3428f11f0ea9347362a68cff5": {
+  "lookupOnly": true,
+  "note": "Vinelle 75 mikrogram tabletter. Kliniske studier med desogestrel. Blødningsmønster er omtalt særskilt i punkt 4.8.",
+  "phrases": [
+   "nedsatt libido"
+  ],
+  "rows": [
+   [
+    "humørforandring",
+    7,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "nedstemthet",
+    7,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "nedsatt libido",
+    7,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "hodepine",
+    7,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "amenoré",
+    7,
+    "Vanlige",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ],
+   [
+    "alopeci",
+    7,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "dysmenoré",
+    7,
+    "Mindre vanlige",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ],
+   [
+    "ovarialcyster",
+    7,
+    "Mindre vanlige",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ],
+   [
+    "utslett",
+    7,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "urtikaria",
+    7,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/13-9798.pdf": "2026-12-24"
   }
  },
  "ac2324cdf4c0c5b23f03490a4969d4c8edcbbcf15ac5f7906b2e684ed8716ef6": {
@@ -67751,6 +69682,73 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-15042.pdf": "2026-12-26"
   }
  },
+ "bbe9f42257cf1456574bec48d35ab49cca525085e763c99331158655d71ee232": {
+  "lookupOnly": true,
+  "note": "Daktar 2 % krem. Grunnlag fra 426 pasienter i 21 studier av mikonazolnitrat 2 % krem og fra rapporter etter markedsføring.",
+  "phrases": [
+   "hypopigmentering av hud",
+   "anafylaktisk reaksjon"
+  ],
+  "rows": [
+   [
+    "hudinflammasjon",
+    3,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "hypopigmentering av hud",
+    3,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "anafylaktisk reaksjon",
+    3,
+    "Ikke kjent",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "overfølsomhet",
+    3,
+    "Ikke kjent",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "angioødem",
+    3,
+    "Ikke kjent",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "urticaria",
+    3,
+    "Ikke kjent",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "kontaktdermatitt",
+    3,
+    "Ikke kjent",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "utslett",
+    3,
+    "Ikke kjent",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "erytem",
+    3,
+    "Ikke kjent",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06200.pdf": "2026-12-13"
+  }
+ },
  "bbfce00e256f5a9345b56f531b5f94a1f3133452dbcc7639d66a2373d325b4c3": {
   "lookupOnly": true,
   "note": {
@@ -71447,6 +73445,69 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07528.pdf": "2026-12-27"
+  }
+ },
+ "c9360c3bc1d370d619c05e1302ca4e4bbf6552183f739166e65ee93d75e961ce": {
+  "lookupOnly": true,
+  "note": "Drovelis 3 mg/14,2 mg filmdrasjerte tabletter. Frekvensene gjelder bivirkninger identifisert i tabell 3 for Drovelis.",
+  "rows": [
+   [
+    "mastitt",
+    14,
+    "Sjeldne",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "appetittforstyrrelser",
+    15,
+    "Mindre vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "hetetokter",
+    15,
+    "Mindre vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "ryggsmerter",
+    15,
+    "Mindre vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "overfølsomhet",
+    15,
+    "Sjeldne",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "nervøsitet",
+    15,
+    "Sjeldne",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "hukommelsestap",
+    15,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "vertigo",
+    15,
+    "Sjeldne",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "vektfluktuasjon",
+    16,
+    "Vanlige",
+    "Undersøkelser"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/drovelis-epar-product-information_no.pdf": "2026-12-25"
   }
  },
  "c9690a9dcb7a78af7212b71b4f52c68dd0136f688b5ec3812e4510900a959038": {
@@ -75296,6 +77357,94 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/23-15295.pdf": "2026-12-13"
   }
  },
+ "d3a87cec7a97e838850e1d060e5a594549b48f37306d243607299af15ddec5d3": {
+  "lookupOnly": true,
+  "note": "Lercanidipine Orion 10 og 20 mg filmdrasjerte tabletter. Reaksjoner med sannsynlig årsakssammenheng. Grunnlag ved 10–20 mg én gang daglig fra kontrollerte studier (1 200 med lerkanidipin, 603 med placebo), langtidsstudier (3 676 med hypertensjon) og erfaring etter markedsføring.",
+  "rows": [
+   [
+    "dyspepsi",
+    6,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "kvalme",
+    6,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "utslett",
+    6,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "kløe",
+    6,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "myalgi",
+    6,
+    "Mindre vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "polyuri",
+    6,
+    "Mindre vanlige",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "hypersensitivitet",
+    6,
+    "Sjeldne",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "synkope",
+    6,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "oppkast",
+    6,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "diaré",
+    6,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "urtikaria",
+    6,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "pollakisuri",
+    6,
+    "Sjeldne",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "brystsmerter",
+    6,
+    "Sjeldne",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/16-11453.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/16-11454.pdf": "2026-12-13"
+  }
+ },
  "d45a57dd720dea1b1e1c357d3772d21c47610fc3eeffdbf2fb5c949815cca393": {
   "lookupOnly": true,
   "note": {
@@ -78921,6 +81070,169 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/14-10062.pdf": "2026-12-13"
   }
  },
+ "da8ff77dc15973375cc14910d0b9f9640762e8db0d14fe87c908d9c0d7ef4885": {
+  "lookupOnly": true,
+  "note": "Fentanyl Sandoz 12 mikrog/time, depotplaster / Fentanyl Sandoz 25 mikrog/time, depotplaster / Fentanyl Sandoz 50 mikrog/time, depotplaster / Fentanyl Sandoz 75 mikrog/time, depotplaster / Fentanyl Sandoz 100 mikrog/time, depotplaster. Tabell 5 gjelder fentanylplaster ved kronisk malign eller ikke-malign smerte. Samlet grunnlag fra 1 565 voksne og 289 barn i 11 kliniske studier samt rapporter etter markedsføring. Se egen omtale av barn.",
+  "rows": [
+   [
+    "insomni",
+    14,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "forvirringstilstand",
+    14,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "hallusinasjoner",
+    14,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "tremor",
+    14,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "parestesi",
+    14,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "vertigo",
+    14,
+    "Vanlige",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "palpitasjoner",
+    14,
+    "Vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "takykardi",
+    14,
+    "Vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "hypertensjon",
+    14,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "munntørrhet",
+    14,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "magesmerter",
+    14,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "dyspepsi",
+    14,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "muskelspasmer",
+    14,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "agitasjon",
+    14,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "desorientering",
+    14,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "tåkesyn",
+    14,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "bradykardi",
+    14,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "cyanose",
+    14,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "ileus",
+    14,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "dysfagi",
+    14,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "miose",
+    14,
+    "Sjeldne",
+    "Øyesykdommer"
+   ],
+   [
+    "subileus",
+    14,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "delirium",
+    14,
+    "Ikke kjent",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "avhengighet",
+    14,
+    "Ikke kjent",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "urinretensjon",
+    15,
+    "Vanlige",
+    "Sykdommer i nyre og urinveier"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/07-5004.pdf": "2026-12-18",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/07-5005.pdf": "2026-12-27",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/07-5007.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/07-5008.pdf": "2026-12-24",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/07-5009.pdf": "2026-12-23"
+  }
+ },
  "daf1073b4dddd933e46338e36bd839d5e68425bd7c44bc55df0264fce64e89d6": {
   "lookup": {
    "lookupOnly": true,
@@ -81424,6 +83736,87 @@
    "https://www.ema.europa.eu/no/documents/product-information/memantine-mylan-epar-product-information_no.pdf": "2026-12-21"
   }
  },
+ "e04c94ae3e379a17bff46640a6fdb507bde26de1dc51e1ba53b7f229f8227f0f": {
+  "lookupOnly": true,
+  "note": "Aldurazyme 100 E/ml konsentrat til infusjonsvæske, oppløsning.. Fase III og forlengelsen av studien, 45 pasienter fra 5 år i opptil 4 år. Én rapport hos én pasient er nok for kategorien vanlig i dette lille utvalget. Barn under 5 år omtales separat.",
+  "rows": [
+   [
+    "rastløshet",
+    6,
+    "Vanlige",
+    "Psykiske tilstander"
+   ],
+   [
+    "parestesi",
+    6,
+    "Vanlige",
+    "Nervesystemet"
+   ],
+   [
+    "hypotensjon",
+    6,
+    "Vanlige",
+    "Vaskulære tilstander"
+   ],
+   [
+    "diaré",
+    6,
+    "Vanlige",
+    "Mage-tarmkanalen"
+   ],
+   [
+    "angioødem",
+    6,
+    "Vanlige",
+    "Hud og subkutant vev"
+   ],
+   [
+    "kløe",
+    6,
+    "Vanlige",
+    "Hud og subkutant vev"
+   ],
+   [
+    "kaldsvette",
+    6,
+    "Vanlige",
+    "Hud og subkutant vev"
+   ],
+   [
+    "alopesi",
+    6,
+    "Vanlige",
+    "Hud og subkutant vev"
+   ],
+   [
+    "hyperhidrose",
+    6,
+    "Vanlige",
+    "Hud og subkutant vev"
+   ],
+   [
+    "bradykardi",
+    6,
+    "Ikke kjent",
+    "Hjerte"
+   ],
+   [
+    "hypertensjon",
+    6,
+    "Ikke kjent",
+    "Vaskulære tilstander"
+   ],
+   [
+    "ekstravasasjon",
+    6,
+    "Ikke kjent",
+    "Generelle symptomer og reaksjoner på administrasjonsstedet"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/aldurazyme-epar-product-information_no.pdf": "2026-12-24"
+  }
+ },
  "e07b091090436f1cb5e8994b1611165a960947394b66b45dee2d2bce08dde503": {
   "lookup": {
    "lookupOnly": true,
@@ -83227,6 +85620,85 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13373.pdf": "2026-12-21"
   }
  },
+ "e51e6fa6711789ffbbaaccdaf4d0b5256917b142a3d9201014afd3a8e2193d31": {
+  "lookupOnly": true,
+  "note": "Bladex 1 og 5 mg tabletter. Frekvensene gjelder bivirkningene som er oppført i tabellen for Bladex.",
+  "phrases": [
+   "anafylaktisk reaksjon"
+  ],
+  "rows": [
+   [
+    "hypersensitivitet",
+    4,
+    "Sjeldne",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "anafylaktisk reaksjon",
+    4,
+    "Ikke kjent",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "kvalme",
+    4,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "oppkast",
+    4,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "diaré",
+    4,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "flatulens",
+    4,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "utslett",
+    4,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "kløe",
+    4,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "rødhet",
+    4,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "elveblest",
+    4,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "ansiktsangioødem",
+    4,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/24-16131.pdf": "2026-12-29",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/24-16132.pdf": "2026-12-19"
+  }
+ },
  "e52f6c41a15a5ebbaa1b5648d94c342a7ff5cee14203f009cc03842cab9216ea": {
   "lookupOnly": true,
   "note": "Depo-Provera. Kun antikonsepsjon med 150 mg hver tredje måned. Kliniske studier omfattet over 4 200 kvinner i inntil sju år. Hendelser er registrert uansett årsak. Behandling av endometriose har en egen tabell.",
@@ -83470,6 +85942,127 @@
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/13-9595.pdf": "2026-12-13",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/13-9596.pdf": "2026-12-27"
+  }
+ },
+ "e6156b9ddf7da0409c2cbf7a8c04c12f5706ab825a32032494060b4425cbf305": {
+  "lookupOnly": true,
+  "note": "Methotrexate Orion 2,5 og 10 mg tabletter. Forekomst og alvorlighetsgrad avhenger vanligvis av dosenivå, doseringshyppighet, administrasjonsmåte og eksponeringstid. Se egen omtale av antineoplastisk behandling.",
+  "phrases": [
+   "herpes zoster",
+   "akutt hepatitt"
+  ],
+  "rows": [
+   [
+    "herpes zoster",
+    12,
+    "Sjeldne",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "søvnighet",
+    13,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "depresjon",
+    13,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "forvirring",
+    13,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "kramper",
+    13,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "vertigo",
+    13,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hemiparese",
+    13,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "parese",
+    13,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "søvnløshet",
+    13,
+    "Svært sjeldne",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "hepatotoksisitet",
+    14,
+    "Sjeldne",
+    "sykdommer i lever og galleveier"
+   ],
+   [
+    "akutt hepatitt",
+    14,
+    "Sjeldne",
+    "sykdommer i lever og galleveier"
+   ],
+   [
+    "impotens",
+    14,
+    "Sjeldne",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ],
+   [
+    "leversvikt",
+    14,
+    "Svært sjeldne",
+    "sykdommer i lever og galleveier"
+   ],
+   [
+    "dysuri",
+    14,
+    "Svært sjeldne",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "azotemi",
+    14,
+    "Svært sjeldne",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "cystitt",
+    14,
+    "Svært sjeldne",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "proteinuri",
+    14,
+    "Svært sjeldne",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "frysninger",
+    15,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/15-10793.pdf": "2026-12-20"
   }
  },
  "e68264a32b6dc8ef9145c400c0872452767ca14003f22d6d586a22b3f4fbf7d6": {
@@ -85789,6 +88382,73 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/23-15360.pdf": "2026-12-13"
   }
  },
+ "ed3cd977a412a818e3a584ef6779588da370451c8aa2e1ce9ceb4025af5a7b35": {
+  "lookupOnly": true,
+  "note": "Desirett 75 mikrogram filmdrasjert tablett. Kliniske studier med Desirett. Blødningsmønster er omtalt særskilt i punkt 4.8.",
+  "phrases": [
+   "endret humør",
+   "nedsatt libido"
+  ],
+  "rows": [
+   [
+    "endret humør",
+    8,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "nedstemthet",
+    8,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "nedsatt libido",
+    8,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "hodepine",
+    8,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "amenoré",
+    8,
+    "Vanlige",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ],
+   [
+    "alopesi",
+    8,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "fatigue",
+    8,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "utslett",
+    8,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "urtikaria",
+    8,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/18-12263.pdf": "2026-12-27"
+  }
+ },
  "ed568c55bd61c098cbd1fbcf09268f8f734aad8db613b0494af5e0a18553d160": {
   "lookupOnly": true,
   "note": "Fenazon-Koffein Sterke tabletter. Kilden har felles tabell med Fenazon-Koffein uten egen frekvens per styrke. Hodepine ved seponering er omtalt separat.",
@@ -87502,6 +90162,25 @@
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06720.pdf": "2026-12-21",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06721.pdf": "2026-12-13"
+  }
+ },
+ "f2d02763ad84992333ae52201571023f5f619696a4ca4d3d721a1802a0aa299b": {
+  "lookupOnly": true,
+  "note": "Fentanyl ratiopharm 12 mikrogram/time depotplaster / Fentanyl ratiopharm 25 mikrogram/time depotplaster / Fentanyl ratiopharm 50 mikrogram/time depotplaster / Fentanyl ratiopharm 75 mikrogram/time depotplaster / Fentanyl ratiopharm 100 mikrogram/time depotplaster. Tabell 5 gjelder fentanylplaster ved kronisk malign eller ikke-malign smerte. Samlet grunnlag fra 1 565 voksne og 289 barn i 11 kliniske studier samt rapporter etter markedsføring. Se egen omtale av barn.",
+  "rows": [
+   [
+    "hypersensitivitet",
+    13,
+    "Vanlige",
+    "Forstyrrelser i immunsystemet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/06-3939.pdf": "2026-12-20",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/06-3940.pdf": "2026-12-23",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/06-3941.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/06-3942.pdf": "2026-12-20",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/06-4556.pdf": "2026-12-13"
   }
  },
  "f2e5b6fd858aa3f30031a60f24956236fbd330d4f6d001f7f5afe18f698d98d9": {
@@ -89591,6 +92270,73 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-14763.pdf": "2026-12-13",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-14764.pdf": "2026-12-29",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-14765.pdf": "2026-12-13"
+  }
+ },
+ "fcae8b5b8b0e46c14587c1019cc6ea9dfbd27259bc5a803e677fa7c1b55f7582": {
+  "lookupOnly": true,
+  "note": "Ceftriaxon MIP 1 g pulver til injeksjons-/infusjonsvæske, oppløsning / Ceftriaxon MIP 2 g pulver til infusjonsvæske, oppløsning. Frekvensene i tabellen er basert på kliniske studier med ceftriakson.",
+  "phrases": [
+   "genital mykose"
+  ],
+  "rows": [
+   [
+    "genital mykose",
+    9,
+    "Mindre vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "granulocytopeni",
+    9,
+    "Mindre vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "anemi",
+    9,
+    "Mindre vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "koagulopati",
+    9,
+    "Mindre vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "hodepine",
+    10,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "encefalopati",
+    10,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "bronkospasme",
+    10,
+    "Sjeldne",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "hematuri",
+    10,
+    "Sjeldne",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "glukosuri",
+    10,
+    "Sjeldne",
+    "Sykdommer i nyre og urinveier"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/11-8481.pdf": "2026-12-26",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/11-8482.pdf": "2026-12-20"
   }
  },
  "fcb1440726f66cbfced133586093c539d3f4ff8d741e6cc5367a98f8057ea019": {
