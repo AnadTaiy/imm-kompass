@@ -1749,6 +1749,21 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-15212.pdf": "2026-12-19"
   }
  },
+ "062d29f342f2c2d1fc9cec85c2670e101c7f16b0b381341efce88d2472449547": {
+  "lookupOnly": true,
+  "note": "Maltofer 50 mg/ml dråper, oppløsning. Tabell 1 omfatter kliniske studier og erfaring etter markedsføring. Punkt 4.8 viser til 24 publikasjoner eller studierapporter med 1 473 behandlede pasienter.",
+  "rows": [
+   [
+    "hodepine",
+    4,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/18-12150.pdf": "2026-12-13"
+  }
+ },
  "063b732ffb1f4ad55cccc6e97f96febd6daad1985aaf872653bfe5c4cd037e24": {
   "lines": [
    "angst"
@@ -6147,6 +6162,57 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1998-02972.pdf": "2026-12-13"
   }
  },
+ "147edab5a0c60e17a459727e5bc25d28f1456ad313ce3bb8988f25af9922c9ee": {
+  "lookupOnly": true,
+  "note": "Venlazid 300 mg depottabletter. Bivirkningene er ordnet etter organklasse, frekvenskategori og synkende alvorlighetsgrad.",
+  "rows": [
+   [
+    "insomni",
+    10,
+    "Svært vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "forstoppelse",
+    11,
+    "Svært vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "hypertensjon",
+    11,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "hetetokter",
+    11,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "hypertoni",
+    12,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "vektreduksjon",
+    12,
+    "Vanlige",
+    "Undersøkelser"
+   ],
+   [
+    "vektøkning",
+    12,
+    "Vanlige",
+    "Undersøkelser"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/17-12032.pdf": "2026-12-13"
+  }
+ },
  "14fc9f179ca831d184f0cb012cce00a4bb76f97f26d80c208bbc9c1148250a4e": {
   "lines": [
    "akne",
@@ -6671,6 +6737,64 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/16-11118.pdf": "2026-12-27"
   }
  },
+ "169b1d2f3b2ca5b5b3933170c03ef964380f2122a83960a0756f2987e2ea09c3": {
+  "lookupOnly": true,
+  "note": "Sertraline Accord 50 og 100 mg filmdrasjerte tabletter. Tabell 1 omfatter en samleanalyse av placebokontrollerte studier ved depresjon, OCD, panikksyndrom, PTSD og sosial angstlidelse og erfaring etter markedsføring.",
+  "phrases": [
+   "otitis media"
+  ],
+  "rows": [
+   [
+    "faryngitt",
+    10,
+    "Vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "gastroenteritt",
+    10,
+    "Mindre vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "otitis media",
+    10,
+    "Mindre vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/17-11572.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/17-11573.pdf": "2026-12-13"
+  }
+ },
+ "16ba74eca50062963984be7174fc1530a14e1a270530e2f7c57a8bc331b60b72": {
+  "lookupOnly": true,
+  "note": "Noskapin 2,2 mg/ml mikstur, oppløsning. Frekvensen er oppgitt i tabellen etter organklasse i punkt 4.8.",
+  "rows": [
+   [
+    "tretthet",
+    2,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "mageknip",
+    2,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "brystsmerter",
+    2,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06646.pdf": "2026-12-13"
+  }
+ },
  "16c08d1a5009c295d475735989a2f4c82214c66415ec54c0b43cd716741ba656": {
   "lines": [
    "diaré",
@@ -6786,6 +6910,37 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/13-9823.pdf": "2026-12-26"
   }
  },
+ "1726d5fe04981893c0e8fc20041fe79cd16950bab58eb37abcf79c1817c91363": {
+  "lookupOnly": true,
+  "note": "Zolpidem Forza 5 og 10 mg tablett, filmdrasjert. Punkt 4.8 omtaler doseavhengighet ved bruk av zolpidem, særlig for reaksjoner i sentralnervesystemet.",
+  "rows": [
+   [
+    "angioødem",
+    9,
+    "Ikke kjent",
+    "Forstyrrelser i immunsystemet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/13-9556.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/13-9557.pdf": "2026-12-29"
+  }
+ },
+ "1738afc8ebf1ae8eecd6f3d571e67ce8d80c7bfa4695cd79f073d809ecdbe20a": {
+  "lookupOnly": true,
+  "note": "Ipstyl Autogel 60 mg / 90 mg / 120 mg / injeksjonsvæske, oppløsning i ferdigfylt sprøyte. Rapporter fra pasienter med akromegali og GEP-NET behandlet med lanreotid i kliniske studier. Frekvensen er oppgitt samlet.",
+  "rows": [
+   [
+    "gallestein",
+    5,
+    "Svært vanlige",
+    "sykdommer i lever og galleveier"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/2001-00058.pdf": "2026-12-13"
+  }
+ },
  "173c2de464193bab6e299b681a85b4d0eaba714b1cbe2098d4db6054eb4e65fc": {
   "lookupOnly": true,
   "note": "Frekvensgrunnlaget for disse to umerkede radene er ATAC-studien med 9 366 postmenopausale kvinner som fikk tilleggsbehandling i fem år ved operabel brystkreft.",
@@ -6805,6 +6960,27 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/11-8798.pdf": "2026-12-13"
+  }
+ },
+ "1773e71a7c2f80b558ba9ba6e8f022680d67be2edc560577020bbe9eb4b42c32": {
+  "lookupOnly": true,
+  "note": "Yellox 0,9 mg/ml øyedråper, oppløsning. I kliniske data opplevde 3,4 % én eller flere bivirkninger samlet. Frekvensen for det enkelte uttrykket står i tabell 4.",
+  "rows": [
+   [
+    "epistaksis",
+    5,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "hoste",
+    5,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/yellox-epar-product-information_no.pdf": "2026-12-23"
   }
  },
  "17a0f40ad8ce82c962130b1470b3b26ecd2b3992c7f8f5125e0a9e8bb646e1cd": {
@@ -10129,6 +10305,27 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07527.pdf": "2026-12-26"
   }
  },
+ "1e9a48ea0b154b8a0faa0bdadff0170d1c224c9b6c8bddfcadd5d87321671560": {
+  "lookupOnly": true,
+  "note": "Filspari 200 og 400 mg filmdrasjerte tabletter. Aktivt kontrollerte fase 2- og 3-studier med 446 pasienter med kronisk nyresykdom, inkludert IgAN og FSGS, som fikk sparsentan.",
+  "rows": [
+   [
+    "hodepine",
+    9,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "fatigue",
+    9,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/filspari-epar-product-information_no.pdf": "2026-12-20"
+  }
+ },
  "1e9e5ed24a37a9b6076dee658ed14ee49425fd2c70f60ad4457ebd0bf7017908": {
   "lookupOnly": true,
   "note": "Linezolid Krka 600 mg. Grunnlaget er kliniske studier med mer enn 6 000 voksne behandlet med anbefalt dose i inntil 28 dager. Tilleggsrapporter etter markedsføring står i egen kategori.",
@@ -12676,6 +12873,22 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/12-9080.pdf": "2026-12-13"
   }
  },
+ "247891f9eb6146b7c9c657efc446bb18f2a6cbac99864448dce3e1eba27d0369": {
+  "lookupOnly": true,
+  "note": "Detrusitol SR 2 og 4 mg depotkapsel, harde. Tabellen bygger på kliniske studier med Detrusitol SR og erfaring etter markedsføring.",
+  "rows": [
+   [
+    "nervøsitet",
+    3,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/2001-03746.pdf": "2026-12-23",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/2001-03747.pdf": "2026-12-20"
+  }
+ },
  "248742ee30a9212c34273733043c8f93a2013187c3b3b354748851d83fe1fe74": {
   "lines": [
    "diaré",
@@ -13806,6 +14019,30 @@
    "https://www.ema.europa.eu/no/documents/product-information/junod-epar-product-information_no.pdf": "2026-12-28"
   }
  },
+ "27e95c2c58a6a187b1e512603b3792fc519c0ac01316c045dc9def28a8416a2c": {
+  "lookupOnly": true,
+  "note": "Tostran 20 mg/g transdermal gel. Tabellen gjelder rapporterte bivirkninger med mulig sammenheng med bruk av Tostran.",
+  "phrases": [
+   "perifert ødem"
+  ],
+  "rows": [
+   [
+    "hypertensjon",
+    6,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "perifert ødem",
+    6,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/05-3864.pdf": "2026-12-20"
+  }
+ },
  "27f91711aecba1d490216247cfff9e113025703ce79d0d2bb4c27dbcd0a20712": {
   "lines": [
    "svimmelhet",
@@ -14864,6 +15101,27 @@
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-04327.pdf": "2026-12-23",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-04328.pdf": "2026-12-13"
+  }
+ },
+ "2ad9345dbd50627d1c7213aa57720dd82406dbe471fba4a847fdbda148916abb": {
+  "lookupOnly": true,
+  "note": "Dalacin 15 mg/ml granulat til mikstur, oppløsning. Tabellen omfatter kliniske studier og spontanrapporter etter markedsføring.",
+  "rows": [
+   [
+    "oppkast",
+    4,
+    "Mindre vanlige",
+    "Mage-tarmkanalen"
+   ],
+   [
+    "smaksforstyrrelser",
+    4,
+    "Ikke kjent",
+    "Nervesystemet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-05970.pdf": "2026-12-26"
   }
  },
  "2b2f30b4815132f2cdefa9be76b17933df307229cb03727abb00f69953a94068": {
@@ -16274,6 +16532,21 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/23-15721.pdf": "2026-12-13"
   }
  },
+ "2f3e8f77b8a94ce9841587570abcedcc2d0e458e11ef9a7e8e415e03dea88e5e": {
+  "lookupOnly": true,
+  "note": "Naproxen Norfri 250 mg tabletter. Bivirkninger og symptomer observert under behandling med naproksen med varierende grad og hyppighet.",
+  "rows": [
+   [
+    "ekkymose",
+    8,
+    "Vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/17-11499.pdf": "2026-12-13"
+  }
+ },
  "2f559718f7fb991a7a632a4b62127e1a9803190041f26483b25b0694aa897d40": {
   "lookupOnly": true,
   "note": "Diflucan 50, 100, 150 og 200 mg kapsel, hard. Bivirkningstabell for Diflucan. Se også egen omtale av barn.",
@@ -17352,6 +17625,27 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/17-11519.pdf": "2026-12-13"
+  }
+ },
+ "30a13fdbb6017aabb9599623105a97f674af00145f051aee2727621b14053203": {
+  "lookupOnly": true,
+  "note": "Fenemal 50 mg tabletter. Frekvensen er oppgitt i tabellen etter organklasse i punkt 4.8.",
+  "rows": [
+   [
+    "makrocytose",
+    5,
+    "Vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "porfyri",
+    5,
+    "Svært sjeldne",
+    "Endokrine sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06349.pdf": "2026-12-18"
   }
  },
  "30cbcd323b44ea49d51a466ec44f02d4ddbcf9886ce383827865db3c49945b80": {
@@ -20661,6 +20955,39 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/24-16648.pdf": "2026-12-13"
   }
  },
+ "3906147936dc42ecf5101cd9fa07747dca57f9defb9d8b36118aae0d9f077406": {
+  "lookupOnly": true,
+  "note": "Tamsulosin Viatris 0,4 mg harde kapsler med modifisert frisetting. Frekvensen gjelder uttrykket i tabellen i punkt 4.8.",
+  "rows": [
+   [
+    "rhinitt",
+    3,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "obstipasjon",
+    3,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "diaré",
+    3,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "synkope",
+    3,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/05-3477.pdf": "2026-12-21"
+  }
+ },
  "395ff98683f5af5bf26791eeafbe9774a7903e05676f5a10525d0f4325c39fa0": {
   "lines": [
    "cyanose",
@@ -21706,6 +22033,45 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/11-8392.pdf": "2026-12-18"
   }
  },
+ "3b6ebcf525defc866ffe67299abf77efdcf63b21322ace2b66e928669c5c344e": {
+  "lookupOnly": true,
+  "note": "Morfin 10 mg/ml injeksjonsvæske, oppløsning. Se også omtalen av opiatrelaterte bivirkninger og doseavhengig respirasjonsdepresjon i punkt 4.8.",
+  "rows": [
+   [
+    "svimmelhet",
+    5,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "bradykardi",
+    5,
+    "Ikke kjent",
+    "Hjertesykdommer"
+   ],
+   [
+    "palpitasjoner",
+    5,
+    "Ikke kjent",
+    "Hjertesykdommer"
+   ],
+   [
+    "munntørrhet",
+    6,
+    "Ikke kjent",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "pankreatitt",
+    6,
+    "Ikke kjent",
+    "Gastrointestinale sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06314.pdf": "2026-12-13"
+  }
+ },
  "3b90bfbf732c10187d5966108a0752621dd39193a6ac166deebe00198bf655bb": {
   "lookupOnly": true,
   "note": "Tabell 1 gjelder kliniske studier eller overvåkning etter markedsføring av Vabysmo.",
@@ -22372,6 +22738,24 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/08-6073.pdf": "2026-12-13",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/08-6074.pdf": "2026-12-13",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/08-6075.pdf": "2026-12-13"
+  }
+ },
+ "3da38045684178be10ec07af82784fbaebcfbc1875a27c40c92dd807261e89d1": {
+  "lookupOnly": true,
+  "note": "Fludarabin Ebewe 25 mg/ml konsentrat til injeksjons-/infusjonsvæske, oppløsning. Hyppighetene bygger på kliniske studier uavhengig av årsakssammenheng med fludarabin. Sjeldne bivirkninger er hovedsakelig identifisert etter markedsføring.",
+  "phrases": [
+   "perifer nevropati"
+  ],
+  "rows": [
+   [
+    "perifer nevropati",
+    7,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/06-4594.pdf": "2026-12-27"
   }
  },
  "3dad710a95de87bf425ad597ba90800ae7e67a4334b1b4375672409d52c68e79": {
@@ -26589,6 +26973,30 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/03-1818.pdf": "2026-12-13"
   }
  },
+ "439e5050dc92446c6482c110f70c5fc0562ee89e8d4e7e3643d17a511b5aeb59": {
+  "lookupOnly": true,
+  "note": "Rosuvastatin Xiromed 5, 10, 20 og 40 mg filmdrasjerte tabletter. Tabellen viser bivirkningsprofilen for rosuvastatin basert på kliniske studier og erfaring etter markedsføring.",
+  "rows": [
+   [
+    "trombocytopeni",
+    11,
+    "Sjeldne",
+    "Blod og lymfesystem"
+   ],
+   [
+    "depresjon",
+    11,
+    "Ikke kjent",
+    "Psykiske tilstander"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/17-11539.pdf": "2026-12-25",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/17-11540.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/17-11541.pdf": "2026-12-21",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/17-11542.pdf": "2026-12-13"
+  }
+ },
  "43de1a585266ccd286db5e9dd06a5cd03cd1ea89d7dc3e2731a2598a2ab3c28a": {
   "lookupOnly": true,
   "note": "Palexia 50 mg tablett, filmdrasjert. Tabellen omfatter kliniske studier med Palexia og rapporter etter markedsføring.",
@@ -30239,6 +30647,33 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07476.pdf": "2026-12-13"
   }
  },
+ "4e33cd6c076f3177bb1c218fde9faf5ac6e7309b8409a09ccde4fbc79c153cb9": {
+  "lookupOnly": true,
+  "note": "Omnic 0,4 mg depottabletter. Frekvensen gjelder uttrykket i tabellen i punkt 4.8.",
+  "rows": [
+   [
+    "hodepine",
+    3,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "asteni",
+    3,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "synkope",
+    3,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/04-2722.pdf": "2026-12-13"
+  }
+ },
  "4eb2a974cb9d5b8c5ab048984bc19341e5e1d90c0f156bf5a052c54e16b24142": {
   "lookupOnly": true,
   "note": "NuvaRing 0,120 mg/0,015 mg per 24 timer vaginalinnlegg. Rapporter fra kliniske studier, observasjonsstudier og bruk etter markedsføring.",
@@ -31942,6 +32377,21 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1998-03075.pdf": "2026-12-13"
   }
  },
+ "53af5bfdd590c39cbed0cfffa9f65ee7a4cc6bf3ac938d692624f5a24dcb418c": {
+  "lookupOnly": true,
+  "note": "Ipstyl Autogel 60 mg / 90 mg / 120 mg / injeksjonsvæske, oppløsning i ferdigfylt sprøyte. Rapporter fra pasienter med akromegali og GEP-NET behandlet med lanreotid i kliniske studier. Frekvensen er oppgitt samlet.",
+  "rows": [
+   [
+    "gallestein",
+    5,
+    "Svært vanlige",
+    "sykdommer i lever og galleveier"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/2000-09692.pdf": "2026-12-23"
+  }
+ },
  "53d43fb7c3b7fec0a34fd17806cde78fcf9d613f23518698cdf0395e7df2f1c4": {
   "lookupOnly": true,
   "note": "Anagrelide Viatris 0,5 mg og 1 mg harde kapsler. Felles tabell fra kliniske studier, sikkerhetsstudier etter markedsføring og spontanrapportering. Begrensede data tillater ikke sammenligning mellom voksne og barn.",
@@ -32755,6 +33205,39 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/07-4837.pdf": "2026-12-13"
+  }
+ },
+ "55a128e53feacc58118dc2bfa648fc0e3e05cce62b242704a52d1653ca0e5186": {
+  "lookupOnly": true,
+  "note": "Mesalazin Orion 500 mg stikkpiller. Preparatomtalen bruker MedDRA for frekvensinndelingen.",
+  "rows": [
+   [
+    "hodepine",
+    4,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "svimmelhet",
+    4,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "alopesi",
+    4,
+    "Svært sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "nyresteinsykdom",
+    4,
+    "Ikke kjent",
+    "Sykdommer i nyre og urinveier"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/18-12603.pdf": "2026-12-22"
   }
  },
  "560835fb589f546128ba898513f6a692269dc6015136a9838067143075c135c1": {
@@ -36683,6 +37166,21 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/03-2143.pdf": "2026-12-13"
   }
  },
+ "5eb1f961ddc7f03bd758956778180bd383950bc2e8307bfb01a2c37f1aaf76e3": {
+  "lookupOnly": true,
+  "note": "Ipstyl Autogel 60 mg / 90 mg / 120 mg / injeksjonsvæske, oppløsning i ferdigfylt sprøyte. Rapporter fra pasienter med akromegali og GEP-NET behandlet med lanreotid i kliniske studier. Frekvensen er oppgitt samlet.",
+  "rows": [
+   [
+    "gallestein",
+    5,
+    "Svært vanlige",
+    "sykdommer i lever og galleveier"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/2001-00059.pdf": "2026-12-13"
+  }
+ },
  "5ebd9bfa448efa172f544dbfac990d33fd17738a8487e03237fc1d245db00c56": {
   "lookup": {
    "lookupOnly": true,
@@ -38206,6 +38704,24 @@
    "https://www.ema.europa.eu/no/documents/product-information/parsabiv-epar-product-information_no.pdf": "2026-12-17"
   }
  },
+ "631c35c3c0a6d8cb5199a471948a767c84d46808465930737e9db238e6cce5a1": {
+  "lookupOnly": true,
+  "note": "Locoid 0,1% liniment, oppløsning. Tabellen er ordnet etter organklasse i MedDRA.",
+  "phrases": [
+   "perioral dermatitt"
+  ],
+  "rows": [
+   [
+    "perioral dermatitt",
+    3,
+    "Svært sjeldne",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06157.pdf": "2026-12-23"
+  }
+ },
  "635a802ff71175b1ac55b652fa516e9d462b817f051c7ed4b7f450e41582845c": {
   "lookup": {
    "lookupOnly": true,
@@ -39081,6 +39597,27 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/11-8273.pdf": "2026-12-13"
+  }
+ },
+ "64c312d5dfbeea2f5959478b6016bf81b27b78d8c433fa2cd1b7362625a62494": {
+  "lookupOnly": true,
+  "note": "Elfabrio 2 mg/ml konsentrat til infusjonsvæske, oppløsning. Tabell 3 omfatter 141 pasienter med Fabrys sykdom fra åtte studier. De fikk minst én infusjon og ble behandlet i opptil sju år med 1 mg/kg annenhver uke eller 2 mg/kg hver fjerde uke.",
+  "rows": [
+   [
+    "insomni",
+    7,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "hypohidrose",
+    8,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/elfabrio-epar-product-information_no.pdf": "2026-12-26"
   }
  },
  "651c887674b5bbdba748c789c1b2a2e7cd9f38e83bef2f4a6e9035a405e96973": {
@@ -40407,6 +40944,27 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-14776.pdf": "2026-12-13"
   }
  },
+ "689a943c29c0042da722bfc3f5bcb8dd197a150b8d8ceb5eda413307544f4a90": {
+  "lookupOnly": true,
+  "note": "Nycoplus Ferro-Retard 100 mg depottabletter. Frekvensen gjelder uttrykket i tabellen i punkt 4.8.",
+  "rows": [
+   [
+    "oppkast",
+    3,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "forstoppelse",
+    3,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06055.pdf": "2026-12-13"
+  }
+ },
  "6922f6f05b5aad4c43111fab9eccc82ff832adc92c171a8de1badeb7206e25ce": {
   "lookup": {
    "lookupOnly": true,
@@ -41611,6 +42169,33 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/05-3430.pdf": "2026-12-13"
+  }
+ },
+ "6d03fc8b57b0c883887f879cb0a0327764da33e81fd8c49e85d32549114afdd3": {
+  "lookupOnly": true,
+  "note": "Linezolid Fresenius Kabi 2 mg/ml infusjonsvæske, oppløsning. Studier med over 6 000 voksne som fikk anbefalte linezoliddoser i opptil 28 dager. Tabellen omfatter også rapporter etter markedsføring.",
+  "rows": [
+   [
+    "soppinfeksjoner",
+    8,
+    "Vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "insomni",
+    8,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "anafylaksi",
+    8,
+    "Sjeldne",
+    "Forstyrrelser i immunsystemet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/13-9804.pdf": "2026-12-13"
   }
  },
  "6d1735e9c67db6f7057f2c9986aaa705afbaec1389e813518072e7983aa5ba1b": {
@@ -44357,6 +44942,27 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/23-15937.pdf": "2026-12-13"
+  }
+ },
+ "73cafdabf388c9e87ea86a8e6a398c4538e84e2490400d83e999ac3172f2f7d2": {
+  "lookupOnly": true,
+  "note": "Valproat Life Medical 100 mg/ml injeksjons-/infusjonsvæske, oppløsning. Frekvensen er hentet fra tabellen for natriumvalproat. Punkt 4.8 omtaler barn særskilt.",
+  "rows": [
+   [
+    "pancytopeni",
+    11,
+    "Mindre vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "leukopeni",
+    11,
+    "Mindre vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/16-11494.pdf": "2026-12-22"
   }
  },
  "73d523f9a9dc1d4d03eb0452a3c8bb96c9c857c4030af522d876cf27fb0d0e44": {
@@ -47800,6 +48406,21 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/23-15244.pdf": "2026-12-13"
   }
  },
+ "7bc043e9b9c5469644c6bf464713e5707d549b44b0d4aa7fe47253ec101e52c3": {
+  "lookupOnly": true,
+  "note": "Praluent 75 mg injeksjonsvæske, oppløsning i ferdigfylt penn. / Praluent 150 mg injeksjonsvæske, oppløsning i ferdigfylt penn. / Praluent 75 mg injeksjonsvæske, oppløsning i ferdigfylt sprøyte. / Praluent 150 mg injeksjonsvæske, oppløsning i ferdigfylt sprøyte. / Praluent 300 mg injeksjonsvæske, oppløsning i ferdigfylt penn. Tabell 1 omfatter kontrollerte studier og rapporter etter markedsføring. For bivirkninger identifisert i kliniske studier er frekvensen beregnet fra samlede fase 3-studier.",
+  "rows": [
+   [
+    "angioødem",
+    7,
+    "Ikke kjent",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/praluent-epar-product-information_no.pdf": "2026-12-17"
+  }
+ },
  "7be60dfd00ba1f93fa52b4b8abb817f8bd2b0f770aa75670b09380f87b267c13": {
   "lines": [
    "overfølsomhetsreaksjoner",
@@ -50491,6 +51112,39 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/07-4965.pdf": "2026-12-13"
   }
  },
+ "80d6d55deafe6b65912ebb4a334221eaf588f6f5efd98b1ceae5a706d2f92ba2": {
+  "lookupOnly": true,
+  "note": "Mesalazin Orion 1 g stikkpiller. Preparatomtalen bruker MedDRA for frekvensinndelingen.",
+  "rows": [
+   [
+    "hodepine",
+    4,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "svimmelhet",
+    4,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "alopesi",
+    4,
+    "Svært sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "nyresteinsykdom",
+    4,
+    "Ikke kjent",
+    "Sykdommer i nyre og urinveier"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/18-12604.pdf": "2026-12-27"
+  }
+ },
  "8103dbe23709026718ffdc8356ef613614db289562e1e5066b0f9d2a502f5c84": {
   "lookup": {
    "lookupOnly": true,
@@ -51530,6 +52184,61 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/16-11054.pdf": "2026-12-21"
   }
  },
+ "8334ef9f8203b327be1819e8c6b8fd0817ef0f5e4313e461054c9f68d652fa47": {
+  "lookupOnly": true,
+  "note": "Asacol 1 g stikkpiller. Tabellen gjelder mesalazin. Studiene av stikkpiller på 1 g med 248 deltakere omtales samlet i punkt 4.8.",
+  "phrases": [
+   "perifer nevropati",
+   "akutt pankreatitt"
+  ],
+  "rows": [
+   [
+    "svimmelhet",
+    3,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "myokarditt",
+    3,
+    "Sjeldne",
+    "Hjertesykdommer"
+   ],
+   [
+    "perikarditt",
+    3,
+    "Sjeldne",
+    "Hjertesykdommer"
+   ],
+   [
+    "flatulens",
+    3,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "perifer nevropati",
+    3,
+    "Svært sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "akutt pankreatitt",
+    3,
+    "Svært sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "alopesi",
+    3,
+    "Svært sjeldne",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13255.pdf": "2026-12-13"
+  }
+ },
  "833c3eae1cc12a69173eb5518e760d57f94370db179b55bbd9169841f7be1c42": {
   "lines": [
    "bradykardi",
@@ -51711,6 +52420,40 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/07-5461.pdf": "2026-12-13"
+  }
+ },
+ "83f2727fda0ac30e7bac31f3ccfb363b51077c5a90ab6bd24d019047a9e9e11d": {
+  "lookupOnly": true,
+  "note": "Bunalict 2 mg/0,5 mg sublingvaltablett / Bunalict 8 mg/2 mg sublingvaltablett. Tabell 1 omfatter kliniske hovedstudier og rapporter etter markedsføring. 342 av 472 pasienter (72,5 %) meldte om bivirkninger samlet i studiene.",
+  "rows": [
+   [
+    "influensa",
+    9,
+    "Vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "faryngitt",
+    9,
+    "Vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "rhinitt",
+    9,
+    "Vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "urinveisinfeksjon",
+    9,
+    "Mindre vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/16-11388.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/16-11389.pdf": "2026-12-13"
   }
  },
  "840c27747751389be3cf9426c4bdb9808b8e5fba3a8145ad1735b0da1d1bf374": {
@@ -52874,6 +53617,37 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/19-13086.pdf": "2026-12-13"
   }
  },
+ "87aaf23bca4fb5fe35a2697641a034e0c9aecd45941931d6b392a5c4f56b72ee": {
+  "lookupOnly": true,
+  "note": "Sertralin Zentiva 50 og 100 mg filmdrasjerte tabletter. Tabell 1 omfatter en samleanalyse av placebokontrollerte studier ved depresjon, OCD, panikksyndrom, PTSD og sosial angstlidelse og erfaring etter markedsføring.",
+  "phrases": [
+   "otitis media"
+  ],
+  "rows": [
+   [
+    "faryngitt",
+    10,
+    "Vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "gastroenteritt",
+    10,
+    "Mindre vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "otitis media",
+    10,
+    "Mindre vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-15157.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-15158.pdf": "2026-12-27"
+  }
+ },
  "87e197ef056358d0bad84b80cf58c18c68e0846bbe3ab5f01e55d2519c30dde4": {
   "lookupOnly": true,
   "note": "Seroquel. Tabell 1 om kvetiapinbehandling. Barn og ungdom omtales separat.",
@@ -53985,6 +54759,27 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/15-10633.pdf": "2026-12-13"
   }
  },
+ "8aa5c3e9389dd2ec6c22c86218d2298241d922ed6f93149dce4b2694e01e7c06": {
+  "lookupOnly": true,
+  "note": "Teriflunomide Newbury 14 mg filmdrasjerte tabletter. Placebokontrollerte studier hos voksne med relapserende MS. Tabellen omfatter 7 mg eller 14 mg teriflunomid samlet.",
+  "rows": [
+   [
+    "angst",
+    9,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "hjertebank",
+    9,
+    "Vanlige",
+    "Hjertesykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-14263.pdf": "2026-12-13"
+  }
+ },
  "8abfb787b29fbf9a4e1db6a22042f2641a44ae9d30146be90369fc5d41c90896": {
   "lookupOnly": true,
   "note": "Tabell 1 samler behandling med vildagliptin og metformin alene, i fast kombinasjon eller med andre diabetesmidler. Studier og erfaring etter markedsføring. Ingen separat kategori for hvert regime.",
@@ -54118,6 +54913,27 @@
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/19-13155.pdf": "2026-12-20",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/19-13156.pdf": "2026-12-13"
+  }
+ },
+ "8aeeba9cad35fc6935fcab0dfa0b48f6413fa2bcaac7ec25ffc7d0bdcca2ac1c": {
+  "lookupOnly": true,
+  "note": "Bexarotene Amdipharm 75 mg myke kapsler. Kliniske studier med 109 pasienter med CTCL som fikk anbefalt startdose på 300 mg/m² per dag.",
+  "rows": [
+   [
+    "tyreoidlidelser",
+    7,
+    "Vanlige",
+    "Endokrine sykdommer"
+   ],
+   [
+    "hypertyreoidisme",
+    7,
+    "Mindre vanlige",
+    "Endokrine sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/24-16298.pdf": "2026-12-13"
   }
  },
  "8ba483fef872b2356a58d4764f897c004230560b50dad300f1e29f202960cfd7": {
@@ -56048,6 +56864,42 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06738.pdf": "2026-12-21"
   }
  },
+ "9179b3276a720ab66bf845958697d9f1dc656480283bd5564d5849ebe7b7f1a2": {
+  "lookupOnly": true,
+  "note": "Zoloft 25 mg filmdrasjerte tabletter. / Zoloft 50 mg filmdrasjerte tabletter. / Zoloft 100 mg filmdrasjerte tabletter. Tabell 1 omfatter en samleanalyse av placebokontrollerte studier ved depresjon, OCD, panikksyndrom, PTSD og sosial angstlidelse og erfaring etter markedsføring.",
+  "phrases": [
+   "otitis media"
+  ],
+  "rows": [
+   [
+    "faryngitt",
+    11,
+    "Vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "rhinitt",
+    11,
+    "Vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "gastroenteritt",
+    11,
+    "Mindre vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "otitis media",
+    11,
+    "Mindre vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/2000-07908.pdf": "2026-12-13"
+  }
+ },
  "91e9758de5e9e167f70b86aa400f9ccdd396050e9fa59641ad48011f7c0c8e17": {
   "lookup": {
    "lookupOnly": true,
@@ -57579,6 +58431,21 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07200.pdf": "2026-12-25"
   }
  },
+ "96c012a1ad8e0ec565000c34241de1155af3ae7cfbb753bf887528ce8781f61d": {
+  "lookupOnly": true,
+  "note": "Duphalac 667 mg/ml mikstur, oppløsning med fruktsmak. Placebokontrollerte kliniske studier hos pasienter som fikk laktulose.",
+  "rows": [
+   [
+    "kvalme",
+    4,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/08-6099.pdf": "2026-12-13"
+  }
+ },
  "96cab84aa9c3146c5cebf8e579a92fdbc16eab675a9844d405420055e5ea30c8": {
   "lookupOnly": true,
   "note": "Tabell 3 samler data fra sju studier med Breyanzi. Hendelser av enhver årsak inngår og kan ha andre forklaringer.",
@@ -57915,6 +58782,48 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/14-10125.pdf": "2026-12-23"
   }
  },
+ "9798162b811201cbb6313bb536d2af55ddcab4511e5f9483823545a8c5078e9f": {
+  "lookupOnly": true,
+  "note": "Mirtazapin Orion 15, 30 og 45 mg smeltetabletter. Tabell 1 bygger på 20 randomiserte studier med opptil 12 ukers planlagt behandling, også ved andre indikasjoner enn depresjon. 1 501 fikk mirtazapin og 850 placebo. Se også grunnlaget for spontanrapporter i punkt 4.8.",
+  "rows": [
+   [
+    "aggresjon",
+    7,
+    "Sjeldne",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "myoklonus",
+    7,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/06-4175.pdf": "2026-12-28",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/06-4176.pdf": "2026-12-24",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/06-4177.pdf": "2026-12-20"
+  }
+ },
+ "97a4cd0bef52e82e24341238165b57521d5f1c06f199c69a3c1ef2c44815a3eb": {
+  "lookupOnly": true,
+  "note": "Octanine 500 IE pulver og væske til injeksjonsvæske, oppløsning / Octanine 1000 IE pulver og væske til injeksjonsvæske, oppløsning. Tabellen følger organklassene i MedDRA. Se egen omtale av barn i punkt 4.8.",
+  "phrases": [
+   "anafylaktisk sjokk"
+  ],
+  "rows": [
+   [
+    "anafylaktisk sjokk",
+    6,
+    "Svært sjeldne",
+    "Forstyrrelser i immunsystemet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/09-7264.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/09-7265.pdf": "2026-12-13"
+  }
+ },
  "97c882660213ed18e6f6afa4c889955543f0f99f55ea34a7feba42a8465bdc09": {
   "lookupOnly": true,
   "note": "Tabell 2 gjelder kliniske studier og erfaring etter markedsføring av palopegteriparatid.",
@@ -58197,6 +59106,22 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-14579.pdf": "2026-12-13"
+  }
+ },
+ "98767ef81111d96ec7a052dfe4d9469d7396d506521c8343156b49fc614c6b1d": {
+  "lookupOnly": true,
+  "note": "Lidokain Aguettant 10 mg/ml injeksjonsvæske, oppløsning i ferdigfylt sprøyte / Lidokain Aguettant 20 mg/ml injeksjonsvæske, oppløsning i ferdigfylt sprøyte. Ved lokalbedøvelse med lidokain avhenger frekvens og alvorlighetsgrad av dose, administrasjonsmåte og individuell følsomhet.",
+  "rows": [
+   [
+    "dobbeltsyn",
+    8,
+    "Sjeldne",
+    "Øyesykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/17-11633.pdf": "2026-12-18",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/17-11634.pdf": "2026-12-18"
   }
  },
  "98e3364e2a3de6f4df0483d890f567a81acac3708f9adbfbb3433887d737aa07": {
@@ -61778,6 +62703,33 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-08265.pdf": "2026-12-26"
+  }
+ },
+ "a0d784d20b05a7134640b2a993379f5b2e775121f2ca65d961d2fdd304e6a745": {
+  "lookupOnly": true,
+  "note": "Venlazid 75, 150 og 225 mg depottabletter. Bivirkningene er ordnet etter organklasse, frekvenskategori og synkende alvorlighetsgrad.",
+  "rows": [
+   [
+    "insomnia",
+    11,
+    "Svært vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "hetetokter",
+    12,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "hypertoni",
+    13,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/16-11408.pdf": "2026-12-20"
   }
  },
  "a0ff0d3e9838ef9460959bbde48868282f1a471968dfa5e6917104b5d1ba0c81": {
@@ -66683,6 +67635,27 @@
    "https://www.ema.europa.eu/no/documents/product-information/jivi-epar-product-information_no.pdf": "2026-12-14"
   }
  },
+ "b278ea0eeefaea9e421a216cdf68ea36b3c23b3a87f3d517670ae40c6f97cda2": {
+  "lookupOnly": true,
+  "note": "Saxenda 6 mg/ml injeksjonsvæske, oppløsning i ferdigfylt penn. Tabell 4 gjelder voksne. Fem dobbeltblinde, placebokontrollerte studier omfattet 5 813 voksne med overvekt eller fedme og minst én vektrelatert tilleggssykdom.",
+  "rows": [
+   [
+    "hodepine",
+    9,
+    "Svært vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "forstoppelse",
+    9,
+    "Svært vanlige",
+    "Gastrointestinale sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/saxenda-epar-product-information_no.pdf": "2026-12-18"
+  }
+ },
  "b27decb3430ac2907dc097b900870d44ed3b352b78d1b849c3a0e93c812129a7": {
   "lookupOnly": true,
   "note": "Propofol ved anestesi og sedasjon. Pasientens tilstand, inngrep og behandling kan påvirke forekomsten.",
@@ -71470,6 +72443,21 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/12-8909.pdf": "2026-12-13"
   }
  },
+ "bd9652dbe973d8d362443e2e9f4a6e332f8ac4c7dea8ab459aa0628fb4b40c09": {
+  "lookupOnly": true,
+  "note": "Norlevo 1,5 mg tabletter. Frekvenser etter inntak av levonorgestrel 1,5 mg. Tabellen viser til fire studier med henholdsvis 544, 1 359, 1 117 og 840 deltakere.",
+  "rows": [
+   [
+    "magesmerter",
+    4,
+    "Svært vanlige",
+    "Gastrointestinale sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/05-3426.pdf": "2026-12-13"
+  }
+ },
  "be102d71eb54b02b75e6660294f13f41841abc2301677b104fa30dd4cc1c712f": {
   "lookupOnly": true,
   "note": "Tabell 1 gjelder fase 3-studier hos voksne fra 18 år og erfaring etter markedsføring.",
@@ -75530,6 +76518,21 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/19-12696.pdf": "2026-12-13"
   }
  },
+ "ca6acfbe809f104001954a5c447b26737eba2293c1905bbb4423eceda081d302": {
+  "lookupOnly": true,
+  "note": "STAYVEER 62,5 og 125 mg tabletter, filmdrasjerte. 20 studier ved flere indikasjoner og rapporter etter markedsføring. 2 486 fikk bosentan (100–2 000 mg per døgn) og 1 838 placebo, i gjennomsnitt 45 uker. Studiene brukte minst 1 % hos dem som fikk bosentan og minst 0,5 % over placebo.",
+  "rows": [
+   [
+    "erytem",
+    11,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/stayveer-epar-product-information_no.pdf": "2026-12-22"
+  }
+ },
  "ca6bf043db08648066725435496a3db63eced72e296d1b4c39afe4415d69fd39": {
   "lookupOnly": true,
   "note": "Tabell 1 gjelder mulig eller sannsynlig sammenheng. Nyretransplanterte fikk 1440 mg daglig med ciklosporin i mikroemulsjon og kortikosteroider i 12 måneder. Tabellen inkluderer også erfaring etter markedsføring.",
@@ -77140,6 +78143,30 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07901.pdf": "2026-12-22"
+  }
+ },
+ "cd9c7784348ef9331a89ef47992d80f41f89e4a13fc9b3799526b09506fafcd7": {
+  "lookupOnly": true,
+  "note": "Benysine 20 mg/ml sirup med honning- og sitronsmak. Mulig sammenheng med guaifenesin. Kilden oppgir «ikke kjent» på grunn av begrensede kliniske studiedata.",
+  "phrases": [
+   "øvre abdominalsmerter"
+  ],
+  "rows": [
+   [
+    "øvre abdominalsmerter",
+    3,
+    "Ikke kjent",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "diaré",
+    3,
+    "Ikke kjent",
+    "Gastrointestinale sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/23-15753.pdf": "2026-12-21"
   }
  },
  "ce955545752cfa5c31f13745ae69b31798b2927e6744a1fb8fb6f73ac9b54f7c": {
@@ -83208,6 +84235,33 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/07-5009.pdf": "2026-12-23"
   }
  },
+ "dae0353a17ee0200b5ab96c464f4250fa929587a7a45eb5a1c26ecb444791ec9": {
+  "lookupOnly": true,
+  "note": "Elrexfio 40 mg/ml injeksjonsvæske, oppløsning. Tabell 6 gjelder 183 pasienter med myelomatose som fikk anbefalt dosering. 64 hadde tidligere fått BCMA-rettet behandling med ADC eller CAR-T. Median behandlingstid var 4,1 måneder (0,03–35,9).",
+  "rows": [
+   [
+    "leukopeni",
+    12,
+    "Svært vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "hypofosfatemi",
+    12,
+    "Vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "hodepine",
+    12,
+    "Svært vanlige",
+    "Nevrologiske sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/elrexfio-epar-product-information_no.pdf": "2026-12-26"
+  }
+ },
  "daf1073b4dddd933e46338e36bd839d5e68425bd7c44bc55df0264fce64e89d6": {
   "lookup": {
    "lookupOnly": true,
@@ -85254,6 +86308,33 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/04-2979.pdf": "2026-12-13"
+  }
+ },
+ "df7fd8e61f01f6dc91bcba082822edae57f0e3b6bab2a2aa34d0b34571f2347c": {
+  "lookupOnly": true,
+  "note": "Levonic 5 mg/ml infusjonsvæske, oppløsning. Grunnlaget omfatter over 8 300 pasienter og erfaring etter markedsføring.",
+  "rows": [
+   [
+    "leukopeni",
+    8,
+    "Mindre vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "trombocytopeni",
+    8,
+    "Sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "neutropeni",
+    8,
+    "Sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/23-15958.pdf": "2026-12-18"
   }
  },
  "dfa8328b9259b999e691ded92ca4365e9174e4f404c057d74341037b22de3aaf": {
@@ -87794,6 +88875,87 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/15-10914.pdf": "2026-12-23"
+  }
+ },
+ "e550b762ebaef7008a9273d3651bde7350f936cf127e0025ef2dd55f2ea05e06": {
+  "lookupOnly": true,
+  "note": "Adenosin Life Medical 5 mg/ml injeksjons-/infusjonsvæske, oppløsning. Gjelder kun intravenøs injeksjon. Bivirkningene forsvinner vanligvis innen 30 sekunder. Intravenøs infusjon har egen omtale.",
+  "phrases": [
+   "metallisk smak"
+  ],
+  "rows": [
+   [
+    "hodepine",
+    4,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "reflekstakykardi",
+    4,
+    "Vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "parestesi",
+    4,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "svetting",
+    4,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "metallisk smak",
+    4,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "tåkesyn",
+    4,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/09-6909.pdf": "2026-12-26"
+  }
+ },
+ "e5543247b8005c2c8fd22a0ab59932f01d96941600718a53a90c3fc3052e34fe": {
+  "lookupOnly": true,
+  "note": "Atropine Accord 0,1 mg/ml injeksjonsvæske, oppløsning i ferdigfylt sprøyte. Bivirkningene er doserelaterte og vanligvis reversible når behandlingen avsluttes.",
+  "rows": [
+   [
+    "anafylaksi",
+    5,
+    "Svært sjeldne",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "hodepine",
+    5,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "ataksi",
+    5,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "insomni",
+    5,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/19-12827.pdf": "2026-12-25"
   }
  },
  "e57a1e89f1531cce6add6b087c2d1f951604962bbc507506bf18a3ddbbb6ed32": {
@@ -91503,6 +92665,21 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/03-1909.pdf": "2026-12-22"
   }
  },
+ "f008982fc78f63904d7ba5e80d4df400a5b1249b99f95a1867e24267e3e5a9d0": {
+  "lookupOnly": true,
+  "note": "Maltofer 100 mg tyggetabletter. Tabell 1 omfatter kliniske studier og erfaring etter markedsføring. Punkt 4.8 viser til 24 publikasjoner eller studierapporter med 1 473 behandlede pasienter.",
+  "rows": [
+   [
+    "hodepine",
+    3,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/18-12151.pdf": "2026-12-18"
+  }
+ },
  "f094513092218b905f445aa635176ce8391c7c0a67b2850e8fd589fbbb085e5d": {
   "lookupOnly": true,
   "note": "Tabell 1 samler ezetimib alene mot placebo og ezetimib med statin mot statin alene. Omfatter høyere forekomst i studier og rapporter etter markedsføring. Ikke fordelt på behandlingsform.",
@@ -91720,6 +92897,45 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/07-5054.pdf": "2026-12-13"
+  }
+ },
+ "f182b87536f77322b4d1eddaddcdcd9d8d3bd3a347b208387d8391c07f962d67": {
+  "lookupOnly": true,
+  "note": "Octaplasma 45-70 mg/ml infusjonsvæske, oppløsning. Tabell 1 gjelder alvorlige reaksjoner. Grunnlaget omfatter studier med forløpere til Octaplasma og bruk etter markedsføring.",
+  "rows": [
+   [
+    "overfølsomhet",
+    4,
+    "Sjeldne",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "hypoestesi",
+    5,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hypoksi",
+    5,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "pyreksi",
+    5,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "magesmerter",
+    5,
+    "Svært sjeldne",
+    "Gastrointestinale sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/14-10475.pdf": "2026-12-13"
   }
  },
  "f1ba2b0475b60274a85849f5871545c8241bd60068fe948c8d6a2b791a0988ea": {
@@ -92428,6 +93644,35 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/23-15564.pdf": "2026-12-13"
   }
  },
+ "f3b1c04ae25cc15e3745b61a550c62294af623a77b62b8a6860c1debf5ffad30": {
+  "lookupOnly": true,
+  "note": "Giona Easyhaler 100 mikrogram/dose inhalasjonspulver / Giona Easyhaler 200 mikrogram/dose inhalasjonspulver / Giona Easyhaler 400 mikrogram/dose inhalasjonspulver. Tabellen gjelder mulige bivirkninger.",
+  "rows": [
+   [
+    "kløe",
+    7,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "erytem",
+    7,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "blåmerker",
+    7,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/03-2340.pdf": "2026-12-22",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/03-2341.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/03-2342.pdf": "2026-12-19"
+  }
+ },
  "f3c32152689430a4199e3400e8084aaf13d9cb8f390272be8a98ce4329726a2f": {
   "lookupOnly": true,
   "note": "Piroxicam Viatris 20 mg tabletter. Bivirkningstabell for piroksikam. Flere mage- og tarmreaksjoner er omtalt separat i teksten.",
@@ -92544,6 +93789,50 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1997-00983.pdf": "2026-12-21"
+  }
+ },
+ "f4735a2d3025e1ec10409b838bd6a3cf4d56025de66140080237de9a61350c5f": {
+  "lookupOnly": true,
+  "note": "Nocdurna 25 mikrogram lyofilisattabletter / Nocdurna 50 mikrogram lyofilisattabletter. Tabell 1 ved nokturi. Studiene omfattet menn som fikk 50 mikrogram (222) og kvinner som fikk 25 mikrogram (219). Tabellen gir ikke separate anslag for hver dose.",
+  "phrases": [
+   "abdominalt ubehag",
+   "perifert ødem"
+  ],
+  "rows": [
+   [
+    "diaré",
+    5,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "forstoppelse",
+    5,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "abdominalt ubehag",
+    5,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "fatigue",
+    5,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "perifert ødem",
+    5,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/15-10677.pdf": "2026-12-24",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/15-10678.pdf": "2026-12-13"
   }
  },
  "f4b5acc8c098df91927de55d4811c2cf585d36ff63bc4ba1e7154aa8b008ae16": {
@@ -95116,6 +96405,21 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07840.pdf": "2026-12-22"
+  }
+ },
+ "ff6a1ca1a6e99abec8d9720a2928a3210cf044cbaa6175ea2a7754c154f87531": {
+  "lookupOnly": true,
+  "note": "Neulasta 6 mg injeksjonsvæske, oppløsning. Kilden omfatter klinisk utprøving og spontanrapporter.",
+  "rows": [
+   [
+    "aortitt",
+    7,
+    "Sjeldne",
+    "Karsykdommer"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/neulasta-epar-product-information_no.pdf": "2026-12-29"
   }
  },
  "ffa353496acb253c7db57c914ef4de000ac28ef4a93d139c266d9395ea97a58d": {

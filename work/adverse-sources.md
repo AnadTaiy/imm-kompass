@@ -576,3 +576,10 @@ Ved endret fil, utgått kontroll, tvetydig side eller manglende grunnlag beholde
 
 - En linje krever en uttrykkelig kategori foran reaksjonen og et entydig organsystem på samme side. Ord, plassering og avsnittsgrenser kontrolleres uavhengig. Tall fra andre studier blir ikke brukt som grunnlag for en kategori.
 - For cetirizin er anslagene etter markedsføring skilt fra studiedata. Orlistat viser grensen mot placebo og hvilket behandlingsår tabellen gjelder.
+
+## Studiegrunnlag og administrasjonsmåte · 02.01.2027
+
+131 nye koblinger i 52 utgaver på 67 adresser. For adenosin gjelder de nye treffene intravenøs injeksjon. For Nocdurna er begge studiegruppene angitt, og for Elrexfio er utvalget i tabell 6 skilt fra hele den behandlede populasjonen. Alle nye koblinger vises kun i «Alle SPC-er». Kontrollene av dokument, sidetall og utgave gjelder fortsatt.
+
+- Ordlyd, organklasse og frekvens står på samme side. Tre tekstlesere og to sidegjengivelser kontrollerer plasseringen. Kildegrunnlaget følger preparat, formulering, styrke, dokumentutgave og adresse.
+- Frekvensen følger den trykte kategorien. Manglende felt, ufullstendige uttrykk og uavklarte fotnoter gir ingen ny kategori.
