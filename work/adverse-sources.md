@@ -541,3 +541,10 @@ Ved endret fil, utgått kontroll, tvetydig side eller manglende grunnlag beholde
 - Teksten i hver celle er sammenholdt med tre lesere og den synlige tabellen. Preparat, legemiddelform, styrke, MT-nummer, dato, side, kategori og organklasse er kontrollert separat for hver utgave.
 - For Alimemazin gir «lett svimmelhet» treff på side 5. En del av uttrykket gir ingen kategori fra denne cellen. I tabellene for anagrelid er fotnotemerket og ufullstendige uttrykk ved sideskift holdt utenfor.
 - «Ikke kjent» krever den trykte overskriften. Søket tildeler ingen kategori ut fra prosentandeler, treff på enkeltsider eller synonymtreff.
+
+## Frekvenser fra avgrensede tabeller · 02.01.2027
+
+649 nye koblinger i 21 utgaver på 44 adresser. Hver kilde viser hvilken formulering og hvilket datagrunnlag tabellen gjelder. Blant annet er Palexia og Palexia depot kontrollert hver for seg. Estimatene i tabellene for Haldol og Haldol Depot har ulike grunnlag. Alle nye koblinger vises kun i «Alle SPC-er». Kontrollene av dokument, sidetall og utgave gjelder fortsatt.
+
+- Hver utgave er kontrollert mot preparatnavn, styrke, form, MT-nummer, kontrollsum, dato og side. Ordlyden er sammenholdt i tre lesere. To gjengivelser av samme side er brukt til å kontrollere de synlige cellegrensene for organklasse, kategori og uttrykk.
+- Kun entydige uttrykk på samme side som begge overskriftene er tatt med i denne utvidelsen. Fotnotemerker, bruddstykker og tvetydige forbindelser er holdt utenfor. Rapporterte tall brukes aldri til å tildele en kategori.
