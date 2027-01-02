@@ -3484,6 +3484,51 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-15112.pdf": "2026-12-13"
   }
  },
+ "0ba8889c13b378477ae22087921c29794e3aa792cf723942e92c2da47e95ce81": {
+  "lookupOnly": true,
+  "note": "AZILECT 1 mg tabletter. Monoterapi med rasagilin 1 mg/dag ved Parkinsons sykdom. Tabellen viser bivirkninger rapportert hyppigere i placebokontrollerte studier. Tilleggsterapi har egen tabell.",
+  "rows": [
+   [
+    "leukopeni",
+    6,
+    "Vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "allergi",
+    6,
+    "Vanlige",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "konjunktivitt",
+    7,
+    "Vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "flatulens",
+    7,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "dermatitt",
+    7,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "hjerteinfarkt",
+    7,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/azilect-epar-product-information_no.pdf": "2026-12-24"
+  }
+ },
  "0bcb34b08957436484957318671f2c1369045b8210ab631aaa72e2309aaae03a": {
   "lines": [
    "agitasjon",
@@ -14984,6 +15029,32 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07262.pdf": "2026-12-20"
   }
  },
+ "28fc9b721ef09634e31977d7116d1effa8398cd2c39ad43878e8c2e7890079a3": {
+  "lookupOnly": true,
+  "note": {
+   "11": "Diovan 40, 80, 160 og 320 mg filmdrasjerte tabletter. Etter hjerteinfarkt og/eller hjertesvikt. Bare undersøkt hos voksne.",
+   "9": "Diovan 40, 80, 160 og 320 mg filmdrasjerte tabletter. Hypertensjon hos voksne. Pediatriske pasienter er omtalt separat."
+  },
+  "rows": [
+   [
+    "magesmerter",
+    9,
+    "Mindre vanlige",
+    "Mage-tarmkanalen"
+   ],
+   [
+    "asteni",
+    11,
+    "Mindre vanlige",
+    "Generelle symptomer og reaksjoner på administrasjonsstedet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/04-2470.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/2000-06229.pdf": "2026-12-18",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/2000-06230.pdf": "2026-12-13"
+  }
+ },
  "29263f3ba5c9defbf20211a3bcad93a51e6274cfc97a874033d33d796ba9963b": {
   "lookupOnly": true,
   "note": {
@@ -21698,6 +21769,36 @@
    "https://www.ema.europa.eu/no/documents/product-information/sitagliptin-accord-epar-product-information_no.pdf": "2026-12-18"
   }
  },
+ "3a792d0d43d1c21f77cc1550810e5b43859a505dcd82f6c709e646cc3165ca35": {
+  "lookupOnly": true,
+  "note": "Zonisamid Desitin 20 mg/ml mikstur, suspensjon. Tabell 6 gjelder en randomisert, kontrollert monoterapistudie som sammenlignet zonisamid og karbamazepin i depotformulering. Tilleggsbehandling har egen tabell.",
+  "phrases": [
+   "akutt psykose"
+  ],
+  "rows": [
+   [
+    "humørsvingninger",
+    13,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "oppmerksomhetsforstyrrelser",
+    13,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "akutt psykose",
+    13,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/24-16206.pdf": "2026-12-13"
+  }
+ },
  "3a9ff53e3dba334d299697813dfd7ef75bdca69385836078a02892986e0514bd": {
   "lines": [
    "døsighet",
@@ -26429,6 +26530,45 @@
    "https://www.ema.europa.eu/no/documents/product-information/nulojix-epar-product-information_no.pdf": "2026-12-29"
   }
  },
+ "40adb9daaae803ce80ac68f6fb5e8cb1dd0be09ccd8f456a1104f259ec09768a": {
+  "lookupOnly": true,
+  "note": "Dymista 137 mikrogram / 50 mikrogram per spray, nesespray, suspensjon. Tabellen gjelder nesesprayen. Se også fotnotene om øye- og nesereaksjoner under tabellen.",
+  "rows": [
+   [
+    "munntørrhet",
+    5,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "kvalme",
+    5,
+    "Svært sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "utslett",
+    5,
+    "Svært sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "elveblest",
+    5,
+    "Svært sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "nesesår",
+    5,
+    "Ikke kjent",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/11-8686.pdf": "2026-12-13"
+  }
+ },
  "40c81edd001ffe608e04be19199003b276c1e54cac0d48f4607c21dd42aeaa74": {
   "note": "Frekvensen er per vaksinedose i en samleanalyse av standard og akselerert vaksinasjonsskjema for Twinrix Adult.",
   "rows": [
@@ -28226,6 +28366,36 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/14-9997.pdf": "2026-12-13"
+  }
+ },
+ "45c63a89ac651560e689e7cbc1af8b8288a7f80fcf13dee3557c7e0e47d2cf44": {
+  "lookupOnly": true,
+  "note": "Rotigotine Medical Valley 2 mg/24 timer depotplaster. Parkinsons sykdom. Tabellen bygger på sammenslåtte studier med 1 307 på rotigotin depotplaster og 607 på placebo samt erfaring etter markedsføring. Rastløse bein har egen tabell.",
+  "phrases": [
+   "redusert vekt"
+  ],
+  "rows": [
+   [
+    "vertigo",
+    11,
+    "Vanlige",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "redusert vekt",
+    11,
+    "Vanlige",
+    "Undersøkelser"
+   ],
+   [
+    "fall",
+    12,
+    "Vanlige",
+    "Skader, forgiftninger og komplikasjoner ved medisinske prosedyrer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/24-16239.pdf": "2026-12-13"
   }
  },
  "45ea76bbed91dfb7ad1e533181680d76e7c8feb20057b83cae273d7659ddf9db": {
@@ -31394,6 +31564,69 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/04-2722.pdf": "2026-12-13"
+  }
+ },
+ "4e5ffccf5afc718595df58f0c01a98709ec4b5466118e8d68c250c51e5f5c735": {
+  "lookupOnly": true,
+  "note": "Fintepla 2,2 mg/ml mikstur, oppløsning. Tabell 3 bygger på placebokontrollerte kliniske studier med fenfluramin og overvåkning etter markedsføring. Se også beskrivelsen av utvalgte bivirkninger.",
+  "rows": [
+   [
+    "bronkitt",
+    10,
+    "Vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "aggresjon",
+    10,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "agitasjon",
+    10,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "søvnløshet",
+    10,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "humørsvingninger",
+    10,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "ataksi",
+    10,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hypotoni",
+    10,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "utslett",
+    10,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "irritabilitet",
+    10,
+    "Ikke kjent",
+    "Psykiatriske lidelser"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/fintepla-epar-product-information_no.pdf": "2026-12-27"
   }
  },
  "4eb2a974cb9d5b8c5ab048984bc19341e5e1d90c0f156bf5a052c54e16b24142": {
@@ -38315,6 +38548,30 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/18-12375.pdf": "2026-12-22"
+  }
+ },
+ "5f613a9c31b8445a31dfb08b807b9b38f7498bd6fe643f8c4e1f74c4d8c6e5b7": {
+  "lookupOnly": true,
+  "note": "Pepcidduo, tyggetablett. Gjelder kombinasjonen av famotidin og antacida. Enkeltstoffene omtales separat i punkt 4.8.",
+  "phrases": [
+   "anafylaktisk reaksjon"
+  ],
+  "rows": [
+   [
+    "overfølsomhet",
+    4,
+    "Ikke kjent",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "anafylaktisk reaksjon",
+    4,
+    "Ikke kjent",
+    "Forstyrrelser i immunsystemet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/2000-02960.pdf": "2026-12-22"
   }
  },
  "5fb383fcc2cbdfdbc0f70369c3343995ff56b550f8d390e75d0e1049064f218d": {
@@ -61491,6 +61748,23 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/02-1324.pdf": "2026-12-26"
   }
  },
+ "99af9f20919c7e8a15e9588bbd78fdf542ae0be314901fda2d0d1e140d5cc5fe": {
+  "lookupOnly": true,
+  "note": "Spironolactone Orion 25, 50 og 100 mg tabletter. Tabellen gjelder spironolakton. Avsnittet omtaler også nevrologiske bivirkninger ved levercirrhose.",
+  "rows": [
+   [
+    "parestesi",
+    5,
+    "Mindre vanlige",
+    "Nervesystemet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/11-8483.pdf": "2026-12-25",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/11-8484.pdf": "2026-12-19",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/11-8485.pdf": "2026-12-26"
+  }
+ },
  "99efa6fab6f2414fc9a4b89f3d94c3182d9c82fd1e9401fbcba627710e314349": {
   "lookupOnly": true,
   "note": {
@@ -78040,6 +78314,23 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/09-6772.pdf": "2026-12-20"
   }
  },
+ "c80360d3ee1c02f39850d1da435d0ada066c92443146132bffd8c413415e6c09": {
+  "lookupOnly": true,
+  "note": "Venlafaxin Krka 37,5, 75 og 150 mg hard depotkapsel. Frekvens fra hovedtabellen. Barn og ungdom omtales separat i punkt 4.8.",
+  "rows": [
+   [
+    "insomni",
+    11,
+    "Svært vanlige",
+    "Psykiatriske lidelser"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/06-3972.pdf": "2026-12-26",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/06-3973.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/06-3974.pdf": "2026-12-13"
+  }
+ },
  "c807dcc3c71b6473f62c30e4fd7bb6438d8f5be835b70d5967253e95040bff07": {
   "lookupOnly": true,
   "note": "Xeomin ved spastisk torticollis. Denne frekvensen står i tabellen for denne indikasjonen.",
@@ -78115,6 +78406,31 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/23-15250.pdf": "2026-12-18"
+  }
+ },
+ "c886a96f6317573321cc368df465f332f4da93beaffbfda271cd3e2df664c379": {
+  "lookupOnly": true,
+  "note": "Melatonin AGB 1, 2, 3, 4 og 5 mg tabletter. Tabellen gjelder voksne. Punkt 4.8 oppgir ingen signifikant forskjell mellom aktiv behandling og placebo i de omtalte studiene. Barn omtales separat.",
+  "rows": [
+   [
+    "hyperglykemi",
+    5,
+    "Ikke kjent",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "galaktoré",
+    6,
+    "Ikke kjent",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13318.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13319.pdf": "2026-12-28",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13320.pdf": "2026-12-26",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13321.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13322.pdf": "2026-12-13"
   }
  },
  "c888c163a1c8067868c986cc2683ec70b7c1f2a001c7729452bedd8cd977973b": {
@@ -87605,6 +87921,45 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-15064.pdf": "2026-12-13"
   }
  },
+ "dce012c97676a1fb97fa30e279b3a20078fece292293859113f9ff2f1a766d4e": {
+  "lookupOnly": true,
+  "note": "Avastin 25 mg/ml konsentrat til infusjonsvæske, oppløsning. Tabell 1 gjelder Avastin i kombinasjon med ulike kjemoterapiregimer. Kategorien bygger på høyeste forekomst på tvers av indikasjoner. Kildegrunnlaget omfatter blant annet forskjeller mot kontrollarmen på minst 10 % for NCI-CTCAE grad 1–5 eller minst 2 % for grad 3–5, oppfølging etter markedsføring og spontanrapporter. Alvorlige bivirkninger er vist separat i tabell 2.",
+  "rows": [
+   [
+    "anoreksi",
+    12,
+    "Svært vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "hypomagnesemi",
+    12,
+    "Svært vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "rhinitt",
+    12,
+    "Svært vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "hoste",
+    12,
+    "Svært vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "vekttap",
+    13,
+    "Svært vanlige",
+    "Undersøkelser"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/avastin-epar-product-information_no.pdf": "2026-12-24"
+  }
+ },
  "dd2ce96c875c8f820a1c394533ca20fea2f9f7140f6640db9ff11e1af3a0bba2": {
   "lookupOnly": true,
   "note": "Risperdal 0,5, 1, 2, 3 og 4 mg tabletter, filmdrasjerte. Rapporter fra kliniske studier og etter markedsføring. Frekvensen er anslått fra kliniske studier med Risperdal.",
@@ -93766,6 +94121,22 @@
    "https://www.ema.europa.eu/no/documents/product-information/balversa-epar-product-information_no.pdf": "2026-12-16"
   }
  },
+ "eaa5978d8ae076799438df2cbc500f99e2f62756a957c1ce08a107040f373760": {
+  "lookupOnly": true,
+  "note": "Saizen 5,83 mg/ml injeksjonsvæske, oppløsning i ampulle / Saizen 8 mg/ml injeksjonsvæske, oppløsning i ampulle. Kategorien er hentet fra tabellen over bivirkninger ved behandling med Saizen.",
+  "rows": [
+   [
+    "gynekomasti",
+    7,
+    "Mindre vanlige",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/09-6845.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/09-6846.pdf": "2026-12-19"
+  }
+ },
  "eacd8f5aec02ce3ba9848cdab590e4ca37b0ee379dee96334ecbc83b8fe9031b": {
   "lookupOnly": true,
   "note": {
@@ -95026,6 +95397,43 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13591.pdf": "2026-12-22"
   }
  },
+ "efc7be45405d1019d1ce5b32002a3452f628104fc9e3c46c0dfdd8a6f6f22d45": {
+  "lookupOnly": true,
+  "note": "Kloramfenikol Minims 5 mg/ml øyedråper, oppløsning. Tabellen gjelder øyedråpene. Stavemåten i preparatomtalen er beholdt.",
+  "phrases": [
+   "perifer neuropati",
+   "optikus neuritt"
+  ],
+  "rows": [
+   [
+    "superinfektioner",
+    2,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "perifer neuropati",
+    2,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "optikus neuritt",
+    2,
+    "Sjeldne",
+    "Øyesykdommer"
+   ],
+   [
+    "angioødem",
+    2,
+    "Ikke kjent",
+    "Øyesykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-05855.pdf": "2026-12-13"
+  }
+ },
  "efe7c2b51d95760ae0e425d7694b40922bc0ea07ddf3d35ca50dbca06bb72e58": {
   "lookupOnly": true,
   "note": "Tolvaptan Teva B.V. 15 mg tabletter / Tolvaptan Teva B.V. 30 mg tabletter / Tolvaptan Teva B.V. 15 mg tabletter + Tolvaptan Teva B.V. 45 mg tabletter / Tolvaptan Teva B.V. 30 mg tabletter + Tolvaptan Teva B.V. 60 mg tabletter / Tolvaptan Teva B.V. 30 mg tabletter + Tolvaptan Teva B.V. 90 mg tabletter. Tabell for tolvaptan basert på rapporter fra kliniske studier og bruk etter markedsføring.",
@@ -95414,6 +95822,27 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1999-00553.pdf": "2026-12-13"
+  }
+ },
+ "f12a461cb985eb78eb1e6cb1ce6352fc7222fbb43ab7d1ec2dbe44f509e159db": {
+  "lookupOnly": true,
+  "note": "Verzenios. Tabell 8 gjelder fase 3-studier med endokrin kombinasjonsbehandling (N = 3 559) og erfaring etter markedsføring. Fotnote a på side 11 angir anastrozol, letrozol, eksemestan, tamoksifen eller fulvestrant sammen med abemaciklib.",
+  "rows": [
+   [
+    "fotopsi",
+    10,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "keratitt",
+    10,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/verzenios-epar-product-information_no.pdf": "2026-12-18"
   }
  },
  "f16f9cbb2646023ac0442982b16cae5753c51f6c318c4ca547c5968b7979a775": {
@@ -97103,6 +97532,39 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-08049.pdf": "2026-12-13"
+  }
+ },
+ "f73e9a8fa5e72dbbe882dbd4d0bf89a2baac25d3134062bb2e39f002f0f8c20e": {
+  "lookupOnly": true,
+  "note": "Vimovo 500 mg/20 mg tabletter med modifisert frisetting. Pasienter som fikk Vimovo i kliniske studier. Naproksen og esomeprazol har egne tabeller. Den samlede studiepopulasjonen for Vimovo var 1 157.",
+  "rows": [
+   [
+    "hudutslett",
+    13,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "eruktasjon",
+    13,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "hyperhidrose",
+    13,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "skjelvinger",
+    13,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/09-7130.pdf": "2026-12-18"
   }
  },
  "f78c1e6ec0d3f301af8918d52a90b0080167f14927f32532f2c4b99a3317e50c": {
@@ -99705,6 +100167,52 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/24-16102.pdf": "2026-12-13"
+  }
+ },
+ "ffea55162e3e3bed78e3ff8f2ccf213385726e3b263246829cb73c01eaeb44eb": {
+  "lines": [
+   "hyperkalemi",
+   "angst",
+   "palpitasjon",
+   "erytem",
+   "nokturi"
+  ],
+  "lookupOnly": true,
+  "note": "Zanipress 20 mg / 10 mg filmdrasjerte tabletter. Felles tabell for kombinasjonen i dosene 10 mg / 10 mg, 20 mg / 10 mg og 20 mg / 20 mg. I alt 1 141 pasienter fikk Zanipress. Ett tilfelle er klassifisert som sjeldent i denne tabellen. Enkeltstoffene omtales separat.",
+  "rows": [
+   [
+    "hyperkalemi",
+    12,
+    "Mindre vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "angst",
+    12,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "palpitasjon",
+    12,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "erytem",
+    12,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "nokturi",
+    12,
+    "Sjeldne",
+    "Sykdommer i nyre og urinveier"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/07-5309.pdf": "2026-12-20"
   }
  }
 }

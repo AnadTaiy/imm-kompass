@@ -611,3 +611,10 @@ Kolonneoverskriftene brukes som nøkler. Ingen frekvens velges fra pasientens al
 «Raynauds fenomen» i samme utgave mangler en komplett kontrollert rad.
 Et ordtreff alene eller en tom kolonne gir aldri kategorien «Ikke kjent».
 Ved endret utgave, sperre eller utløpt kontroll holdes frekvensene tilbake.
+
+## Separate tabeller for behandlinger og indikasjoner · 02.01.2027
+
+55 nye koblinger i 16 utgaver på 27 adresser. AZILECT er avgrenset til monoterapi. For Diovan vises indikasjonen før frekvensen. For Zanipress og Vimovo inngår utelukkende treff fra kombinasjonspreparatets egen tabell. Alle nye koblinger vises kun i «Alle SPC-er». Kontrollene av dokument, sidetall og utgave gjelder fortsatt.
+
+- Hver frekvens krever det eksakte uttrykket, utgaven, siden og kildekonteksten. Et sideskift eller en ny overskrift kan endre hvilken behandling tallene gjelder.
+- For Zonisamid Desitin brukes bare de aktuelle radene etter overskriften til tabell 6. For Verzenios inngår fotnote a i avgrensningen til endokrin kombinasjonsbehandling. Avastin viser høyeste forekomst på tvers av indikasjoner fra tabell 1.
