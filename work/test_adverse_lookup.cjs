@@ -525,3 +525,30 @@ assert.equal(run("multiDoc.table.rows=multiDoc.table.rows.map(r=>r[1]===multiPag
  }
  console.log('PASS: source wording, missing estimates, strict term, scope, expiry and product checks.');
 }
+
+{
+ const [sha256,data]=Object.entries(JSON.parse(read('spc-rows.json'))).find(([h])=>h.startsWith('383056c2f28b'));
+ const url=Object.keys(data.urls)[0],date=data.urls[url];
+ const d={sha256,url,table:{...data,edition:sha256,origin:url,date},page:10,last:13};
+ const clock=run('Date.now'),checks=DATA.adverseChecks,blocked=DATA.spcBlocked;
+ try{
+  DATA.spcBlocked=[];DATA.adverseChecks={};context.checkDate=date;
+  run("Date.now=()=>Date.parse(checkDate+'T12:00:00Z')");
+  const get=run('spcExtract');
+  assert.equal(data.rows.length,3);
+  for(const [term,p,grade] of [['palpitasjoner',11,'Mindre vanlige'],['hypertensjon',11,'Vanlige'],['reaksjon på infusjonsstedet',12,'Svært vanlige']]){
+   const row=get(d,[p],term,true);
+   assert(row.includes('fotnote b på side 13')&&row.includes('379 pasienter')&&row.includes('<b>'+grade+'</b>'));
+   assert(row.indexOf('fotnote b')<row.indexOf('<b>'));
+   assert.equal(get(d,[p],term,false),'');
+   assert.equal(get(d,[p,13],term,true),'');
+   assert.equal(get({...d,table:{...d.table,note:{}}},[p],term,true),'');
+  }
+  for(const q of ['flebitt','uregelmessige hjerteslag','hjerteslag','dobbeltsyn','smerter','brystsmerter','reaksjon','infusjonsstedet','infeksjon på infusjonsstedet']){
+   for(const p of [10,11,12,13])assert.equal(get(d,[p],q,true),'');
+  }
+ }finally{
+  context.clock=clock;run('Date.now=clock');DATA.adverseChecks=checks;DATA.spcBlocked=blocked;
+ }
+ console.log('PASS: Produodopa table boundaries, full phrase and Duodopa footnote exclusions.');
+}

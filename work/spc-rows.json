@@ -21700,6 +21700,39 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/23-15723.pdf": "2026-12-13"
   }
  },
+ "383056c2f28bd99200b0456d9cf06ffbcd30032e226e67025b313f09ffb6a182": {
+  "lookupOnly": true,
+  "note": {
+   "11": "Produodopa 240 mg/ml + 12 mg/ml infusjonsvæske, oppløsning. Tabell 5 gjelder behandlingsutløste hendelser uavhengig av årsakssammenheng. Fase 3 omfattet 379 pasienter (414,3 personår, 230 eksponert i ≥ 6 måneder og 204 i ≥ 12 måneder). Rader merket b gjelder Duodopa intestinalgel og er utelatt i tråd med fotnote b på side 13.",
+   "12": "Produodopa 240 mg/ml + 12 mg/ml infusjonsvæske, oppløsning. Tabell 5 gjelder behandlingsutløste hendelser uavhengig av årsakssammenheng. Fase 3 omfattet 379 pasienter (414,3 personår, 230 eksponert i ≥ 6 måneder og 204 i ≥ 12 måneder). Rader merket b gjelder Duodopa intestinalgel og er utelatt i tråd med fotnote b på side 13. Her gjelder kategorien «Reaksjon på infusjonsstedet». Se også omtalen av hendelser på infusjonsstedet på side 13."
+  },
+  "phrases": [
+   "reaksjon på infusjonsstedet"
+  ],
+  "rows": [
+   [
+    "palpitasjoner",
+    11,
+    "Mindre vanlige",
+    "Hjerte"
+   ],
+   [
+    "hypertensjon",
+    11,
+    "Vanlige",
+    "Vaskulære tilstander"
+   ],
+   [
+    "reaksjon på infusjonsstedet",
+    12,
+    "Svært vanlige",
+    "Generelle symptomer og reaksjoner på administrasjonsstedet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-14211.pdf": "2026-12-22"
+  }
+ },
  "38a2226aaa05f806a43ddb7cadbe64bd9176ab48118eef55c6a799df3b9c7e6c": {
   "lookupOnly": true,
   "note": "Tabell 1 for dulaglutid. Bivirkningsfrekvenser er beregnet fra registreringsstudier i fase 2 og 3.",

@@ -632,3 +632,10 @@ Ved endret utgave, sperre eller utløpt kontroll holdes frekvensene tilbake.
 
 - I tillegg har ni andre utgaver 65 uttrykk med et eksplisitt utsagn om frekvensen. Ordlyden fra samme side vises i «Alle treff». Utsagn om manglende datagrunnlag blir ikke omgjort til frekvenskategorier. Opplysningene står i spc-wording.json med egen kontrollsum.
 - Søk etter hodepine med preparatfilter Provera for å se et eksempel. Søket krever eksakt uttrykk, avgrenset tabell eller tekst og én side i riktig utgave.
+
+## Produodopa og fotnote b · 02.01.2027
+
+Tre nye koblinger i én utgave på én adresse. Ved treff på «palpitasjoner», «hypertensjon» og «reaksjon på infusjonsstedet» står studiedata og avgrensningen i fotnote b før kategorien. Alle nye koblinger vises kun i «Alle SPC-er». Kontrollene av dokument, sidetall og utgave gjelder fortsatt.
+
+- På side 11 er «Uregelmessige hjerteslag» og «Flebitt» merket b. Side 13 utelukker disse som bivirkninger for Produodopa. Ingen kategori overføres fra Duodopa intestinalgel.
+- På side 12 står «Reaksjon på infusjonsstedet» i cellen over «Vanlige» med fotnote a. Det brede samleuttrykket og tallgrunnlaget på neste side brukes ikke til kategorisering.
