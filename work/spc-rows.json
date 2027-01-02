@@ -2336,6 +2336,101 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/2000-01995.pdf": "2026-12-13"
   }
  },
+ "077a28244690fbf59a18e25b60738d046235d07586cc9226330c7f3a8ad50f19": {
+  "lines": [
+   "hetetokter",
+   "hypertensjon",
+   "hoste",
+   "dyspné",
+   "diaré",
+   "flatulens",
+   "kløe",
+   "fatigue",
+   "trombocytopeni",
+   "depresjon",
+   "hodepine",
+   "parestesi"
+  ],
+  "lookupOnly": true,
+  "note": "Ezetimibe Zentiva 10 mg tabletter. Tabell 1 omfatter studier og rapporter etter markedsføring. Studiene rapporterte høyere forekomst med ezetimib alene (2 396) enn med placebo (1 159), eller med ezetimib og statin (11 308) enn med statin alene (9 361). Tabellen gir en felles frekvens per uttrykk.",
+  "rows": [
+   [
+    "hetetokter",
+    8,
+    "Mindre vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "hypertensjon",
+    8,
+    "Mindre vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "hoste",
+    8,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "dyspné",
+    8,
+    "Ikke kjent",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "diaré",
+    8,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "flatulens",
+    8,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "kløe",
+    8,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "fatigue",
+    8,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "trombocytopeni",
+    7,
+    "Ikke kjent",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "depresjon",
+    7,
+    "Ikke kjent",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "hodepine",
+    7,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "parestesi",
+    7,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13367.pdf": "2026-12-13"
+  }
+ },
  "07ad6df0a8f1d50ff16cf122ec17b1aa995e1d04fa0c1ac65cda2cfb1dc1c467": {
   "lookupOnly": true,
   "note": "Ceftazidim MIP. Felles tabell for 1 g og 2 g. Kilden angir «Ikke kjent» for disse radene. Den presiserer forskjellen mellom rapporteringshyppighet etter markedsføring og sann frekvens.",
@@ -2588,6 +2683,73 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/2001-09859.pdf": "2026-12-20"
+  }
+ },
+ "0848ca9753aa7d2d4f267bfff662aafaafe12818903b63ccd373bba6909a3920": {
+  "lines": [
+   "hodepine",
+   "søvnighet",
+   "appetittforandringer",
+   "hypoglykemi",
+   "forstoppelse",
+   "munntørrhet",
+   "oppkast",
+   "svetting"
+  ],
+  "lookupOnly": true,
+  "note": "Nobligan 50 mg kapsler, harde. Frekvensen følger oppføringen under den enkelte organklassen i punkt 4.8.",
+  "rows": [
+   [
+    "hodepine",
+    6,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "søvnighet",
+    6,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "appetittforandringer",
+    6,
+    "Sjeldne",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "hypoglykemi",
+    6,
+    "Ikke kjent",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "forstoppelse",
+    7,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "munntørrhet",
+    7,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "oppkast",
+    7,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "svetting",
+    7,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-08268.pdf": "2026-12-13"
   }
  },
  "08e1f8cc8cca2f0a96fdbd13bfcbc04543641f648eeafcb7336209b3c16f0a67": {
@@ -7627,6 +7789,81 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/15-10657.pdf": "2026-12-21"
+  }
+ },
+ "18e1e6dfb35db1ee4f4bfb80fb3385a809540ac35eaa0a8aaab272d3d319cfe5": {
+  "lines": [
+   "trombocytopeni",
+   "leukocytose",
+   "ledningsforstyrrelser",
+   "munntørrhet",
+   "diaré",
+   "konstipasjon",
+   "pankreatitt",
+   "glositt",
+   "stomatitt"
+  ],
+  "lookupOnly": true,
+  "note": "TEGRETOL® RETARD 200 og 400 mg depottabletter. Tabell 1 angir frekvens innen hver organklasse. Se også omtalen av doserelaterte reaksjoner i starten av punkt 4.8.",
+  "rows": [
+   [
+    "trombocytopeni",
+    12,
+    "Vanlige",
+    "Blod og lymfesystem"
+   ],
+   [
+    "leukocytose",
+    12,
+    "Sjeldne",
+    "Blod og lymfesystem"
+   ],
+   [
+    "ledningsforstyrrelser",
+    13,
+    "Sjeldne",
+    "Hjerte"
+   ],
+   [
+    "munntørrhet",
+    13,
+    "Vanlige",
+    "Mage-tarmkanalen"
+   ],
+   [
+    "diaré",
+    13,
+    "Mindre vanlige",
+    "Mage-tarmkanalen"
+   ],
+   [
+    "konstipasjon",
+    13,
+    "Mindre vanlige",
+    "Mage-tarmkanalen"
+   ],
+   [
+    "pankreatitt",
+    13,
+    "Svært sjeldne",
+    "Mage-tarmkanalen"
+   ],
+   [
+    "glositt",
+    13,
+    "Svært sjeldne",
+    "Mage-tarmkanalen"
+   ],
+   [
+    "stomatitt",
+    13,
+    "Svært sjeldne",
+    "Mage-tarmkanalen"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07239.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07240.pdf": "2026-12-20"
   }
  },
  "1928344001d06b69f8e814e1f8a58eca739ffdb9dc003755072893ad80ac88c6": {
@@ -22607,6 +22844,24 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/15-10917.pdf": "2026-12-13"
   }
  },
+ "3c8ae7a7911b8a840df74f9b3215029bfbce89cc0b294bae51593e11b07e88c7": {
+  "lines": [
+   "artralgi"
+  ],
+  "lookupOnly": true,
+  "note": "Cayston 75 mg pulver og væske til inhalasjonsvæske til nebulisator, oppløsning. Fire fase 3-studier hos pasienter med cystisk fibrose og kronisk P. aeruginosa-infeksjon, samt spontanrapporter etter markedsføring. Tabellen gjelder reaksjoner der en sammenheng med behandlingen anses som mulig.",
+  "rows": [
+   [
+    "artralgi",
+    6,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/cayston-epar-product-information_no.pdf": "2026-12-25"
+  }
+ },
  "3cc372a0fd26dd182e7615d467294c4b0f0090a24ac2ed783dda646d1d1bc541": {
   "lookupOnly": true,
   "note": "Giapreza. Tabell 1 gjelder den samlede sikkerhetspopulasjonen behandlet med Giapreza i kliniske utprøvinger. I den pivotale studien fikk 163 pasienter Giapreza.",
@@ -26487,6 +26742,45 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/08-6404.pdf": "2026-12-13"
   }
  },
+ "41ba2ce5d67b3fe36842f7399c5e11094ac1dc033a7f974d77b59295f2228b98": {
+  "lines": [
+   "parestesi",
+   "hypestesi",
+   "dysgeusi",
+   "tremor"
+  ],
+  "lookupOnly": true,
+  "note": "Sporanox 100 mg kapsel, hard. Åpne og dobbeltblindede studier med Sporanox kapsler hos 8 499 pasienter behandlet for dermatomykoser eller onykomykose, samt spontanrapporter.",
+  "rows": [
+   [
+    "parestesi",
+    17,
+    "Sjeldne",
+    "Nervesystemet"
+   ],
+   [
+    "hypestesi",
+    17,
+    "Sjeldne",
+    "Nervesystemet"
+   ],
+   [
+    "dysgeusi",
+    17,
+    "Sjeldne",
+    "Nervesystemet"
+   ],
+   [
+    "tremor",
+    17,
+    "Ikke kjent",
+    "Nervesystemet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-08158.pdf": "2026-12-20"
+  }
+ },
  "41c7bbe7a50bcd85b7fe55952908502b0292157d1a8229eae74b27eb211b40ac": {
   "lookupOnly": true,
   "note": {
@@ -29249,6 +29543,31 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-14166.pdf": "2026-12-13"
   }
  },
+ "4ab3fa525085872f1b356f74824622709c22dbbbcbe76cfc76d8d6e88e71dd8e": {
+  "lines": [
+   "lymfadenose",
+   "utslett"
+  ],
+  "lookupOnly": true,
+  "note": "Naltrexone Accord 50 mg filmdrasjerte tabletter. Frekvensen gjelder uttrykket under den aktuelle organklassen i punkt 4.8.",
+  "rows": [
+   [
+    "lymfadenose",
+    5,
+    "Mindre vanlige",
+    "Blod og lymfesystem"
+   ],
+   [
+    "utslett",
+    6,
+    "Vanlige",
+    "Hud og subkutant vev"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/15-10760.pdf": "2026-12-13"
+  }
+ },
  "4abaa12045c2166aa65c4aaaad9264e69420f05deec9230ddc6fa750637f6b22": {
   "lookup": {
    "lookupOnly": true,
@@ -31446,6 +31765,24 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/11-8677.pdf": "2026-12-18"
   }
  },
+ "4fa04e9915b3fb0c13b211c01b88ba40f1ae5e5e9dbe14941a75ddc8271b12f8": {
+  "lines": [
+   "anoreksi"
+  ],
+  "lookupOnly": true,
+  "note": "Exemestan Sandoz 25 mg filmdrasjerte tabletter. Kilden omtaler behandling med standarddosen 25 mg daglig. Listen omfatter kliniske studier og erfaring etter markedsføring.",
+  "rows": [
+   [
+    "anoreksi",
+    4,
+    "Vanlige",
+    "Stoffskifte -og ernæringsbetingede sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/09-6499.pdf": "2026-12-13"
+  }
+ },
  "4fd3540b720ef63d388ab80cca4d5bdad515b7492e41c7b56e85d08d86366ba5": {
   "lookupOnly": true,
   "note": "Kengrexal 50 mg pulver til konsentrat til injeksjons-/infusjonsvæske, oppløsning.. Tabell 1 gjelder samlede data fra alle CHAMPION-studiene.",
@@ -32665,6 +33002,80 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/19-12695.pdf": "2026-12-19"
+  }
+ },
+ "525b9d5676936a6a1ae107d9ae861a04f7bf8660793d931552ab323d7e54be80": {
+  "lines": [
+   "hyperlipidemi",
+   "hyperglykemi",
+   "hodepine",
+   "rødme",
+   "pankreatitt",
+   "myalgi",
+   "muskelkramper",
+   "menstruasjonsforstyrrelser",
+   "gynekomasti"
+  ],
+  "lookupOnly": true,
+  "note": "Sandimmun 50 mg/ml konsentrat til infusjonsvæske, oppløsning. Frekvensene i tabellen gjelder kliniske studier med ciklosporin. De varierer med indikasjonen. Ved transplantasjon er startdosen høyere og behandlingen lengre, og bivirkningene er vanligvis hyppigere og mer alvorlige.",
+  "rows": [
+   [
+    "hyperlipidemi",
+    11,
+    "Svært vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "hyperglykemi",
+    11,
+    "Vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "hodepine",
+    11,
+    "Svært vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "rødme",
+    11,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "pankreatitt",
+    11,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "myalgi",
+    11,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "muskelkramper",
+    11,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "menstruasjonsforstyrrelser",
+    12,
+    "Sjeldne",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ],
+   [
+    "gynekomasti",
+    12,
+    "Sjeldne",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07073.pdf": "2026-12-20"
   }
  },
  "529f04c3cf433f1a78c8bfb9921b096c362d9149410afb67ab10b852fdfe8ef1": {
@@ -35895,6 +36306,74 @@
   ],
   "urls": {
    "https://www.ema.europa.eu/no/documents/product-information/xadago-epar-product-information_no.pdf": "2026-12-23"
+  }
+ },
+ "5b2276592c928272dbd68fd8aa426698fb8b91733f8d57bf855a13329a3dfe96": {
+  "lines": [
+   "trombocytopeni",
+   "hypertensjon",
+   "munntørrhet",
+   "diaré",
+   "konstipasjon",
+   "pankreatitt",
+   "glositt",
+   "stomatitt"
+  ],
+  "lookupOnly": true,
+  "note": "TEGRETOL 100 og 200 mg tabletter. Tabell 1 angir frekvens innen hver organklasse. Se også omtalen av doserelaterte reaksjoner i starten av punkt 4.8.",
+  "rows": [
+   [
+    "trombocytopeni",
+    11,
+    "Vanlige",
+    "Blod og lymfesystem"
+   ],
+   [
+    "hypertensjon",
+    13,
+    "Sjeldne",
+    "Vaskulære tilstander"
+   ],
+   [
+    "munntørrhet",
+    13,
+    "Vanlige",
+    "Mage-tarmkanalen"
+   ],
+   [
+    "diaré",
+    13,
+    "Mindre vanlige",
+    "Mage-tarmkanalen"
+   ],
+   [
+    "konstipasjon",
+    13,
+    "Mindre vanlige",
+    "Mage-tarmkanalen"
+   ],
+   [
+    "pankreatitt",
+    13,
+    "Svært sjeldne",
+    "Mage-tarmkanalen"
+   ],
+   [
+    "glositt",
+    13,
+    "Svært sjeldne",
+    "Mage-tarmkanalen"
+   ],
+   [
+    "stomatitt",
+    13,
+    "Svært sjeldne",
+    "Mage-tarmkanalen"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-04851.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06980.pdf": "2026-12-13"
   }
  },
  "5b27cb2c02c929c6e8f251e38621bee56ea1c1807179aa2c953a63ff882424d9": {
@@ -42200,6 +42679,24 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/18-12488.pdf": "2026-12-23"
   }
  },
+ "6aad8efa65d4ae49606112e8beebffcc53dff0d58da3db6649b9c06213d2cb68": {
+  "lines": [
+   "konsentrasjonsvansker"
+  ],
+  "lookupOnly": true,
+  "note": "Apodorm 5 mg tabletter. Frekvensen følger oppføringen for nitrazepam i punkt 4.8.",
+  "rows": [
+   [
+    "konsentrasjonsvansker",
+    4,
+    "Mindre vanlige",
+    "Psykiske tilstander"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-05853.pdf": "2026-12-13"
+  }
+ },
  "6b0709c16b36a35760a784bfbbb98756e8a8268d9a4500f7afca96260e0a7fbd": {
   "lines": [
    "overfølsomhet",
@@ -44282,6 +44779,66 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06640.pdf": "2026-12-13"
+  }
+ },
+ "70eda1bffd3f4827b567341c185f164be27993f7aa48fe5ed76fbdbecaf06a20": {
+  "lookupOnly": true,
+  "note": {
+   "7": "Bexsero injeksjonsvæske, suspensjon i ferdigfylt sprøyte / Meningokokk gruppe B-vaksine (rDNA, komponent, adsorbert). Spedbarn og barn opp til 10 års alder. Bivirkninger med mulig sammenheng med vaksinering. Se separat gruppe for ungdom og voksne.",
+   "8": "Bexsero injeksjonsvæske, suspensjon i ferdigfylt sprøyte / Meningokokk gruppe B-vaksine (rDNA, komponent, adsorbert). Ungdom fra 11 år og voksne. Bivirkninger med mulig sammenheng med vaksinering. Denne frekvensen gjelder kun den angitte aldersgruppen."
+  },
+  "rows": [
+   [
+    "myalgi",
+    8,
+    "Svært vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "spiseforstyrrelser",
+    7,
+    "Svært vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "blekhet",
+    7,
+    "Mindre vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "kawasakisyndrom",
+    7,
+    "Sjeldne",
+    "Karsykdommer"
+   ],
+   [
+    "diaré",
+    7,
+    "Svært vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "oppkast",
+    7,
+    "Svært vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "eksem",
+    7,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "elveblest",
+    7,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/bexsero-epar-product-information_no.pdf": "2026-12-24"
   }
  },
  "7122b9b187061e2e18b960c71ba584e3db9b1fa2acf6048bb5e729fa0bd13437": {
@@ -59548,6 +60105,82 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/14-10125.pdf": "2026-12-23"
   }
  },
+ "9789b2fd5043cf725aeb6f9514411403aa5ddfcc74c6dbe3e7ad76ceb4a72f50": {
+  "lines": [
+   "hyperlipidemi",
+   "hyperglykemi",
+   "hodepine",
+   "rødme",
+   "pankreatitt",
+   "myalgi",
+   "muskelkramper",
+   "menstruasjonsforstyrrelser",
+   "gynekomasti"
+  ],
+  "lookupOnly": true,
+  "note": "Sandimmun Neoral 25, 50 og 100 mg myke kapsler. Frekvensene i tabellen gjelder kliniske studier med ciklosporin. De varierer med indikasjonen. Ved transplantasjon er startdosen høyere og behandlingen lengre, og bivirkningene er vanligvis hyppigere og mer alvorlige.",
+  "rows": [
+   [
+    "hyperlipidemi",
+    16,
+    "Svært vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "hyperglykemi",
+    16,
+    "Vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "hodepine",
+    16,
+    "Svært vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "rødme",
+    16,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "pankreatitt",
+    16,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "myalgi",
+    16,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "muskelkramper",
+    16,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "menstruasjonsforstyrrelser",
+    16,
+    "Sjeldne",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ],
+   [
+    "gynekomasti",
+    16,
+    "Sjeldne",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-08060.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-08061.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1995-02610.pdf": "2026-12-13"
+  }
+ },
  "9798162b811201cbb6313bb536d2af55ddcab4511e5f9483823545a8c5078e9f": {
   "lookupOnly": true,
   "note": "Mirtazapin Orion 15, 30 og 45 mg smeltetabletter. Tabell 1 bygger på 20 randomiserte studier med opptil 12 ukers planlagt behandling, også ved andre indikasjoner enn depresjon. 1 501 fikk mirtazapin og 850 placebo. Se også grunnlaget for spontanrapporter i punkt 4.8.",
@@ -63675,6 +64308,38 @@
    "https://www.ema.europa.eu/no/documents/product-information/elaprase-epar-product-information_no.pdf": "2026-12-26"
   }
  },
+ "a0ad6190400627a1327d58f3e879472e6ac63659f282ebb4f6158fa7918aff29": {
+  "lines": [
+   "follikulitt",
+   "parestesi",
+   "telangiektase"
+  ],
+  "lookupOnly": true,
+  "note": "Ovixan 1 mg/g krem. Bivirkningene er oppført etter organklasse, frekvenskategori og avtakende alvorlighetsgrad.",
+  "rows": [
+   [
+    "follikulitt",
+    4,
+    "Svært sjeldne",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "parestesi",
+    4,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "telangiektase",
+    4,
+    "Svært sjeldne",
+    "Karsykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/10-8121.pdf": "2026-12-13"
+  }
+ },
  "a0b1aef869f3507408c3da0b351e4702b638e44ab538b034cbdedec319b69490": {
   "lookupOnly": true,
   "note": "Studier av 5 369 doser Varilrix gitt alene til friske spedbarn, barn, ungdom og voksne. Felles tall for aldersgruppene.",
@@ -64558,6 +65223,94 @@
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/11-8623.pdf": "2026-12-26",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/11-8624.pdf": "2026-12-13"
+  }
+ },
+ "a36afda74dd5cefe5d95fddc6f5d3f3c8e0c68dbfa4ca2a51ea80c2f20fd602a": {
+  "lines": [
+   "parestesi",
+   "svimmelhet",
+   "myokarditt",
+   "dyspepsi",
+   "magesmerte",
+   "luftplager",
+   "kvalme",
+   "oppkast",
+   "myalgi",
+   "pyreksi",
+   "brystsmerte"
+  ],
+  "lookupOnly": true,
+  "note": "Asacol 400 mg enterotablett. Åtte dobbeltblinde og fem åpne studier med 739 pasienter på Asacol 400 mg enterotabletter, samt spontanrapporter, litteratur og EUs sikkerhetsprofil for mesalazin fra 7. april 2011. Begrensede rapporter gjør enkelte frekvenser usikre.",
+  "rows": [
+   [
+    "parestesi",
+    5,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "svimmelhet",
+    5,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "myokarditt",
+    5,
+    "Sjeldne",
+    "Hjertesykdommer"
+   ],
+   [
+    "dyspepsi",
+    5,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "magesmerte",
+    5,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "luftplager",
+    5,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "kvalme",
+    5,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "oppkast",
+    5,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "myalgi",
+    6,
+    "Svært sjeldne",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "pyreksi",
+    6,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "brystsmerte",
+    6,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07603.pdf": "2026-12-29"
   }
  },
  "a3762284304b135cb3d15fd6acdcaaae684afc52d042aef3eca6c6400d9ad961": {
@@ -72427,6 +73180,24 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/17-11563.pdf": "2026-12-13"
   }
  },
+ "b9afe852c387ba940410caea797e76f10cb4a914a4dcf1da25b751e28b3609cf": {
+  "lines": [
+   "forstoppelse"
+  ],
+  "lookupOnly": true,
+  "note": "Kull Circius Pharma 150 mg/ml mikstur, suspensjon. Frekvensen følger oppføringen for gastrointestinale sykdommer. Se også særskilt omtale av barn i punkt 4.8.",
+  "rows": [
+   [
+    "forstoppelse",
+    2,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06441.pdf": "2026-12-18"
+  }
+ },
  "b9ebc7bab4669a1589e234719b48738e0bf0130c7c581596f6e1cb694051572b": {
   "lookup": {
    "lookupOnly": true,
@@ -73322,6 +74093,80 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/04-2978.pdf": "2026-12-13"
   }
  },
+ "bba6f4e7ecac82806811c7b71dccf4f92b5028c4c96d56420ca839b25d99ed84": {
+  "lines": [
+   "trombocytopeni",
+   "leukocytose",
+   "ledningsforstyrrelser",
+   "munntørrhet",
+   "diaré",
+   "konstipasjon",
+   "pankreatitt",
+   "glositt",
+   "stomatitt"
+  ],
+  "lookupOnly": true,
+  "note": "TEGRETOL 20 mg/ml mikstur, suspensjon. Tabell 1 angir frekvens innen hver organklasse. Se også omtalen av doserelaterte reaksjoner i starten av punkt 4.8.",
+  "rows": [
+   [
+    "trombocytopeni",
+    12,
+    "Vanlige",
+    "Blod og lymfesystem"
+   ],
+   [
+    "leukocytose",
+    12,
+    "Sjeldne",
+    "Blod og lymfesystem"
+   ],
+   [
+    "ledningsforstyrrelser",
+    13,
+    "Sjeldne",
+    "Hjerte"
+   ],
+   [
+    "munntørrhet",
+    13,
+    "Vanlige",
+    "Mage-tarmkanalen"
+   ],
+   [
+    "diaré",
+    13,
+    "Mindre vanlige",
+    "Mage-tarmkanalen"
+   ],
+   [
+    "konstipasjon",
+    13,
+    "Mindre vanlige",
+    "Mage-tarmkanalen"
+   ],
+   [
+    "pankreatitt",
+    13,
+    "Svært sjeldne",
+    "Mage-tarmkanalen"
+   ],
+   [
+    "glositt",
+    13,
+    "Svært sjeldne",
+    "Mage-tarmkanalen"
+   ],
+   [
+    "stomatitt",
+    13,
+    "Svært sjeldne",
+    "Mage-tarmkanalen"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06460.pdf": "2026-12-21"
+  }
+ },
  "bbc3879a7a44a81846f6886958dbe5fe8a7aba1b21402327acb7ed6d9bef2a3f": {
   "lookupOnly": true,
   "note": {
@@ -74008,6 +74853,24 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/04-2882.pdf": "2026-12-13"
+  }
+ },
+ "c00c0e022b7aadc3dfe90bc3ccd7dd216a5023e20ce91c0a2f873246ac27785e": {
+  "lines": [
+   "dehydrering"
+  ],
+  "lookupOnly": true,
+  "note": "Toilax kombinasjonspakning (5 mg enterotabletter + 10 mg/5 ml rektalvæske, suspensjon). Opplysningen gjelder kombinasjonspakningen som angitt i punkt 4.8. Kilden oppgir «Ikke kjent» for dehydrering.",
+  "rows": [
+   [
+    "dehydrering",
+    4,
+    "Ikke kjent",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-05660.pdf": "2026-12-27"
   }
  },
  "c04e981fdefa5ae52c012f2a141c5f10ed7970345ffb03ab19d200c51a6651fa": {
@@ -76270,6 +77133,38 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/05-3852.pdf": "2026-12-28"
+  }
+ },
+ "c4899ba91060e997b563f8848bd9fc2aa27daec6d315c722495cd16289e77a34": {
+  "lines": [
+   "acidose",
+   "hyperkloremi",
+   "kvalme"
+  ],
+  "lookupOnly": true,
+  "note": "Kaliumklorid B. Braun 1 mmol/ml konsentrat til infusjonsvæske, oppløsning. Punkt 4.8 oppgir uttrykkelig «Ikke kjent» for dette uttrykket. Se også den separate omtalen av for rask infusjon.",
+  "rows": [
+   [
+    "acidose",
+    5,
+    "Ikke kjent",
+    "Stoffskifte og ernæring"
+   ],
+   [
+    "hyperkloremi",
+    5,
+    "Ikke kjent",
+    "Stoffskifte og ernæring"
+   ],
+   [
+    "kvalme",
+    5,
+    "Ikke kjent",
+    "Mage-tarmkanalen"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07531.pdf": "2026-12-13"
   }
  },
  "c4c9fbcf28ef477957d20b5b2304495dad203bcb37072c56b6b1d069e4360e65": {
@@ -79696,6 +80591,129 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13439.pdf": "2026-12-20"
+  }
+ },
+ "cee1b7046d51c05be40529eacfd8ec9a599de320fe1a1bb137f1b182c4ad9f64": {
+  "lines": [
+   "leukopeni",
+   "trombocytopeni",
+   "hyperlipidemi",
+   "hyperglykemi",
+   "hodepine",
+   "parestesi",
+   "rødme",
+   "pankreatitt",
+   "akne",
+   "hypertrikose",
+   "myalgi",
+   "muskelkramper",
+   "menstruasjonsforstyrrelser",
+   "gynekomasti",
+   "pyreksi",
+   "tretthet"
+  ],
+  "lookupOnly": true,
+  "note": "Sandimmun Neoral 100 mg/ml mikstur, oppløsning. Frekvensene i tabellen gjelder kliniske studier med ciklosporin. De varierer med indikasjonen. Ved transplantasjon er startdosen høyere og behandlingen lengre, og bivirkningene er vanligvis hyppigere og mer alvorlige.",
+  "rows": [
+   [
+    "leukopeni",
+    16,
+    "Vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "trombocytopeni",
+    16,
+    "Mindre vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "hyperlipidemi",
+    16,
+    "Svært vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "hyperglykemi",
+    16,
+    "Vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "hodepine",
+    16,
+    "Svært vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "parestesi",
+    16,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "rødme",
+    16,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "pankreatitt",
+    16,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "akne",
+    16,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "hypertrikose",
+    16,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "myalgi",
+    16,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "muskelkramper",
+    16,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "menstruasjonsforstyrrelser",
+    16,
+    "Sjeldne",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ],
+   [
+    "gynekomasti",
+    16,
+    "Sjeldne",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ],
+   [
+    "pyreksi",
+    16,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "tretthet",
+    16,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-08062.pdf": "2026-12-20"
   }
  },
  "cf0de1ff0fad5e6598a12272d8723267eff429a79bbb3c52ba5f823de40146af": {
@@ -85142,6 +86160,24 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-05577.pdf": "2026-12-13"
+  }
+ },
+ "d9f1f150396148289aeea606a6daa50de84379fd1354544d5dea8885d545e17c": {
+  "lines": [
+   "hodepine"
+  ],
+  "lookupOnly": true,
+  "note": "Crinone 8 % vaginalgel. Frekvensen gjelder den særskilte oppføringen for hodepine i punkt 4.8.",
+  "rows": [
+   [
+    "hodepine",
+    3,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1994-02836.pdf": "2026-12-22"
   }
  },
  "da0e02f0ce209d4e61da74ca192949e346a7449e2c358547cf0543d4dcbb139f": {

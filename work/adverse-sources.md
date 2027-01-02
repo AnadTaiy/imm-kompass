@@ -590,3 +590,10 @@ Ved endret fil, utgått kontroll, tvetydig side eller manglende grunnlag beholde
 
 - Kontroll av trykt ordlyd i tre lesere og cellegrenser i to gjengivelser. Organklassen må dekke samme rad eller stå rett over raden i samme tabell. Frekvensen hentes fra ordet i den tilhørende kolonnen på samme side.
 - Spesialtegn i frekvensoverskrifter er kontrollert mot det synlige tegnet. Prosenttall gir ingen kategori. Uavklarte fotnoter og ufullstendige uttrykk er utelatt.
+
+## Ordrette frekvenslinjer i punkt 4.8 · 02.01.2027
+
+117 nye koblinger i 20 utgaver på 24 adresser. For Bexsero har treffene fra side 7 og side 8 ulike aldersavgrensninger. Gruppegrensen på side 7 kontrolleres i originalen. Alle nye koblinger vises kun i «Alle SPC-er». Kontrollene av dokument, sidetall og utgave gjelder fortsatt.
+
+- Hver kobling har en trykt kategori og et fullstendig uttrykk på samme linje på samme side. Organklasse, radgrenser og ordlyd er kontrollert med uavhengige PDF-lesere.
+- Avbrutte linjer og uttrykk med uavklarte fotnoter holdes utenfor. Et søk i pasientens legemiddelliste gir ingen av disse nye kategoriene.
