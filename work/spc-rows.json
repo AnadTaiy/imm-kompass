@@ -67141,31 +67141,6 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13425.pdf": "2026-12-26"
   }
  },
- "a5ca54fcf6fc4e9fd54059d9f715afa64215e7258d322049d211adaa8a7e4d43": {
-  "lines": [
-   "kvalme",
-   "brekninger"
-  ],
-  "lookupOnly": true,
-  "note": "Transiderm-Nitro depotplaster. Felles frekvensliste for 5 og 10 mg/24 timer. Den separate listen med spontanrapporter etter markedsføring er holdt utenfor.",
-  "rows": [
-   [
-    "kvalme",
-    4,
-    "Svært vanlige",
-    "Gastrointestinale sykdommer"
-   ],
-   [
-    "brekninger",
-    4,
-    "Svært vanlige",
-    "Gastrointestinale sykdommer"
-   ]
-  ],
-  "urls": {
-   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06987.pdf": "2026-12-13"
-  }
- },
  "a61cd524d9d170abc7b884636e43ed6a9c2ed779a969db7fa38380643607dfae": {
   "note": "Tabell 2 gjelder kliniske studier med algoritmebasert dosering. Frekvensen kan avta ved gjentatte behandlingssykluser.",
   "rows": [
@@ -79481,21 +79456,6 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/14-10257.pdf": "2026-12-21"
   }
  },
- "c996847d2fdac89d63abc2d0fcb70d116e3f818484620578c16eb3efc57b6e89": {
-  "lookupOnly": true,
-  "note": "Vitaros. Hyperestesi står under nevrologiske sykdommer i tabell 1. Reaksjoner hos partnere omtales særskilt.",
-  "rows": [
-   [
-    "hyperestesi",
-    6,
-    "Mindre vanlige",
-    "Nevrologiske sykdommer"
-   ]
-  ],
-  "urls": {
-   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/14-10009.pdf": "2026-12-13"
-  }
- },
  "c9accf444980f063d0c41849e2fa2edb2147c7f10fd06f6a8dd8cce6f24540f5": {
   "lines": [
    "hyperkalsiuri",
@@ -85561,59 +85521,6 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/06-4213.pdf": "2026-12-13"
-  }
- },
- "d7c4bbe0010c16a4ea3c19a270d108661171a4138c73a00b17e8c3ef88fcf5b5": {
-  "lines": [
-   "døsighet",
-   "hodepine",
-   "svimmelhet",
-   "akne",
-   "polyuri",
-   "forvirring"
-  ],
-  "lookupOnly": true,
-  "note": "Carblit 300 mg. Bivirkninger er vanligvis knyttet til litiumkonsentrasjon i serum og er mindre vanlige ved plasmakonsentrasjon under 1,0 mmol/l. Tabellen gir ingen egen frekvens per konsentrasjon.",
-  "rows": [
-   [
-    "døsighet",
-    7,
-    "Vanlige",
-    "Psykiatriske lidelser"
-   ],
-   [
-    "hodepine",
-    7,
-    "Mindre vanlige",
-    "Nevrologiske sykdommer"
-   ],
-   [
-    "svimmelhet",
-    7,
-    "Mindre vanlige",
-    "Nevrologiske sykdommer"
-   ],
-   [
-    "akne",
-    7,
-    "Vanlige",
-    "Hud- og underhudssykdommer"
-   ],
-   [
-    "polyuri",
-    7,
-    "Vanlige",
-    "Sykdommer i nyre og urinveier"
-   ],
-   [
-    "forvirring",
-    7,
-    "Vanlige",
-    "Psykiatriske lidelser"
-   ]
-  ],
-  "urls": {
-   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/23-15504.pdf": "2026-12-13"
   }
  },
  "d7d13eb23b1395146a84edcd233ccd7426d132a2453e6302036593ef85772619": {

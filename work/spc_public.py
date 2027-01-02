@@ -15,7 +15,7 @@ ROOT = Path(__file__).resolve().parent
 INDEXES = {
     'spc-pages.json': '1e02dc08bf1a8513c2a90d4a251c62e3ac043b6f46a0a771055156472b92ff8c',
     'spc-ema.json.gz': '2c6a61b8a0d9e46faccf8a2e58a28fcedfc127d200a4af17bffb5f2f99e6de3a',
-    'spc-dmp.json.gz': 'fa74444c27e7317401bb77ebc721dc661a8702b0a4422e7be25655aae80f5f2d'
+    'spc-dmp.json.gz': 'a23c1b44ebdd6c1b26f4a54551f2aa23c99392b313006c9a3a07b259d3f4c10a'
 }
 
 
@@ -208,7 +208,7 @@ def pack(values):
     return base64.b64encode(output).decode('ascii')
 
 
-TABLE_HASH = '5c01dab44c06ea034b79c668cd680038cfbe99bbf75af6cb25cac441ef8c00b9'
+TABLE_HASH = '8c7383fe8fa45eb51a07539f89c140a2fb90d95e15b734e91591f9e556d8208e'
 CATEGORIES = {'Svært vanlige','Vanlige','Mindre vanlige','Sjeldne','Svært sjeldne','Ikke kjent'}
 
 

@@ -645,3 +645,13 @@ Tre nye koblinger i én utgave på én adresse. Ved treff på «palpitasjoner»,
 Vedlikeholdsindeksen viser andre PDF-kontrollsummer for Transiderm-Nitro og Carblit 30.12.2026 samt Xanor 2 mg, Methotrexat Accord 25 mg/ml og Vitaros 02.01.2027. Kontrolldagen angir når avviket ble observert. Endringens innhold er uavklart.
 
 Gamle utgaver på disse fem adressene er utelatt fra sidetreff og frekvenser også ved bygg uten synk. 2 023 gamle henvisninger og ni koblinger mellom uttrykk og utgave faller bort. Vedlikeholdsindeksen gir ingen nye bivirkningsdata. Før gjenbruk må riktig norsk original, SHA-256, preparat, styrke, formulering og hele punkt 4.8 avstemmes på nytt.
+
+## Nye norske originaler hos DMP · 02.01.2027
+
+Alle fem kontrollsummer stemmer med vedlikeholdsindeksen. Produkt, legemiddelform, styrke og MT-nummer er kontrollert mot punkt 1 og 8 og begge FEST-katalogene. De gamle utgavene står fortsatt i sperrelisten. De 2 028 nye ord- og sidetreffene er kontrollert mot tre PDF-lesere i punkt 4.8 og gjelder kun «Alle SPC-er». Ingen av de ni tidligere frekvenskoblingene følger automatisk med.
+
+- Transiderm-Nitro 10 mg/24 timer, side 4–5. Styrken står i samme preparatomtale som 5 mg/24 timer.
+- Xanor 2 mg tabletter, side 5–7. Preparatomtalen dekker fire styrker.
+- Methotrexat Accord 25 mg/ml injeksjonsvæske, side 11–16. Punkt 4.9 begynner på side 17.
+- Vitaros 3 mg/g krem, side 5–7. Preparatomtalen beskriver også partnerreaksjoner.
+- Carblit 300 mg tabletter, side 6–8. «Forverring av Dariers sykdom» står på side 7 i den nye utgaven.

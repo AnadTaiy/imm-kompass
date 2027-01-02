@@ -404,11 +404,11 @@ assert.equal(bound.size,Object.values(tables).reduce((n,t)=>n+Object.keys(t.urls
 assert.equal(reported.size,0);
 assert.equal(summariesLeft.size,0);
 assert.equal(docs.length, offset);
-assert.equal(manual.size,40);
+assert.equal(manual.size,45);
 for(const [id,expected] of rechecks) assert.equal(pageCounts.get(id),expected[3],id);
 assert.equal(reconciled.size,5);
-assert.equal(replaced.size,30);
-assert.equal(blocked.size,6);
+assert.equal(replaced.size,35);
+assert.equal(blocked.size,1);
 assert(blocked.has('https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-14684.pdf'));
 const priorLevopidon = '3994c8690c846636566e4f789a2e8fa2d3250a87be1a8119708e0b095f388eb9';
 const priorDolcontin = '3ba57fd1929bf10483373c4289698ff3eeb415bb73f190c94b6d247150b6e285';
@@ -445,23 +445,104 @@ for (const [number,dose] of checkedStrengths) {
     assert.deepEqual(pages('valme'),[]);
   }
 }
-// A new remote hash never carries the old page range, even without the sync cache.
-for (const [path, previous] of Object.entries({
-  "0000-06987.pdf": "a5ca54fcf6fc4e9fd54059d9f715afa64215e7258d322049d211adaa8a7e4d43",
-  "0000-08029.pdf": "cab8f992c72d92e16b70bf0f86dee3c7d85c6b6c4b020fa7f52d14625344f261",
-  "12-8858.pdf": "e5e6267c189ef28ac9d2f319fb9e9d08c0ba56537ac364ddacff492eb528de50",
-  "14-10009.pdf": "c996847d2fdac89d63abc2d0fcb70d116e3f818484620578c16eb3efc57b6e89",
-  "23-15504.pdf": "d7c4bbe0010c16a4ea3c19a270d108661171a4138c73a00b17e8c3ef88fcf5b5"
+// Verify the new editions independently. No old hash, grade, or patient binding.
+for (const [path,[previous,current,spans,term,pages,count]] of Object.entries({
+  "0000-06987.pdf": [
+    "a5ca54fcf6fc4e9fd54059d9f715afa64215e7258d322049d211adaa8a7e4d43",
+    "d7b688d7c3f72297bcb4c695794445a63a0055c118ac486fbb716cc2e735c510",
+    [
+      [
+        4,
+        5
+      ]
+    ],
+    "kvalme",
+    [
+      4
+    ],
+    212
+  ],
+  "0000-08029.pdf": [
+    "cab8f992c72d92e16b70bf0f86dee3c7d85c6b6c4b020fa7f52d14625344f261",
+    "4fbd831f18b1bbffccd7092cc15de3e08c32f02dcdbf4cc7589ba7a0fdb3f03e",
+    [
+      [
+        5,
+        7
+      ]
+    ],
+    "sedasjon",
+    [
+      6
+    ],
+    285
+  ],
+  "12-8858.pdf": [
+    "e5e6267c189ef28ac9d2f319fb9e9d08c0ba56537ac364ddacff492eb528de50",
+    "8ad62549dea27f5f00bea9dac71dd6ade0d6d6d829fc06127a0e92efe73b4aa6",
+    [
+      [
+        11,
+        16
+      ]
+    ],
+    "anemi",
+    [
+      12,
+      15
+    ],
+    1039
+  ],
+  "14-10009.pdf": [
+    "c996847d2fdac89d63abc2d0fcb70d116e3f818484620578c16eb3efc57b6e89",
+    "5fb45444d76d1251f88b724e9b3b61608efa67bcd0beb2f22baa83cdda08f246",
+    [
+      [
+        5,
+        7
+      ]
+    ],
+    "hyperestesi",
+    [
+      6
+    ],
+    280
+  ],
+  "23-15504.pdf": [
+    "d7c4bbe0010c16a4ea3c19a270d108661171a4138c73a00b17e8c3ef88fcf5b5",
+    "07714c3e216bf40d01b7fee418a2f270b7aa9c7a9f6c499dc5cef3c8fcfbdd30",
+    [
+      [
+        6,
+        8
+      ]
+    ],
+    "dariers",
+    [
+      7
+    ],
+    212
+  ]
 })) {
   const url = 'https://produktinformasjon.legemiddelsok.no/preparatomtaler/' + path;
-  const entries = docs.filter(d => d.url === url && d.sha256 === previous);
-  assert.equal(entries.length, 1, path);
-  const [d] = entries;
   assert.equal(conflicts[url], previous);
-  assert(d.changed && d.linkOnly && blocked.has(url));
-  for (const name of ['page','last','spans','bindings','table','lookup','ageTable','wording','summary','reported']) {
-    assert(!Object.hasOwn(d,name), path + ' ' + name);
+  assert(replaced.has(url) && manual.has(url));
+  assert(!docs.some(d=>d.sha256===previous) && !tables[previous]);
+  const i = docs.findIndex(d=>d.url===url), d = docs[i];
+  assert.equal(d.sha256,current);
+  for (const name of ['bindings','table','lookup','ageTable','wording','summary','reported']) {
+    assert(!Object.hasOwn(d,name), path+' '+name);
   }
+  if (d.changed) {
+    assert(d.linkOnly && !d.page && !d.last && !d.spans);
+    continue;
+  }
+  assert(d.manualNote.includes('02.01.2027') && !d.linkOnly);
+  assert.deepEqual(d.spans,spans);
+  assert.deepEqual(expected.get(term).filter(r=>Math.floor(r/512)===i).map(r=>r%512),pages);
+  let hits=0;
+  for (const entries of expected.values()) for(const r of entries) if(Math.floor(r/512)===i) hits++;
+  assert.equal(hits,count);
 }
 assert.deepEqual(new Set([...blocked,...replaced,...reconciled]), new Set(Object.keys(conflicts)), 'Stale or unaccounted conflict');
 assert.equal(words.size, expected.size);
