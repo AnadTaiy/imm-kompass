@@ -346,6 +346,27 @@
    "https://www.ema.europa.eu/no/documents/product-information/entecavir-viatris-epar-product-information_no.pdf": "2026-12-26"
   }
  },
+ "01aa28f23578e354ef30df595bac6e7008b36e6716e9acd71e415d119c58efd9": {
+  "lookupOnly": true,
+  "note": "Buprefarm depotplaster. Punkt 4.8 beskriver buprenorfin i klinisk bruk. Tabellen gir ingen separat frekvens per plasterstyrke.",
+  "rows": [
+   [
+    "forvirring",
+    7,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "depresjon",
+    7,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/15-10645.pdf": "2026-12-27"
+  }
+ },
  "01ef30c27efbf0ba9c787d28aff1674450b583580cf7e5592ca917b0ec395057": {
   "lookupOnly": true,
   "note": "Triatec tabletter. Felles tabell for 2,5 mg, 5 mg og 10 mg.",
@@ -1205,6 +1226,30 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/13-9927.pdf": "2026-12-18"
   }
  },
+ "03a26607052b52e139f9afd084e1334e1a13d7b3dd3e610c762732bf06c2e320": {
+  "lookupOnly": true,
+  "note": "Solifenacin Accord. Tabellen gjelder preparatet samlet. Antikolinerge bivirkninger er doserelaterte. Ingen egen frekvens per styrke.",
+  "phrases": [
+   "tørre øyne"
+  ],
+  "rows": [
+   [
+    "tåkesyn",
+    5,
+    "Vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "tørre øyne",
+    5,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/15-10920.pdf": "2026-12-13"
+  }
+ },
  "03a456a2d3a1357bd83e3c25095e4a346f64f796527a9ba5cceb89ababafb638": {
   "lookupOnly": true,
   "note": "Rivaxa 10 mg filmdrasjerte tabletter. Tabell 3 samler fase III-studier og bruk etter markedsføring hos voksne samt to fase II- og to fase III-studier hos barn. Utvalgte fase III-studier hadde forhåndsbestemt selektiv registrering. Analysen viste ingen økning i forekomst eller nye bivirkninger.",
@@ -1385,6 +1430,110 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1996-03183.pdf": "2026-12-13"
+  }
+ },
+ "04c6a297abbcb479acf91abbf9c984cebd59cecb8e4421a124e6e5f0b3bdf7aa": {
+  "lookupOnly": true,
+  "note": "Opzelura 15 mg/g krem. Tabell 1 har én samlet frekvens for dette uttrykket. Kilden skiller mellom vitiligo og atopisk dermatitt ved omtale av akne på påføringsstedet.",
+  "phrases": [
+   "herpes zoster"
+  ],
+  "rows": [
+   [
+    "herpes zoster",
+    6,
+    "Mindre vanlige",
+    "Infeksjoner og infestasjoner"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/opzelura-epar-product-information_no.pdf": "2026-12-29"
+  }
+ },
+ "04ea577f805fd6659c3b764d063200915005757c70814c10d6364c330d07b7dc": {
+  "lookupOnly": true,
+  "note": "Yasmin 28. Rapportert ved bruk av dette preparatet. Punkt 4.8 viser også til pkt. 4.4 for alvorlige bivirkninger ved kombinasjons-p-piller.",
+  "phrases": [
+   "økt libido",
+   "redusert libido",
+   "vaginal infeksjon"
+  ],
+  "rows": [
+   [
+    "overfølsomhet",
+    14,
+    "Sjeldne",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "astma",
+    14,
+    "Sjeldne",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "nedstemthet",
+    14,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "økt libido",
+    14,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "redusert libido",
+    14,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "hodepine",
+    14,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hypoakusis",
+    14,
+    "Sjeldne",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "migrene",
+    14,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "hypotensjon",
+    14,
+    "Mindre vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "kvalme",
+    14,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "vaginal infeksjon",
+    15,
+    "Mindre vanlige",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ],
+   [
+    "brystsekresjon",
+    15,
+    "Sjeldne",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/2000-02881.pdf": "2026-12-13"
   }
  },
  "04eab89542075aab38954a4dcd8e763ddcd78d2266151cf604c2af7e49b1af73": {
@@ -1716,6 +1865,45 @@
    "https://www.ema.europa.eu/no/documents/product-information/vafseo-epar-product-information_no.pdf": "2026-12-23"
   }
  },
+ "057c78a346a14ec895ab5d09dafb203b900e55b02822f403819fd40130c14438": {
+  "lookupOnly": true,
+  "note": "Atropin Aguettant. Bivirkningene er doserelaterte og vanligvis reversible når behandlingen opphører. Tabellen angir ingen egen frekvens for en bestemt dose.",
+  "rows": [
+   [
+    "anafylakse",
+    4,
+    "Svært sjeldne",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "anfall",
+    4,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "døsighet",
+    4,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "rødme",
+    5,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "urinretensjon",
+    5,
+    "Vanlige",
+    "Sykdommer i nyre og urinveier"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/11-8352.pdf": "2026-12-20"
+  }
+ },
  "05d2b6411e6399bd699b7bbb8ac91e3d33b8425248726130906077ab1d215aea": {
   "lookup": {
    "lookupOnly": true,
@@ -2038,6 +2226,56 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06951.pdf": "2026-12-13"
+  }
+ },
+ "066003364dd6148be3f341f810cd62b01dbb598f161c7077daa2be27a1c995d0": {
+  "lookupOnly": true,
+  "note": "Reminyl. Tabellen bygger på åtte dobbeltblinde placebokontrollerte studier (6 502 deltakere), fem åpne studier (1 454 deltakere) og spontanrapporter etter markedsføring.",
+  "phrases": [
+   "sløret syn"
+  ],
+  "rows": [
+   [
+    "overfølsomhet",
+    7,
+    "Mindre vanlige",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "dehydrering",
+    7,
+    "Mindre vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "sløret syn",
+    7,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "tinnitus",
+    7,
+    "Mindre vanlige",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "brekninger",
+    7,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "hepatitt",
+    7,
+    "Sjeldne",
+    "Sykdommer i lever og galleveier"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/04-2774.pdf": "2026-12-25",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/04-2775.pdf": "2026-12-21",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/04-2776.pdf": "2026-12-23"
   }
  },
  "069122f7be96d434e4bfa7617a209039d233ff1dd7a12dc2efa12f84be79e9cb": {
@@ -2971,6 +3209,69 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07402.pdf": "2026-12-23"
+  }
+ },
+ "08b298287e1fee6fa556e2a2f472e338bda3e0db49228540d05f71d7bb47edeb": {
+  "lookupOnly": true,
+  "note": "Atropin Abboxia 0,5 mg/ml. Bivirkningene avhenger i stor grad av de doseavhengige farmakologiske effektene. Tabellen oppgir ingen egen frekvens per dose.",
+  "rows": [
+   [
+    "hypertermi",
+    3,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "anfall",
+    3,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "døsighet",
+    3,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "mydriasis",
+    4,
+    "Svært vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "tåkesyn",
+    4,
+    "Svært vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "fotofobi",
+    4,
+    "Svært vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "hjertearytmi",
+    4,
+    "Vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "anafylaksi",
+    4,
+    "Svært sjeldne",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "rødming",
+    4,
+    "Vanlige",
+    "Karsykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/23-15711.pdf": "2026-12-24"
   }
  },
  "08e1f8cc8cca2f0a96fdbd13bfcbc04543641f648eeafcb7336209b3c16f0a67": {
@@ -11426,6 +11727,39 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07527.pdf": "2026-12-26"
   }
  },
+ "1e6f69dcb9ba44fc0cca6bcd355804b2c064428718b2a56b67f8a0e52210dea0": {
+  "lookupOnly": true,
+  "note": "Enalapril Sandoz. Tabell 3 omfatter kliniske studier og erfaring etter markedsføring med enalapril.",
+  "phrases": [
+   "redusert hematokrit"
+  ],
+  "rows": [
+   [
+    "nøytropeni",
+    10,
+    "Sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "redusert hematokrit",
+    10,
+    "Sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "pancytopeni",
+    10,
+    "Sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/02-1315.pdf": "2026-12-27",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/02-1316.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/02-1317.pdf": "2026-12-26",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/02-1318.pdf": "2026-12-29"
+  }
+ },
  "1e9a48ea0b154b8a0faa0bdadff0170d1c224c9b6c8bddfcadd5d87321671560": {
   "lookupOnly": true,
   "note": "Filspari 200 og 400 mg filmdrasjerte tabletter. Aktivt kontrollerte fase 2- og 3-studier med 446 pasienter med kronisk nyresykdom, inkludert IgAN og FSGS, som fikk sparsentan.",
@@ -13137,6 +13471,27 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/26-17667.pdf": "2026-12-21",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/26-17668.pdf": "2026-12-25",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/26-17669.pdf": "2026-12-13"
+  }
+ },
+ "23dbefedb47620f8ac97b241c56007828137d4d3d2171be56a7bc496f00ca327": {
+  "lookupOnly": true,
+  "note": "Tolvaptan ved SIADH. Sikkerhetsgrunnlaget omfatter kliniske studier med 3 294 pasienter behandlet med tolvaptan. Spontanrapporterte bivirkninger etter markedsføring har egen kategori. Ingen egen frekvens per styrke.",
+  "rows": [
+   [
+    "kvalme",
+    8,
+    "Svært vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "polyuri",
+    8,
+    "Vanlige",
+    "Sykdommer i nyre og urinveier"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/samsca-epar-product-information_no.pdf": "2026-12-14"
   }
  },
  "24165240f373e134da127c5c4cb0e41f792b7a6b1955ec641dd44f0a562cdcc4": {
@@ -20926,6 +21281,27 @@
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/12-9370.pdf": "2026-12-13",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/12-9371.pdf": "2026-12-13"
+  }
+ },
+ "34ea49259987083c4200b604adf98d9ebff3bc6e9f1984911fdd6aca4c02d4a9": {
+  "lookupOnly": true,
+  "note": "Buprefarm depotplaster. Punkt 4.8 beskriver buprenorfin i klinisk bruk. Tabellen gir ingen separat frekvens per plasterstyrke.",
+  "rows": [
+   [
+    "forvirring",
+    7,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "depresjon",
+    7,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/18-12234.pdf": "2026-12-19"
   }
  },
  "350e4f9cf29450b9577a3175b1b671c421690cd0f73efe6043ccbebe6fe4ccc0": {
@@ -29333,6 +29709,27 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/04-2478.pdf": "2026-12-13"
   }
  },
+ "4498f708d4729f4384a677a9a72ce82b95571d27ff72db14e82250a27b274cb7": {
+  "lookupOnly": true,
+  "note": "Buprefarm depotplaster. Punkt 4.8 beskriver buprenorfin i klinisk bruk. Tabellen gir ingen separat frekvens per plasterstyrke.",
+  "rows": [
+   [
+    "forvirring",
+    7,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "depresjon",
+    7,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/15-10646.pdf": "2026-12-13"
+  }
+ },
  "44cb0e1beef47268e6b28c16c0ed7344dd8ce3f1a1f37e0e10daaf02aec61d4b": {
   "lookupOnly": true,
   "note": "Buprenorphine Sandoz 2 og 8 mg sublingvaltabletter. Tabell 1 viser pivotale studier og forventede hendelser i minst 1 % av rapportene fra helsepersonell etter markedsføring. Hendelser uten rapporter i de pivotale studiene står med ukjent frekvens.",
@@ -30721,6 +31118,33 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/03-2188.pdf": "2026-12-13"
+  }
+ },
+ "4a41d5213558942f3d6819bccf66fb0ef22b656a3bfccc142918b7086e12e26d": {
+  "lookupOnly": true,
+  "note": "Livostin nesespray. Tabellen omfatter kliniske studier og erfaring etter lansering av nesesprayen. Sikkerheten ble undersøkt hos 2 328 pasienter i 12 dobbeltblinde, placebokontrollerte studier.",
+  "rows": [
+   [
+    "anafylaksi",
+    3,
+    "Ikke kjent",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "øyelokkødem",
+    3,
+    "Ikke kjent",
+    "Øyesykdommer"
+   ],
+   [
+    "tachykardi",
+    3,
+    "Sjeldne",
+    "Hjertesykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07854.pdf": "2026-12-18"
   }
  },
  "4a41d911bb96a9a4295d8407c386c5b4093a9036ee4b7f0b86b1fe431ca404db": {
@@ -33721,6 +34145,27 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07145.pdf": "2026-12-13"
   }
  },
+ "50ec24c0f4dde7902912f44de96def70da8cd0204900edb8e026df0d225e7441": {
+  "lookupOnly": true,
+  "note": "Teriflunomide Sandoz. Samlet tabell for kliniske studier av 7 mg og 14 mg blant voksne med relapserende MS. Sikkerhetsgrunnlaget omfatter 2 267 pasienter, henholdsvis 1 155 og 1 112. Ingen egen frekvens for 14 mg i dette treffet.",
+  "rows": [
+   [
+    "angst",
+    10,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "hjertebank",
+    10,
+    "Vanlige",
+    "Hjertesykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-14291.pdf": "2026-12-13"
+  }
+ },
  "51097c0e1eb58135fa4ec33226c65bfa98cf018fa412ba85ae42761e85997dd0": {
   "lookupOnly": true,
   "note": "Ketamin Abcur 10 mg/ml, injeksjonsvæske, oppløsning / Ketamin Abcur 50 mg/ml, injeksjonsvæske, oppløsning. Reaksjonene er i stor grad knyttet til dose og injeksjonshastighet og er reversible. CNS-bivirkninger er vanligere med ketamin som eneste anestetikum.",
@@ -36412,6 +36857,56 @@
   ],
   "urls": {
    "https://www.ema.europa.eu/no/documents/product-information/ebvallo-epar-product-information_no.pdf": "2026-12-26"
+  }
+ },
+ "5846076eef28867ed0459a73e1347eb4d72ab273405f066eae6bb94d46c29171": {
+  "lookupOnly": true,
+  "note": "Clarithromycin Accord. Tabellen samler kliniske studier og erfaring etter markedsføring med flere klaritromycinformuleringer, også mikstur og injeksjon. Treffet gir ingen egen frekvens for én formulering.",
+  "phrases": [
+   "redusert appetitt",
+   "nedsatt hørsel"
+  ],
+  "rows": [
+   [
+    "anoreksi",
+    11,
+    "Mindre vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "redusert appetitt",
+    11,
+    "Mindre vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "dysgeusi",
+    11,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "vertigo",
+    11,
+    "Mindre vanlige",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "nedsatt hørsel",
+    11,
+    "Mindre vanlige",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "tinnitus",
+    11,
+    "Mindre vanlige",
+    "Sykdommer i øre og labyrint"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/16-11072.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/16-11073.pdf": "2026-12-24"
   }
  },
  "5851409341d9444c51b179731545f2e8d8c2604497fdcf65aea1d53bcd6e97ac": {
@@ -46151,6 +46646,27 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/14-10020.pdf": "2026-12-18"
   }
  },
+ "6eb4d79bf491dddad0d2af2a7958c8c43e5dba85415e1d1ebb39cdfc545384af": {
+  "lookupOnly": true,
+  "note": "Glypressin. Tabellen skiller ut meldinger etter markedsføring med teoretisk beregnet frekvens i fotnote **. Bare oppføringer uten denne merkingen er tatt med her.",
+  "rows": [
+   [
+    "hetetokter",
+    3,
+    "Mindre vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "tarmiskemi",
+    3,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/10-7649.pdf": "2026-12-27"
+  }
+ },
  "6ed29929477c38f57756bfe3d7df33e7ab65bd8cf9696cc9b53abd4cf2be7b18": {
   "lookup": {
    "lookupOnly": true,
@@ -46996,6 +47512,22 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-15222.pdf": "2026-12-13"
+  }
+ },
+ "703ab1d66b5da7e5a7500a27228362eb1c967a89dcc3e63e6b0434488dc0ac6f": {
+  "lookupOnly": true,
+  "note": "Creon. Kilden oppgir at over 900 pasienter har brukt preparatet i kliniske studier. Tabellen angir ingen egen frekvens per styrke.",
+  "rows": [
+   [
+    "utslett",
+    3,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07087.pdf": "2026-12-19",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07715.pdf": "2026-12-13"
   }
  },
  "70da2cc7901e793c06178ca7dd63daca2c81c54e44d4d14cf560c7d17c854a2d": {
@@ -51725,6 +52257,27 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/12-9043.pdf": "2026-12-13"
   }
  },
+ "79f984237b5895ce3182100d0d15d435d60c31b0fba5ddb8891b5f2ea4c31716": {
+  "lookupOnly": true,
+  "note": "Buprefarm depotplaster. Punkt 4.8 beskriver buprenorfin i klinisk bruk. Tabellen gir ingen separat frekvens per plasterstyrke.",
+  "rows": [
+   [
+    "forvirring",
+    7,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "depresjon",
+    7,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/15-10647.pdf": "2026-12-13"
+  }
+ },
  "7a1a40c5792f5a2431b045546708d2090d20ace83b357debee066af7a39bd6a8": {
   "lookupOnly": true,
   "note": "Bramitob. Kun første tabell på side 5 fra fire kontrollerte og én ukontrollert studie med 565 behandlede pasienter. Annen nebulisert tobramycin og rapporter etter markedsføring er utelatt.",
@@ -51760,6 +52313,45 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-13963.pdf": "2026-12-21"
+  }
+ },
+ "7a1e959f4c5f10f226bc8bc4a36c6313f051dcf76e5e43ab4142885fb3fb22b8": {
+  "lookupOnly": true,
+  "note": "Atropin Aguettant. Bivirkningene er doserelaterte og vanligvis reversible når behandlingen opphører. Tabellen angir ingen egen frekvens for en bestemt dose.",
+  "rows": [
+   [
+    "anafylakse",
+    4,
+    "Svært sjeldne",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "anfall",
+    4,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "døsighet",
+    4,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "rødme",
+    4,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "urinretensjon",
+    5,
+    "Vanlige",
+    "Sykdommer i nyre og urinveier"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/15-10844.pdf": "2026-12-20"
   }
  },
  "7a30f36c6980d0324308a04298bc35c17c10f21e9f568e188c160ab33414ed29": {
@@ -59134,6 +59726,27 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/24-16298.pdf": "2026-12-13"
   }
  },
+ "8b1819597f002f2359aa71573f1e3d3da8dea41614cb00137c898c48c64b6537": {
+  "lookupOnly": true,
+  "note": "Tolvaptan ved SIADH. Sikkerhetsgrunnlaget omfatter kliniske studier med 3 294 pasienter behandlet med tolvaptan. Spontanrapporterte bivirkninger etter markedsføring har egen kategori. Ingen egen frekvens per styrke.",
+  "rows": [
+   [
+    "kvalme",
+    8,
+    "Svært vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "polyuri",
+    8,
+    "Vanlige",
+    "Sykdommer i nyre og urinveier"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/tolvaptan-accord-epar-product-information_no.pdf": "2026-12-18"
+  }
+ },
  "8ba483fef872b2356a58d4764f897c004230560b50dad300f1e29f202960cfd7": {
   "lookupOnly": true,
   "note": "Bivirkninger rapportert under behandling med Fluorouracil Accord. Se særskilte forbehold i preparatomtalen.",
@@ -63120,6 +63733,30 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/2001-00958.pdf": "2026-12-13"
   }
  },
+ "973bf8d40fff84fcb3b0b98298300e644286f82adad7848f3b879d5899eeb0cb": {
+  "lookupOnly": true,
+  "note": "Solifenacin Accord. Tabellen gjelder preparatet samlet. Antikolinerge bivirkninger er doserelaterte. Ingen egen frekvens per styrke.",
+  "phrases": [
+   "tørre øyne"
+  ],
+  "rows": [
+   [
+    "tåkesyn",
+    5,
+    "Vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "tørre øyne",
+    5,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/15-10921.pdf": "2026-12-13"
+  }
+ },
  "9754d7c960773f19595dcc53440d6c13615d26ee617a2ea3ad85c2df6ce9c51b": {
   "lookupOnly": true,
   "note": "Tabell 1 samler behandling med vildagliptin og metformin alene, i fast kombinasjon eller med andre diabetesmidler. Studier og erfaring etter markedsføring. Ingen separat kategori for hvert regime.",
@@ -63409,6 +64046,45 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/06-4175.pdf": "2026-12-28",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/06-4176.pdf": "2026-12-24",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/06-4177.pdf": "2026-12-20"
+  }
+ },
+ "9799231e69ae46e0ec12c60cbc3890c1fbece5b5948e121e3a2fd7d64dde8036": {
+  "lookupOnly": true,
+  "note": "Dridol 2,5 mg/ml. Punkt 4.8 omtaler klinisk bruk. Frekvensen gjelder uttrykket i tabellen.",
+  "rows": [
+   [
+    "dysfori",
+    5,
+    "Svært sjeldne",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "hallusinasjoner",
+    5,
+    "Ikke kjent",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "dystoni",
+    5,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "øyebevegelser",
+    5,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "synkope",
+    5,
+    "Ikke kjent",
+    "Karsykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/06-4309.pdf": "2026-12-23"
   }
  },
  "97a4cd0bef52e82e24341238165b57521d5f1c06f199c69a3c1ef2c44815a3eb": {
@@ -65940,6 +66616,87 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/19-13221.pdf": "2026-12-24"
   }
  },
+ "9c8fe600bac1d1b4952f99a31de1c0e650817d9fa14990dbcda3fd23f1f7a786": {
+  "lookupOnly": true,
+  "note": "Bendamustine Accord. Tabell 1 gjelder pasienter behandlet med bendamustinhydroklorid. Ingen separat frekvens per indikasjon i tabellen.",
+  "rows": [
+   [
+    "sepsis",
+    5,
+    "Sjeldne",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "trombocytopeni",
+    6,
+    "Svært vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "lymfopeni",
+    6,
+    "Svært vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "blødninger",
+    6,
+    "Vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "anemi",
+    6,
+    "Vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "nøytropeni",
+    6,
+    "Vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "pancytopeni",
+    6,
+    "Mindre vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "hodepine",
+    6,
+    "Svært vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "søvnløshet",
+    6,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "svimmelhet",
+    6,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "søvnighet",
+    6,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "afoni",
+    6,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/13-9523.pdf": "2026-12-25"
+  }
+ },
  "9cb1b5d50012c4b0e15dc0c47790d5b05068b219fd2b7b3bb35362f02934be8a": {
   "lookupOnly": true,
   "note": "Cotellic i kombinasjon med vemurafenib. Tabell 3 i GO28141 omfatter tidligere ubehandlede pasienter med BRAF V600-positivt, inoperabelt lokalavansert eller metastaserende melanom. 247 fikk kombinasjonen. Median oppfølging var 11,2 måneder. Data til 19. september 2014.",
@@ -66869,6 +67626,27 @@
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-04228.pdf": "2026-12-23",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-04229.pdf": "2026-12-27"
+  }
+ },
+ "9f8deb70af2f592029633f5edeef9dbd226240ef6b994a0c4747219fd71a8b1b": {
+  "lookupOnly": true,
+  "note": "Erelzi. Tabellen bygger på kliniske studier hos voksne og spontanrapportering etter markedsføring. Ingen frekvens er overført til barn eller fordelt på styrker eller administrasjonsutstyr.",
+  "rows": [
+   [
+    "trombocytopeni",
+    12,
+    "Mindre vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "leukopeni",
+    12,
+    "Mindre vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/erelzi-epar-product-information_no.pdf": "2026-12-16"
   }
  },
  "9fb61ade800218307d467ab64031bb6f3bfac3469d180182a03e704423841885": {
@@ -76912,6 +77690,51 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06441.pdf": "2026-12-18"
   }
  },
+ "b9cf6257aad0bd0589052a4f7e6cb00a4d37da8e5533ca6a6f284a5795963f38": {
+  "lookupOnly": true,
+  "note": "Tamsulosin Medlite 0,4 mg depottabletter. Kategori fra tabellen i punkt 4.8 for denne formuleringen.",
+  "rows": [
+   [
+    "svimmelhet",
+    3,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hodepine",
+    3,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "synkope",
+    3,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "palpitasjoner",
+    3,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "rhinitt",
+    3,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "angioødem",
+    3,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-14519.pdf": "2026-12-27"
+  }
+ },
  "b9ebc7bab4669a1589e234719b48738e0bf0130c7c581596f6e1cb694051572b": {
   "lookup": {
    "lookupOnly": true,
@@ -79490,6 +80313,125 @@
    "https://www.ema.europa.eu/no/documents/product-information/xultophy-epar-product-information_no.pdf": "2026-12-16"
   }
  },
+ "c24dce7e9f877a2df1f601eaf88830be516b21a0df09362b1c76c874f73da74c": {
+  "lookupOnly": true,
+  "note": "Dopital harde kapsler. Tabellen gjelder preparatet samlet uten egen frekvens for hver styrke.",
+  "rows": [
+   [
+    "nøytropeni",
+    6,
+    "Sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "agranulocytose",
+    6,
+    "Sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "hodepine",
+    6,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "paraestesi",
+    6,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "tåkesyn",
+    6,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "nummenhet",
+    6,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "vertigo",
+    6,
+    "Vanlige",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "tinnitus",
+    6,
+    "Vanlige",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "rødme",
+    6,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "hypotensjon",
+    6,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "hikke",
+    6,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "kvalme",
+    6,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "forstoppelse",
+    6,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "munntørrhet",
+    6,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "leversykdom",
+    6,
+    "Svært sjeldne",
+    "Sykdommer i lever og galleveier"
+   ],
+   [
+    "hepatitt",
+    6,
+    "Svært sjeldne",
+    "Sykdommer i lever og galleveier"
+   ],
+   [
+    "artralgi",
+    6,
+    "Mindre vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "impotens",
+    6,
+    "Mindre vanlige",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-14135.pdf": "2026-12-18",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-14136.pdf": "2026-12-21",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-14137.pdf": "2026-12-13"
+  }
+ },
  "c27fe549bd6be7b715d663c6fc923803c7f9ee3439318e11855ae0960dedd876": {
   "lines": [
    "diaré",
@@ -81313,6 +82255,21 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13748.pdf": "2026-12-13"
   }
  },
+ "c68a95d666a5bdd71ad73f2528f40e7459f19ce7f1818d77ecbb94f895c75688": {
+  "lookupOnly": true,
+  "note": "Pantoprazol Actavis 40 mg enterotabletter. Tabell 1 dekker kliniske studier og rapporter etter markedsføring. Sistnevnte har egen kategori når frekvensen ikke kan angis.",
+  "rows": [
+   [
+    "agranulocytose",
+    6,
+    "Sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/07-4731.pdf": "2026-12-13"
+  }
+ },
  "c69d89916562851ee7edd5b864955c0e6a002f629e96885254becfe55170d678": {
   "lookupOnly": true,
   "note": "Tabell 1 gjelder intratekal bruk av baklofen. Kilden omtaler forskjeller ved cerebral og spinal spastisitet.",
@@ -81684,6 +82641,57 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/23-15651.pdf": "2026-12-13"
+  }
+ },
+ "c75fe11c84fa0202a4fdf303ce74dbaf52cec31dc9e87a9f71451711b5f7b6ba": {
+  "lookupOnly": true,
+  "note": "Livopan 50 % / 50 % medisinsk gass. Tabellen bygger på publisert litteratur og sikkerhetsovervåking etter markedsføring. Punkt 4.8 omtaler særskilt risiko ved langvarig, gjentatt eller svært høy og hyppig eksponering.",
+  "rows": [
+   [
+    "eufori",
+    7,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "svimmelhet",
+    7,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "ørhet",
+    7,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "utmattelse",
+    7,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "paraparese",
+    7,
+    "Svært sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "kvalme",
+    7,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "oppkast",
+    7,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/07-5598.pdf": "2026-12-13"
   }
  },
  "c77f32558bb059a52b0a0ed5f8dc7fb3900ac5747ccd7c7b99c751af67094ee0": {
@@ -83178,6 +84186,27 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1996-03618.pdf": "2026-12-13"
   }
  },
+ "cac15656daee9375a20f826bae2acdd673c0c68ae4e9b726ee8c9f7b5bfb7410": {
+  "lookupOnly": true,
+  "note": "Buprefarm depotplaster. Punkt 4.8 beskriver buprenorfin i klinisk bruk. Tabellen gir ingen separat frekvens per plasterstyrke.",
+  "rows": [
+   [
+    "forvirring",
+    7,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "depresjon",
+    7,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/19-13091.pdf": "2026-12-24"
+  }
+ },
  "cb03798d9757354827983c03274a83c43244b569d7c3e885da23003533f274d7": {
   "note": "Estimert fra kliniske studier og spontanrapporter.",
   "rows": [
@@ -83710,6 +84739,87 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/09-6849.pdf": "2026-12-13"
   }
  },
+ "cc55e36f9ddee9e2749529784b689884e127e825bcfed29c5b677251536a1033": {
+  "lookupOnly": true,
+  "note": "Gentamicin Panpharma 40 mg/ml. Listen omfatter bivirkninger som ifølge punkt 4.8 høyst sannsynlig er behandlingsrelaterte.",
+  "rows": [
+   [
+    "trombocytopeni",
+    7,
+    "Svært sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "retikulocytopeni",
+    7,
+    "Svært sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "leukopeni",
+    7,
+    "Svært sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "eosinofili",
+    7,
+    "Svært sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "granulocytopeni",
+    7,
+    "Svært sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "anemi",
+    7,
+    "Svært sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "forvirring",
+    7,
+    "Svært sjeldne",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "hallusinasjoner",
+    7,
+    "Svært sjeldne",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "depresjon",
+    7,
+    "Svært sjeldne",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "synslidelser",
+    7,
+    "Svært sjeldne",
+    "Øyesykdommer"
+   ],
+   [
+    "døvhet",
+    8,
+    "Ikke kjent",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "amyostasi",
+    8,
+    "Svært sjeldne",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/18-12344.pdf": "2026-12-29"
+  }
+ },
  "cc60ab3a9e3c51413cbe2913539b44a049b8e597190a4d988f4d711f398e9592": {
   "note": "",
   "rows": [
@@ -84161,6 +85271,21 @@
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-14420.pdf": "2026-12-25",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-14421.pdf": "2026-12-13"
+  }
+ },
+ "ccd02babb3187062b91f43b92efc97e095d38a4aad241b6707e3d4c54c12683c": {
+  "lookupOnly": true,
+  "note": "Paracetamol Baxter 10 mg/ml. Punkt 4.8 omtaler reaksjoner fra mildt hudutslett eller urtikaria til anafylaktisk sjokk og angir at de krever seponering av behandlingen.",
+  "rows": [
+   [
+    "overfølsomhetsreaksjon",
+    5,
+    "Svært sjeldne",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/19-13220.pdf": "2026-12-13"
   }
  },
  "ccf3278d80a153598cbb98fbfa1bfd01c739101004e5d8c06ad6a9d5386e2d4c": {
@@ -91027,6 +92152,92 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/05-3625.pdf": "2026-12-23"
   }
  },
+ "db4f301b5364c21e9da5e271faeb6427a1d2e96ded414aa22a7d1223cbe5b3a8": {
+  "lookupOnly": true,
+  "note": "Yasmin. Rapportert ved bruk av dette preparatet. Punkt 4.8 viser også til pkt. 4.4 for alvorlige bivirkninger ved kombinasjons-p-piller.",
+  "phrases": [
+   "økt libido",
+   "redusert libido",
+   "vaginal infeksjon"
+  ],
+  "rows": [
+   [
+    "overfølsomhet",
+    14,
+    "Sjeldne",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "astma",
+    14,
+    "Sjeldne",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "nedstemthet",
+    14,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "økt libido",
+    14,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "redusert libido",
+    14,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "hodepine",
+    14,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hypoakusis",
+    14,
+    "Sjeldne",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "migrene",
+    14,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "hypotensjon",
+    14,
+    "Mindre vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "kvalme",
+    14,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "vaginal infeksjon",
+    15,
+    "Mindre vanlige",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ],
+   [
+    "brystsekresjon",
+    15,
+    "Sjeldne",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/2000-02880.pdf": "2026-12-23"
+  }
+ },
  "db68390fb6b30a4f468e0d34a25ff1bf9febcee3305a38cc0ef91d9887b7dec4": {
   "lookupOnly": true,
   "note": "Nebido. Tabell 1 samler seks studier med 422 menn. Av disse fikk 302 menn med hypogonadisme 4 ml intramuskulært, og 120 fikk 3 ml TU 250 mg/ml.",
@@ -92413,6 +93624,49 @@
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/07-5242.pdf": "2026-12-13",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/12-9149.pdf": "2026-12-28"
+  }
+ },
+ "df2e95eaf3a9a0a0dcb31470243b03a03d9b1e4b7184a212e2d067fb36eb304f": {
+  "lookupOnly": true,
+  "note": "Asacol 1600 mg. Tabellen omfatter rapporter fra kliniske studier og andre kilder. Kilden omtaler akutt intoleranse og alvorlige hudreaksjoner særskilt.",
+  "phrases": [
+   "perifer nevropati",
+   "akutt pankreatitt"
+  ],
+  "rows": [
+   [
+    "parestesi",
+    5,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "perifer nevropati",
+    5,
+    "Svært sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "dyspepsi",
+    5,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "akutt pankreatitt",
+    5,
+    "Svært sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "myalgi",
+    6,
+    "Svært sjeldne",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/17-11557.pdf": "2026-12-18"
   }
  },
  "df30c6671d445c507f66b4251a1f35b64a54e993cc0377fef2394da92e68b810": {
@@ -93937,6 +95191,35 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/2001-02425.pdf": "2026-12-13"
   }
  },
+ "e12d7b3c5c9ffff486a6f0b0d14956f2ab5b5f7fbc9e6b63765aaceb021514a8": {
+  "lookupOnly": true,
+  "note": "Pramipexole Orion. Denne tabellen gjelder Parkinsons sykdom. Punkt 4.8 omtaler samlede placebokontrollerte studier med 1 923 pasienter behandlet med pramipeksol og 1 354 med placebo.",
+  "rows": [
+   [
+    "pneumoni",
+    7,
+    "Mindre vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "amnesi",
+    7,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hyperkinesi",
+    7,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/08-5835.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/08-5836.pdf": "2026-12-20",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/08-5838.pdf": "2026-12-19"
+  }
+ },
  "e15e17550fb05562aacee01b4d7bde3d2af0f70316242cfa3d9ef517109c4e20": {
   "lookupOnly": true,
   "note": "Activelle. Reaksjoner med høyere frekvens enn ved placebo i randomiserte studier og mulig sammenheng med behandlingen.",
@@ -95204,6 +96487,35 @@
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1999-07782.pdf": "2026-12-21",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1999-07783.pdf": "2026-12-13"
+  }
+ },
+ "e3b9fd830786f2182a0e0e5f9c647eb69762a7e8428ddf7d7910e3f056c3729f": {
+  "lookupOnly": true,
+  "note": "Rativor tabletter. Punkt 4.8 fremhever oppstart, for høy dose og pasientene omtalt i pkt. 4.3 og 4.4.",
+  "rows": [
+   [
+    "leukopeni",
+    7,
+    "Svært sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "siadh",
+    7,
+    "Ikke kjent",
+    "Endokrine sykdommer"
+   ],
+   [
+    "gulsott",
+    9,
+    "Ikke kjent",
+    "Sykdommer i lever og galleveier"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-14892.pdf": "2026-12-18",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-14893.pdf": "2026-12-28",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-14894.pdf": "2026-12-13"
   }
  },
  "e410890c64c8a012c0cb89f13854ee8aac653bc7ac977e4c046118a2bd3b6f6e": {
@@ -98058,6 +99370,21 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-05336.pdf": "2026-12-13"
   }
  },
+ "ea51150de3cc6b71b553d72906b752d476fa57e632f9d2ed863d22daec323c82": {
+  "lookupOnly": true,
+  "note": "Glypressin. Tabellen skiller ut meldinger etter markedsføring med teoretisk beregnet frekvens i fotnote **. Bare oppføringer uten denne merkingen er tatt med her.",
+  "rows": [
+   [
+    "hetetokter",
+    3,
+    "Mindre vanlige",
+    "Karsykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/05-3442.pdf": "2026-12-27"
+  }
+ },
  "ea80633aab2bdf3fef0683285695230f5f695690f6059b9cd75989dc40650295": {
   "lookupOnly": true,
   "note": "Desloratadin Orion. Tabellen omfatter bivirkninger ut over placebo i kliniske studier og andre rapporter etter markedsføring. Avsnittet omtaler også studier med 5 mg daglig.",
@@ -100216,6 +101543,30 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/24-16256.pdf": "2026-12-13"
+  }
+ },
+ "f1f984a3a6dad0edb37d206d13187f25f6a4d458696a8a0cdd6b33318ccfccea": {
+  "lookupOnly": true,
+  "note": "Palmeux. Tabellen gjelder rapporterte bivirkninger med paliperidon. Frekvensene er anslått fra kliniske studier med paliperidonpalmitat.",
+  "rows": [
+   [
+    "øyeinfeksjon",
+    10,
+    "Sjeldne",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "acarodermatitt",
+    10,
+    "Sjeldne",
+    "Infeksiøse og parasittære sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/19-12992.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/19-12993.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/19-12994.pdf": "2026-12-24",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/19-12995.pdf": "2026-12-13"
   }
  },
  "f21dc36806b839eaddd102256473b7460d264e08407d95ff5447613563dce942": {
@@ -102598,6 +103949,24 @@
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-14647.pdf": "2026-12-13",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-14648.pdf": "2026-12-13"
+  }
+ },
+ "f95de5e9eadf8c13708f812a6bc970e7d1a4d55e4b0250a00c27775b4cee844b": {
+  "lookupOnly": true,
+  "note": "Oralcon. Samlet tabell for kombinerte hormonelle prevensjonsmidler med etinyløstradiol og levonorgestrel, inkludert Oralcon. Ingen separat frekvens for Oralcon alene.",
+  "phrases": [
+   "økt libido"
+  ],
+  "rows": [
+   [
+    "økt libido",
+    12,
+    "Sjeldne",
+    "Psykiatriske lidelser"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/08-6015.pdf": "2026-12-25"
   }
  },
  "f97fb3a861aa7d3361879c9586f6645f26468aa31a1526db6a8a1bef5be0499f": {

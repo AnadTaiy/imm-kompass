@@ -679,3 +679,11 @@ For TicoVac og TicoVac Junior holdes kliniske studier på side 4 adskilt fra erf
 Treffene skiller mellom egne tabeller for barn, studiedoser hos voksne og erfaring etter markedsføring.
 
 Ved søk på «bruksisme» for Atomoxetine Medical Valley gjelder treffet barn og ungdom. For Dectova følger dosen, administrasjonsmåten og den voksne studiepopulasjonen med treffet. For Alluzience er bare hypoestesi fra tabellen etter markedsføring tatt med. For Zymelin med mentol er bare kolonnen der både tabell og definisjon sier «Svært sjeldne» med samme grense tatt med. Akeega og Micardis viser til én felles tabell innen hver sine kontrollerte dokumenter. Ingen egen frekvens beregnes for en styrke.
+
+## Enkeltkolonner og dobbel overskrift · 02.01.2027
+
+164 nye koblinger i 37 utgaver på 53 adresser er kontrollert for «Alle SPC-er». Ingen nye pasientkoblinger.
+
+Ved delte tabelloverskrifter er hvert treff kontrollert mot teksten og rammene i sin egen kolonne på samme side.
+
+For Livostin gjelder treffene bare nesespray. Anafylaksi og øyelokkødem står under «Ikke kjent», og tachykardi står under «Sjeldne». For pramipeksol gjelder de nye treffene tabell 1 om Parkinsons sykdom. Ved uavklart orddeling er uttrykket utelatt. Tall fra kliniske studier er ikke omregnet til kategorier.
