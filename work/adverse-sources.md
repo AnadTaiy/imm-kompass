@@ -569,3 +569,10 @@ Ved endret fil, utgått kontroll, tvetydig side eller manglende grunnlag beholde
 
 - Hver utgave er kontrollert mot preparatnavn, styrke, form, MT-nummer, kontrollsum, dato og side. Ordlyden er sammenholdt i tre lesere. To gjengivelser av samme side er brukt til å kontrollere de synlige cellegrensene for organklasse, kategori og uttrykk.
 - Kun entydige uttrykk på samme side som begge overskriftene er tatt med i denne utvidelsen. Fotnotemerker, bruddstykker og tvetydige forbindelser er holdt utenfor. Rapporterte tall brukes aldri til å tildele en kategori.
+
+## Frekvens og bivirkning på samme linje · 02.01.2027
+
+285 nye koblinger i 44 utgaver på 53 adresser. For tre former av Zyrtec, Cetirizin Norfri og Orlistat Accord er også direkte frekvensangivelser i punkt 4.8 kontrollert. Andre utgaver i denne utvidelsen har kategorien i en egen tabellcelle. Alle nye koblinger vises kun i «Alle SPC-er». Kontrollene av dokument, sidetall og utgave gjelder fortsatt.
+
+- En linje krever en uttrykkelig kategori foran reaksjonen og et entydig organsystem på samme side. Ord, plassering og avsnittsgrenser kontrolleres uavhengig. Tall fra andre studier blir ikke brukt som grunnlag for en kategori.
+- For cetirizin er anslagene etter markedsføring skilt fra studiedata. Orlistat viser grensen mot placebo og hvilket behandlingsår tabellen gjelder.
