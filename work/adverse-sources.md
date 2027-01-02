@@ -663,3 +663,11 @@ Alle fem kontrollsummer stemmer med vedlikeholdsindeksen. Produkt, legemiddelfor
 Trykte tabellrammer, kolonne- eller radoverskrifter, organklasse og ordlyd er kontrollert på samme side. Bare hele uttrykk med ett entydig sidetreff kan gi kategori.
 
 Tre tekstlesere og en separat kontroll av synlige cellekanter avgrenser treffene. Gruppe, sammenligningsgrunnlag og formulering følger den enkelte preparatomtalen. For eksempel viser Nebido det samlede grunnlaget med begge injeksjonsvolumer. Livial og Tibocina oppgir antall behandlet, placebo og observasjonstid hver for seg. Tabellen for oral levodopa/karbidopa i Duodopa gir ingen frekvens for intestinalgelen. Uavklart stavemåte er ikke rettet på skjønn. Adresser med endret PDF forblir underlagt versjonskontroll ved bygg.
+
+## Flere overskriftsrader og sammensatte uttrykk · 02.01.2027
+
+220 nye koblinger i 23 utgaver på 37 adresser er kontrollert for «Alle SPC-er». Ingen nye pasientkoblinger.
+
+Flere overskriftsrader og sammensatte uttrykk er kontrollert innenfor den enkelte tabellens synlige rammer. Hele uttrykket kreves for en frekvens.
+
+For TicoVac og TicoVac Junior holdes kliniske studier på side 4 adskilt fra erfaring etter markedsføring på side 5. På side 5 følger fotnoten om teoretisk maksimal frekvens med. For Nicorette gjelder kildens samlede tabell orale nikotinformuleringer. Røykeslutt omtales separat. Uavhengige oppslag på «akutt nyreskade» skal gi ulike kategorier for Alkeran 2 mg tabletter og Melphalan Macure 50 mg til injeksjon eller infusjon, med forbehold om dokumentasjonsgrunnlag i begge. Ingen overføring fra koffein til paracetamol ved søk på Paracetduo.

@@ -3436,6 +3436,98 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/07-4899.pdf": "2026-12-18"
   }
  },
+ "09ce8e74002ac5527618e9ac5664a0aa2bd1557e5e99b3da4e463f495012edb3": {
+  "lookupOnly": true,
+  "note": "ProHance 279,3 mg/ml. Frekvensene kommer fra kliniske studier. Ingen bivirkninger hadde høyere forekomst enn 2 %. Spontanrapporter er ført som «Ikke kjent».",
+  "phrases": [
+   "økt lakrimasjon",
+   "nodal arytmi",
+   "økt hjerterytme"
+  ],
+  "rows": [
+   [
+    "angst",
+    4,
+    "Sjeldne",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "hodepine",
+    4,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "parestesi",
+    4,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "somnolens",
+    4,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "smaksforstyrrelser",
+    4,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "økt lakrimasjon",
+    4,
+    "Sjeldne",
+    "Øyesykdommer"
+   ],
+   [
+    "tinnitus",
+    4,
+    "Sjeldne",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "nodal arytmi",
+    4,
+    "Sjeldne",
+    "Hjertesykdommer"
+   ],
+   [
+    "hjertestans",
+    4,
+    "Ikke kjent",
+    "Hjertesykdommer"
+   ],
+   [
+    "rødming",
+    4,
+    "Mindre vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "munntørrhet",
+    4,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "oppkast",
+    4,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "økt hjerterytme",
+    4,
+    "Mindre vanlige",
+    "Undersøkelser"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1995-02346.pdf": "2026-12-13"
+  }
+ },
  "0a6ec14c0e8405e50bceec6a911d85d24437ff04cddbecb697bac20b7345a0b8": {
   "lines": [
    "anafylaksi",
@@ -3787,6 +3879,36 @@
   ],
   "urls": {
    "https://www.ema.europa.eu/no/documents/product-information/azilect-epar-product-information_no.pdf": "2026-12-24"
+  }
+ },
+ "0bc703aa15e275eb47a05ae9b8c5d1202493fcb986d71b6ce23641024975376e": {
+  "lookupOnly": true,
+  "note": "Rapportert etter markedsføring med uspesifisert Glucose-Na-K Baxter. Kilden angir «Ikke kjent» for listen samlet.",
+  "phrases": [
+   "hyponatremisk encefalopati"
+  ],
+  "rows": [
+   [
+    "anfall",
+    7,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hyponatremisk encefalopati",
+    7,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "elektrolyttforstyrrelser",
+    7,
+    "Ikke kjent",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/24-16397.pdf": "2026-12-21"
   }
  },
  "0bcb34b08957436484957318671f2c1369045b8210ab631aaa72e2309aaae03a": {
@@ -4636,6 +4758,79 @@
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-05080.pdf": "2026-12-20",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07259.pdf": "2026-12-25"
+  }
+ },
+ "0e6ee283ad66f24ee7a07c04379c7e6a9726af6cf61049d8449d6f0c4e678aab": {
+  "lookupOnly": true,
+  "note": "Nicorette. Samlet tabell for orale nikotinformuleringer fra kliniske studier og etter markedsføring. Kilden bruker studiedata til å anslå frekvens for rapporter etter markedsføring. Ingen egen frekvens per formulering. Effekter av røykeslutt omtales separat.",
+  "phrases": [
+   "uklart syn",
+   "økt tåreproduksjon"
+  ],
+  "rows": [
+   [
+    "overfølsomhet",
+    5,
+    "Vanlige",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "hodepine",
+    5,
+    "Svært vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "dysgeusi",
+    5,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "uklart syn",
+    5,
+    "Ikke kjent",
+    "Øyesykdommer"
+   ],
+   [
+    "økt tåreproduksjon",
+    5,
+    "Ikke kjent",
+    "Øyesykdommer"
+   ],
+   [
+    "palpitasjon",
+    5,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "takykardi",
+    5,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "rødme",
+    5,
+    "Mindre vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "hypertensjon",
+    5,
+    "Mindre vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "kvalme",
+    5,
+    "Svært vanlige",
+    "Gastrointestinale sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/11-8795.pdf": "2026-12-29"
   }
  },
  "0e6f492196a5fcc01435b6b073b6b727834a4e270d7c849a3d33d0e4e59c6968": {
@@ -13738,6 +13933,31 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/11-8744.pdf": "2026-12-18"
   }
  },
+ "245c95ef41476db230e4386ab765adde8cee761c8bcff5f77871c66b9004f364": {
+  "lookupOnly": true,
+  "note": "Melphalan Macure 50 mg til injeksjon eller infusjon. Kilden mangler moderne klinisk dokumentasjon for å fastsette hyppigheten. Tabellen oppgir kategorier. Forekomst kan variere med indikasjon, dose og kombinasjonsbehandling.",
+  "phrases": [
+   "hemolytisk anemi",
+   "akutt nyreskade"
+  ],
+  "rows": [
+   [
+    "hemolytisk anemi",
+    8,
+    "Sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "akutt nyreskade",
+    9,
+    "Mindre vanlige",
+    "Sykdommer i nyre og urinveier"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/18-12212.pdf": "2026-12-28"
+  }
+ },
  "24691a7c90b8e1607c18c5e403265110a7312012a175a93d44f9eb135753abcf": {
   "lines": [
    "depresjon",
@@ -22474,6 +22694,51 @@
    "https://www.ema.europa.eu/no/documents/product-information/duotrav-epar-product-information_no.pdf": "2026-12-19"
   }
  },
+ "3a006772cfe8631833361aa075a11e01d8af05ce6cdf46eea2747387d9b7984a": {
+  "lookupOnly": true,
+  "note": "Zeqmelit munnsmeltende film. Tabellen gjelder spontanrapportering etter markedsføring av deksametason. Forekomsten kan avhenge av dose og behandlingsvarighet.",
+  "phrases": [
+   "gastrointestinal blødning",
+   "forsinket arrdannelse"
+  ],
+  "rows": [
+   [
+    "magesår",
+    8,
+    "Ikke kjent",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "gastrointestinal blødning",
+    8,
+    "Ikke kjent",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "pankreatitt",
+    8,
+    "Ikke kjent",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "magebesvær",
+    8,
+    "Ikke kjent",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "forsinket arrdannelse",
+    8,
+    "Ikke kjent",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-14388.pdf": "2026-12-25",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-14389.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-14390.pdf": "2026-12-24"
+  }
+ },
  "3a13fba3ede97fa9cd094d04786787b9e0080d319cfdf96bd4affc78243043b1": {
   "note": "",
   "rows": [
@@ -26428,6 +26693,74 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/19-12850.pdf": "2026-12-13"
   }
  },
+ "3f43c553d432af70dc5e24b39fa960cdd4d79153f307892b5bef1b50733e6893": {
+  "lookupOnly": true,
+  "note": "Levaxin tabletter. Felles tabell for flere styrker. Bivirkninger er vanligvis relatert til høy dose, særlig ved for rask doseøkning ved behandlingsstart.",
+  "phrases": [
+   "idiopatisk intrakraniell hypertensjon",
+   "forverring av eksisterende hjertesykdom"
+  ],
+  "rows": [
+   [
+    "angst",
+    6,
+    "Ikke kjent",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "idiopatisk intrakraniell hypertensjon",
+    6,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hjertehypertrofi",
+    6,
+    "Ikke kjent",
+    "Hjertesykdommer"
+   ],
+   [
+    "forverring av eksisterende hjertesykdom",
+    6,
+    "Ikke kjent",
+    "Hjertesykdommer"
+   ],
+   [
+    "brekninger",
+    6,
+    "Ikke kjent",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "angioødem",
+    6,
+    "Ikke kjent",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "menstruasjonsforstyrrelser",
+    6,
+    "Ikke kjent",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ],
+   [
+    "pyreksi",
+    6,
+    "Ikke kjent",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-02466.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07398.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07698.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/04-2715.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/04-2716.pdf": "2026-12-25",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/04-2717.pdf": "2026-12-23",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1999-06020.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1999-06021.pdf": "2026-12-24"
+  }
+ },
  "3f51f21ac5cb7ad35d057cc8cf0652832d7cd78b801ebf4f649f7e4626b13974": {
   "lookup": {
    "lookupOnly": true,
@@ -30288,6 +30621,45 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/24-16176.pdf": "2026-12-13"
   }
  },
+ "49e94fddcf45d6bb8133f10dc6d1b0aa7b3398e452742982e2876bac6d12ef4a": {
+  "lookupOnly": true,
+  "note": {
+   "4": "TicoVac Junior 1,2 mikrogram. Åtte kliniske studier med 3 088 personer i alderen 1–15 år etter første vaksinasjon. Systemiske bivirkninger var mindre hyppige etter andre og tredje vaksinasjon.",
+   "5": "TicoVac Junior 1,2 mikrogram. Rapportert etter markedsføring. Fotnoten angir «Sjeldne» som teoretisk maksimum. Øvre grense for 95 % konfidensintervall er beregnet som 3/n, der n er alle deltakere i kliniske studier med denne vaksinen."
+  },
+  "phrases": [
+   "anafylaktisk reaksjon"
+  ],
+  "rows": [
+   [
+    "lymfadenopati",
+    4,
+    "Mindre vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "hodepine",
+    4,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "anafylaktisk reaksjon",
+    5,
+    "Sjeldne",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "overfølsomhet",
+    5,
+    "Sjeldne",
+    "Forstyrrelser i immunsystemet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/03-2188.pdf": "2026-12-13"
+  }
+ },
  "4a41d911bb96a9a4295d8407c386c5b4093a9036ee4b7f0b86b1fe431ca404db": {
   "lookupOnly": true,
   "note": "Sabrilex 500 mg, granulat til mikstur, oppløsning. Klassifisert etter forventet frekvens ved vigabatrinbehandling. Se særskilt omtale av synsfeltinnskrenkninger og aldersgrupper.",
@@ -32313,6 +32685,31 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06683.pdf": "2026-12-25"
+  }
+ },
+ "4ddf15c4f30d0e8d205c2873c3ce6154da40b9fb0252d549a5ded4eb665c7318": {
+  "lookupOnly": true,
+  "note": "Alkeran 2 mg tabletter. Kilden mangler moderne klinisk dokumentasjon for å fastsette hyppigheten. Tabellen oppgir kategorier. Forekomst kan variere med indikasjon, dose og kombinasjonsbehandling.",
+  "phrases": [
+   "hemolytisk anemi",
+   "akutt nyreskade"
+  ],
+  "rows": [
+   [
+    "hemolytisk anemi",
+    4,
+    "Sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "akutt nyreskade",
+    4,
+    "Ikke kjent",
+    "Sykdommer i nyre og urinveier"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-05322.pdf": "2026-12-23"
   }
  },
  "4e2112ca7396f2d7fcfb18effce204babd01f7c8583b41e27bc320cc1340e38b": {
@@ -36463,6 +36860,145 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-14555.pdf": "2026-12-13"
   }
  },
+ "58a8a4a9ca7f7a4e48bd1cc91e59e27daad561cf8d56ebbe4ea75d33c2859bc5": {
+  "lookupOnly": true,
+  "note": "Nexplanon 68 mg. Tabellen gjelder mulig relaterte bivirkninger i kliniske studier. Fotnote 1 viser til MedDRA 10.1 og opplyser at synonyme eller relaterte tilstander er utelatt.",
+  "phrases": [
+   "økt appetitt",
+   "abdominale smerter"
+  ],
+  "rows": [
+   [
+    "faryngitt",
+    18,
+    "Mindre vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "rhinitt",
+    18,
+    "Mindre vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "urinveisinfeksjon",
+    18,
+    "Mindre vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "hypersensitivitet",
+    18,
+    "Mindre vanlige",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "økt appetitt",
+    18,
+    "Vanlige",
+    "Stoffskifte og ernæringsbetingede sykdommer"
+   ],
+   [
+    "hodepine",
+    18,
+    "Svært vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "migrene",
+    18,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "somnolens",
+    18,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hetetokter",
+    18,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "abdominale smerter",
+    18,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "kvalme",
+    18,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "flatulens",
+    18,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "ryggsmerte",
+    18,
+    "Mindre vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "artralgi",
+    18,
+    "Mindre vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "myalgi",
+    18,
+    "Mindre vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "muskelskjelettsmerter",
+    18,
+    "Mindre vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "dysuri",
+    18,
+    "Mindre vanlige",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "pyreksi",
+    18,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "ødem",
+    18,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "vektøkning",
+    18,
+    "Svært vanlige",
+    "Undersøkelser"
+   ],
+   [
+    "vektreduksjon",
+    18,
+    "Vanlige",
+    "Undersøkelser"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/2000-03543.pdf": "2026-12-13"
+  }
+ },
  "58cee776d7c58b443289e0f116e67b76053d617443a8d827cc2eab3b9ad64715": {
   "lines": [
    "munntørrhet",
@@ -39521,6 +40057,165 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/04-2948.pdf": "2026-12-13",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/14-10423.pdf": "2026-12-19",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1998-05186.pdf": "2026-12-26"
+  }
+ },
+ "5f2fa3365520bb0793232dca042988d0c48aaa3d9f6a98930e5a3c591038a942": {
+  "lookupOnly": true,
+  "note": "Nicorette. Samlet tabell for orale nikotinformuleringer i kliniske studier og etter markedsføring. Ingen egen frekvens per formulering. Effekter av røykeslutt omtales separat.",
+  "phrases": [
+   "unormale drømmer",
+   "økt tåreproduksjon",
+   "oral hypoestesi",
+   "brennende følelse på administrasjonsstedet"
+  ],
+  "rows": [
+   [
+    "sinusitt",
+    5,
+    "Vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "overfølsomhet",
+    5,
+    "Vanlige",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "unormale drømmer",
+    5,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "hodepine",
+    5,
+    "Svært vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "dysgeusi",
+    5,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "tåkesyn",
+    6,
+    "Ikke kjent",
+    "Øyesykdommer"
+   ],
+   [
+    "økt tåreproduksjon",
+    6,
+    "Ikke kjent",
+    "Øyesykdommer"
+   ],
+   [
+    "palpitasjon",
+    6,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "takykardi",
+    6,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "atrieflimmer",
+    6,
+    "Ikke kjent",
+    "Hjertesykdommer"
+   ],
+   [
+    "rødme",
+    6,
+    "Mindre vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "hypertensjon",
+    6,
+    "Mindre vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "hikke",
+    6,
+    "Svært vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "kvalme",
+    6,
+    "Svært vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "dysfagi",
+    6,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "oral hypoestesi",
+    6,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "brekninger",
+    6,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "hyperhidrose",
+    6,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "pruritus",
+    6,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "utslett",
+    6,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "urtikaria",
+    6,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "erytem",
+    6,
+    "Ikke kjent",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "brennende følelse på administrasjonsstedet",
+    6,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "fatigue",
+    6,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1994-01787.pdf": "2026-12-23"
   }
  },
  "5f371aa57224687f50f7b829f03a76a25a8a283cdc7db986780a89565dfc11da": {
@@ -43119,6 +43814,166 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-04189.pdf": "2026-12-21"
   }
  },
+ "67989aa9146e818174da5d732a5bd58d3039f2c4c0f5a21745ce2521f1049e51": {
+  "lookupOnly": true,
+  "note": "Nicorette. Samlet tabell for orale nikotinformuleringer i kliniske studier og etter markedsføring. Ingen egen frekvens per formulering. Effekter av røykeslutt omtales separat.",
+  "phrases": [
+   "unormale drømmer",
+   "økt tåreproduksjon",
+   "oral hypoestesi",
+   "brennende følelse på administrasjonsstedet"
+  ],
+  "rows": [
+   [
+    "overfølsomhet",
+    5,
+    "Vanlige",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "unormale drømmer",
+    5,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "hodepine",
+    5,
+    "Svært vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "dysgeusi",
+    5,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "tåkesyn",
+    5,
+    "Ikke kjent",
+    "Øyesykdommer"
+   ],
+   [
+    "økt tåreproduksjon",
+    5,
+    "Ikke kjent",
+    "Øyesykdommer"
+   ],
+   [
+    "palpitasjon",
+    5,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "takykardi",
+    5,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "atrieflimmer",
+    5,
+    "Sjeldne",
+    "Hjertesykdommer"
+   ],
+   [
+    "rødme",
+    5,
+    "Mindre vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "hypertensjon",
+    5,
+    "Mindre vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "hikke",
+    6,
+    "Svært vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "kvalme",
+    6,
+    "Svært vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "dysfagi",
+    6,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "oral hypoestesi",
+    6,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "brekninger",
+    6,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "hyperhidrose",
+    6,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "pruritus",
+    6,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "utslett",
+    6,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "urtikaria",
+    6,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "erytem",
+    6,
+    "Ikke kjent",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "kjevesmerter",
+    6,
+    "Mindre vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "brennende følelse på administrasjonsstedet",
+    6,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "fatigue",
+    6,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/08-6254.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/08-6255.pdf": "2026-12-19"
+  }
+ },
  "67f6791e779f33e8015932fd5de228d0916809ad8921da499fd993b3f9361751": {
   "lookupOnly": true,
   "note": "Gjelder oversikten for hypertensjon hos voksne. Den samlede bivirkningsfrekvensen var sammenlignbar med placebo. Egen oversikt etter hjerteinfarkt og ved hjertesvikt.",
@@ -43256,6 +44111,141 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06055.pdf": "2026-12-13"
+  }
+ },
+ "68dbaba1156906d7ae9b3f3100863d498d92e23833be4e75a45ba5c2aa1675f6": {
+  "lookupOnly": true,
+  "note": "Nicorette. Samlet tabell for orale nikotinformuleringer i kliniske studier og etter markedsføring. Ingen egen frekvens per formulering. Effekter av røykeslutt omtales separat.",
+  "phrases": [
+   "økt tåreproduksjon",
+   "oral hypoestesi",
+   "brennende følelse på administrasjonsstedet"
+  ],
+  "rows": [
+   [
+    "tåkesyn",
+    6,
+    "Ikke kjent",
+    "Øyesykdommer"
+   ],
+   [
+    "økt tåreproduksjon",
+    6,
+    "Ikke kjent",
+    "Øyesykdommer"
+   ],
+   [
+    "palpitasjon",
+    6,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "takykardi",
+    6,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "atrieflimmer",
+    6,
+    "Sjeldne",
+    "Hjertesykdommer"
+   ],
+   [
+    "rødme",
+    6,
+    "Mindre vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "hypertensjon",
+    6,
+    "Mindre vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "hikke",
+    6,
+    "Svært vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "kvalme",
+    6,
+    "Svært vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "dysfagi",
+    6,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "oral hypoestesi",
+    6,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "brekninger",
+    6,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "hyperhidrose",
+    6,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "pruritus",
+    6,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "utslett",
+    6,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "urtikaria",
+    6,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "erytem",
+    6,
+    "Ikke kjent",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "kjevesmerter",
+    6,
+    "Mindre vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "brennende følelse på administrasjonsstedet",
+    6,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "fatigue",
+    6,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/03-2056.pdf": "2026-12-26",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/03-2057.pdf": "2026-12-13"
   }
  },
  "6922f6f05b5aad4c43111fab9eccc82ff832adc92c171a8de1badeb7206e25ce": {
@@ -51362,6 +52352,149 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/17-11702.pdf": "2026-12-28"
   }
  },
+ "7c0335a0762326592707d5bab47e55da63e641173e62f3de0472e917355975f4": {
+  "lookupOnly": true,
+  "note": "Nicorette. Samlet tabell for orale nikotinformuleringer fra kliniske studier og etter markedsføring. Kilden bruker studiedata til å anslå frekvens for rapporter etter markedsføring. Ingen egen frekvens per formulering. Effekter av røykeslutt omtales separat.",
+  "phrases": [
+   "unormale drømmer",
+   "uklart syn",
+   "økt tåreproduksjon",
+   "oral hypoestesi",
+   "brennende følelse"
+  ],
+  "rows": [
+   [
+    "overfølsomhet",
+    5,
+    "Vanlige",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "unormale drømmer",
+    5,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "hodepine",
+    5,
+    "Svært vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "dysgeusi",
+    5,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "uklart syn",
+    5,
+    "Ikke kjent",
+    "Øyesykdommer"
+   ],
+   [
+    "økt tåreproduksjon",
+    5,
+    "Ikke kjent",
+    "Øyesykdommer"
+   ],
+   [
+    "palpitasjoner",
+    5,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "takykardi",
+    5,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "atrieflimmer",
+    5,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "rødme",
+    5,
+    "Mindre vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "hypertensjon",
+    5,
+    "Mindre vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "dysfagi",
+    5,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "oral hypoestesi",
+    5,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "brekninger",
+    5,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "hyperhidrose",
+    5,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "pruritus",
+    5,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "utslett",
+    5,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "urtikaria",
+    5,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "erytem",
+    5,
+    "Ikke kjent",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "brennende følelse",
+    5,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "fatigue",
+    5,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/10-7969.pdf": "2026-12-21",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/10-7970.pdf": "2026-12-28"
+  }
+ },
  "7c13f21e391ed763ff48ef119802fa82d0ea1559d6893d5d4647501089d5fd8b": {
   "lookup": {
    "lookupOnly": true,
@@ -55465,6 +56598,42 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/09-7270.pdf": "2026-12-13"
   }
  },
+ "84c68d1002c1e5644d278c173893584ab985b06196602454d061afc47f8f4228": {
+  "lookupOnly": true,
+  "note": "Dexamethasone phosphate hameln 4 mg/ml. Forekomst av forutsigbare reaksjoner avhenger av relativ styrke, dose, administrasjonstidspunkt og behandlingsvarighet. Se punkt 4.4.",
+  "phrases": [
+   "moderat leukocytose"
+  ],
+  "rows": [
+   [
+    "moderat leukocytose",
+    11,
+    "Ikke kjent",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "lymfopeni",
+    11,
+    "Ikke kjent",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "eosinopeni",
+    11,
+    "Ikke kjent",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "polycytemi",
+    11,
+    "Ikke kjent",
+    "Sykdommer i blod og lymfatiske organer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/19-12909.pdf": "2026-12-13"
+  }
+ },
  "84cd30a1af3ccea545fd87d97cde004de992563f9577800a5673883798f3fc1d": {
   "lookupOnly": true,
   "note": "Gemcitabin SUN. Tabellen angir ukjent frekvens for sepsis. Gjelder ikke egne oversikter over kombinasjonsbehandling.",
@@ -57986,6 +59155,85 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07157.pdf": "2026-12-13"
   }
  },
+ "8bdae22b28e73048c8021ed725800157d96956e6f34168b7be5fb4b56d293c65": {
+  "lookupOnly": true,
+  "note": "Nicorette. Samlet tabell for orale nikotinformuleringer fra kliniske studier og etter markedsføring. Kilden bruker studiedata til å anslå frekvens for rapporter etter markedsføring. Ingen egen frekvens per formulering. Effekter av røykeslutt omtales separat.",
+  "phrases": [
+   "uklart syn",
+   "økt tåreproduksjon"
+  ],
+  "rows": [
+   [
+    "overfølsomhet",
+    5,
+    "Vanlige",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "hodepine",
+    5,
+    "Svært vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "dysgeusi",
+    5,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "uklart syn",
+    5,
+    "Ikke kjent",
+    "Øyesykdommer"
+   ],
+   [
+    "økt tåreproduksjon",
+    5,
+    "Ikke kjent",
+    "Øyesykdommer"
+   ],
+   [
+    "palpitasjon",
+    5,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "takykardi",
+    5,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "atrieflimmer",
+    5,
+    "Ikke kjent",
+    "Hjertesykdommer"
+   ],
+   [
+    "rødme",
+    5,
+    "Mindre vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "hypertensjon",
+    5,
+    "Mindre vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "kvalme",
+    5,
+    "Svært vanlige",
+    "Gastrointestinale sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/16-11152.pdf": "2026-12-13"
+  }
+ },
  "8c34682c1a51f9cccd39d1ac535c9aedab8599fe52ddc5ccef9e4fbb25fee328": {
   "lookupOnly": true,
   "note": "Tabell 3 gjelder samlede sikkerhetsdata. For hver term brukes høyeste rapporterte frekvens fra en pivotal studie.",
@@ -60186,6 +61434,21 @@
   ],
   "urls": {
    "https://www.ema.europa.eu/no/documents/product-information/methylthioninium-chloride-proveblue-epar-product-information_no.pdf": "2026-12-29"
+  }
+ },
+ "92815d25ae99278c0a79872951a15024d78b0f367861c41757d16278deabef9d": {
+  "lookupOnly": true,
+  "note": "Isoprenaline hydrochloride Macure. Hyppigheten for den enkelte reaksjonen står som «Ikke kjent» i tabellen. Den separate omtalen av alvorlige bivirkninger gjelder samlet.",
+  "rows": [
+   [
+    "kvalme",
+    3,
+    "Ikke kjent",
+    "Gastrointestinale sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/19-12707.pdf": "2026-12-13"
   }
  },
  "9288e9f187dea055ae302f72cf279990670235bc3669dab30141890ca3a82f99": {
@@ -63553,6 +64816,87 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06808.pdf": "2026-12-29"
+  }
+ },
+ "9acafdb2e65447d4fbf8c38d2ff341e631cb00e83960f02ff961c17c99b5710d": {
+  "lookupOnly": true,
+  "note": {
+   "4": "TicoVac 2,4 mikrogram. Enkeltvaksinasjoner i sju kliniske studier hos personer 16–65 år. Antall personer etter første, andre og tredje vaksinasjon var henholdsvis 3 512, 3 477 og 3 274.",
+   "5": "TicoVac 2,4 mikrogram. Rapportert etter markedsføring. Fotnoten angir «Sjeldne» som teoretisk maksimum. Øvre grense for 95 % konfidensintervall er beregnet som 3/n, der n er alle deltakere i kliniske studier med denne vaksinen."
+  },
+  "phrases": [
+   "nedsatt syn"
+  ],
+  "rows": [
+   [
+    "lymfadenopati",
+    4,
+    "Mindre vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "overfølsomhet",
+    4,
+    "Sjeldne",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "hodepine",
+    4,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "somnolens",
+    4,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "kvalme",
+    4,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "brekninger",
+    4,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "nedsatt syn",
+    5,
+    "Sjeldne",
+    "Øyesykdommer"
+   ],
+   [
+    "fotofobi",
+    5,
+    "Sjeldne",
+    "Øyesykdommer"
+   ],
+   [
+    "øyesmerte",
+    5,
+    "Sjeldne",
+    "Øyesykdommer"
+   ],
+   [
+    "tinnitus",
+    5,
+    "Sjeldne",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "takykardi",
+    5,
+    "Sjeldne",
+    "Hjertesykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/03-2187.pdf": "2026-12-13"
   }
  },
  "9acbe18357828aa2eb781a93fca7fb820f98e52a6be654bdc8febf9a49a3dd22": {
@@ -71130,6 +72474,24 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-03861.pdf": "2026-12-22"
   }
  },
+ "ae74e7709d6d628c6dc02119402868e438881eab99aeb0ae4c65bd46b7dfedc1": {
+  "lookupOnly": true,
+  "note": "Vitalipid Infant. Frekvensen står i kolonneoverskriften for reaksjoner i immunsystemet.",
+  "phrases": [
+   "allergiske reaksjoner"
+  ],
+  "rows": [
+   [
+    "allergiske reaksjoner",
+    3,
+    "Ikke kjent",
+    "Forstyrrelser i immunsystemet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06293.pdf": "2026-12-26"
+  }
+ },
  "af13a001b8fe290bc345b2c91d793cb4854b14c668cb0561a087979d810ff39b": {
   "lookupOnly": true,
   "note": "LUMYKRAS 120 og 240 mg tabletter, filmdrasjerte. Tabell 3 gjelder 960 mg sotorasib én gang daglig som monoterapi hos 740 pasienter med KRAS G12C-muterte faste tumorer.",
@@ -74169,6 +75531,28 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/03-1787.pdf": "2026-12-18"
   }
  },
+ "b6b6492178df010c4e179c2d6c6ec8d730fd4a1f85104326708d1f53adbdd927": {
+  "lookupOnly": true,
+  "note": "Salofalk depotgranulat i dosepose. Felles tabell for flere styrker.",
+  "rows": [
+   [
+    "hodepine",
+    4,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "svimmelhet",
+    4,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/07-4951.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/10-7491.pdf": "2026-12-13"
+  }
+ },
  "b6dfef89a7c79fac6f7650d8ad902430d0886cc2ed24cf329b368f1f854d9b03": {
   "lines": [
    "anemi",
@@ -76392,6 +77776,39 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-15042.pdf": "2026-12-26"
+  }
+ },
+ "bbe251923f29b86d24a104e36610430050860bdc9081a005ddaa19b23116329b": {
+  "lookupOnly": true,
+  "note": "Duraphat 22,6 mg/ml dentalvæske. «Svært sjeldne» og «Ikke kjent» står i separate deler av tabellen.",
+  "rows": [
+   [
+    "hudirritasjon",
+    2,
+    "Svært sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "angioødem",
+    2,
+    "Svært sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "astmaanfall",
+    2,
+    "Svært sjeldne",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "overfølsomhet",
+    2,
+    "Ikke kjent",
+    "Forstyrrelser i immunsystemet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06174.pdf": "2026-12-13"
   }
  },
  "bbe9f42257cf1456574bec48d35ab49cca525085e763c99331158655d71ee232": {
@@ -92442,6 +93859,24 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/24-16497.pdf": "2026-12-13"
   }
  },
+ "e1a55ed4fc3c8e0565cb7017c85dbfad7275d75a890aac0144eaf578094d967e": {
+  "lookupOnly": true,
+  "note": "Vitalipid Adult. Frekvensen står i kolonneoverskriften for reaksjoner i immunsystemet.",
+  "phrases": [
+   "allergiske reaksjoner"
+  ],
+  "rows": [
+   [
+    "allergiske reaksjoner",
+    4,
+    "Ikke kjent",
+    "Forstyrrelser i immunsystemet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06294.pdf": "2026-12-13"
+  }
+ },
  "e1c9e4e16fac5df5ab69173c4a1929d6fa62ccd79dbfe285e9c0ea0176f3f06a": {
   "lookupOnly": true,
   "note": {
@@ -98289,6 +99724,42 @@
    "https://www.ema.europa.eu/no/documents/product-information/verzenios-epar-product-information_no.pdf": "2026-12-18"
   }
  },
+ "f16273e13d7411ab100aa3a6f6af1566a33a8a1c26319f324a4342a1c543c24d": {
+  "lookupOnly": true,
+  "note": "Fungoral sjampo 20 mg/ml. Tabellen omfatter kliniske studier og erfaring etter markedsføring. I 22 studier med 2 890 deltakere ble ingen bivirkninger rapportert hos 1 % eller flere.",
+  "phrases": [
+   "økt lakrimasjon"
+  ],
+  "rows": [
+   [
+    "dysgeusi",
+    2,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "follikulitt",
+    2,
+    "Mindre vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "økt lakrimasjon",
+    2,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "øyeirritasjon",
+    2,
+    "Sjeldne",
+    "Øyesykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07593.pdf": "2026-12-19"
+  }
+ },
  "f16f9cbb2646023ac0442982b16cae5753c51f6c318c4ca547c5968b7979a775": {
   "lookupOnly": true,
   "note": "Daivobet. Samlet analyse av kliniske studier inkludert studier etter markedsføring og spontanrapporter.",
@@ -100338,6 +101809,166 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/10-7323.pdf": "2026-12-13",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/10-7324.pdf": "2026-12-26",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/10-7325.pdf": "2026-12-13"
+  }
+ },
+ "f7fb26b726060fd455b77b337e49f07b8f7cd1025253697ffd7c2415c5721fc2": {
+  "lookupOnly": true,
+  "note": "Nicorette. Samlet tabell for orale nikotinformuleringer i kliniske studier og etter markedsføring. Ingen egen frekvens per formulering. Effekter av røykeslutt omtales separat.",
+  "phrases": [
+   "unormale drømmer",
+   "økt tåreproduksjon",
+   "oral hypoestesi",
+   "brennende følelse på administrasjonsstedet"
+  ],
+  "rows": [
+   [
+    "overfølsomhet",
+    5,
+    "Vanlige",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "unormale drømmer",
+    5,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "hodepine",
+    6,
+    "Svært vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "dysgeusi",
+    6,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "tåkesyn",
+    6,
+    "Ikke kjent",
+    "Øyesykdommer"
+   ],
+   [
+    "økt tåreproduksjon",
+    6,
+    "Ikke kjent",
+    "Øyesykdommer"
+   ],
+   [
+    "palpitasjon",
+    6,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "takykardi",
+    6,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "atrieflimmer",
+    6,
+    "Sjeldne",
+    "Hjertesykdommer"
+   ],
+   [
+    "rødme",
+    6,
+    "Mindre vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "hypertensjon",
+    6,
+    "Mindre vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "hikke",
+    6,
+    "Svært vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "kvalme",
+    6,
+    "Svært vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "dysfagi",
+    6,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "oral hypoestesi",
+    6,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "brekninger",
+    6,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "hyperhidrose",
+    6,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "pruritus",
+    6,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "utslett",
+    6,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "urtikaria",
+    6,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "erytem",
+    6,
+    "Ikke kjent",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "kjevesmerter",
+    6,
+    "Mindre vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "brennende følelse på administrasjonsstedet",
+    6,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "fatigue",
+    6,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07225.pdf": "2026-12-23",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07226.pdf": "2026-12-20"
   }
  },
  "f8083addc64cc2958b21d59f512bab97afa33d6b5c9283c80c6f27fe8a4f32a8": {
