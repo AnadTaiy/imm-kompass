@@ -8472,6 +8472,386 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/13-9658.pdf": "2026-12-13"
   }
  },
+ "1f40a64c8e45e80b42025066cf47dc7fe5d98e764311cd6e29a27d5b0d849e1a": {
+  "lookupOnly": true,
+  "note": "Anagrelide Bluefish 0,5 mg harde kapsler. Kliniske studier, sikkerhetsstudier etter markedsføring og spontanrapportering. Begrensede data tillater ikke sammenligning mellom voksne og barn.",
+  "phrases": [
+   "kongestiv hjertesvikt",
+   "angina pectoris",
+   "postural hypotensjon",
+   "torsade de pointes",
+   "forhøyde leverenzymer",
+   "misfarging av huden",
+   "tørr hud",
+   "influensalignende syndrom",
+   "økt blodkreatinin"
+  ],
+  "rows": [
+   [
+    "hodepine",
+    7,
+    "Svært vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "anemi",
+    7,
+    "Vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "svimmelhet",
+    7,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hjertebank",
+    7,
+    "Vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "pancytopeni",
+    7,
+    "Mindre vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "trombocytopeni",
+    7,
+    "Mindre vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "ekkymose",
+    7,
+    "Mindre vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "ødem",
+    7,
+    "Mindre vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "vekttap",
+    7,
+    "Mindre vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "depresjon",
+    7,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "amnesi",
+    7,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "forvirring",
+    7,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "insomnia",
+    7,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "parestesi",
+    7,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hypestesi",
+    7,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "nervøsitet",
+    7,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "munntørrhet",
+    7,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "kongestiv hjertesvikt",
+    7,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "atrieflimmer",
+    7,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "arytmi",
+    7,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "synkope",
+    7,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "pneumoni",
+    7,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "pleuraeffusjon",
+    7,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "dyspné",
+    7,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "epistakse",
+    7,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "vektøkning",
+    7,
+    "Sjeldne",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "diplopi",
+    7,
+    "Sjeldne",
+    "Øyesykdommer"
+   ],
+   [
+    "synsforstyrrelser",
+    7,
+    "Sjeldne",
+    "Øyesykdommer"
+   ],
+   [
+    "tinnitus",
+    7,
+    "Sjeldne",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "myokardinfarkt",
+    7,
+    "Sjeldne",
+    "Hjertesykdommer"
+   ],
+   [
+    "kardiomyopati",
+    7,
+    "Sjeldne",
+    "Hjertesykdommer"
+   ],
+   [
+    "kardiomegali",
+    7,
+    "Sjeldne",
+    "Hjertesykdommer"
+   ],
+   [
+    "perikardeffusjon",
+    7,
+    "Sjeldne",
+    "Hjertesykdommer"
+   ],
+   [
+    "angina pectoris",
+    7,
+    "Sjeldne",
+    "Hjertesykdommer"
+   ],
+   [
+    "postural hypotensjon",
+    7,
+    "Sjeldne",
+    "Hjertesykdommer"
+   ],
+   [
+    "vasodilatasjon",
+    7,
+    "Sjeldne",
+    "Hjertesykdommer"
+   ],
+   [
+    "lungeinfiltrater",
+    7,
+    "Sjeldne",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "torsade de pointes",
+    7,
+    "Ikke kjent",
+    "Hjertesykdommer"
+   ],
+   [
+    "utslett",
+    8,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "fatigue",
+    8,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "forhøyde leverenzymer",
+    8,
+    "Mindre vanlige",
+    "sykdommer i lever og galleveier"
+   ],
+   [
+    "alopesi",
+    8,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "pruritus",
+    8,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "misfarging av huden",
+    8,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "artralgi",
+    8,
+    "Mindre vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "myalgi",
+    8,
+    "Mindre vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "ryggsmerter",
+    8,
+    "Mindre vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "impotens",
+    8,
+    "Mindre vanlige",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "brystsmerter",
+    8,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "feber",
+    8,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "frysninger",
+    8,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "sykdomsfølelse",
+    8,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "svakhet",
+    8,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "tørr hud",
+    8,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "nyresvikt",
+    8,
+    "Sjeldne",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "nokturi",
+    8,
+    "Sjeldne",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "influensalignende syndrom",
+    8,
+    "Sjeldne",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "asteni",
+    8,
+    "Sjeldne",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "økt blodkreatinin",
+    8,
+    "Sjeldne",
+    "Undersøkelser"
+   ],
+   [
+    "hepatitt",
+    8,
+    "Ikke kjent",
+    "sykdommer i lever og galleveier"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/17-11677.pdf": "2026-12-22"
+  }
+ },
  "1f974a604002baf0767e61d891d29bd8c8db73ac5b52e33ef6a8f96ebf50eda5": {
   "lines": [
    "hypersensitivitet"
@@ -25159,6 +25539,420 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1998-03075.pdf": "2026-12-13"
   }
  },
+ "53d43fb7c3b7fec0a34fd17806cde78fcf9d613f23518698cdf0395e7df2f1c4": {
+  "lookupOnly": true,
+  "note": "Anagrelide Viatris 0,5 mg og 1 mg harde kapsler. Felles tabell fra kliniske studier, sikkerhetsstudier etter markedsføring og spontanrapportering. Begrensede data tillater ikke sammenligning mellom voksne og barn.",
+  "phrases": [
+   "abdominale smerter",
+   "tørr munn",
+   "kongestiv hjertesvikt",
+   "gastrointestinal sykdom",
+   "forhøyede leverenzymer",
+   "unormal koordinasjon",
+   "unormalt syn",
+   "pulmonale infiltrater",
+   "gingival blødning",
+   "torsade de pointes",
+   "misfarging av huden",
+   "tørr hud",
+   "økt blodkreatinin"
+  ],
+  "rows": [
+   [
+    "anemi",
+    8,
+    "Vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "svimmelhet",
+    8,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "oppkast",
+    8,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "abdominale smerter",
+    8,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "flatulens",
+    8,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "pancytopeni",
+    8,
+    "Mindre vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "trombocytopeni",
+    8,
+    "Mindre vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "ekkymose",
+    8,
+    "Mindre vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "ødem",
+    8,
+    "Mindre vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "vekttap",
+    8,
+    "Mindre vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "depresjon",
+    8,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "amnesi",
+    8,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "forvirring",
+    8,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "insomnia",
+    8,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "parestesi",
+    8,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hypoestesi",
+    8,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "nervøsitet",
+    8,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "tørr munn",
+    8,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "kongestiv hjertesvikt",
+    8,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "atrieflimmer",
+    8,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "arytmi",
+    8,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "synkope",
+    8,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "pneumoni",
+    8,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "pleuraleffusjon",
+    8,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "dyspné",
+    8,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "epistakse",
+    8,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "pankreatitt",
+    8,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "anoreksi",
+    8,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "dyspepsi",
+    8,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "forstoppelse",
+    8,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "gastrointestinal sykdom",
+    8,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "forhøyede leverenzymer",
+    8,
+    "Mindre vanlige",
+    "sykdommer i lever og galleveier"
+   ],
+   [
+    "vektøkning",
+    8,
+    "Sjeldne",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "migrene",
+    8,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "dysartri",
+    8,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "somnolens",
+    8,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "unormal koordinasjon",
+    8,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "diplopi",
+    8,
+    "Sjeldne",
+    "Øyesykdommer"
+   ],
+   [
+    "unormalt syn",
+    8,
+    "Sjeldne",
+    "Øyesykdommer"
+   ],
+   [
+    "tinnitus",
+    8,
+    "Sjeldne",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "pulmonale infiltrater",
+    8,
+    "Sjeldne",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "kolitt",
+    8,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "gastritt",
+    8,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "gingival blødning",
+    8,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "torsade de pointes",
+    8,
+    "Ikke kjent",
+    "Hjertesykdommer"
+   ],
+   [
+    "hepatitt",
+    8,
+    "Ikke kjent",
+    "sykdommer i lever og galleveier"
+   ],
+   [
+    "utslett",
+    9,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "fatigue",
+    9,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "alopesi",
+    9,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "pruritus",
+    9,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "misfarging av huden",
+    9,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "artralgi",
+    9,
+    "Mindre vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "myalgi",
+    9,
+    "Mindre vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "ryggsmerte",
+    9,
+    "Mindre vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "impotens",
+    9,
+    "Mindre vanlige",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "brystsmerter",
+    9,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "feber",
+    9,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "kuldegysninger",
+    9,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "utilpasshet",
+    9,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "svakhet",
+    9,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "tørr hud",
+    9,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "nyresvikt",
+    9,
+    "Sjeldne",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "nokturi",
+    9,
+    "Sjeldne",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "asteni",
+    9,
+    "Sjeldne",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "økt blodkreatinin",
+    9,
+    "Sjeldne",
+    "Undersøkelser"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/anagrelide-viatris-epar-product-information_no.pdf": "2026-12-24"
+  }
+ },
  "53f39d62df1e70736ef0e29c40755684ea6c077470f09235261bceb2c69eea09": {
   "lookupOnly": true,
   "note": "Tabell 1 gjelder reaksjoner rapportert i mer enn ett isolert tilfelle. Kilden omtaler forskjeller mellom sykdomsgrupper.",
@@ -30305,6 +31099,99 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-14954.pdf": "2026-12-25"
+  }
+ },
+ "65253c4c5953bf36ed87fe560ac344a42080a1d8645c09d333de019d68df0173": {
+  "lookupOnly": true,
+  "note": "Alimemazin Orifarm 40 mg/ml dråper, oppløsning. Hyppigheten varierer med dosenivå, behandlingsvarighet og indikasjon.",
+  "phrases": [
+   "tardiv dyskinesi",
+   "akutt dystoni",
+   "lett svimmelhet",
+   "malignt nevroleptikasyndrom"
+  ],
+  "rows": [
+   [
+    "nesetetthet",
+    4,
+    "Vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "konstipasjon",
+    4,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "agranulocytose",
+    4,
+    "Sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "leukopeni",
+    4,
+    "Sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "tardiv dyskinesi",
+    4,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "parkinsonisme",
+    4,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "akatisi",
+    4,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "akutt dystoni",
+    4,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "tretthet",
+    5,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "hodepine",
+    5,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "lett svimmelhet",
+    5,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "urinretensjon",
+    5,
+    "Mindre vanlige",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "malignt nevroleptikasyndrom",
+    5,
+    "Sjeldne",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/23-15720.pdf": "2026-12-13"
   }
  },
  "654c2f534dc22be10088b64fff07c687ed2c9dffae48a903f144f9e411fd8716": {

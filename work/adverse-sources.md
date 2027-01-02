@@ -533,3 +533,11 @@ Ved endret fil, utgått kontroll, tvetydig side eller manglende grunnlag beholde
 - Hver frekvens står under en egen overskrift eller i sin egen rad i punkt 4.8. Siste celle er kontrollert mot tabellens synlige kant, to gjengivelser av originalen og starten på det som følger. Et ufullstendig uttrykk ved sideskift gir ingen egen frekvens.
 - For Sarotex gjelder «tørre øyne» den felles tabellen for 10 og 25 mg. For Opdualag beholdes avgrensningen til CA224047 og hendelser av alle årsaker. Namuscla viser «utilpasshet» fra MYOMEX. For Bramitob er grensen satt før omtalen av andre inhalerte legemidler.
 - For kloramfenikol er øyedråper og øyesalve kontrollert separat. Merknaden om manglende frekvensanslag er presisert for kolonnen «Ikke kjent». Ingen skrivemåte er overført mellom formene.
+
+## Hele uttrykk i frekvenskolonner · 02.01.2027
+
+138 nye koblinger i 3 utgaver på 3 adresser. De gjelder Alimemazin Orifarm, Anagrelide Bluefish og Anagrelide Viatris. Alle nye koblinger vises kun i «Alle SPC-er». Kontrollene av dokument, sidetall og utgave gjelder fortsatt.
+
+- Teksten i hver celle er sammenholdt med tre lesere og den synlige tabellen. Preparat, legemiddelform, styrke, MT-nummer, dato, side, kategori og organklasse er kontrollert separat for hver utgave.
+- For Alimemazin gir «lett svimmelhet» treff på side 5. En del av uttrykket gir ingen kategori fra denne cellen. I tabellene for anagrelid er fotnotemerket og ufullstendige uttrykk ved sideskift holdt utenfor.
+- «Ikke kjent» krever den trykte overskriften. Søket tildeler ingen kategori ut fra prosentandeler, treff på enkeltsider eller synonymtreff.
