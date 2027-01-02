@@ -655,3 +655,11 @@ Alle fem kontrollsummer stemmer med vedlikeholdsindeksen. Produkt, legemiddelfor
 - Methotrexat Accord 25 mg/ml injeksjonsvæske, side 11–16. Punkt 4.9 begynner på side 17.
 - Vitaros 3 mg/g krem, side 5–7. Preparatomtalen beskriver også partnerreaksjoner.
 - Carblit 300 mg tabletter, side 6–8. «Forverring av Dariers sykdom» står på side 7 i den nye utgaven.
+
+## Kontrollerte tabellfelt i punkt 4.8 · 02.01.2027
+
+197 nye koblinger i 51 utgaver på 65 adresser er kontrollert for «Alle SPC-er». Ingen nye pasientkoblinger.
+
+Trykte tabellrammer, kolonne- eller radoverskrifter, organklasse og ordlyd er kontrollert på samme side. Bare hele uttrykk med ett entydig sidetreff kan gi kategori.
+
+Tre tekstlesere og en separat kontroll av synlige cellekanter avgrenser treffene. Gruppe, sammenligningsgrunnlag og formulering følger den enkelte preparatomtalen. For eksempel viser Nebido det samlede grunnlaget med begge injeksjonsvolumer. Livial og Tibocina oppgir antall behandlet, placebo og observasjonstid hver for seg. Tabellen for oral levodopa/karbidopa i Duodopa gir ingen frekvens for intestinalgelen. Uavklart stavemåte er ikke rettet på skjønn. Adresser med endret PDF forblir underlagt versjonskontroll ved bygg.
