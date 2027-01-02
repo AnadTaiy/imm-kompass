@@ -1,0 +1,1645 @@
+{
+  "0a600b5183f2a790e304c497f1f090a6e271a1ff0dd945387fd01f90d5bf7277": {
+    "rows": [
+      [
+        "anafylaktisk reaksjon",
+        10,
+        {
+          "Barn (6 til 12 år)": "Ikke kjent",
+          "Ungdom (13 til 17 år)": "Ikke kjent",
+          "Voksne": "Ikke kjent"
+        },
+        "Forstyrrelser i immunsystemet",
+        "Anafylaktisk reaksjon"
+      ],
+      [
+        "overfølsomhet",
+        10,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Mindre vanlige"
+        },
+        "Forstyrrelser i immunsystemet",
+        "Overfølsomhet"
+      ],
+      [
+        "agitasjon",
+        10,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Psykiatriske lidelser",
+        "Agitasjon"
+      ],
+      [
+        "angst",
+        10,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Psykiatriske lidelser",
+        "Angst"
+      ],
+      [
+        "logoré",
+        10,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Mindre vanlige"
+        },
+        "Psykiatriske lidelser",
+        "Logoré"
+      ],
+      [
+        "depresjon",
+        10,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Vanlige",
+          "Voksne": "Mindre vanlige"
+        },
+        "Psykiatriske lidelser",
+        "Depresjon"
+      ],
+      [
+        "tics",
+        10,
+        {
+          "Barn (6 til 12 år)": "Vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Mindre vanlige"
+        },
+        "Psykiatriske lidelser",
+        "Tics"
+      ],
+      [
+        "affektlabilitet",
+        10,
+        {
+          "Barn (6 til 12 år)": "Vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Psykiatriske lidelser",
+        "Affektlabilitet"
+      ],
+      [
+        "dysfori",
+        10,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Mindre vanlige"
+        },
+        "Psykiatriske lidelser",
+        "Dysfori"
+      ],
+      [
+        "eufori",
+        10,
+        {
+          "Barn (6 til 12 år)": "Ikke kjent",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Mindre vanlige"
+        },
+        "Psykiatriske lidelser",
+        "Eufori"
+      ],
+      [
+        "psykomotorisk hyperaktivitet",
+        10,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Psykiatriske lidelser",
+        "Psykomotorisk hyperaktivitet"
+      ],
+      [
+        "bruksisme",
+        10,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Psykiatriske lidelser",
+        "Bruksisme"
+      ],
+      [
+        "dermatillomani",
+        10,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Mindre vanlige"
+        },
+        "Psykiatriske lidelser",
+        "Dermatillomani"
+      ],
+      [
+        "psykotiske episoder",
+        10,
+        {
+          "Barn (6 til 12 år)": "Ikke kjent",
+          "Ungdom (13 til 17 år)": "Ikke kjent",
+          "Voksne": "Ikke kjent"
+        },
+        "Psykiatriske lidelser",
+        "Psykotiske episoder"
+      ],
+      [
+        "mani",
+        10,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Mindre vanlige"
+        },
+        "Psykiatriske lidelser",
+        "Mani"
+      ],
+      [
+        "hallusinasjon",
+        10,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Ikke kjent"
+        },
+        "Psykiatriske lidelser",
+        "Hallusinasjon"
+      ],
+      [
+        "aggresjon",
+        10,
+        {
+          "Barn (6 til 12 år)": "Vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Ikke kjent"
+        },
+        "Psykiatriske lidelser",
+        "Aggresjon"
+      ]
+    ],
+    "urls": {
+      "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-14622.pdf": {
+        "checked": "2026-12-18",
+        "product": "Dexhility 20 mg harde kapsler"
+      },
+      "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-14623.pdf": {
+        "checked": "2026-12-13",
+        "product": "Dexhility 30 mg harde kapsler"
+      },
+      "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-14624.pdf": {
+        "checked": "2026-12-24",
+        "product": "Dexhility 40 mg harde kapsler"
+      },
+      "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-14625.pdf": {
+        "checked": "2026-12-25",
+        "product": "Dexhility 50 mg harde kapsler"
+      },
+      "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-14626.pdf": {
+        "checked": "2026-12-26",
+        "product": "Dexhility 60 mg harde kapsler"
+      },
+      "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-14627.pdf": {
+        "checked": "2026-12-22",
+        "product": "Dexhility 70 mg harde kapsler"
+      }
+    },
+    "lookupOnly": true
+  },
+  "0acf0025311ca0f5ed613752c2ca7d89159c99a04adc56a7cf6e6bc480013efa": {
+    "rows": [
+      [
+        "anafylaktisk reaksjon",
+        8,
+        {
+          "Barn (6 til 12 år)": "Ikke kjent",
+          "Ungdom (13 til 17 år)": "Ikke kjent",
+          "Voksne": "Ikke kjent"
+        },
+        "Forstyrrelser i immunsystemet",
+        "Anafylaktisk reaksjon"
+      ],
+      [
+        "overfølsomhet",
+        8,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Mindre vanlige"
+        },
+        "Forstyrrelser i immunsystemet",
+        "Overfølsomhet"
+      ],
+      [
+        "uro",
+        8,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Psykiatriske lidelser",
+        "Uro"
+      ],
+      [
+        "angst",
+        8,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Psykiatriske lidelser",
+        "Angst"
+      ],
+      [
+        "logoré",
+        8,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Mindre vanlige"
+        },
+        "Psykiatriske lidelser",
+        "Logoré"
+      ],
+      [
+        "depresjon",
+        8,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Vanlige",
+          "Voksne": "Mindre vanlige"
+        },
+        "Psykiatriske lidelser",
+        "Depresjon"
+      ],
+      [
+        "tics",
+        8,
+        {
+          "Barn (6 til 12 år)": "Vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Mindre vanlige"
+        },
+        "Psykiatriske lidelser",
+        "Tics"
+      ],
+      [
+        "affektlabilitet",
+        8,
+        {
+          "Barn (6 til 12 år)": "Vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Psykiatriske lidelser",
+        "Affektlabilitet"
+      ],
+      [
+        "dysfori",
+        8,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Mindre vanlige"
+        },
+        "Psykiatriske lidelser",
+        "Dysfori"
+      ],
+      [
+        "eufori",
+        8,
+        {
+          "Barn (6 til 12 år)": "Ikke kjent",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Mindre vanlige"
+        },
+        "Psykiatriske lidelser",
+        "Eufori"
+      ],
+      [
+        "psykomotorisk hyperaktivitet",
+        8,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Psykiatriske lidelser",
+        "Psykomotorisk hyperaktivitet"
+      ],
+      [
+        "bruksisme",
+        8,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Psykiatriske lidelser",
+        "Bruksisme"
+      ],
+      [
+        "dermatillomani",
+        8,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Mindre vanlige"
+        },
+        "Psykiatriske lidelser",
+        "Dermatillomani"
+      ],
+      [
+        "psykotiske episoder",
+        8,
+        {
+          "Barn (6 til 12 år)": "Ikke kjent",
+          "Ungdom (13 til 17 år)": "Ikke kjent",
+          "Voksne": "Ikke kjent"
+        },
+        "Psykiatriske lidelser",
+        "Psykotiske episoder"
+      ],
+      [
+        "mani",
+        8,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Mindre vanlige"
+        },
+        "Psykiatriske lidelser",
+        "Mani"
+      ],
+      [
+        "hallusinasjon",
+        8,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Ikke kjent"
+        },
+        "Psykiatriske lidelser",
+        "Hallusinasjon"
+      ],
+      [
+        "aggresjon",
+        8,
+        {
+          "Barn (6 til 12 år)": "Vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Ikke kjent"
+        },
+        "Psykiatriske lidelser",
+        "Aggresjon"
+      ],
+      [
+        "svimmelhet",
+        8,
+        {
+          "Barn (6 til 12 år)": "Vanlige",
+          "Ungdom (13 til 17 år)": "Vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Nevrologiske sykdommer",
+        "Svimmelhet"
+      ],
+      [
+        "rastløshet",
+        8,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Nevrologiske sykdommer",
+        "Rastløshet"
+      ],
+      [
+        "skjelving",
+        8,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Nevrologiske sykdommer",
+        "Skjelving"
+      ],
+      [
+        "søvnighet",
+        8,
+        {
+          "Barn (6 til 12 år)": "Vanlige",
+          "Ungdom (13 til 17 år)": "Vanlige",
+          "Voksne": "Mindre vanlige"
+        },
+        "Nevrologiske sykdommer",
+        "Søvnighet"
+      ],
+      [
+        "krampeanfall",
+        8,
+        {
+          "Barn (6 til 12 år)": "Ikke kjent",
+          "Ungdom (13 til 17 år)": "Ikke kjent",
+          "Voksne": "Ikke kjent"
+        },
+        "Nevrologiske sykdommer",
+        "Krampeanfall"
+      ],
+      [
+        "dyskinesi",
+        8,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Mindre vanlige"
+        },
+        "Nevrologiske sykdommer",
+        "Dyskinesi"
+      ],
+      [
+        "dysgeusi",
+        8,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Mindre vanlige"
+        },
+        "Nevrologiske sykdommer",
+        "Dysgeusi"
+      ],
+      [
+        "synkope",
+        8,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Mindre vanlige"
+        },
+        "Nevrologiske sykdommer",
+        "Synkope"
+      ],
+      [
+        "tåkesyn",
+        8,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Ikke kjent",
+          "Voksne": "Mindre vanlige"
+        },
+        "Øyesykdommer",
+        "Tåkesyn"
+      ],
+      [
+        "mydriasis",
+        8,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Ikke kjent"
+        },
+        "Øyesykdommer",
+        "Mydriasis"
+      ],
+      [
+        "takykardi",
+        8,
+        {
+          "Barn (6 til 12 år)": "Vanlige",
+          "Ungdom (13 til 17 år)": "Vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Hjertesykdommer",
+        "Takykardi"
+      ],
+      [
+        "hjertebank",
+        8,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Hjertesykdommer",
+        "Hjertebank"
+      ],
+      [
+        "qtc forlenging",
+        8,
+        {
+          "Barn (6 til 12 år)": "Ikke kjent",
+          "Ungdom (13 til 17 år)": "Ikke kjent",
+          "Voksne": "Ikke kjent"
+        },
+        "Hjertesykdommer",
+        "QTc forlenging"
+      ],
+      [
+        "kardiomyopati",
+        8,
+        {
+          "Barn (6 til 12 år)": "Ikke kjent",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Ikke kjent"
+        },
+        "Hjertesykdommer",
+        "Kardiomyopati"
+      ],
+      [
+        "raynauds fenomen",
+        8,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Ikke kjent",
+          "Voksne": "Ikke kjent"
+        },
+        "Karsykdommer",
+        "Raynauds fenomen"
+      ],
+      [
+        "epistaksis",
+        8,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Mindre vanlige"
+        },
+        "Karsykdommer",
+        "Epistaksis"
+      ],
+      [
+        "dyspné",
+        8,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Sykdommer i respirasjonsorganer, thorax og mediastinum",
+        "Dyspné"
+      ],
+      [
+        "diaré",
+        9,
+        {
+          "Barn (6 til 12 år)": "Vanlige",
+          "Ungdom (13 til 17 år)": "Vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Gastrointestinale sykdommer",
+        "Diaré"
+      ],
+      [
+        "forstoppelse",
+        9,
+        {
+          "Barn (6 til 12 år)": "Vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Gastrointestinale sykdommer",
+        "Forstoppelse"
+      ],
+      [
+        "kvalme",
+        9,
+        {
+          "Barn (6 til 12 år)": "Vanlige",
+          "Ungdom (13 til 17 år)": "Vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Gastrointestinale sykdommer",
+        "Kvalme"
+      ],
+      [
+        "oppkast",
+        9,
+        {
+          "Barn (6 til 12 år)": "Vanlige",
+          "Ungdom (13 til 17 år)": "Vanlige",
+          "Voksne": "Mindre vanlige"
+        },
+        "Gastrointestinale sykdommer",
+        "Oppkast"
+      ],
+      [
+        "hyperhidrose",
+        9,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Hud- og underhudssykdommer",
+        "Hyperhidrose"
+      ],
+      [
+        "urticaria",
+        9,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Mindre vanlige"
+        },
+        "Hud- og underhudssykdommer",
+        "Urticaria"
+      ],
+      [
+        "utslett",
+        9,
+        {
+          "Barn (6 til 12 år)": "Vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Mindre vanlige"
+        },
+        "Hud- og underhudssykdommer",
+        "Utslett"
+      ],
+      [
+        "brystsmerter",
+        9,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Generelle lidelser og reaksjoner på administrasjonsstedet",
+        "Brystsmerter"
+      ],
+      [
+        "irritabilitet",
+        9,
+        {
+          "Barn (6 til 12 år)": "Vanlige",
+          "Ungdom (13 til 17 år)": "Vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Generelle lidelser og reaksjoner på administrasjonsstedet",
+        "Irritabilitet"
+      ],
+      [
+        "nervøsitet",
+        9,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Generelle lidelser og reaksjoner på administrasjonsstedet",
+        "Nervøsitet"
+      ],
+      [
+        "feber",
+        9,
+        {
+          "Barn (6 til 12 år)": "Vanlige",
+          "Ungdom (13 til 17 år)": "Vanlige",
+          "Voksne": "Mindre vanlige"
+        },
+        "Generelle lidelser og reaksjoner på administrasjonsstedet",
+        "Feber"
+      ],
+      [
+        "økt blodtrykk",
+        9,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Undersøkelser",
+        "Økt blodtrykk"
+      ]
+    ],
+    "urls": {
+      "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-14346.pdf": {
+        "checked": "2026-12-13",
+        "product": "Silarosa 10 mg/ml mikstur, oppløsning"
+      }
+    },
+    "lookupOnly": true
+  },
+  "57d0d21ae93f3be4e8f087162904621991db582058681910e9fe7a6cab22fb1e": {
+    "rows": [
+      [
+        "anafylaktisk reaksjon",
+        10,
+        {
+          "Barn (6 til 12 år)": "Frekvens ikke kjent",
+          "Ungdom (13 til 17 år)": "Frekvens ikke kjent",
+          "Voksne": "Frekvens ikke kjent"
+        },
+        "Forstyrrelser i immunsystemet",
+        "Anafylaktisk reaksjon"
+      ],
+      [
+        "overfølsomhet",
+        10,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Mindre vanlige"
+        },
+        "Forstyrrelser i immunsystemet",
+        "Overfølsomhet"
+      ],
+      [
+        "uro",
+        10,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Psykiatriske lidelser",
+        "Uro"
+      ],
+      [
+        "angst",
+        10,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Psykiatriske lidelser",
+        "Angst"
+      ],
+      [
+        "logoré",
+        10,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Mindre vanlige"
+        },
+        "Psykiatriske lidelser",
+        "Logoré"
+      ],
+      [
+        "depresjon",
+        10,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Vanlige",
+          "Voksne": "Mindre vanlige"
+        },
+        "Psykiatriske lidelser",
+        "Depresjon"
+      ],
+      [
+        "tics",
+        10,
+        {
+          "Barn (6 til 12 år)": "Vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Mindre vanlige"
+        },
+        "Psykiatriske lidelser",
+        "Tics"
+      ],
+      [
+        "affektlabilitet",
+        10,
+        {
+          "Barn (6 til 12 år)": "Vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Psykiatriske lidelser",
+        "Affektlabilitet"
+      ],
+      [
+        "dysfori",
+        10,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Mindre vanlige"
+        },
+        "Psykiatriske lidelser",
+        "Dysfori"
+      ],
+      [
+        "eufori",
+        10,
+        {
+          "Barn (6 til 12 år)": "Frekvens ikke kjent",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Mindre vanlige"
+        },
+        "Psykiatriske lidelser",
+        "Eufori"
+      ],
+      [
+        "psykomotorisk hyperaktivitet",
+        10,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Psykiatriske lidelser",
+        "Psykomotorisk hyperaktivitet"
+      ],
+      [
+        "bruksisme",
+        10,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Psykiatriske lidelser",
+        "Bruksisme"
+      ],
+      [
+        "psykotiske episoder",
+        10,
+        {
+          "Barn (6 til 12 år)": "Frekvens ikke kjent",
+          "Ungdom (13 til 17 år)": "Frekvens ikke kjent",
+          "Voksne": "Frekvens ikke kjent"
+        },
+        "Psykiatriske lidelser",
+        "Psykotiske episoder"
+      ],
+      [
+        "mani",
+        10,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Mindre vanlige"
+        },
+        "Psykiatriske lidelser",
+        "Mani"
+      ],
+      [
+        "hallusinasjon",
+        10,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Frekvens ikke kjent"
+        },
+        "Psykiatriske lidelser",
+        "Hallusinasjon"
+      ],
+      [
+        "aggresjon",
+        10,
+        {
+          "Barn (6 til 12 år)": "Vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Frekvens ikke kjent"
+        },
+        "Psykiatriske lidelser",
+        "Aggresjon"
+      ],
+      [
+        "forverret tourettes syndrom",
+        10,
+        {
+          "Barn (6 til 12 år)": "Frekvens ikke kjent",
+          "Ungdom (13 til 17 år)": "Frekvens ikke kjent",
+          "Voksne": "Frekvens ikke kjent"
+        },
+        "Psykiatriske lidelser",
+        "Forverret Tourettes syndrom"
+      ],
+      [
+        "svimmelhet",
+        10,
+        {
+          "Barn (6 til 12 år)": "Vanlige",
+          "Ungdom (13 til 17 år)": "Vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Nevrologiske sykdommer",
+        "Svimmelhet"
+      ],
+      [
+        "rastløshet",
+        10,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Nevrologiske sykdommer",
+        "Rastløshet"
+      ],
+      [
+        "skjelving",
+        10,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Nevrologiske sykdommer",
+        "Skjelving"
+      ],
+      [
+        "søvnighet",
+        10,
+        {
+          "Barn (6 til 12 år)": "Vanlige",
+          "Ungdom (13 til 17 år)": "Vanlige",
+          "Voksne": "Mindre vanlige"
+        },
+        "Nevrologiske sykdommer",
+        "Søvnighet"
+      ],
+      [
+        "krampeanfall",
+        10,
+        {
+          "Barn (6 til 12 år)": "Frekvens ikke kjent",
+          "Ungdom (13 til 17 år)": "Frekvens ikke kjent",
+          "Voksne": "Frekvens ikke kjent"
+        },
+        "Nevrologiske sykdommer",
+        "Krampeanfall"
+      ],
+      [
+        "dyskinesi",
+        10,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Mindre vanlige"
+        },
+        "Nevrologiske sykdommer",
+        "Dyskinesi"
+      ],
+      [
+        "dysgeusi",
+        10,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Mindre vanlige"
+        },
+        "Nevrologiske sykdommer",
+        "Dysgeusi"
+      ],
+      [
+        "tåkesyn",
+        10,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Frekvens ikke kjent",
+          "Voksne": "Mindre vanlige"
+        },
+        "Øyesykdommer",
+        "Tåkesyn"
+      ],
+      [
+        "mydriasis",
+        10,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Frekvens ikke kjent"
+        },
+        "Øyesykdommer",
+        "Mydriasis"
+      ],
+      [
+        "tørre øyne",
+        10,
+        {
+          "Barn (6 til 12 år)": "Frekvens ikke kjent",
+          "Ungdom (13 til 17 år)": "Frekvens ikke kjent",
+          "Voksne": "Mindre vanlige"
+        },
+        "Øyesykdommer",
+        "Tørre øyne"
+      ],
+      [
+        "takykardi",
+        10,
+        {
+          "Barn (6 til 12 år)": "Vanlige",
+          "Ungdom (13 til 17 år)": "Vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Hjertesykdommer",
+        "Takykardi"
+      ],
+      [
+        "hjertebank",
+        10,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Hjertesykdommer",
+        "Hjertebank"
+      ],
+      [
+        "qtc forlengning",
+        10,
+        {
+          "Barn (6 til 12 år)": "Frekvens ikke kjent",
+          "Ungdom (13 til 17 år)": "Frekvens ikke kjent",
+          "Voksne": "Frekvens ikke kjent"
+        },
+        "Hjertesykdommer",
+        "QTc forlengning"
+      ],
+      [
+        "kardiomyopati",
+        10,
+        {
+          "Barn (6 til 12 år)": "Frekvens ikke kjent",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Frekvens ikke kjent"
+        },
+        "Hjertesykdommer",
+        "Kardiomyopati"
+      ],
+      [
+        "epistaksis",
+        10,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Mindre vanlige"
+        },
+        "Karsykdommer",
+        "Epistaksis"
+      ],
+      [
+        "dyspné",
+        10,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Sykdommer i respirasjonsorganer, thorax og mediastinum",
+        "Dyspné"
+      ],
+      [
+        "diaré",
+        10,
+        {
+          "Barn (6 til 12 år)": "Vanlige",
+          "Ungdom (13 til 17 år)": "Vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Gastrointestinale sykdommer",
+        "Diaré"
+      ],
+      [
+        "forstoppelse",
+        10,
+        {
+          "Barn (6 til 12 år)": "Vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Gastrointestinale sykdommer",
+        "Forstoppelse"
+      ],
+      [
+        "kvalme",
+        10,
+        {
+          "Barn (6 til 12 år)": "Vanlige",
+          "Ungdom (13 til 17 år)": "Vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Gastrointestinale sykdommer",
+        "Kvalme"
+      ],
+      [
+        "oppkast",
+        10,
+        {
+          "Barn (6 til 12 år)": "Vanlige",
+          "Ungdom (13 til 17 år)": "Vanlige",
+          "Voksne": "Mindre vanlige"
+        },
+        "Gastrointestinale sykdommer",
+        "Oppkast"
+      ],
+      [
+        "brystsmerter",
+        11,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Generelle lidelser og reaksjoner på administrasjonsstedet",
+        "Brystsmerter"
+      ],
+      [
+        "irritabilitet",
+        11,
+        {
+          "Barn (6 til 12 år)": "Vanlige",
+          "Ungdom (13 til 17 år)": "Vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Generelle lidelser og reaksjoner på administrasjonsstedet",
+        "Irritabilitet"
+      ],
+      [
+        "nervøsitet",
+        11,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Generelle lidelser og reaksjoner på administrasjonsstedet",
+        "Nervøsitet"
+      ],
+      [
+        "feber",
+        11,
+        {
+          "Barn (6 til 12 år)": "Vanlige",
+          "Ungdom (13 til 17 år)": "Vanlige",
+          "Voksne": "Mindre vanlige"
+        },
+        "Generelle lidelser og reaksjoner på administrasjonsstedet",
+        "Feber"
+      ],
+      [
+        "økt blodtrykk",
+        11,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Undersøkelser",
+        "Økt blodtrykk"
+      ]
+    ],
+    "urls": {
+      "https://produktinformasjon.legemiddelsok.no/preparatomtaler/11-8762.pdf": {
+        "checked": "2026-12-13",
+        "product": "Elvanse 30 mg kapsler, harde"
+      },
+      "https://produktinformasjon.legemiddelsok.no/preparatomtaler/11-8763.pdf": {
+        "checked": "2026-12-20",
+        "product": "Elvanse 50 mg kapsler, harde"
+      },
+      "https://produktinformasjon.legemiddelsok.no/preparatomtaler/11-8764.pdf": {
+        "checked": "2026-12-13",
+        "product": "Elvanse 70 mg kapsler, harde"
+      },
+      "https://produktinformasjon.legemiddelsok.no/preparatomtaler/14-10265.pdf": {
+        "checked": "2026-12-13",
+        "product": "Elvanse 20 mg kapsler, harde"
+      },
+      "https://produktinformasjon.legemiddelsok.no/preparatomtaler/14-10266.pdf": {
+        "checked": "2026-12-25",
+        "product": "Elvanse 40 mg kapsler, harde"
+      },
+      "https://produktinformasjon.legemiddelsok.no/preparatomtaler/14-10267.pdf": {
+        "checked": "2026-12-13",
+        "product": "Elvanse 60 mg kapsler, harde"
+      }
+    },
+    "lookupOnly": true
+  },
+  "96f577701b8c27701104ae4103dacf8c8c86be5fff46a6e5cef47fc6ba168a5c": {
+    "rows": [
+      [
+        "anafylaktisk reaksjon",
+        9,
+        {
+          "Barn (6 til 12 år)": "Frekvens ikke kjent",
+          "Ungdom (13 til 17 år)": "Frekvens ikke kjent",
+          "Voksne": "Frekvens ikke kjent"
+        },
+        "Forstyrrelser i immunsystemet",
+        "Anafylaktisk reaksjon"
+      ],
+      [
+        "overfølsomhet",
+        9,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Mindre vanlige"
+        },
+        "Forstyrrelser i immunsystemet",
+        "Overfølsomhet"
+      ],
+      [
+        "redusert appetitt",
+        9,
+        {
+          "Barn (6 til 12 år)": "Svært vanlige",
+          "Ungdom (13 til 17 år)": "Svært vanlige",
+          "Voksne": "Svært vanlige"
+        },
+        "Stoffskifte- og ernæringsbetingede sykdommer",
+        "Redusert appetitt"
+      ],
+      [
+        "uro",
+        9,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Psykiatriske lidelser",
+        "Uro"
+      ],
+      [
+        "angst",
+        9,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Psykiatriske lidelser",
+        "Angst"
+      ],
+      [
+        "logoré",
+        9,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Mindre vanlige"
+        },
+        "Psykiatriske lidelser",
+        "Logoré"
+      ],
+      [
+        "depresjon",
+        9,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Vanlige",
+          "Voksne": "Mindre vanlige"
+        },
+        "Psykiatriske lidelser",
+        "Depresjon"
+      ],
+      [
+        "tics",
+        9,
+        {
+          "Barn (6 til 12 år)": "Vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Mindre vanlige"
+        },
+        "Psykiatriske lidelser",
+        "Tics"
+      ],
+      [
+        "affektlabilitet",
+        9,
+        {
+          "Barn (6 til 12 år)": "Vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Psykiatriske lidelser",
+        "Affektlabilitet"
+      ],
+      [
+        "dysfori",
+        9,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Mindre vanlige"
+        },
+        "Psykiatriske lidelser",
+        "Dysfori"
+      ],
+      [
+        "eufori",
+        9,
+        {
+          "Barn (6 til 12 år)": "Frekvens ikke kjent",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Mindre vanlige"
+        },
+        "Psykiatriske lidelser",
+        "Eufori"
+      ],
+      [
+        "psykomotorisk hyperaktivitet",
+        9,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Psykiatriske lidelser",
+        "Psykomotorisk hyperaktivitet"
+      ],
+      [
+        "bruksisme",
+        9,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Psykiatriske lidelser",
+        "Bruksisme"
+      ],
+      [
+        "psykotiske episoder",
+        9,
+        {
+          "Barn (6 til 12 år)": "Frekvens ikke kjent",
+          "Ungdom (13 til 17 år)": "Frekvens ikke kjent",
+          "Voksne": "Frekvens ikke kjent"
+        },
+        "Psykiatriske lidelser",
+        "Psykotiske episoder"
+      ],
+      [
+        "mani",
+        9,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Mindre vanlige"
+        },
+        "Psykiatriske lidelser",
+        "Mani"
+      ],
+      [
+        "hallusinasjoner",
+        9,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Frekvens ikke kjent"
+        },
+        "Psykiatriske lidelser",
+        "Hallusinasjoner"
+      ],
+      [
+        "aggresjon",
+        9,
+        {
+          "Barn (6 til 12 år)": "Vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Frekvens ikke kjent"
+        },
+        "Psykiatriske lidelser",
+        "Aggresjon"
+      ],
+      [
+        "forverret tourettes syndrom",
+        9,
+        {
+          "Barn (6 til 12 år)": "Frekvens ikke kjent",
+          "Ungdom (13 til 17 år)": "Frekvens ikke kjent",
+          "Voksne": "Frekvens ikke kjent"
+        },
+        "Psykiatriske lidelser",
+        "Forverret Tourettes syndrom"
+      ],
+      [
+        "tåkesyn",
+        10,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Frekvens ikke kjent",
+          "Voksne": "Mindre vanlige"
+        },
+        "Øyesykdommer",
+        "Tåkesyn"
+      ],
+      [
+        "mydriasis",
+        10,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Frekvens ikke kjent"
+        },
+        "Øyesykdommer",
+        "Mydriasis"
+      ],
+      [
+        "tørre øyne",
+        10,
+        {
+          "Barn (6 til 12 år)": "Frekvens ikke kjent",
+          "Ungdom (13 til 17 år)": "Frekvens ikke kjent",
+          "Voksne": "Mindre vanlige"
+        },
+        "Øyesykdommer",
+        "Tørre øyne"
+      ],
+      [
+        "takykardi",
+        10,
+        {
+          "Barn (6 til 12 år)": "Vanlige",
+          "Ungdom (13 til 17 år)": "Vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Hjertesykdommer",
+        "Takykardi"
+      ],
+      [
+        "hjertebank",
+        10,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Hjertesykdommer",
+        "Hjertebank"
+      ],
+      [
+        "qtc forlengning",
+        10,
+        {
+          "Barn (6 til 12 år)": "Frekvens ikke kjent",
+          "Ungdom (13 til 17 år)": "Frekvens ikke kjent",
+          "Voksne": "Frekvens ikke kjent"
+        },
+        "Hjertesykdommer",
+        "QTc forlengning"
+      ],
+      [
+        "kardiomyopati",
+        10,
+        {
+          "Barn (6 til 12 år)": "Frekvens ikke kjent",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Frekvens ikke kjent"
+        },
+        "Hjertesykdommer",
+        "Kardiomyopati"
+      ],
+      [
+        "epistaksis",
+        10,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Mindre vanlige"
+        },
+        "Karsykdommer",
+        "Epistaksis"
+      ],
+      [
+        "dyspné",
+        10,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Sykdommer i respirasjonsorganer, thorax og mediastinum",
+        "Dyspné"
+      ],
+      [
+        "diaré",
+        10,
+        {
+          "Barn (6 til 12 år)": "Vanlige",
+          "Ungdom (13 til 17 år)": "Vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Gastrointestinale sykdommer",
+        "Diaré"
+      ],
+      [
+        "forstoppelse",
+        10,
+        {
+          "Barn (6 til 12 år)": "Vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Gastrointestinale sykdommer",
+        "Forstoppelse"
+      ],
+      [
+        "kvalme",
+        10,
+        {
+          "Barn (6 til 12 år)": "Vanlige",
+          "Ungdom (13 til 17 år)": "Vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Gastrointestinale sykdommer",
+        "Kvalme"
+      ],
+      [
+        "oppkast",
+        10,
+        {
+          "Barn (6 til 12 år)": "Vanlige",
+          "Ungdom (13 til 17 år)": "Vanlige",
+          "Voksne": "Mindre vanlige"
+        },
+        "Gastrointestinale sykdommer",
+        "Oppkast"
+      ],
+      [
+        "brystsmerter",
+        10,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Generelle lidelser og reaksjoner på administrasjonsstedet",
+        "Brystsmerter"
+      ],
+      [
+        "irritabilitet",
+        10,
+        {
+          "Barn (6 til 12 år)": "Vanlige",
+          "Ungdom (13 til 17 år)": "Vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Generelle lidelser og reaksjoner på administrasjonsstedet",
+        "Irritabilitet"
+      ],
+      [
+        "nervøsitet",
+        10,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Generelle lidelser og reaksjoner på administrasjonsstedet",
+        "Nervøsitet"
+      ],
+      [
+        "feber",
+        10,
+        {
+          "Barn (6 til 12 år)": "Vanlige",
+          "Ungdom (13 til 17 år)": "Vanlige",
+          "Voksne": "Mindre vanlige"
+        },
+        "Generelle lidelser og reaksjoner på administrasjonsstedet",
+        "Feber"
+      ],
+      [
+        "økt blodtrykk",
+        10,
+        {
+          "Barn (6 til 12 år)": "Mindre vanlige",
+          "Ungdom (13 til 17 år)": "Mindre vanlige",
+          "Voksne": "Vanlige"
+        },
+        "Undersøkelser",
+        "Økt blodtrykk"
+      ]
+    ],
+    "urls": {
+      "https://produktinformasjon.legemiddelsok.no/preparatomtaler/17-11551.pdf": {
+        "checked": "2026-12-13",
+        "product": "Aduvanz 50 mg kapsler, harde"
+      },
+      "https://produktinformasjon.legemiddelsok.no/preparatomtaler/17-11552.pdf": {
+        "checked": "2026-12-23",
+        "product": "Aduvanz 70 mg kapsler, harde"
+      },
+      "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-14357.pdf": {
+        "checked": "2026-12-13",
+        "product": "Aduvanz 20 mg kapsler, harde"
+      }
+    },
+    "lookupOnly": true
+  }
+}

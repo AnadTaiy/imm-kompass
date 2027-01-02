@@ -479,6 +479,45 @@ def _attach_tables(docs, index, tables, field):
                 d[field]['lines'] = table['lines']
 
 
+AGE_HASH = '13ddc62f94bfaa96a6b83e7ff18d872af3ba2877f1ed2e6889e295bf9b608160'
+AGE_BANDS = ('Barn (6 til 12 år)', 'Ungdom (13 til 17 år)', 'Voksne')
+
+
+def attach_age_tables(docs, index, registry):
+    """Only a whole, same-page row with three explicitly named populations."""
+    positions = {official(d): i for i, d in enumerate(docs)}
+    for sha, table in registry.items():
+        if (table.get('lookupOnly') is not True or not table['rows'] or not table['urls']
+                or {official(d) for d in docs if d['sha256'] == sha} != set(table['urls'])):
+            raise ValueError('Incomplete age table scope')
+        for url, identity in table['urls'].items():
+            i = positions[url]
+            d = docs[i]
+            date, product = identity['checked'], identity['product']
+            if (sha != d['sha256'] or not d.get('url') or not product.strip()
+                    or dt.date.fromisoformat(date).isoformat() != date):
+                raise ValueError('Recheck age table identity')
+            if d.get('changed') or d.get('linkOnly') or d.get('archived'):
+                continue
+            if any(d.get(k) for k in ('manualNote','table','reported','summary','lookup','spans','bindings')):
+                raise ValueError('Overlapping age table source')
+            seen = set()
+            for term, page, grades, organ, literal in table['rows']:
+                if (term in seen or literal.lower() != term or not organ.strip()
+                        or not re.fullmatch(r'[^\W\d_]{2,55}(?: [^\W\d_]{2,55}){0,3}', term)
+                        or not isinstance(grades, dict) or set(grades) != set(AGE_BANDS)
+                        or set(grades.values()) - CATEGORIES - {'Frekvens ikke kjent'}):
+                    raise ValueError('Incomplete group or term')
+                seen.add(term)
+                hits = [{p % 512 for p in index.get(word, ()) if p // 512 == i}
+                        for word in term.split(' ')]
+                if (type(page) is not int or not d['page'] <= page <= d['last']
+                        or set.intersection(*hits) != {page}):
+                    raise ValueError('Recheck age table page')
+            d['ageTable'] = dict(edition=sha, origin=url, product=product, lookupOnly=True,
+                                 date=max(date, d.get('checked', date)), rows=table['rows'])
+
+
 def concordance(sync=False):
     parts = list(sources())
     docs = [d for part in parts for d in part['documents']]
@@ -525,6 +564,10 @@ def concordance(sync=False):
     if hashlib.sha256(raw).hexdigest() != SUMMARY_HASH:
         raise ValueError('Confirm summary, group, proportions and all word pages')
     attach_summaries(docs, index, json.loads(raw))
+    raw = (ROOT/'spc-ages.json').read_bytes()
+    if hashlib.sha256(raw).hexdigest() != AGE_HASH:
+        raise ValueError('Confirm complete group columns and product identity')
+    attach_age_tables(docs, index, json.loads(raw))
     words = {k:pack(sorted(v)) for k,v in sorted(index.items())}
     return {'documents':docs,'words':words,'stride':512},locks
 

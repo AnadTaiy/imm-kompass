@@ -41,7 +41,39 @@ document.addEventListener('focusin',e=>{
 // Only offer named search terms. An arbitrary PDF token may include a footnote.
 const spcSuggestions='Sinusbradykardi Overfølsomhet Anafylaksi Allergi Urtikaria Utslett Kvalme Angioødem Erytem Hudutslett Hodepine Hypotensjon Hypertensjon Takykardi Bradykardi Dyspné Pruritus Myalgi Artralgi Pyreksi Feber Anemi Nøytropeni Leukopeni Trombocytopeni Pneumoni Parestesi Hypoglykemi Hyperglykemi Infeksjon Synkope Somnolens Døsighet Diaré Legemiddelreaksjon Palpitasjoner Alopesi Alopeci Allergisk Skjelving Tremor Obstipasjon Oppkast Insomni Fatigue Ødem Blødning Leverskade Svimmelhet Arytmi Nyresvikt Ubehag Rødme Magesmerter Muskelkramper Kramper Dysgeusi Hjertebank Munntørrhet Hodeubehag Hjertesvikt Epistakse Trøtthet Smerter Hypokalemi Hyperkalemi Forvirring Angst Depresjon Forstoppelse Betennelse Fotosensitivitet Tinnitus Svette Asteni Dyspepsi Svakhet Synsforstyrrelser Trombose Pankreatitt Hypersensitivitet Hypoksi Bronkospasme Abdominalsmerter Blåmerker Brekninger Brystsmerter Dehydrering Dysfagi Ekkymose Eksem Flatulens Hallusinasjoner Hematuri Hjerteinfarkt Hoste Hyperhidrose Hørselstap Konstipasjon Migrene Nesetetthet Oppblåsthet Pollakisuri Rastløshet Ryggsmerter Smaksforstyrrelser Svetting Søvnighet Søvnløshet Søvnvansker Tretthet Tåkesyn Tørste Urinretensjon Uro Vektreduksjon Vektøkning'.split(' ');
 let spcNames;
-function spcSuggest(term){
+// Build the prefix index only after the user has opened the SPC search.
+// A suggestion never selects a product, a frequency or a patient symptom.
+function spcVerifiedSuggestions(key,filter,issuer){
+ const docs=DATA.spcPages?.documents;
+ if(key.length<3||!docs?.length)return [];
+ const directory=spcDirectory(docs);
+ if(!directory.prefixes){
+  const prefixes=new Map();
+  for(const i of directory.order){
+   const d=docs[i];
+   for(const t of [d.ageTable,d.table,d.lookup]){
+    if(t?.lookupOnly!==true||!Array.isArray(t.rows))continue;
+    for(const [word,page] of t.rows){
+     const match=norm(word),bucket=match.slice(0,3);
+     if(!prefixes.has(bucket))prefixes.set(bucket,[]);
+     prefixes.get(bucket).push({i,word,page,match});
+    }
+   }
+  }
+  directory.prefixes=prefixes;
+ }
+ const out=new Set(),name=norm(filter).trim();
+ for(const {i,word,page,match} of directory.prefixes.get(key.slice(0,3))||[]){
+  const d=docs[i];
+  if(!match.startsWith(key)||match===key||name&&!directory.names[i].includes(name)||
+     d.archived||issuer&&issuer!==(d.ema?'ema':'dmp'))continue;
+  const label=word[0].toLocaleUpperCase('nb-NO')+word.slice(1);
+  if(!out.has(label)&&spcExtract(d,[page],word,true))out.add(label);
+  if(out.size===5)break;
+ }
+ return [...out];
+}
+function spcSuggest(term,all=false,filter='',issuer=''){
  if(!term)return [];
  if(!spcNames)spcNames=Array.from(new Set([...PATIENT_SYMPTOMS.map(x=>x.split('|')[0]),...spcSuggestions]),name=>[name,norm(name)]);
  const key=norm(term.trim());
@@ -51,7 +83,8 @@ function spcSuggest(term){
   if(match.startsWith(key))prefixes.push(name);
  }
  const aliases=key.length<2?[]:patientEntryMatches('symptoms',key);
- return [...new Set([...prefixes,...aliases])].slice(0,5);
+ const grades=all===true?spcVerifiedSuggestions(key,filter,issuer):[];
+ return [...new Set([...grades,...prefixes,...aliases])].slice(0,5);
 }
 
 // Small, edition-bound extracts for navigating the source. A match in prose
@@ -174,7 +207,28 @@ function spcTableRow(d,pages,key,all=false){
  return '<div class="spc-context">'+(scoped?'<p>'+esc(note)+'</p>':'')+'<b>'+esc(grade)+'</b> · '+location+' · Side '+where+
   '<span>'+esc(system)+'</span>'+(!scoped&&note?'<p>'+esc(note)+'</p>':'')+'</div>';
 }
+const spcAgeGroups=['Barn (6 til 12 år)','Ungdom (13 til 17 år)','Voksne'];
+const spcAgeGrades=new Set(['Svært vanlige','Vanlige','Mindre vanlige','Sjeldne','Svært sjeldne','Ikke kjent','Frekvens ikke kjent']);
+function spcAgeRow(d,pages,key,all){
+ const t=d.ageTable;
+ if(all!==true||t.lookupOnly!==true||d.table||d.lookup||d.manualNote||d.reported||d.summary||d.bindings||d.spans||
+    d.archived||pages.length!==1||!spcPageAllowed(d,pages[0])||!d.url||!t.origin||spcOriginal(d)!==t.origin||
+    !t.product||!d.sha256||t.edition!==d.sha256||!adverseFresh(t.date)||DATA.spcBlocked?.includes(d.sha256)||
+    (Object.hasOwn(DATA.adverseChecks||{},d.sha256)&&DATA.adverseChecks[d.sha256]!=='verified')||!Array.isArray(t.rows))return '';
+ const rows=t.rows.filter(row=>Array.isArray(row)&&row[0]===key);
+ if(rows.length!==1)return '';
+ const [,page,grades,organ,literal]=rows[0];
+ if(page!==pages[0]||typeof literal!=='string'||literal.toLowerCase()!==key||!organ||
+    !grades||Object.keys(grades).length!==spcAgeGroups.length||
+    !spcAgeGroups.every(g=>Object.hasOwn(grades,g)&&spcAgeGrades.has(grades[g])))return '';
+ return '<div class="spc-context"><strong>'+esc(literal)+'</strong> · '+esc(t.product)+
+  '<p>Kliniske studier og spontanrapportering</p>'+
+  spcAgeGroups.map(g=>'<p>'+esc(g)+' · <b>'+esc(grades[g])+'</b></p>').join('')+
+  '<p>'+esc(organ)+' · Punkt 4.8 · Side '+page+'</p></div>';
+}
+
 function spcExtract(d,pages,term,all=false){
+ if(d.ageTable)return spcAgeRow(d,pages,term.trim().normalize('NFC').toLowerCase(),all);
  if(d.manualNote)return '';
  if(d.table||d.reported||d.summary)return spcTableRow(d,pages,term.trim().normalize('NFC').toLowerCase(),all);
  const source=spcTables[d.sha256];
@@ -363,7 +417,7 @@ function spcResultHtml(value,filter,all,offset,issuer='',gradedOnly=false){
  const {rows:matches,total,links,skipped}=spcPageMatches(query,all?filter:'',all,all?issuer:'');
  const graded=[];
  if(query)for(const hit of matches){
-  if(!hit.exact.length||(!hit.d.table&&!hit.d.reported&&!hit.d.summary&&!Object.hasOwn(spcTables,hit.d.sha256)))continue;
+  if(!hit.exact.length||(!hit.d.ageTable&&!hit.d.table&&!hit.d.reported&&!hit.d.summary&&!Object.hasOwn(spcTables,hit.d.sha256)))continue;
   hit.detail=spcExtract(hit.d,hit.exact,query,all);
   const prose=spcTables[hit.d.sha256]?.prose;
   if(hit.detail&&!prose?.includes(query.normalize('NFC').toLowerCase()))graded.push(hit);
@@ -388,11 +442,11 @@ function spcResultHtml(value,filter,all,offset,issuer='',gradedOnly=false){
   const url=spcOriginal(d);
   const anchors=d.unsafe?'':pages.length?pages.map(page=>external(url+'#page='+page,'Side '+page+' ↗')).join(''):external(url,d.reason?'Se kilde ↗':'Åpne original ↗');
   const label=d.ema?'EMA '+d.ema:'DMP';
-  const what=d.changed||d.linkOnly?spcUnavailableReason(d):d.checked?'Fil kontrollert '+d.checked:(d.table||d.reported||d.summary)?'Fil kontrollert '+(d.table||d.reported||d.summary).date:'Norsk PDF';
-  const words=terms.length?(terms.length===1&&(!terms[0].includes(' ')||(detail&&d.table))?' · «'+esc(terms[0])+'»':' · '+terms.map(t=>esc(t.split(' ').join(' + '))).join(' / ')):'';
+  const what=d.changed||d.linkOnly?spcUnavailableReason(d):d.checked?'Fil kontrollert '+d.checked:(d.ageTable||d.table||d.reported||d.summary)?'Fil kontrollert '+(d.ageTable||d.table||d.reported||d.summary).date:'Norsk PDF';
+  const words=terms.length?(terms.length===1&&(!terms[0].includes(' ')||(detail&&(d.table||d.ageTable)))?' · «'+esc(terms[0])+'»':' · '+terms.map(t=>esc(t.split(' ').join(' + '))).join(' / ')):'';
   const action=meds?.length===1&&exact.length&&spcCanDraft(query)?'<button type="button" class="small" data-spc-draft="'+i+'" data-spc-med="'+esc(meds[0].id)+'">Vurder i LRP</button>':'';
   const use=meds?.some(m=>!currentMedicineProduct(m))?' · Bruk uavklart':'';
-  return '<li><div><strong>'+esc(name)+'</strong><span>'+esc(label)+' · '+esc(what)+words+use+'</span>'+(!d.linkOnly&&!d.changed&&d.manualNote?'<span>'+esc(d.manualNote)+'</span>':'')+detail+'</div><div class="spc-pages">'+anchors+action+'</div></li>';
+  return '<li><div><strong>'+esc(name)+'</strong><span>'+esc(label)+' · '+esc(what)+words+use+'</span>'+(!d.linkOnly&&!d.changed&&d.manualNote?'<span>'+esc(d.manualNote)+'</span>':'')+(detail||(all&&query?'<span>Ordtreff · frekvens ikke verifisert for søket</span>':''))+'</div><div class="spc-pages">'+anchors+action+'</div></li>';
  }).join('');
  const pager=rows.length>spcPageSize?'<div class="spc-pager"><button type="button" data-spc-offset="'+(start-spcPageSize)+'" '+(start?'':'disabled')+'>Forrige</button><span>'+(start+1)+'–'+end+' av '+rows.length+'</span><button type="button" data-spc-offset="'+end+'" '+(end<rows.length?'':'disabled')+'>Neste</button></div>':'';
  const reasons=skipped.map(d=>'<li><div><strong>'+esc(d.title)+'</strong><span>'+
@@ -403,7 +457,7 @@ function spcResultHtml(value,filter,all,offset,issuer='',gradedOnly=false){
  return '<section class="spc-refs" aria-label="Sidetreff i preparatomtaler"><h3 tabindex="-1">'+
   (query?'Ordtreff i punkt 4.8':'Norske preparatomtaler')+' · '+count+'</h3><p class="smalltext muted">'+hint+'</p>'+
   controls+empty+(body?'<ul>'+body+'</ul>':'')+pager+omitted+
-  '<p class="smalltext muted">Sideindeks fra 29.12.2026. Kontroller preparat, styrke, form og side i originalen. Dokumentet kan være endret.</p></section>';
+  '<p class="smalltext muted">Sideindeks fra 29.12.2026. Frekvensutvalget ble utvidet 02.01.2027. Kontroller preparat, styrke, form og side i originalen. Dokumentet kan være endret.</p></section>';
 }
 
 function spcCanDraft(term){

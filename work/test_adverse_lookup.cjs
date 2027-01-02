@@ -444,3 +444,51 @@ assert.equal(run("multiDoc.table.rows=multiDoc.table.rows.map(r=>r[1]===multiPag
  }finally{DATA.spcPages=prior;}
  console.log('PASS: separate SPC intervals, withheld editions, stale links, aliases and multiword hits.');
 }
+
+{
+ const ages=JSON.parse(read('spc-ages.json'));
+ const [sha256,source]=Object.entries(ages).find(([id])=>id.startsWith('57d0d21'));
+ const url=Object.keys(source.urls).find(u=>u.endsWith('/11-8762.pdf'));
+ const {checked:date,product}=source.urls[url];
+ const ageTable={edition:sha256,origin:url,date,product,lookupOnly:true,rows:source.rows};
+ const d={sha256,url,title:'Elvanse',page:10,last:11,ageTable};
+ const prior=DATA.spcPages;
+ DATA.spcPages={documents:[d],stride:512,words:{aggresjon:[10]}};
+ const extract=run('spcExtract'),html=run('spcResultHtml'),saved=run('Date.now');
+ const blocked=DATA.spcBlocked,checks=DATA.adverseChecks;
+ try{
+  context.controlDate=date;
+  run("Date.now=()=>Date.parse(controlDate+'T12:00:00Z')");
+  DATA.spcBlocked=[];DATA.adverseChecks={};
+  const word='aggresjon',visible=html(word,'Elvanse',true,0,'dmp',true);
+  assert.match(visible,/Elvanse 30 mg kapsler, harde/);
+  assert.match(visible,/Barn \(6 til 12 år\) · <b>Vanlige<\/b>.*Ungdom \(13 til 17 år\) · <b>Mindre vanlige<\/b>.*Voksne · <b>Frekvens ikke kjent<\/b>/);
+  assert(visible.includes(url+'#page=10'));
+  assert(!visible.includes('data-spc-draft'));
+  assert.equal(extract(d,[10],word,false),'');
+  assert.equal(extract(d,[10],'Raynauds fenomen',true),'');
+  assert.equal(extract(d,[10],'hodepine',true),'');
+  assert.equal(extract(d,[10,11],word,true),'');
+  assert.equal(extract(d,[11],word,true),'');
+  for(const patch of [{changed:true},{linkOnly:true},{manualNote:'x'},{archived:true},{url:url+'x'},{sha256:''},{bindings:[]},{spans:[]},{table:{}}])
+   assert.equal(extract({...d,...patch},[10],word,true),'');
+  const row=source.rows.find(r=>r[0]===word);
+  for(const grades of [{...row[2],Voksne:'25 %'},{...row[2],Voksne:null},{...row[2],Andre:'Vanlige'},{Voksne:'Vanlige'}]){
+   const bad=[...row];bad[2]=grades;
+   assert.equal(extract({...d,ageTable:{...ageTable,rows:[bad]}},[10],word,true),'');
+  }
+  assert(run("spcVerifiedSuggestions('aggre','elvanse','dmp')").includes('Aggresjon'));
+  assert.equal(run("spcVerifiedSuggestions('aggre','elvanse','ema')").length,0);
+  assert.equal(run("spcVerifiedSuggestions('aggre','silarosa','dmp')").length,0);
+  DATA.spcBlocked=[sha256];assert.equal(extract(d,[10],word,true),'');
+  assert.equal(run("spcVerifiedSuggestions('aggre','elvanse','dmp')").length,0);
+  DATA.spcBlocked=[];DATA.adverseChecks[sha256]='changed';assert.equal(extract(d,[10],word,true),'');
+  DATA.adverseChecks={};
+  run('Date.now=()=>Date.parse(controlDate)+35*86400000');
+  assert.equal(extract(d,[10],word,true),'');
+ }finally{
+  DATA.spcPages=prior;DATA.spcBlocked=blocked;DATA.adverseChecks=checks;
+  context.clock=saved;run('Date.now=clock');
+ }
+ console.log('PASS: age columns, product, page, vocabulary, exclusions, stale and patient isolation.');
+}

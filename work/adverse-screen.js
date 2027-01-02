@@ -294,9 +294,9 @@ function refreshAdverseScreen(){
 
 // This query belongs to the visible panel only. Never write it to the review,
 // turn a suggestion into a registered symptom or bypass the existing checks.
-function adverseLookupView(value,all=false){
+function adverseLookupView(value,all=false,filter='',issuer=''){
  const term=value.trim();
- const suggest=spcSuggest(term).map(s=>
+ const suggest=spcSuggest(term,all,filter,issuer).map(s=>
   `<button type="button" class="small" data-adverse-term="${esc(s)}">${esc(s)}</button>`
  ).join('');
  const message=text=>'<p class="smalltext muted">'+text+'</p>';
@@ -333,9 +333,9 @@ function refreshAdverseLookup(panel,offset=0,updateSymptoms=false){
  const filter=panel.querySelector('[data-spc-name]');
  const all=panel.querySelector('[data-spc-scope="all"]').getAttribute('aria-pressed')==='true';
  if(!input.value.trim())delete panel.dataset.grades;
- const {suggest,result}=adverseLookupView(input.value,all);
- filter.hidden=!all;
  const issuer=panel.querySelector('[data-spc-issuer]');
+ const {suggest,result}=adverseLookupView(input.value,all,filter.value,issuer.value);
+ filter.hidden=!all;
  panel.querySelector('[data-spc-filters]').hidden=!all;
  const registered=panel.querySelector('[data-spc-registered]');
  registered.hidden=all;

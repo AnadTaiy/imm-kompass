@@ -66,6 +66,9 @@ const onDisk = readdirSync(path.join(root, 'site/assets')).filter(f => /^spc-.*\
 assert.deepEqual(new Set(onDisk.map(name => 'assets/' + name)), files, 'Stale SPC asset');
 
 const expected = new Map(), urls = new Set(), blocked = new Set();
+const ageTables=JSON.parse(read('work/spc-ages.json'));
+const agesLeft=new Set(Object.values(ageTables).flatMap(s=>Object.keys(s.urls)));
+assert.equal(agesLeft.size,16);
 const tables = JSON.parse(read('work/spc-rows.json'));
 const exclusions = new Map(Object.entries(JSON.parse(read('work/spc-unavailable.json'))));
 const reported = new Map(Object.entries(JSON.parse(read('work/spc-reported.json'))));
@@ -336,6 +339,24 @@ for (const file of ['spc-pages.json', 'spc-ema.json.gz', 'spc-dmp.json.gz']) {
       if(!built.linkOnly)target.summary={edition:d.sha256,origin:url,date:built.checked>date?built.checked:date,
         groups,matches,lookupOnly};
     }
+    const age=ageTables[d.sha256];
+    if(age){
+      const {checked:date,product}=age.urls[url];
+      assert(agesLeft.delete(url)&&!table&&!summary&&!observed&&!d.spans&&!d.bindings&&!d.manualNote);
+      assert.equal(age.lookupOnly,true);
+      assert.equal(new Set(age.rows.map(r=>r[0])).size,age.rows.length);
+      for(const [word,page,grades,organ,literal] of age.rows){
+        assert.equal(word,literal.toLowerCase());
+        assert(organ.trim());
+        assert.deepEqual(Object.keys(grades).sort(),['Barn (6 til 12 år)','Ungdom (13 til 17 år)','Voksne']);
+        assert(Object.values(grades).every(g=>['Svært vanlige','Vanlige','Mindre vanlige','Ikke kjent','Frekvens ikke kjent'].includes(g)));
+        const hits=word.split(' ').map(w=>source.words[w].filter(([j])=>j===i).map(([,p])=>p));
+        assert.deepEqual(hits[0].filter(p=>hits.every(set=>set.includes(p))),[page]);
+      }
+      if(!built.linkOnly&&!built.changed&&!built.archived)target.ageTable={
+        edition:d.sha256,origin:url,product,lookupOnly:true,date:built.checked>date?built.checked:date,rows:age.rows
+      };
+    }
     assert.deepEqual(built, target, url);
   }
   for (const [term, refs] of Object.entries(source.words)) {
@@ -356,6 +377,7 @@ for (const file of ['spc-pages.json', 'spc-ema.json.gz', 'spc-dmp.json.gz']) {
   offset += source.documents.length;
 }
 assert.equal(exclusions.size,0);
+assert.equal(agesLeft.size,0);
 assert.equal(bound.size,Object.values(tables).reduce((n,t)=>n+Object.keys(t.urls).length,0));
 assert.equal(reported.size,0);
 assert.equal(summariesLeft.size,0);

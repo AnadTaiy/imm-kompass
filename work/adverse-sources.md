@@ -597,3 +597,17 @@ Ved endret fil, utgått kontroll, tvetydig side eller manglende grunnlag beholde
 
 - Hver kobling har en trykt kategori og et fullstendig uttrykk på samme linje på samme side. Organklasse, radgrenser og ordlyd er kontrollert med uavhengige PDF-lesere.
 - Avbrutte linjer og uttrykk med uavklarte fotnoter holdes utenfor. Et søk i pasientens legemiddelliste gir ingen av disse nye kategoriene.
+
+## Separate frekvenser per aldersgruppe 02.01.2027
+
+I «Alle SPC-er» vises 141 uttrykk fra Elvanse, Aduvanz, Dexhility og Silarosa.
+Følg DMP-lenken i treffet til riktig punkt 4.8. Hver styrke og form har sin egen
+kobling til den kontrollerte PDF-en. For de 16 adressene kreves samsvar med den
+registrerte utgaven, en entydig side og en hel rad med alle tre kolonnene.
+Registret i spc-ages.json er bundet til kontrollsum i spc_public.py.
+Kolonneoverskriftene brukes som nøkler. Ingen frekvens velges fra pasientens alder.
+
+«Aggresjon» i Elvanse 30 mg viser tre ulike angivelser på side 10.
+«Raynauds fenomen» i samme utgave mangler en komplett kontrollert rad.
+Et ordtreff alene eller en tom kolonne gir aldri kategorien «Ikke kjent».
+Ved endret utgave, sperre eller utløpt kontroll holdes frekvensene tilbake.
