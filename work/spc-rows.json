@@ -6079,6 +6079,38 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/07-5208.pdf": "2026-12-13"
   }
  },
+ "0fe4faa0ccd7f244cd7608b107f820d03bbd6f768f6e87241c87e3d5cd4926be": {
+  "lines": [
+   "erytem",
+   "utslett",
+   "eksem"
+  ],
+  "lookupOnly": true,
+  "note": "Onytec 80 mg/g medisinsk neglelakk. Erytem inngår i listen over reaksjoner på applikasjonsstedet. Utslett og eksem står under «Ikke kjent», også utenfor applikasjonsstedet.",
+  "rows": [
+   [
+    "erytem",
+    4,
+    "Svært sjeldne",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "utslett",
+    4,
+    "Ikke kjent",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "eksem",
+    4,
+    "Ikke kjent",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/10-7853.pdf": "2026-12-19"
+  }
+ },
  "0ff782d50c3e4d76f8a3fce05227bbad3382928a44ad84302cb7a2d8fcc39115": {
   "lookupOnly": true,
   "note": {
@@ -7541,6 +7573,38 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/24-16449.pdf": "2026-12-13"
+  }
+ },
+ "1474bba82082b9ab5c1fbc371a668a8f02fbae00bef68df381c14d302b916ab5": {
+  "lines": [
+   "pruritus",
+   "urtikaria",
+   "angioødem"
+  ],
+  "lookupOnly": true,
+  "note": "Mucomyst 200 mg brusetabletter. Frekvensen gjelder hudreaksjonene i listen. Kilden bruker <1/1000 for sjeldne.",
+  "rows": [
+   [
+    "pruritus",
+    2,
+    "Sjeldne",
+    "Hud"
+   ],
+   [
+    "urtikaria",
+    2,
+    "Sjeldne",
+    "Hud"
+   ],
+   [
+    "angioødem",
+    2,
+    "Sjeldne",
+    "Hud"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07141.pdf": "2026-12-22"
   }
  },
  "1478df64c8a396d0e5594c5253d6c639e5353a7cbaf9d9d0281e856d3eb6d8ae": {
@@ -29167,6 +29231,45 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-14250.pdf": "2026-12-20"
   }
  },
+ "4154b61d3fad66cd39ed6a822f18376adda6d32645503f66e568967f2008476f": {
+  "lines": [
+   "kontakteksem",
+   "erytem",
+   "utslett",
+   "elveblest"
+  ],
+  "lookupOnly": true,
+  "note": "Betnovat 0,1 % salve. Spontanrapporter etter markedsføring. Kildens fotnote om sekundære hudreaksjoner ved suppresjon av HPA-aksen gjelder andre, stjernemerkede uttrykk.",
+  "rows": [
+   [
+    "kontakteksem",
+    4,
+    "Svært sjeldne",
+    "Hud -og underhudssykdommer"
+   ],
+   [
+    "erytem",
+    4,
+    "Svært sjeldne",
+    "Hud -og underhudssykdommer"
+   ],
+   [
+    "utslett",
+    4,
+    "Svært sjeldne",
+    "Hud -og underhudssykdommer"
+   ],
+   [
+    "elveblest",
+    4,
+    "Svært sjeldne",
+    "Hud -og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-05390.pdf": "2026-12-25"
+  }
+ },
  "41aa3505ffe65d4142306030ab8bef405b47566e8def846a36dc181606903a8a": {
   "lookupOnly": true,
   "note": "Mulig sammenheng med behandling. Tabellen gjelder reaksjoner som forekom hyppigere med østradiolvalerat og noretisteronacetat enn med placebo.",
@@ -43044,6 +43147,24 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/05-3208.pdf": "2026-12-23"
   }
  },
+ "619e6d695de358151cc45e6553bb6ef02be15ad9807c96ec44d006b71a867d46": {
+  "lines": [
+   "hevelse"
+  ],
+  "lookupOnly": true,
+  "note": "Gjelder hevelse etter gjentatte intramuskulære injeksjoner. Kilden angir vanlige som > 1/100.",
+  "rows": [
+   [
+    "hevelse",
+    2,
+    "Vanlige",
+    "Generelle"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/13-9560.pdf": "2026-12-28"
+  }
+ },
  "61d2ee98f8c33ad06e2b14a8ae62fea9a74a20fb863644306e0c785265038280": {
   "lookupOnly": true,
   "note": "Tabell 3 kombinerer VTE og ikke-valvulær atrieflimmer i to fase 3-studier samt bivirkninger etter markedsføring.",
@@ -49340,6 +49461,27 @@
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/09-6715.pdf": "2026-12-13",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/09-6716.pdf": "2026-12-29"
+  }
+ },
+ "718160d9b9a33d3ec7bfc97f32ddfb1383f94564c78390d21f87076d75785ec3": {
+  "lookupOnly": true,
+  "note": "Nebcina 40 mg/ml injeksjons-/infusjonsvæske, oppløsning. Kilden fremhever ototoksiske reaksjoner og nefrotoksisitet som de viktigste bivirkningene. Her vises oppføringer fra raden for generelle lidelser.",
+  "rows": [
+   [
+    "feber",
+    4,
+    "Sjeldne",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "letargi",
+    4,
+    "Sjeldne",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06161.pdf": "2026-12-22"
   }
  },
  "719424d2de542ef7338d0e9318df831a4bed8619b9114c730b28957e27dc16fc": {
@@ -64840,6 +64982,31 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/19-12849.pdf": "2026-12-13"
   }
  },
+ "95106c654fecac2a383d5121cc88a82d49eb175f22ddf70f37031ac3090e6dce": {
+  "lines": [
+   "overfølsomhet",
+   "øyeirritasjon"
+  ],
+  "lookupOnly": true,
+  "note": "Ophthajod 50 mg/ml øyedråper, oppløsning. Kilden fremhever overfølsomhetsreaksjon som den alvorligste mulige bivirkningen. Frekvens er uttrykkelig angitt som «Ikke kjent».",
+  "rows": [
+   [
+    "overfølsomhet",
+    3,
+    "Ikke kjent",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "øyeirritasjon",
+    3,
+    "Ikke kjent",
+    "Øyesykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-13932.pdf": "2026-12-21"
+  }
+ },
  "957206f1043be5529bc53210c80c5fd02e7a9da28c28e61aa98d63b9f4fd5c92": {
   "lookupOnly": true,
   "note": "Diafer 50 mg/ml. Tabellen omfatter rapporter under behandling og erfaring etter markedsføring.",
@@ -72199,6 +72366,25 @@
    "https://www.ema.europa.eu/no/documents/product-information/busulfan-fresenius-kabi-epar-product-information_no.pdf": "2026-12-25"
   }
  },
+ "a50f46fbf4257ad5b91cded125f80b80a5924a1b461b25d0caecdc279c8f4b30": {
+  "lines": [
+   "gulsott"
+  ],
+  "lookupOnly": true,
+  "note": "Vival tabletter 2 mg og 5 mg. Bivirkningene er doseavhengige, og eldre pasienter er mest følsomme.",
+  "rows": [
+   [
+    "gulsott",
+    5,
+    "Sjeldne",
+    "Sykdommer i lever og galleveier"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-05104.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-05105.pdf": "2026-12-13"
+  }
+ },
  "a53a436645bbedbfc9c51a10c7805c8456efad44a96d90b2e4a77d1757c1126d": {
   "lookup": {
    "lookupOnly": true,
@@ -73290,6 +73476,69 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07841.pdf": "2026-12-13"
+  }
+ },
+ "a79dddd8e16941a5be5dde0555f706f644fc407689b0691f1004ef7a84b1c19c": {
+  "lookupOnly": true,
+  "note": "Cytarabine Accord 20 mg/ml injeksjons-/infusjonsvæske, oppløsning. Fra den generelle oversikten for cytarabin. Særskilte reaksjoner ved høye doser er omtalt separat i punkt 4.8.",
+  "rows": [
+   [
+    "lentigo",
+    6,
+    "Mindre vanlige",
+    "Godartede, ondartede og uspesifiserte svulster (inkludert cyster og polypper)"
+   ],
+   [
+    "hyperurikemi",
+    6,
+    "Vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "nevritt",
+    7,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "nevrotoksisitet",
+    7,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "perikarditt",
+    7,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "arytmi",
+    7,
+    "Svært sjeldne",
+    "Hjertesykdommer"
+   ],
+   [
+    "sinusbradykardi",
+    7,
+    "Ikke kjent",
+    "Hjertesykdommer"
+   ],
+   [
+    "dyspné",
+    7,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "dysfagi",
+    7,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/17-11554.pdf": "2026-12-21"
   }
  },
  "a7ab221b89f43b47110e44e7168800e2cdcf5d7856b95247206aa16f4aaa2814": {
@@ -76177,6 +76426,36 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-04668.pdf": "2026-12-27"
+  }
+ },
+ "b1e9e471b8e843a05c9cd9b9571b1684ace14ed1d39ceefcefdc487fc55b7668": {
+  "lookupOnly": true,
+  "note": "Midazolam Medical Valley. Tabellen omfatter oromukosal bruk i kliniske studier og etter markedsføring. Kilden omtaler ca. 443 barn og 224 voksne med anfall. Den beskriver ett tilfelle av pruritus som muligens skyldtes bukkal midazolam.",
+  "rows": [
+   [
+    "sedasjon",
+    7,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "søvnighet",
+    7,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "kløe",
+    7,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/19-13038.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/19-13039.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/19-13040.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/19-13041.pdf": "2026-12-18"
   }
  },
  "b275ee2729dd59f43d76b95dc01e30efd18a745d5a7c014f0a1bf66732ae1bc7": {
@@ -86284,6 +86563,24 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07905.pdf": "2026-12-18"
   }
  },
+ "ca9ae905dbfbe8cd2cc5bc95475cc960d0b6aadf8cc5198f6cbd6fd36636f175": {
+  "lines": [
+   "tåkesyn"
+  ],
+  "lookupOnly": true,
+  "note": "Lakrimont 2 mg/g øyegel. Fra listen over øyesykdommer. Kilden angir ≥ 1/10 for svært vanlige.",
+  "rows": [
+   [
+    "tåkesyn",
+    2,
+    "Svært vanlige",
+    "Øyesykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/19-12720.pdf": "2026-12-25"
+  }
+ },
  "cab1e18199692aa5ef49a16b99d461e986356c4187ef19c3c7e1dc799cb813fa": {
   "lookup": {
    "lookupOnly": true,
@@ -90493,6 +90790,24 @@
   ],
   "urls": {
    "https://www.ema.europa.eu/no/documents/product-information/optison-epar-product-information_no.pdf": "2026-12-29"
+  }
+ },
+ "d49e6c069b2a6918bdef2c3196ad3a3f3e63fe14784c20cdcac1dc82c13f1b83": {
+  "lines": [
+   "overfølsomhet"
+  ],
+  "lookupOnly": true,
+  "note": "Weifapenin 650 mg tabletter. Frekvensen av overfølsomhet er oppført som «Ikke kjent». Prosentanslaget i sammendraget gjelder andre bivirkninger.",
+  "rows": [
+   [
+    "overfølsomhet",
+    3,
+    "Ikke kjent",
+    "Forstyrrelser i immunsystemet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-05674.pdf": "2026-12-13"
   }
  },
  "d4ccb6f37858a7d6047c81b255412409f14768a2066ba77d856009867d6a5068": {
@@ -100280,6 +100595,24 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1996-03559.pdf": "2026-12-18"
   }
  },
+ "e7558cb849ed7e4e30d822648b04a26bb2cb535087fdfe2d87d1b9ff07e7e1d9": {
+  "lines": [
+   "overfølsomhet"
+  ],
+  "lookupOnly": true,
+  "note": "Weifapenin 50 mg/ml pulver til mikstur, oppløsning. Frekvensen av overfølsomhet er oppført som «Ikke kjent». Prosentanslaget i sammendraget gjelder andre bivirkninger.",
+  "rows": [
+   [
+    "overfølsomhet",
+    3,
+    "Ikke kjent",
+    "Forstyrrelser i immunsystemet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06428.pdf": "2026-12-27"
+  }
+ },
  "e7720c9f95b4a3d5d5252ee592e700e2a9fc31547fa4cb9a7ad6131081a3c410": {
   "lines": [
    "hudutslett",
@@ -102715,6 +103048,25 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06818.pdf": "2026-12-13"
   }
  },
+ "ed9dd29d0e7340c836a27d5cfc447480764c762d550bfec9f15c6fc5b8b4518d": {
+  "lines": [
+   "gulsott"
+  ],
+  "lookupOnly": true,
+  "note": "Stesolid tabletter 2 mg og 5 mg. Bivirkningene er doseavhengige, og eldre pasienter er mest følsomme.",
+  "rows": [
+   [
+    "gulsott",
+    5,
+    "Sjeldne",
+    "Sykdommer i lever og galleveier"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-05116.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-05117.pdf": "2026-12-13"
+  }
+ },
  "eda9bdeef3d57ff39f74b9b5ece381da27ba557d87cb7b92a199ee7c678e0730": {
   "lookupOnly": true,
   "note": "Xonvea. Tabellen bygger på kliniske studier eller erfaring etter markedsføring, eller begge deler.",
@@ -105099,6 +105451,38 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/05-3506.pdf": "2026-12-22"
+  }
+ },
+ "f4e88a0f3a9c28c40d99ede196399e5f77c12c5e284f594b38d6e8f77f2530bb": {
+  "lines": [
+   "erytem",
+   "utslett",
+   "elveblest"
+  ],
+  "lookupOnly": true,
+  "note": "Betnovat 1 mg/ml, liniment, oppløsning. Spontanrapporter etter markedsføring. Kildens fotnote om sekundære hudreaksjoner ved suppresjon av HPA-aksen gjelder andre, stjernemerkede uttrykk.",
+  "rows": [
+   [
+    "erytem",
+    4,
+    "Svært sjeldne",
+    "Hud - og underhudssykdommer"
+   ],
+   [
+    "utslett",
+    4,
+    "Svært sjeldne",
+    "Hud - og underhudssykdommer"
+   ],
+   [
+    "elveblest",
+    4,
+    "Svært sjeldne",
+    "Hud - og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-05512.pdf": "2026-12-23"
   }
  },
  "f5397119ba8f38d34984cc7a18be38828610dae5561442cc107fd61eeb6bf552": {

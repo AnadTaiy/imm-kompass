@@ -707,3 +707,9 @@ Kontrollen gjelder hele uttrykk med eksplisitt frekvens på samme side og med ti
 126 nye koblinger i 31 utgaver på 37 adresser er kontrollert for «Alle SPC-er». Ingen nye pasientkoblinger.
 
 Oppslagene følger frekvensoverskriften, organklassen og det komplette reaksjonsfeltet på samme side. Ved linjeskift er den videre teksten kontrollert før enkeltord ble tatt med. Alle nye oppføringer er begrenset til «Alle SPC-er».
+
+## Frekvenser i lister og tabeller · 02.01.2027
+
+35 nye koblinger i 14 utgaver på 19 adresser er kontrollert for «Alle SPC-er». Ingen nye pasientkoblinger.
+
+Kontrollen omfatter delte organklasser, organklasse på samme linje som frekvens og lister som fortsetter over flere linjer. Forbehold om blant annet administrasjonsvei og spontanrapportering følger de aktuelle treffene.
