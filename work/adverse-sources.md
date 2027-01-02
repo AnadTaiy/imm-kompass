@@ -583,3 +583,10 @@ Ved endret fil, utgått kontroll, tvetydig side eller manglende grunnlag beholde
 
 - Ordlyd, organklasse og frekvens står på samme side. Tre tekstlesere og to sidegjengivelser kontrollerer plasseringen. Kildegrunnlaget følger preparat, formulering, styrke, dokumentutgave og adresse.
 - Frekvensen følger den trykte kategorien. Manglende felt, ufullstendige uttrykk og uavklarte fotnoter gir ingen ny kategori.
+
+## Frekvenskolonner og egne rader for organklasse · 02.01.2027
+
+230 nye koblinger i 40 utgaver på 58 adresser. For rivaroksaban og tadalafil oppgis grunnlaget for den felles frekvenstabellen. Hver utgave har egen dokumentkobling. Alle nye koblinger vises kun i «Alle SPC-er». Kontrollene av dokument, sidetall og utgave gjelder fortsatt.
+
+- Kontroll av trykt ordlyd i tre lesere og cellegrenser i to gjengivelser. Organklassen må dekke samme rad eller stå rett over raden i samme tabell. Frekvensen hentes fra ordet i den tilhørende kolonnen på samme side.
+- Spesialtegn i frekvensoverskrifter er kontrollert mot det synlige tegnet. Prosenttall gir ingen kategori. Uavklarte fotnoter og ufullstendige uttrykk er utelatt.

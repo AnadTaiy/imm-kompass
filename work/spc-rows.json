@@ -1071,6 +1071,63 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/13-9927.pdf": "2026-12-18"
   }
  },
+ "03a456a2d3a1357bd83e3c25095e4a346f64f796527a9ba5cceb89ababafb638": {
+  "lookupOnly": true,
+  "note": "Rivaxa 10 mg filmdrasjerte tabletter. Tabell 3 samler fase III-studier og bruk etter markedsføring hos voksne samt to fase II- og to fase III-studier hos barn. Utvalgte fase III-studier hadde forhåndsbestemt selektiv registrering. Analysen viste ingen økning i forekomst eller nye bivirkninger.",
+  "rows": [
+   [
+    "hypotensjon",
+    11,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "hematom",
+    11,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "hemoptyse",
+    11,
+    "Vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "takykardi",
+    11,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "munntørrhet",
+    11,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "urtikaria",
+    11,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "hemartrose",
+    11,
+    "Mindre vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "muskelblødning",
+    11,
+    "Sjeldne",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/23-15649.pdf": "2026-12-13"
+  }
+ },
  "03abb432c725e98e351097662c583813ea71607a1bb50bffae0b21108320b686": {
   "lookupOnly": true,
   "note": "Tabell 1 gjelder Pulmicort Turbuhaler. Kilden omtaler barn og unge særskilt.",
@@ -2301,6 +2358,21 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/13-9652.pdf": "2026-12-13"
+  }
+ },
+ "07e3e3d2319b3f11c1bc3d81830cd51e79c9a8989bda3bd4ba9c35465e401fb8": {
+  "lookupOnly": true,
+  "note": "Tadalafil Teva 2,5 mg filmdrasjerte tabletter. Tabellen samler spontanrapporter og placebokontrollerte studier med 8 022 på tadalafil og 4 422 på placebo. Grunnlaget omfatter behandling ved behov og daglig behandling ved erektil dysfunksjon og daglig behandling ved benign prostatahyperplasi.",
+  "rows": [
+   [
+    "tinnitus",
+    7,
+    "Mindre vanlige",
+    "Sykdommer i øre og labyrint"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/13-9905.pdf": "2026-12-19"
   }
  },
  "080c64fc9f94b85065419d0a835382273012831cbebc74c1432721d003b3c789": {
@@ -4673,6 +4745,21 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/14-9969.pdf": "2026-12-13"
   }
  },
+ "0fa54fa53f35f7f9ced0198bc07a3796419f0a98257b58a329ff3c45ef1a2f8e": {
+  "lookupOnly": true,
+  "note": "Tadalafil Teva 10 mg filmdrasjerte tabletter. Tabellen samler spontanrapporter og placebokontrollerte studier med 8 022 på tadalafil og 4 422 på placebo. Grunnlaget omfatter behandling ved behov og daglig behandling ved erektil dysfunksjon og daglig behandling ved benign prostatahyperplasi.",
+  "rows": [
+   [
+    "tinnitus",
+    7,
+    "Mindre vanlige",
+    "Sykdommer i øre og labyrint"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/13-9907.pdf": "2026-12-25"
+  }
+ },
  "0fa62af41dc72b61678ad22ae127dd787bd249153b40ad5d9d3443a2e88cb30d": {
   "lines": [
    "anoreksi",
@@ -6211,6 +6298,87 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/17-12032.pdf": "2026-12-13"
+  }
+ },
+ "149854d34a8f93e76deaf9b83e7e3f373c8be7c3c20cce515a021c911bd2f6fc": {
+  "lookupOnly": true,
+  "note": "Tamsulosin Actavis 0,4 mg harde kapsler med modifisert frisetting. Frekvensen gjelder uttrykket i tabellen i punkt 4.8.",
+  "rows": [
+   [
+    "hodepine",
+    3,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hjertebank",
+    3,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "rhinitt",
+    3,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "obstipasjon",
+    3,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "diaré",
+    3,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "kvalme",
+    3,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "oppkast",
+    3,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "utslett",
+    3,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "pruritus",
+    3,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "urticaria",
+    3,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "synkope",
+    3,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "angioødem",
+    3,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/05-3484.pdf": "2026-12-13"
   }
  },
  "14fc9f179ca831d184f0cb012cce00a4bb76f97f26d80c208bbc9c1148250a4e": {
@@ -15944,6 +16112,24 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/19-13123.pdf": "2026-12-13"
   }
  },
+ "2d32398add98ff63d511c47cb1d9bc3b97a72020cb4df50b2cccbf7e59192bfc": {
+  "lookupOnly": true,
+  "note": "Tadalafil Accord 20 mg filmdrasjerte tabletter. Tabellen samler spontanrapporter og placebokontrollerte studier med 8 022 på tadalafil og 4 422 på placebo. Grunnlaget omfatter behandling ved behov og daglig behandling ved erektil dysfunksjon og daglig behandling ved benign prostatahyperplasi.",
+  "phrases": [
+   "plutselig hørselstap"
+  ],
+  "rows": [
+   [
+    "plutselig hørselstap",
+    9,
+    "Sjeldne",
+    "Sykdommer i øre og labyrint"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/15-10612.pdf": "2026-12-26"
+  }
+ },
  "2d5c3a54128662eef8381b4e79fee308a48097a11c5e25883d16bb46170d06f2": {
   "note": "Tabell 1 gjelder tikagrelor. Rapportert i studier eller etter markedsføring.",
   "rows": [
@@ -17774,6 +17960,21 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/13-9873.pdf": "2026-12-13"
+  }
+ },
+ "316f16fed7dfb1a26b9c608de0e6612b560a4a61866c2469106b5811cce3fdb2": {
+  "lookupOnly": true,
+  "note": "Cialis reseptfri 10 mg filmdrasjerte tabletter. Tabellen samler spontanrapporter og placebokontrollerte studier med 8 022 på tadalafil og 4 422 på placebo. Grunnlaget omfatter behandling ved behov og daglig behandling ved erektil dysfunksjon og daglig behandling ved benign prostatahyperplasi.",
+  "rows": [
+   [
+    "overfølsomhetsreaksjoner",
+    7,
+    "Mindre vanlige",
+    "Forstyrrelser i immunsystemet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-14382.pdf": "2026-12-21"
   }
  },
  "31a28e8e1ecabe1e935479772d99231e1ba462e20ca3de43ff0fe4f8dfea3f68": {
@@ -24148,6 +24349,39 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-14536.pdf": "2026-12-29"
   }
  },
+ "3e0e308b73c7cea5f0be7b687ee2834ae628277e7185dff75e610744027e68c0": {
+  "lookupOnly": true,
+  "note": "Rivaroxaban Sandoz 15 mg tabletter, filmdrasjerte. Tabell 3 samler fase III-studier og bruk etter markedsføring hos voksne samt to fase II- og to fase III-studier hos barn. Utvalgte fase III-studier hadde forhåndsbestemt selektiv registrering. Analysen viste ingen økning i forekomst eller nye bivirkninger.",
+  "rows": [
+   [
+    "hypotensjon",
+    14,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "hematom",
+    14,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "hemoptyse",
+    14,
+    "Vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "munntørrhet",
+    14,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/16-11360.pdf": "2026-12-22"
+  }
+ },
  "3e50c8de76b71d778d062591eed7fbb43cb4dcdc3a8084b69087425229286112": {
   "lines": [
    "rhinitt",
@@ -27577,6 +27811,111 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/09-7231.pdf": "2026-12-20"
   }
  },
+ "458b2149eb7a247d322acc424dcd4fd92a7d2aa0d98d92fbb591e4c6cbd348b7": {
+  "lookupOnly": true,
+  "note": "Betaferon 250 mikrogram/ml pulver og væske til injeksjonsvæske, oppløsning. Tabell 1 omfatter kliniske studier og overvåking etter markedsføring. Kjente frekvenser er beregnet fra samlede kliniske studiedata.",
+  "rows": [
+   [
+    "søvnløshet",
+    9,
+    "Svært vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "buksmerter",
+    9,
+    "Svært vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "lymfadenopati",
+    9,
+    "Vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "vektøkning",
+    9,
+    "Vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "vekttap",
+    9,
+    "Vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "forvirring",
+    9,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "takykardi",
+    9,
+    "Vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "dyspné",
+    9,
+    "Vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "trombocytopeni",
+    9,
+    "Mindre vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "kramper",
+    9,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "pankreatitt",
+    9,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "hypertoni",
+    10,
+    "Svært vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "artralgi",
+    10,
+    "Svært vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "menoragi",
+    10,
+    "Vanlige",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ],
+   [
+    "impotens",
+    10,
+    "Vanlige",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ],
+   [
+    "metroragi",
+    10,
+    "Vanlige",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/betaferon-epar-product-information_no.pdf": "2026-12-24"
+  }
+ },
  "459c3c097cd14224c0e4a03bcb032dba45a7efd161377ce43eaa90149d3f4411": {
   "lines": [
    "hodepine"
@@ -28632,6 +28971,40 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07699.pdf": "2026-12-13"
   }
  },
+ "494ae9c82a098abd74f3517e5600ffbd0469372d193a0362567316c65c5420b1": {
+  "lookupOnly": true,
+  "note": "Imdur 30 og 60 mg depottabletter. Tabellen gjelder bivirkninger ved bruk av Imdur. Punkt 4.8 omtaler også hypotensjon med symptomer som vanligvis forsvinner ved fortsatt behandling.",
+  "rows": [
+   [
+    "diaré",
+    3,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "besvimelse",
+    3,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "utslett",
+    3,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "pruritus",
+    3,
+    "Sjeldne",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07933.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07934.pdf": "2026-12-13"
+  }
+ },
  "497e406be22a2461a6b0ca67e41d424d8f580d53009c3e49bc8aaccb46d879cc": {
   "lookup": {
    "lookupOnly": true,
@@ -28830,6 +29203,36 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/26-17689.pdf": "2026-12-13"
+  }
+ },
+ "4a8a21ef0dc339d5a36578103f6acff57809e54eba97b1fd0404f59d3a70cfd2": {
+  "lookupOnly": true,
+  "note": "Tadalafil Accord 2,5 mg filmdrasjerte tabletter. Tabellen samler spontanrapporter og placebokontrollerte studier med 8 022 på tadalafil og 4 422 på placebo. Grunnlaget omfatter behandling ved behov og daglig behandling ved erektil dysfunksjon og daglig behandling ved benign prostatahyperplasi.",
+  "phrases": [
+   "plutselig hørselstap"
+  ],
+  "rows": [
+   [
+    "tåkesyn",
+    8,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "tinnitus",
+    8,
+    "Mindre vanlige",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "plutselig hørselstap",
+    8,
+    "Sjeldne",
+    "Sykdommer i øre og labyrint"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/15-10609.pdf": "2026-12-21"
   }
  },
  "4aa06e65fd10b9904886ae646589c4db499c51b2db73efe450e77f3cce481e78": {
@@ -32806,6 +33209,30 @@
    "https://www.ema.europa.eu/no/documents/product-information/anagrelide-viatris-epar-product-information_no.pdf": "2026-12-24"
   }
  },
+ "53e5219f78a5dc6721f94680bf1737183cc045261f22684669acac0b946d07fb": {
+  "lookupOnly": true,
+  "note": "Daktacort 20 mg/g + 10 mg/g, krem. Tabell 1 gjelder voksne og barn. Sikkerhetsomtalen beskriver 13 kliniske studier med 480 pasienter og en egen vurdering av barn. Tabellen oppgir «Ikke kjent» for dette uttrykket.",
+  "phrases": [
+   "anafylaktisk reaksjon"
+  ],
+  "rows": [
+   [
+    "anafylaktisk reaksjon",
+    4,
+    "Ikke kjent",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "overfølsomhet",
+    4,
+    "Ikke kjent",
+    "Forstyrrelser i immunsystemet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06945.pdf": "2026-12-13"
+  }
+ },
  "53f39d62df1e70736ef0e29c40755684ea6c077470f09235261bceb2c69eea09": {
   "lookupOnly": true,
   "note": "Tabell 1 gjelder reaksjoner rapportert i mer enn ett isolert tilfelle. Kilden omtaler forskjeller mellom sykdomsgrupper.",
@@ -33205,6 +33632,24 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/07-4837.pdf": "2026-12-13"
+  }
+ },
+ "558c8fcb7917f14bf4f00eb3709dc7e1c5210e78508903a8a62c2da737e53e0a": {
+  "lookupOnly": true,
+  "note": "Rosuvastatin Sandoz 5, 10, 20 og 40 mg filmdrasjerte tabletter. Tabellen gjelder rosuvastatin og bygger på kliniske studier og erfaring etter markedsføring.",
+  "rows": [
+   [
+    "trombocytopeni",
+    10,
+    "Sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/14-10077.pdf": "2026-12-24",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/14-10078.pdf": "2026-12-22",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/14-10079.pdf": "2026-12-20",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/14-10080.pdf": "2026-12-13"
   }
  },
  "55a128e53feacc58118dc2bfa648fc0e3e05cce62b242704a52d1653ca0e5186": {
@@ -40295,6 +40740,88 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13278.pdf": "2026-12-29"
   }
  },
+ "671b41fa72c7d8cbd9c78fe35dc799a1e02a43c008d18be6a41865a15cd55f15": {
+  "lookupOnly": true,
+  "note": "Duloxetin Pensa 30 mg harde enterokapsler. Tabell 1 gir frekvensestimater fra spontanrapporter og placebokontrollerte kliniske studier. Barn og ungdom har egen omtale i punkt 4.8.",
+  "phrases": [
+   "nedsatt matlyst",
+   "uklart syn",
+   "redusert vekt",
+   "uvanlig urinlukt",
+   "kutan vaskulitt"
+  ],
+  "rows": [
+   [
+    "nedsatt matlyst",
+    8,
+    "Vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "laryngitt",
+    8,
+    "Mindre vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "hypotyreose",
+    8,
+    "Sjeldne",
+    "Endokrine sykdommer"
+   ],
+   [
+    "uklart syn",
+    9,
+    "Vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "palpitasjoner",
+    9,
+    "Vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "gjesping",
+    9,
+    "Vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "glaukom",
+    9,
+    "Sjeldne",
+    "Øyesykdommer"
+   ],
+   [
+    "redusert vekt",
+    10,
+    "Vanlige",
+    "Undersøkelser"
+   ],
+   [
+    "kjevesperre",
+    10,
+    "Sjeldne",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "uvanlig urinlukt",
+    10,
+    "Sjeldne",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "kutan vaskulitt",
+    10,
+    "Svært sjeldne",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/14-10274.pdf": "2026-12-18"
+  }
+ },
  "673c452d6f980e97cafa7a11d07da63627be1adb7d4757f96fcec650e0ea66b8": {
   "lookupOnly": true,
   "note": {
@@ -41617,6 +42144,27 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/15-10955.pdf": "2026-12-13"
+  }
+ },
+ "6a664dcb1ec6761a9a5b948719222b5361bdf3b300aa1828fef6f63bbdf5a192": {
+  "lookupOnly": true,
+  "note": "Gelisse 50 mikrogram/g vaginalgel. Frekvensen gjelder bivirkninger registrert i kliniske studier med Gelisse 50 mikrogram/g vaginalgel.",
+  "rows": [
+   [
+    "candidiasis",
+    5,
+    "Mindre vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "hodepine",
+    5,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/16-11124.pdf": "2026-12-13"
   }
  },
  "6a6fd3e3cf91321ec0b918c1b737b44376414cf6c2e86f6c745dd901c0c9526c": {
@@ -44248,6 +44796,21 @@
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/07-5504.pdf": "2026-12-13",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/2002-00216.pdf": "2026-12-13"
+  }
+ },
+ "71e6d5ca83103ce25882351890cca34a8ec4ec07a2b2b9f13a78f86842f5fde2": {
+  "lookupOnly": true,
+  "note": "Adrenalin 1 mg/ml injeksjonsvæske, oppløsning. Punkt 4.8 omtaler doseavhengige effekter av adrenalin. Følsomme pasienter kan få kraftige reaksjoner.",
+  "rows": [
+   [
+    "laktatacidose",
+    3,
+    "Ikke kjent",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06614.pdf": "2026-12-13"
   }
  },
  "71f1c0daea46be2559b53f8372f89c99249cb19e705e43b58676bdf57ab8c388": {
@@ -51112,6 +51675,34 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/07-4965.pdf": "2026-12-13"
   }
  },
+ "80c54a6ed987928e010a9d655bac2248118df17295f733b99686bc553dac0733": {
+  "lookupOnly": true,
+  "note": "Reltebon Depot 5, 10, 15, 20, 30, 40, 60 og 80 mg depottabletter. Frekvensen gjelder tabellen over bivirkninger. Punkt 4.8 omtaler også risiko ved overdosering separat.",
+  "rows": [
+   [
+    "aggresjon",
+    9,
+    "Ikke kjent",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "hyperalgesi",
+    9,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/12-9282.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/12-9283.pdf": "2026-12-27",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/12-9284.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/12-9285.pdf": "2026-12-26",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/12-9286.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/12-9287.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/12-9288.pdf": "2026-12-28",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/12-9289.pdf": "2026-12-13"
+  }
+ },
  "80d6d55deafe6b65912ebb4a334221eaf588f6f5efd98b1ceae5a706d2f92ba2": {
   "lookupOnly": true,
   "note": "Mesalazin Orion 1 g stikkpiller. Preparatomtalen bruker MedDRA for frekvensinndelingen.",
@@ -53763,6 +54354,33 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/14-10100.pdf": "2026-12-13"
   }
  },
+ "88246d1b79c91db47c321b1c7f5ad4291428aada97d9f734a5d00d769b52e261": {
+  "lookupOnly": true,
+  "note": "Prolutex 25 mg injeksjonsvæske, oppløsning. Tabellen viser de viktigste bivirkningene hos kvinner i den sentrale kliniske studien med Prolutex.",
+  "rows": [
+   [
+    "hodepine",
+    4,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "svimmelhet",
+    4,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "søvnighet",
+    4,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13556.pdf": "2026-12-19"
+  }
+ },
  "88387b834891ee04de86874e90dd48ea08b64246fc347c96fe3cf6868642eb0e": {
   "lookupOnly": true,
   "note": {
@@ -55361,6 +55979,48 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/09-7172.pdf": "2026-12-18"
+  }
+ },
+ "8cbc15a3bd9d1816cc8b018219d3ddea99b6286df99e06bebe3951aa11753293": {
+  "lookupOnly": true,
+  "note": "Metycor 250 mg myke kapsler. Tabell 1 bygger på spontanrapporter, publisert litteratur og den prospektive, åpne PROMPT-studien med én behandlingsgruppe og 50 pasienter i sikkerhetsanalysen.",
+  "phrases": [
+   "økte leverenzymer"
+  ],
+  "rows": [
+   [
+    "leukopeni",
+    7,
+    "Ikke kjent",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "anemi",
+    7,
+    "Ikke kjent",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "trombocytopeni",
+    7,
+    "Ikke kjent",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "økte leverenzymer",
+    7,
+    "Ikke kjent",
+    "Sykdommer i lever og galleveier"
+   ],
+   [
+    "alopesi",
+    7,
+    "Ikke kjent",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/13-9504.pdf": "2026-12-24"
   }
  },
  "8cdc32851beab96c1032d10e444ab372186525790f32dd284dec5ec7a78e68ee": {
@@ -57355,6 +58015,24 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/2001-09312.pdf": "2026-12-20"
   }
  },
+ "93781c4311290e28acba3ff4ff343338364e071199766aaf0842cce296e5ab83": {
+  "lookupOnly": true,
+  "note": "Tadalafil Teva 5 mg filmdrasjerte tabletter. Tabellen samler spontanrapporter og placebokontrollerte studier med 8 022 på tadalafil og 4 422 på placebo. Grunnlaget omfatter behandling ved behov og daglig behandling ved erektil dysfunksjon og daglig behandling ved benign prostatahyperplasi.",
+  "phrases": [
+   "uklart syn"
+  ],
+  "rows": [
+   [
+    "uklart syn",
+    7,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/13-9906.pdf": "2026-12-28"
+  }
+ },
  "9388d8b4866e157183d6d12ec57992d653765534163e6da7f372ea87042a67a2": {
   "lines": [
    "hyperhidrose",
@@ -58175,6 +58853,37 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/16-11255.pdf": "2026-12-13"
   }
  },
+ "960f97b79d813cf43aec185d998d8d5a31c53ca2f3f5186676729318691e49ed": {
+  "lookupOnly": true,
+  "note": "Tadalafil Sandoz 5, 10 og 20 mg filmdrasjerte tabletter. Tabellen samler spontanrapporter og placebokontrollerte studier med 8 022 på tadalafil og 4 422 på placebo. Grunnlaget omfatter behandling ved behov og daglig behandling ved erektil dysfunksjon og daglig behandling ved benign prostatahyperplasi.",
+  "phrases": [
+   "uklart syn",
+   "plutselig hørselstap"
+  ],
+  "rows": [
+   [
+    "uklart syn",
+    12,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "plutselig hørselstap",
+    12,
+    "Sjeldne",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "priapisme",
+    13,
+    "Sjeldne",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/15-10909.pdf": "2026-12-29"
+  }
+ },
  "9621b56dac7bbec447b111bed09a8b89713fb23e9faa8f2a6d388bb0a05a8a2b": {
   "lookupOnly": true,
   "note": "Tabell 1 samler funn med minst 2 % forekomst hos 623 pasienter på 2 403 mg pirfenidon daglig i tre fase 3-studier, samt funn etter markedsføring.",
@@ -58383,6 +59092,63 @@
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-13945.pdf": "2026-12-13",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-13946.pdf": "2026-12-23"
+  }
+ },
+ "96705123efcac1891f4152be49a8e326d7e3e2cec4c6fe7a9dfe6cbd6c6e6671": {
+  "lookupOnly": true,
+  "note": "Rivaroxaban Medical Valley 2,5 mg filmdrasjerte tabletter. Tabell 3 samler fase III-studier og bruk etter markedsføring hos voksne samt to fase II- og to fase III-studier hos barn. Utvalgte fase III-studier hadde forhåndsbestemt selektiv registrering. Analysen viste ingen økning i forekomst eller nye bivirkninger.",
+  "rows": [
+   [
+    "hypotensjon",
+    11,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "hematom",
+    11,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "hemoptyse",
+    11,
+    "Vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "takykardi",
+    11,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "munntørrhet",
+    12,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "urtikaria",
+    12,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "hemartrose",
+    12,
+    "Mindre vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "muskelblødning",
+    12,
+    "Sjeldne",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-15065.pdf": "2026-12-13"
   }
  },
  "968eec8d914a7a1c17144c5c7250e5543108682bf42a0564dd631d1cd004a86e": {
@@ -62324,6 +63090,228 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/08-5682.pdf": "2026-12-13"
   }
  },
+ "a004c2ba19328d04960890d0cace6ba98cc07154e882b1d55d6d18de8a20fc05": {
+  "lookupOnly": true,
+  "note": "Ketorolac trometamol S.A.L.F. 30 mg/ml injeksjonsvæske, oppløsning. Frekvensen gjelder tabellen for Ketorolac trometamol S.A.L.F. Se også den separate omtalen av parenteral administrasjon i punkt 4.8.",
+  "phrases": [
+   "gastrisk sår",
+   "rektal blødning",
+   "ulcerøs stomatitt",
+   "økt vannlatingsfrekvens",
+   "nedsatt hørsel",
+   "stor tørst",
+   "unormale tanker"
+  ],
+  "rows": [
+   [
+    "svetting",
+    8,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "parestesi",
+    8,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "smaksforstyrrelser",
+    8,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "synsforstyrrelser",
+    8,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "astma",
+    8,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "dyspné",
+    8,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "epistakse",
+    8,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "melena",
+    8,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "gastrisk sår",
+    8,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "obstipasjon",
+    8,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "flatulens",
+    8,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "rektal blødning",
+    8,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "ulcerøs stomatitt",
+    8,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "munntørrhet",
+    8,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "økt vannlatingsfrekvens",
+    8,
+    "Mindre vanlige",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "oliguri",
+    8,
+    "Mindre vanlige",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "urinretensjon",
+    8,
+    "Mindre vanlige",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "kløe",
+    8,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "elveblest",
+    8,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "purpura",
+    8,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "hjertesvikt",
+    8,
+    "Sjeldne",
+    "Hjertesykdommer"
+   ],
+   [
+    "konvulsjoner",
+    8,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hyperkinesi",
+    8,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "nedsatt hørsel",
+    8,
+    "Sjeldne",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "lungeødem",
+    8,
+    "Sjeldne",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "ødem",
+    9,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "myalgi",
+    9,
+    "Mindre vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "asteni",
+    9,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "stor tørst",
+    9,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "unormale tanker",
+    9,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "eufori",
+    9,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "konsentrasjonsforstyrrelser",
+    9,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "insomni",
+    9,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "nervøsitet",
+    9,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/18-12264.pdf": "2026-12-13"
+  }
+ },
  "a0205dcc54b53266091384f043a1844b2bba5d17f133c6ff24947a4326acb29c": {
   "lines": [
    "døsighet",
@@ -62603,6 +63591,90 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1995-02033.pdf": "2026-12-13"
   }
  },
+ "a05d310077c15e0f666b4a15465178430087134c619bb4e677455fc66fe06ea7": {
+  "lookupOnly": true,
+  "note": "Elaprase 2 mg/ml konsentrat til infusjonsvæske, oppløsning. Tabell 1 omfatter kliniske studier og rapporter etter markedsføring. På grunn av pasientantallet regner kilden forekomst hos én pasient som vanlig. Se egen omtale av antall infusjoner og reaksjoner i punkt 4.8.",
+  "phrases": [
+   "hoven tunge"
+  ],
+  "rows": [
+   [
+    "trangpustethet",
+    5,
+    "Svært vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "diaré",
+    5,
+    "Svært vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "svimmelhet",
+    5,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "tremor",
+    5,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "takykardi",
+    5,
+    "Vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "hypertensjon",
+    5,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "hypotensjon",
+    5,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "bronkospasme",
+    5,
+    "Vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "hoste",
+    5,
+    "Vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "hoven tunge",
+    5,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "dyspepsi",
+    5,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "takypné",
+    5,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/elaprase-epar-product-information_no.pdf": "2026-12-26"
+  }
+ },
  "a0b1aef869f3507408c3da0b351e4702b638e44ab538b034cbdedec319b69490": {
   "lookupOnly": true,
   "note": "Studier av 5 369 doser Varilrix gitt alene til friske spedbarn, barn, ungdom og voksne. Felles tall for aldersgruppene.",
@@ -62793,6 +63865,41 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13462.pdf": "2026-12-23"
   }
  },
+ "a19a6cece7d7b5bf7924511c4d81d30fd8a92a45347a0986344af9bd213629e1": {
+  "lookupOnly": true,
+  "note": "Dexatin 5, 10 og 20 mg tabletter. Punkt 4.8 viser til publiserte kliniske studier og metaanalyser av bivirkninger ved behandling med deksamfetamin.",
+  "rows": [
+   [
+    "arytmi",
+    11,
+    "Vanlige",
+    "Hjerte"
+   ],
+   [
+    "hjertestans",
+    11,
+    "Svært sjeldne",
+    "Hjerte"
+   ],
+   [
+    "kardiomyopati",
+    11,
+    "Ikke kjent",
+    "Hjerte"
+   ],
+   [
+    "myokardinfarkt",
+    11,
+    "Ikke kjent",
+    "Hjerte"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/23-15743.pdf": "2026-12-24",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/23-15744.pdf": "2026-12-24",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/23-15745.pdf": "2026-12-13"
+  }
+ },
  "a1a53bfd21b78c3387872cd541edb564c98362846a324b269864d6988365748e": {
   "lines": [
    "døsighet",
@@ -62881,6 +63988,51 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/10-8023.pdf": "2026-12-26"
+  }
+ },
+ "a2279349a467e67357823c18c418f685da03df3ecf0ccc815123bb6bf1ad0002": {
+  "lookupOnly": true,
+  "note": "Rivaroxaban Sandoz 10 mg tabletter, filmdrasjerte. Tabell 3 samler fase III-studier og bruk etter markedsføring hos voksne samt to fase II- og to fase III-studier hos barn. Utvalgte fase III-studier hadde forhåndsbestemt selektiv registrering. Analysen viste ingen økning i forekomst eller nye bivirkninger.",
+  "rows": [
+   [
+    "hypotensjon",
+    12,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "hematom",
+    12,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "hemoptyse",
+    12,
+    "Vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "takykardi",
+    12,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "munntørrhet",
+    12,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "muskelblødning",
+    13,
+    "Sjeldne",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/16-11359.pdf": "2026-12-20"
   }
  },
  "a2401b65c434d34a0010665da001b3ec2b4bd5440644d9637e44964a0e678888": {
@@ -64144,6 +65296,48 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13674.pdf": "2026-12-13"
+  }
+ },
+ "a556ea07e7c22858b0ec14ba203de3522be2380557ac097d32c7566e2226c02b": {
+  "lookupOnly": true,
+  "note": "Rivaroxaban Sandoz 20 mg tabletter, filmdrasjerte. Tabell 3 samler fase III-studier og bruk etter markedsføring hos voksne samt to fase II- og to fase III-studier hos barn. Utvalgte fase III-studier hadde forhåndsbestemt selektiv registrering. Analysen viste ingen økning i forekomst eller nye bivirkninger.",
+  "phrases": [
+   "eosinofil pneumoni"
+  ],
+  "rows": [
+   [
+    "hypotensjon",
+    14,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "hematom",
+    14,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "hemoptyse",
+    14,
+    "Vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "munntørrhet",
+    14,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "eosinofil pneumoni",
+    14,
+    "Svært sjeldne",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/16-11361.pdf": "2026-12-26"
   }
  },
  "a55ba607f3205f8bb62625be88c6ef3e986e29e64c7244742f6e2be6c65b307a": {
@@ -66069,6 +67263,55 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/24-16437.pdf": "2026-12-13"
   }
  },
+ "a9a52658530ecc8bcbf2d0714e8346e06205a8d9ac8f942da87234acca5465f1": {
+  "lookupOnly": true,
+  "note": "Alitretinoin Orifarm 10 og 30 mg myke kapsler. Punkt 4.8 omtaler to randomiserte, dobbeltblinde, placebokontrollerte studier ved alvorlig kronisk håndeksem uten respons på potente topikale kortikosteroider. Tabellen er adskilt fra omtalen av andre retinoider.",
+  "phrases": [
+   "uklart syn"
+  ],
+  "rows": [
+   [
+    "svimmelhet",
+    8,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "tinnitus",
+    8,
+    "Vanlige",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "uklart syn",
+    8,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "katarakt",
+    8,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "dyspepsi",
+    9,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "vaskulitt",
+    9,
+    "Sjeldne",
+    "Karsykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/19-12741.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/19-12742.pdf": "2026-12-24"
+  }
+ },
  "aa661b4382016f981a459abf6d62c49bae28a104d4882abb2aa3baf277759b00": {
   "lines": [
    "depresjon",
@@ -66500,6 +67743,51 @@
    "https://www.ema.europa.eu/no/documents/product-information/ontozry-epar-product-information_no.pdf": "2026-12-13"
   }
  },
+ "acd4d6df8e2c683bc5fb525c8ad6eff76eaa61fccb44bbb0b83910b0a5e42485": {
+  "lookupOnly": true,
+  "note": "Rivaroxaban Sandoz 2,5 mg tabletter, filmdrasjerte. Tabell 3 samler fase III-studier og bruk etter markedsføring hos voksne samt to fase II- og to fase III-studier hos barn. Utvalgte fase III-studier hadde forhåndsbestemt selektiv registrering. Analysen viste ingen økning i forekomst eller nye bivirkninger.",
+  "rows": [
+   [
+    "hypotensjon",
+    12,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "hematom",
+    12,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "hemoptyse",
+    12,
+    "Vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "takykardi",
+    12,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "munntørrhet",
+    12,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "muskelblødning",
+    12,
+    "Sjeldne",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/19-13093.pdf": "2026-12-13"
+  }
+ },
  "acd5f92cbaa3cd277aa8be9783772fe258ee52474d06fc4ddca3d7237037f5f5": {
   "note": "Tabell 2 gjelder CADENZA og CARDINAL. Sikkerhetsprofilen bygger hovedsakelig på 66 pasienter med CAD.",
   "rows": [
@@ -66557,6 +67845,28 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-08141.pdf": "2026-12-25"
+  }
+ },
+ "ad5647c6a0d01c9aa5963a4d9a27e4a1eb0a44866d80bf0f98c2d28e3d092356": {
+  "lookupOnly": true,
+  "note": "Duloxetine Medical Valley 30 og 60 mg enterokapsel, hard. Tabell 1 omfatter spontanrapporter og placebokontrollerte studier. Barn og ungdom har egen omtale i punkt 4.8.",
+  "rows": [
+   [
+    "laryngitt",
+    8,
+    "Mindre vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "hypotyreose",
+    8,
+    "Sjeldne",
+    "Endokrine sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/17-11636.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/17-11637.pdf": "2026-12-28"
   }
  },
  "ad6d0db176fb61a96232b99e9737ed7482e24de3c6c2cb05ae8ccab14576f6ca": {
@@ -70682,6 +71992,21 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-02961.pdf": "2026-12-22"
+  }
+ },
+ "b84413d40ea5ce704bcf68d51e3ad81c3e7946cd53e70bde237f18c652602447": {
+  "lookupOnly": true,
+  "note": "Fungoral 20 mg/g krem. Tabellen omfatter bruk av kremen i kliniske studier og etter markedsføring. Sikkerhetsgrunnlaget omfatter 1 079 deltakere i 30 studier.",
+  "rows": [
+   [
+    "urtikaria",
+    2,
+    "Ikke kjent",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07252.pdf": "2026-12-13"
   }
  },
  "b850830dc9d48147abef6aaff0d6545c6aa104dcc5682bb172614d24fe30abc7": {
@@ -75031,6 +76356,27 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/14-10060.pdf": "2026-12-13"
   }
  },
+ "c517f2a63bdf5ff2858f8f22ffe03e6b6f20cee8348f3464c6f20bf2553f640d": {
+  "lookupOnly": true,
+  "note": "Adrenalin 0,1 mg/ml injeksjonsvæske, oppløsning - Katastrofeadrenalin. Punkt 4.8 omtaler doseavhengige effekter av adrenalin. Følsomme pasienter kan få kraftige reaksjoner.",
+  "rows": [
+   [
+    "laktatacidose",
+    3,
+    "Ikke kjent",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "hudnekrose",
+    3,
+    "Ikke kjent",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06613.pdf": "2026-12-13"
+  }
+ },
  "c53d516da1acb5b07503c01bf2a746d76d5d1429b5d85d55d754a2d2efe8be87": {
   "lookupOnly": true,
   "note": "Tabell 4 viser frekvens per pasient ved von Willebrands sykdom i kliniske studier og ved oppfølging etter markedsføring.",
@@ -75488,6 +76834,57 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/16-11188.pdf": "2026-12-20"
+  }
+ },
+ "c748dbd422492d011174463462967ecc2449be5e266d515067222d7d8a3e4cf0": {
+  "lookupOnly": true,
+  "note": "Rivaxa 20 mg filmdrasjerte tabletter. Tabell 3 samler fase III-studier og bruk etter markedsføring hos voksne samt to fase II- og to fase III-studier hos barn. Utvalgte fase III-studier hadde forhåndsbestemt selektiv registrering. Analysen viste ingen økning i forekomst eller nye bivirkninger.",
+  "rows": [
+   [
+    "hypotensjon",
+    13,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "hematom",
+    13,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "hemoptyse",
+    13,
+    "Vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "munntørrhet",
+    13,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "urtikaria",
+    13,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "hemartrose",
+    13,
+    "Mindre vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "muskelblødning",
+    13,
+    "Sjeldne",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/23-15651.pdf": "2026-12-13"
   }
  },
  "c77f32558bb059a52b0a0ed5f8dc7fb3900ac5747ccd7c7b99c751af67094ee0": {
@@ -83146,6 +84543,36 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/09-7018.pdf": "2026-12-13"
   }
  },
+ "d97e06b323a173a757001cb24ccaf143f4e62c6a95caf76d1f842affaa4cdaac": {
+  "lookupOnly": true,
+  "note": "Tadalafil Accord 10 mg filmdrasjerte tabletter. Tabellen samler spontanrapporter og placebokontrollerte studier med 8 022 på tadalafil og 4 422 på placebo. Grunnlaget omfatter behandling ved behov og daglig behandling ved erektil dysfunksjon og daglig behandling ved benign prostatahyperplasi.",
+  "phrases": [
+   "plutselig hørselstap"
+  ],
+  "rows": [
+   [
+    "tåkesyn",
+    8,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "tinnitus",
+    8,
+    "Mindre vanlige",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "plutselig hørselstap",
+    8,
+    "Sjeldne",
+    "Sykdommer i øre og labyrint"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/15-10611.pdf": "2026-12-18"
+  }
+ },
  "d98c37e6e4aeba4f1bd6ae5e8fe265de829c75616eae4db3cde5f22d6896e781": {
   "lookupOnly": true,
   "note": "Levosert. Tabell 3 bygger på kliniske studier. Ingen individuell risikoberegning.",
@@ -89081,6 +90508,27 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06572.pdf": "2026-12-13"
   }
  },
+ "e5ec124ac316b247320b0eeea396828da62648cd700a1673b7f8de7c782acc30": {
+  "lookupOnly": true,
+  "note": "Ampres 10 mg/ml injeksjonsvæske, oppløsning. Tabell 1 gjelder spinalanestesi. Reaksjonene kan være vanskelige å skille fra virkningene av nerveblokaden eller injeksjonen.",
+  "rows": [
+   [
+    "angst",
+    4,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "rastløshet",
+    4,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/18-12412.pdf": "2026-12-13"
+  }
+ },
  "e607331746960f4e726dd85dd9d5486a4ae20347260d29ab307bea11dabd2f3e": {
   "lookupOnly": true,
   "note": {
@@ -89701,6 +91149,33 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/23-15500.pdf": "2026-12-13"
   }
  },
+ "e730bf91a878e9ed5b48760fb8c4972076de9df2dca260cbcc2b3f49e8f80a1d": {
+  "lookupOnly": true,
+  "note": "Tadalafil Cipla 2,5, 5, 10 og 20 mg tabletter, filmdrasjerte. Tabellen samler spontanrapporter og placebokontrollerte studier med 8 022 på tadalafil og 4 422 på placebo. Grunnlaget omfatter behandling ved behov og daglig behandling ved erektil dysfunksjon og daglig behandling ved benign prostatahyperplasi.",
+  "phrases": [
+   "plutselig hørselstap"
+  ],
+  "rows": [
+   [
+    "tinnitus",
+    10,
+    "Mindre vanlige",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "plutselig hørselstap",
+    10,
+    "Sjeldne",
+    "Sykdommer i øre og labyrint"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-14342.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-14343.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-14344.pdf": "2026-12-22",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-14345.pdf": "2026-12-26"
+  }
+ },
  "e74fd209067840128b9efb172f571285add4eb1b1648d1b28f2cb213efe95a37": {
   "lines": [
    "hypersensitivitet"
@@ -90211,6 +91686,33 @@
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07555.pdf": "2026-12-13",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07556.pdf": "2026-12-18"
+  }
+ },
+ "e91f64a18094d44439567ed04c87477ab74fb4984172b74f67adf46a59aa8fb8": {
+  "lookupOnly": true,
+  "note": "Testosteronundekanoat Medical Valley 1000 mg/4 ml injeksjonsvæske, oppløsning. Tabell 1 gjelder seks kliniske studier med 422 deltakere. For disse bivirkningene ble en årsakssammenheng med preparatet vurdert som i det minste mulig.",
+  "rows": [
+   [
+    "vektøkning",
+    6,
+    "Vanlige",
+    "Stoffskifte- og ernæringsbetingede sykdommer"
+   ],
+   [
+    "hetetokter",
+    6,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "hypersensitivitet",
+    6,
+    "Mindre vanlige",
+    "Forstyrrelser i immunsystemet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-14523.pdf": "2026-12-27"
   }
  },
  "e92247af4d6f4e531e62646e6a53c7297e837970c64236369129bb74ef59b795": {
@@ -94330,6 +95832,57 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/16-11252.pdf": "2026-12-22"
   }
  },
+ "f5f366da7a070cdcb04a401dba9626439c35c14d27c01a2f5420a091cb0b9e56": {
+  "lookupOnly": true,
+  "note": "Rivaxa 15 mg filmdrasjerte tabletter. Tabell 3 samler fase III-studier og bruk etter markedsføring hos voksne samt to fase II- og to fase III-studier hos barn. Utvalgte fase III-studier hadde forhåndsbestemt selektiv registrering. Analysen viste ingen økning i forekomst eller nye bivirkninger.",
+  "rows": [
+   [
+    "hypotensjon",
+    13,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "hematom",
+    13,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "hemoptyse",
+    13,
+    "Vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "munntørrhet",
+    13,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "urtikaria",
+    13,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "hemartrose",
+    13,
+    "Mindre vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "muskelblødning",
+    13,
+    "Sjeldne",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/23-15650.pdf": "2026-12-13"
+  }
+ },
  "f654ffecd48e4b23f1a0602227f6ad0f03c37fd9b8b80cf27b30968de46e8f0b": {
   "lines": [
    "cyanose",
@@ -94434,6 +95987,27 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/19-13140.pdf": "2026-12-23"
+  }
+ },
+ "f67801ddf1b5b51cb82ebc2fc5299589399b192d2e8a59d8e6f8574506501c09": {
+  "lookupOnly": true,
+  "note": "Slenyto 1 og 5 mg depottablett. Gjelder tabellen for Slenyto hos barn. Den etterfølgende omtalen av bruk utenfor godkjent indikasjon av en formulering for voksne er holdt separat.",
+  "rows": [
+   [
+    "somnolens",
+    6,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "sinusitt",
+    6,
+    "Vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/slenyto-epar-product-information_no.pdf": "2026-12-22"
   }
  },
  "f6b76f416bc32ef0aabd8fadf36d8eb31aeb939731b7fe96fd2e02bf25425d9b": {
@@ -96382,6 +97956,199 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/11-8690.pdf": "2026-12-13"
   }
  },
+ "fea006a4aa8bd46a93fcc00ef187e7aede11069fd2bfc9fe71cfe94da03d683b": {
+  "lookupOnly": true,
+  "note": "Venofer 20 mg jern per ml injeksjonsvæske, oppløsning eller konsentrat til infusjonsvæske. Tabellen gjelder 4 064 forsøkspersoner i kliniske studier og rapporter etter markedsføring. Overfølsomhetsreaksjoner omtales også separat med 0,25 hendelser per 100 forsøkspersoner i studiene.",
+  "phrases": [
+   "perifert ødem",
+   "økt serumferritin"
+  ],
+  "rows": [
+   [
+    "hypotensjon",
+    5,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "hypertensjon",
+    5,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "kvalme",
+    5,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "overfølsomhet",
+    5,
+    "Mindre vanlige",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "hodepine",
+    5,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "parestesi",
+    5,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hypestesi",
+    5,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "rødme",
+    5,
+    "Mindre vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "flebitt",
+    5,
+    "Mindre vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "dyspné",
+    5,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "oppkast",
+    5,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "magesmerter",
+    5,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "diaré",
+    5,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "forstoppelse",
+    5,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "utslett",
+    5,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "muskelspasmer",
+    5,
+    "Mindre vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "myalgi",
+    5,
+    "Mindre vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "artralgi",
+    5,
+    "Mindre vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "ryggsmerter",
+    5,
+    "Mindre vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "frysninger",
+    5,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "asteni",
+    5,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "trøtthet",
+    5,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "perifert ødem",
+    5,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "synkope",
+    5,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "søvnighet",
+    5,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "kromaturi",
+    5,
+    "Sjeldne",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "brystsmerter",
+    5,
+    "Sjeldne",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "feber",
+    5,
+    "Sjeldne",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "hyperhidrose",
+    5,
+    "Sjeldne",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "økt serumferritin",
+    6,
+    "Mindre vanlige",
+    "Undersøkelser"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1999-04553.pdf": "2026-12-22"
+  }
+ },
  "feff7cc66006b17b8e3677298fc27ee45888e5c95628eb61118f5d38c746a57b": {
   "lines": [
    "asteni",
@@ -96853,6 +98620,55 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06727.pdf": "2026-12-13"
+  }
+ },
+ "ffe554651b87d9e6b0125973355dd3305644ec545b6f7f2bcc22d0c937ee1331": {
+  "lookupOnly": true,
+  "note": "Avarante Reseptfri 10 mg filmdrasjerte tabletter. Tabellen samler spontanrapporter og placebokontrollerte studier med 8 022 på tadalafil og 4 422 på placebo. Grunnlaget omfatter behandling ved behov og daglig behandling ved erektil dysfunksjon og daglig behandling ved benign prostatahyperplasi.",
+  "phrases": [
+   "plutselig hørseltap",
+   "forlenget ereksjon"
+  ],
+  "rows": [
+   [
+    "tinnitus",
+    8,
+    "Mindre vanlige",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "plutselig hørseltap",
+    8,
+    "Sjeldne",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "forlenget ereksjon",
+    9,
+    "Mindre vanlige",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ],
+   [
+    "priapisme",
+    9,
+    "Sjeldne",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ],
+   [
+    "penisblødning",
+    9,
+    "Sjeldne",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ],
+   [
+    "hematospermi",
+    9,
+    "Sjeldne",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/24-16102.pdf": "2026-12-13"
   }
  }
 }
