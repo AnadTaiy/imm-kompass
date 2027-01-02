@@ -408,7 +408,8 @@ assert.equal(manual.size,40);
 for(const [id,expected] of rechecks) assert.equal(pageCounts.get(id),expected[3],id);
 assert.equal(reconciled.size,5);
 assert.equal(replaced.size,30);
-assert.equal(blocked.size,1);
+assert.equal(blocked.size,6);
+assert(blocked.has('https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-14684.pdf'));
 const priorLevopidon = '3994c8690c846636566e4f789a2e8fa2d3250a87be1a8119708e0b095f388eb9';
 const priorDolcontin = '3ba57fd1929bf10483373c4289698ff3eeb415bb73f190c94b6d247150b6e285';
 assert(!docs.some(d=>d.sha256===priorLevopidon || d.sha256===priorDolcontin));
@@ -442,6 +443,24 @@ for (const [number,dose] of checkedStrengths) {
     assert.deepEqual(pages(dolcontin ? 'synssvekkelse' : 'bradykardi'),[dolcontin ? 7 : 10]);
     assert.deepEqual(pages(dolcontin ? 'anafylaktoide' : 'xerostomi'),[dolcontin ? 6 : 11]);
     assert.deepEqual(pages('valme'),[]);
+  }
+}
+// A new remote hash never carries the old page range, even without the sync cache.
+for (const [path, previous] of Object.entries({
+  "0000-06987.pdf": "a5ca54fcf6fc4e9fd54059d9f715afa64215e7258d322049d211adaa8a7e4d43",
+  "0000-08029.pdf": "cab8f992c72d92e16b70bf0f86dee3c7d85c6b6c4b020fa7f52d14625344f261",
+  "12-8858.pdf": "e5e6267c189ef28ac9d2f319fb9e9d08c0ba56537ac364ddacff492eb528de50",
+  "14-10009.pdf": "c996847d2fdac89d63abc2d0fcb70d116e3f818484620578c16eb3efc57b6e89",
+  "23-15504.pdf": "d7c4bbe0010c16a4ea3c19a270d108661171a4138c73a00b17e8c3ef88fcf5b5"
+})) {
+  const url = 'https://produktinformasjon.legemiddelsok.no/preparatomtaler/' + path;
+  const entries = docs.filter(d => d.url === url && d.sha256 === previous);
+  assert.equal(entries.length, 1, path);
+  const [d] = entries;
+  assert.equal(conflicts[url], previous);
+  assert(d.changed && d.linkOnly && blocked.has(url));
+  for (const name of ['page','last','spans','bindings','table','lookup','ageTable','wording','summary','reported']) {
+    assert(!Object.hasOwn(d,name), path + ' ' + name);
   }
 }
 assert.deepEqual(new Set([...blocked,...replaced,...reconciled]), new Set(Object.keys(conflicts)), 'Stale or unaccounted conflict');

@@ -639,3 +639,9 @@ Tre nye koblinger i én utgave på én adresse. Ved treff på «palpitasjoner»,
 
 - På side 11 er «Uregelmessige hjerteslag» og «Flebitt» merket b. Side 13 utelukker disse som bivirkninger for Produodopa. Ingen kategori overføres fra Duodopa intestinalgel.
 - På side 12 står «Reaksjon på infusjonsstedet» i cellen over «Vanlige» med fotnote a. Det brede samleuttrykket og tallgrunnlaget på neste side brukes ikke til kategorisering.
+
+## Fem versjonsavvik ved årsskiftet · 02.01.2027
+
+Vedlikeholdsindeksen viser andre PDF-kontrollsummer for Transiderm-Nitro og Carblit 30.12.2026 samt Xanor 2 mg, Methotrexat Accord 25 mg/ml og Vitaros 02.01.2027. Kontrolldagen angir når avviket ble observert. Endringens innhold er uavklart.
+
+Gamle utgaver på disse fem adressene er utelatt fra sidetreff og frekvenser også ved bygg uten synk. 2 023 gamle henvisninger og ni koblinger mellom uttrykk og utgave faller bort. Vedlikeholdsindeksen gir ingen nye bivirkningsdata. Før gjenbruk må riktig norsk original, SHA-256, preparat, styrke, formulering og hele punkt 4.8 avstemmes på nytt.
