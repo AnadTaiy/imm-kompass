@@ -701,3 +701,9 @@ For sildenafil er preparatform, populasjon og studietall beholdt for den enkelte
 97 nye koblinger i 35 utgaver på 38 adresser er kontrollert for «Alle SPC-er». Ingen nye pasientkoblinger.
 
 Kontrollen gjelder hele uttrykk med eksplisitt frekvens på samme side og med tilhørende organklasse. Avgrensninger i kilden, blant annet alder, indikasjon, formulering og studiegrunnlag, følger treffene. Tall er ikke omregnet til kategorier. Andre felt beholder tidligere status.
+
+## Frekvenser i lister og tabeller · 02.01.2027
+
+126 nye koblinger i 31 utgaver på 37 adresser er kontrollert for «Alle SPC-er». Ingen nye pasientkoblinger.
+
+Oppslagene følger frekvensoverskriften, organklassen og det komplette reaksjonsfeltet på samme side. Ved linjeskift er den videre teksten kontrollert før enkeltord ble tatt med. Alle nye oppføringer er begrenset til «Alle SPC-er».

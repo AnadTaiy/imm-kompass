@@ -1432,6 +1432,59 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1996-03183.pdf": "2026-12-13"
   }
  },
+ "0458a57e9a8ba323d610997a06162acfbf22df605c2203638a4805a62b1412ca": {
+  "lines": [
+   "fotosensibilisering",
+   "overfølsomhetsreaksjoner",
+   "glossitt",
+   "stomatitt",
+   "proktitt",
+   "vaginitt"
+  ],
+  "lookupOnly": true,
+  "note": "Tetracyclin Actavis 250 mg tabletter. Kilden bruker 1/1000–1/100 for mindre vanlige og <1/1000 for sjeldne.",
+  "rows": [
+   [
+    "fotosensibilisering",
+    3,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "overfølsomhetsreaksjoner",
+    3,
+    "Sjeldne",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "glossitt",
+    3,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "stomatitt",
+    3,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "proktitt",
+    3,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "vaginitt",
+    3,
+    "Sjeldne",
+    "Lidelser i kjønnsorganer og brystsykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-04879.pdf": "2026-12-27"
+  }
+ },
  "04c6a297abbcb479acf91abbf9c984cebd59cecb8e4421a124e6e5f0b3bdf7aa": {
   "lookupOnly": true,
   "note": "Opzelura 15 mg/g krem. Tabell 1 har én samlet frekvens for dette uttrykket. Kilden skiller mellom vitiligo og atopisk dermatitt ved omtale av akne på påføringsstedet.",
@@ -4059,6 +4112,66 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07579.pdf": "2026-12-13"
   }
  },
+ "0b58ca61cff280af46f16b588c864a1814f1a0e5acce08a9543f937785615cd9": {
+  "lines": [
+   "urtikaria",
+   "kløe",
+   "angioødem",
+   "utslett",
+   "kontaktdermatitt",
+   "hypopigmentering",
+   "overfølsomhet"
+  ],
+  "lookupOnly": true,
+  "note": "Cortimyk 20 mg/g + 10 mg/g krem. Anslaget på ca. 1 % gjelder bivirkninger samlet. Kategoriene er hentet fra de enkelte radene.",
+  "rows": [
+   [
+    "urtikaria",
+    3,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "kløe",
+    3,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "angioødem",
+    3,
+    "Ikke kjent",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "utslett",
+    3,
+    "Ikke kjent",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "kontaktdermatitt",
+    3,
+    "Ikke kjent",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "hypopigmentering",
+    3,
+    "Ikke kjent",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "overfølsomhet",
+    3,
+    "Ikke kjent",
+    "Forstyrrelser i immunsystemet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/03-2378.pdf": "2026-12-21"
+  }
+ },
  "0ba7b57521fb9d2f9c9f509cc671a022ef0855d7b4a8117a16a786212c235c9c": {
   "lookupOnly": true,
   "note": "Metoprolol Medical Valley 25, 50, 100 og 200 mg depottabletter. Bivirkningene er vanligvis doserelaterte. Omtrent 10 % gjelder bivirkninger samlet.",
@@ -4248,6 +4361,45 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/19-13133.pdf": "2026-12-26"
+  }
+ },
+ "0be283590407a3916bf9787979a702d631f3b1851c973bdd4356b19c6d8723e0": {
+  "lines": [
+   "trombocytopeni",
+   "hodepine",
+   "skjelving",
+   "bronkospasme"
+  ],
+  "lookupOnly": true,
+  "note": "Milnocor 1 mg/ml injeksjons-/infusjonsvæske, oppløsning. Fra den generelle bivirkningslisten. Kilden beskriver hodepine som vanligvis mild til moderat. Barn er omtalt separat, og langsiktige sikkerhetsdata for barn mangler.",
+  "rows": [
+   [
+    "trombocytopeni",
+    6,
+    "Mindre vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "hodepine",
+    7,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "skjelving",
+    7,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "bronkospasme",
+    7,
+    "Svært sjeldne",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/17-11667.pdf": "2026-12-21"
   }
  },
  "0c1d619cf9c9fa0cf7d61f8363490039822ff0b45d0843f31e6fae60ee594b02": {
@@ -5906,6 +6058,25 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-08242.pdf": "2026-12-13"
+  }
+ },
+ "0fe4217e88df43ad6353a16a01973a38c69e932772d8d7e20e7bf6403b52a25b": {
+  "lines": [
+   "smaksforstyrrelser"
+  ],
+  "lookupOnly": true,
+  "note": "Metformin Sandoz filmdrasjerte tabletter. Fra den felles listen under nevrologiske sykdommer.",
+  "rows": [
+   [
+    "smaksforstyrrelser",
+    6,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/07-5207.pdf": "2026-12-27",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/07-5208.pdf": "2026-12-13"
   }
  },
  "0ff782d50c3e4d76f8a3fce05227bbad3382928a44ad84302cb7a2d8fcc39115": {
@@ -8176,6 +8347,24 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/23-15613.pdf": "2026-12-13"
   }
  },
+ "16c60601093356dd496d0d1135011ac0f0c73749e9eb9ba3573a973447f67ced": {
+  "lines": [
+   "palpitasjoner"
+  ],
+  "lookupOnly": true,
+  "note": "Felles oversikt for Ventoline inhalasjonsvæske til nebulisator. Gjelder oppføringen under hjertesykdommer.",
+  "rows": [
+   [
+    "palpitasjoner",
+    5,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06969.pdf": "2026-12-13"
+  }
+ },
  "16c7ec1bd982c0fd40acac6e225052a0eee997b9741cf157313ebc2318989582": {
   "note": "Bivirkningstabellen for Metformin Orifarm. Barn omtales også i eget avsnitt.",
   "rows": [
@@ -8615,6 +8804,66 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/10-7695.pdf": "2026-12-13",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/10-7696.pdf": "2026-12-27",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/10-7697.pdf": "2026-12-23"
+  }
+ },
+ "18b8dddc3d217c598d67d0b30eba143a793c50cf66d5c6f8115f6b3b29a25a06": {
+  "lines": [
+   "kvalme",
+   "svimmelhet",
+   "hodepine",
+   "søvnvansker",
+   "kløe",
+   "hevelse",
+   "palpitasjoner"
+  ],
+  "lookupOnly": true,
+  "note": "Felles oversikt for Nicotinell depotplaster. Enkelte bivirkninger i sentralnervesystemet kan være vanskelige å skille fra abstinenssymptomer ved røykeslutt. Hudreaksjoner er særlig omtalt ved påføringsstedet.",
+  "rows": [
+   [
+    "kvalme",
+    6,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "svimmelhet",
+    6,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hodepine",
+    6,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "søvnvansker",
+    6,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "kløe",
+    6,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "hevelse",
+    6,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "palpitasjoner",
+    6,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07687.pdf": "2026-12-13"
   }
  },
  "18bc5998c3311321521d6b9ed80013151164300a640516e76ae5cb57652dd682": {
@@ -15255,6 +15504,88 @@
   ],
   "urls": {
    "https://www.ema.europa.eu/no/documents/product-information/cerezyme-epar-product-information_no.pdf": "2026-12-25"
+  }
+ },
+ "25f8bbfc1ea178201e42b72e395aa0f088ceb6ce282dfa1e0257fc5c8e4eb792": {
+  "lines": [
+   "asteni",
+   "kvalme",
+   "oppkast",
+   "diaré",
+   "hudutslett",
+   "tinnitus",
+   "tremor",
+   "krampeanfall",
+   "trombocytopeni",
+   "agranulocytose"
+  ],
+  "lookupOnly": true,
+  "note": "Zonat filmdrasjerte tabletter. Fra den første bivirkningslisten for doksylamin. Den etterfølgende listen fra publiserte kliniske studier er behandlet separat.",
+  "rows": [
+   [
+    "asteni",
+    6,
+    "Mindre vanlige",
+    "Generell lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "kvalme",
+    6,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "oppkast",
+    6,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "diaré",
+    6,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "hudutslett",
+    6,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "tinnitus",
+    6,
+    "Mindre vanlige",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "tremor",
+    6,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "krampeanfall",
+    6,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "trombocytopeni",
+    6,
+    "Sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "agranulocytose",
+    6,
+    "Sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/13-9505.pdf": "2026-12-25",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/13-9540.pdf": "2026-12-13"
   }
  },
  "26bfc6e436f49f5292fc11c9e843286b9ada019a9b0eaec025b5618b9e3f63e9": {
@@ -24833,6 +25164,24 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/08-6335.pdf": "2026-12-13"
   }
  },
+ "3ce387ac52d4d58f8c3996974ea929dfc2136b2bf39f7ee36330f172b3e47c60": {
+  "lines": [
+   "palpitasjoner"
+  ],
+  "lookupOnly": true,
+  "note": "Felles oversikt for Ventoline inhalasjonsvæske til nebulisator. Gjelder oppføringen under hjertesykdommer.",
+  "rows": [
+   [
+    "palpitasjoner",
+    5,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-05913.pdf": "2026-12-19"
+  }
+ },
  "3cff88dfc1258e71d8bafdbc0da91d2a07403fa25b7263e6f17b0dacc27793d0": {
   "lookupOnly": true,
   "note": "Frekvens per dose. Sikkerhetsprofilen bygger på 5 329 deltakere fra 23 studier. Se kildens omtale av vaksineformuleringer med og uten tiomersal. Rapportering etter markedsføring er utelatt.",
@@ -27663,6 +28012,38 @@
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06466.pdf": "2026-12-22",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1997-03611.pdf": "2026-12-13"
+  }
+ },
+ "3f7984b6f2b7c2d0876e64655710f3a9b5b30cf70efed149bb84bc6e9152516b": {
+  "lines": [
+   "diaré",
+   "kvalme",
+   "oppkast"
+  ],
+  "lookupOnly": true,
+  "note": "Laxoberal 7,5 mg/ml dråper, oppløsning. Hver frekvens er hentet fra sin egen overskrift på samme side som det aktuelle uttrykket.",
+  "rows": [
+   [
+    "diaré",
+    2,
+    "Svært vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "kvalme",
+    3,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "oppkast",
+    3,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1995-01078.pdf": "2026-12-21"
   }
  },
  "3fb8849975cc6b685af66da84595fd58cdf9d541799169ac0149b96e81998187": {
@@ -33809,6 +34190,39 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07476.pdf": "2026-12-13"
   }
  },
+ "4e2aca44130696dfd564334ba6293b9f5cbe3569941b14a6d05dd34fbed795a9": {
+  "lookupOnly": true,
+  "note": "Xylocain adrenalin, 10 mg/ml + 5 mikrog/ml, injeksjonsvæske, oppløsning. Tabellen gjelder lidokain. Kilden fremhever at det er vanskelig å skille bivirkninger fra fysiologiske effekter av nerveblokaden og direkte eller indirekte følger av nålestikk.",
+  "rows": [
+   [
+    "svimmelhet",
+    9,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "parestesi",
+    9,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hypotensjon",
+    9,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "hypertensjon",
+    9,
+    "Vanlige",
+    "Karsykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-02164.pdf": "2026-12-22"
+  }
+ },
  "4e33cd6c076f3177bb1c218fde9faf5ac6e7309b8409a09ccde4fbc79c153cb9": {
   "lookupOnly": true,
   "note": "Omnic 0,4 mg depottabletter. Frekvensen gjelder uttrykket i tabellen i punkt 4.8.",
@@ -35173,6 +35587,24 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/06-4206.pdf": "2026-12-13"
+  }
+ },
+ "51f37cfbe7a6a5869e2cc6761e40e49f17ba639e0655ed9ec98a8ac32b76ac53": {
+  "lines": [
+   "palpitasjoner"
+  ],
+  "lookupOnly": true,
+  "note": "Felles oversikt for Ventoline inhalasjonsvæske til nebulisator. Gjelder oppføringen under hjertesykdommer.",
+  "rows": [
+   [
+    "palpitasjoner",
+    5,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07488.pdf": "2026-12-21"
   }
  },
  "5210f56bb9300a9a887d4aaecb337cc65036a9b67c94991fda89371e68eb9bb0": {
@@ -47142,6 +47574,38 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/09-6886.pdf": "2026-12-13"
   }
  },
+ "6d3829d92ece500c0fbd188cb7759c6056e0b2987230525a4e5ffe268fce4fca": {
+  "lines": [
+   "oesophagusulcerasjon",
+   "oesophagusstriktur",
+   "bronkialstenose"
+  ],
+  "lookupOnly": true,
+  "note": "Ferromax 65 mg drasjerte tabletter. Kilden bruker <1/1000 for sjeldne. Hyppigheten av gastrointestinale reaksjoner øker med økende dose. Opplysningene etter markedsføring om risiko ved feil administrasjon står separat.",
+  "rows": [
+   [
+    "oesophagusulcerasjon",
+    2,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "oesophagusstriktur",
+    2,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "bronkialstenose",
+    2,
+    "Sjeldne",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/2000-07940.pdf": "2026-12-19"
+  }
+ },
  "6d6736b79f9da6acdb33866611b487db1a3072a5d4c063912c0bb08f62f1ba87": {
   "lookupOnly": true,
   "note": "Rotigotine Medical Valley depotplaster ved Parkinsons sykdom. Tabellen omfatter placebokontrollerte studier med 1 307 på rotigotin og 607 på placebo, samt erfaring etter markedsføring. Ingen egen frekvens per styrke.",
@@ -47398,6 +47862,88 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/12-9161.pdf": "2026-12-13"
+  }
+ },
+ "6e4b577d9b255665d16e6a0e537458ea22d804322d860a6733f5a32a983a7a60": {
+  "lookupOnly": true,
+  "note": "Vinorelbine Orifarm myke kapsler. Kilden oppgir «Ikke kjent» for tilleggsopplysninger etter markedsføring og fra studier. Hovedgrunnlaget omfatter 316 pasienter, 132 med ikke-småcellet lungekreft og 184 med brystkreft. For alopesi oppgis 29,4 % (G1–2), vanligvis i mild form.",
+  "rows": [
+   [
+    "lungeemboli",
+    8,
+    "Ikke kjent",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "alopesi",
+    8,
+    "Svært vanlige",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/18-12114.pdf": "2026-12-19",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/18-12115.pdf": "2026-12-28"
+  }
+ },
+ "6e676188d7e22c8caed0e36fddb04b4319d46f7a778294ccfdab41bf8b7bb3df": {
+  "lines": [
+   "kvalme",
+   "svimmelhet",
+   "hodepine",
+   "søvnvansker",
+   "kløe",
+   "hevelse",
+   "palpitasjoner"
+  ],
+  "lookupOnly": true,
+  "note": "Felles oversikt for Nicotinell depotplaster. Enkelte bivirkninger i sentralnervesystemet kan være vanskelige å skille fra abstinenssymptomer ved røykeslutt. Hudreaksjoner er særlig omtalt ved påføringsstedet.",
+  "rows": [
+   [
+    "kvalme",
+    6,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "svimmelhet",
+    6,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hodepine",
+    6,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "søvnvansker",
+    6,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "kløe",
+    6,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "hevelse",
+    6,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "palpitasjoner",
+    6,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07689.pdf": "2026-12-13"
   }
  },
  "6e8771b2c2252842319c1cdb27a3b1d1a66bc5288583243b00e97b8af4f2f3ce": {
@@ -50860,6 +51406,26 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/11-8360.pdf": "2026-12-13"
   }
  },
+ "76943871a8e4e47ecb1a8947d1d33d564aaf9523a3fe2a27400884318756220c": {
+  "lines": [
+   "smaksforstyrrelser"
+  ],
+  "lookupOnly": true,
+  "note": "Metformin Zentiva filmdrasjerte tabletter. Fra den felles listen under nevrologiske sykdommer.",
+  "rows": [
+   [
+    "smaksforstyrrelser",
+    6,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13459.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13460.pdf": "2026-12-28",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13461.pdf": "2026-12-23"
+  }
+ },
  "7695a1c831eeb0ca83f638aeebd3b5c96fe20b4375bd0636c21344c9abda5cb5": {
   "lines": [
    "overfølsomhet",
@@ -52339,6 +52905,52 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13474.pdf": "2026-12-13"
   }
  },
+ "786a61f8d9da44fb8302f1626d6173815ebd06a15db813849d8c8a3af051274c": {
+  "lines": [
+   "kvalme",
+   "diaré",
+   "magesmerter",
+   "bronkospasme",
+   "angioødem"
+  ],
+  "lookupOnly": true,
+  "note": "Bronkyl 200 mg brusetabletter. Anslaget på inntil 30 % gjelder gastrointestinale bivirkninger samlet. Kategoriene her er oppgitt for de enkelte reaksjonene.",
+  "rows": [
+   [
+    "kvalme",
+    2,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "diaré",
+    2,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "magesmerter",
+    2,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "bronkospasme",
+    2,
+    "Sjeldne",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "angioødem",
+    2,
+    "Sjeldne",
+    "Forstyrrelser i immunsystemet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07319.pdf": "2026-12-13"
+  }
+ },
  "78944fd30996c1130bf398d9b1c827e4bf0ba91057c7b53b5952e5c4a810c8ff": {
   "lines": [
    "frykt",
@@ -53301,6 +53913,27 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/02-1563.pdf": "2026-12-24"
   }
  },
+ "7a8faae4df629520f1c3bd3ac407b4c73b34d0dbb53a846234dbdc776ca6e426": {
+  "lookupOnly": true,
+  "note": "Dacepton 10 mg/ml injeksjonsvæske, oppløsning i sylinderampulle. I oversikten over nevrologiske bivirkninger ved bruk av apomorfin står synkope og hodepine under «Ikke kjent».",
+  "rows": [
+   [
+    "synkope",
+    6,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hodepine",
+    6,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/16-11441.pdf": "2026-12-23"
+  }
+ },
  "7ac098f00322952da0b10fe93d407610c5f7793f5d6e5da6e2187477ff39dabb": {
   "lookupOnly": true,
   "note": "Propofol ved anestesi eller sedasjon. Type, alvorlighetsgrad og forekomst kan også henge sammen med pasientens tilstand og kirurgiske eller terapeutiske prosedyrer.",
@@ -53581,6 +54214,66 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/14-10395.pdf": "2026-12-23"
+  }
+ },
+ "7baba64c7541634121e3e3c55613290eaa3d5086e92218f71f81d0106e92c75c": {
+  "lines": [
+   "kvalme",
+   "svimmelhet",
+   "hodepine",
+   "søvnvansker",
+   "kløe",
+   "hevelse",
+   "palpitasjoner"
+  ],
+  "lookupOnly": true,
+  "note": "Felles oversikt for Nicotinell depotplaster. Enkelte bivirkninger i sentralnervesystemet kan være vanskelige å skille fra abstinenssymptomer ved røykeslutt. Hudreaksjoner er særlig omtalt ved påføringsstedet.",
+  "rows": [
+   [
+    "kvalme",
+    6,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "svimmelhet",
+    6,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hodepine",
+    6,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "søvnvansker",
+    6,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "kløe",
+    6,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "hevelse",
+    6,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "palpitasjoner",
+    6,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07688.pdf": "2026-12-25"
   }
  },
  "7bb4c0a6424d13aa912d8bab9ccdcb6a33e1adf5c09079377b15597b40d07906": {
@@ -58248,6 +58941,66 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/14-10304.pdf": "2026-12-18"
+  }
+ },
+ "8483c0067d89b14a0e2a9d7fb55fff44dfcd0b71741764a24c4e53e6b45b5469": {
+  "lines": [
+   "infeksjonsspredning",
+   "steroidakne",
+   "atrofi",
+   "telangiektasi",
+   "purpura",
+   "hypertrikose",
+   "pigmentforandringer"
+  ],
+  "lookupOnly": true,
+  "note": "Apolar 0,1 % salve. Gjelder salven. Kilden omtaler også mulige systemeffekter ved langvarig okklusjonsbehandling på store hudområder, særlig hos barn.",
+  "rows": [
+   [
+    "infeksjonsspredning",
+    2,
+    "Mindre vanlige",
+    "Infeksjoner og infestasjoner"
+   ],
+   [
+    "steroidakne",
+    2,
+    "Mindre vanlige",
+    "Hud og subkutant vev"
+   ],
+   [
+    "atrofi",
+    2,
+    "Mindre vanlige",
+    "Hud og subkutant vev"
+   ],
+   [
+    "telangiektasi",
+    2,
+    "Mindre vanlige",
+    "Hud og subkutant vev"
+   ],
+   [
+    "purpura",
+    2,
+    "Mindre vanlige",
+    "Hud og subkutant vev"
+   ],
+   [
+    "hypertrikose",
+    2,
+    "Sjeldne",
+    "Hud og subkutant vev"
+   ],
+   [
+    "pigmentforandringer",
+    2,
+    "Sjeldne",
+    "Hud og subkutant vev"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-05401.pdf": "2026-12-24"
   }
  },
  "84c68d1002c1e5644d278c173893584ab985b06196602454d061afc47f8f4228": {
@@ -68294,6 +69047,66 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-04206.pdf": "2026-12-13"
   }
  },
+ "9e7b3de44460bd4ba126ff7245a42a3972f6c544c7df7df1287dde961ef6bef2": {
+  "lines": [
+   "kvalme",
+   "brekninger",
+   "diaré",
+   "tungebelegg",
+   "magesmerter",
+   "agranulocytose",
+   "trombocytopeni"
+  ],
+  "lookupOnly": true,
+  "note": "Metronidazol Actavis 500 mg filmdrasjerte tabletter. Kilden angir samme frekvens, alvorlighetsgrad og type hos barn som hos voksne. Vanlige er angitt som >1/100, sjeldne som <1/1000.",
+  "rows": [
+   [
+    "kvalme",
+    4,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "brekninger",
+    4,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "diaré",
+    4,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "tungebelegg",
+    4,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "magesmerter",
+    4,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "agranulocytose",
+    4,
+    "Sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "trombocytopeni",
+    4,
+    "Sjeldne",
+    "Sykdommer i blod og lymfatiske organer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06578.pdf": "2026-12-22"
+  }
+ },
  "9ea533bafd590e73525f7ca907a06bb8bb24a6e9154c2937142f8b8caf41131d": {
   "lookup": {
    "lookupOnly": true,
@@ -73738,6 +74551,24 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/04-2770.pdf": "2026-12-21"
   }
  },
+ "ab51b936df35b64cccdbb34d52d230bc93393d4d6379cf381e8045d6aff628d2": {
+  "lines": [
+   "palpitasjoner"
+  ],
+  "lookupOnly": true,
+  "note": "Felles oversikt for Ventoline inhalasjonsvæske til nebulisator. Gjelder oppføringen under hjertesykdommer.",
+  "rows": [
+   [
+    "palpitasjoner",
+    5,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07819.pdf": "2026-12-13"
+  }
+ },
  "abcee56f3573ef91b6b423689f1a3c75c44504408264b6e8e425d4cc23a9a41e": {
   "lines": [
    "eosinofili",
@@ -74123,6 +74954,27 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-08141.pdf": "2026-12-25"
+  }
+ },
+ "ad1d3cf674c723ad01bb1c22deb593fce4c3ab7405ee72616bc212009af5874b": {
+  "lookupOnly": true,
+  "note": "Entecavir Accord. Tabellen gjelder bivirkninger som i det minste kan være relatert til entekavir. Vurderingen bygger på overvåking etter markedsføring og fire dobbeltblinde studier ved kronisk hepatitt B og kompensert leversykdom, med entekavir (862) eller lamivudin (858) i opptil 107 uker.",
+  "rows": [
+   [
+    "utslett",
+    8,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "håravfall",
+    8,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/entecavir-accord-epar-product-information_no.pdf": "2026-12-26"
   }
  },
  "ad5647c6a0d01c9aa5963a4d9a27e4a1eb0a44866d80bf0f98c2d28e3d092356": {
@@ -76493,6 +77345,21 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13468.pdf": "2026-12-25"
   }
  },
+ "b49df251522dc411ffb699ad23672288e71113332f847e13d1496d49d0f8c401": {
+  "lookupOnly": true,
+  "note": "Gliolan 30 mg/ml pulver til mikstur, oppløsning. Fra tabellen med virkestoffspesifikke reaksjoner etter oral administrasjon og før anestesi ved fluorescensstøttet gliomreseksjon. Inngrepsspesifikke reaksjoner er oppført separat.",
+  "rows": [
+   [
+    "fotodermatose",
+    5,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/gliolan-epar-product-information_no.pdf": "2026-12-27"
+  }
+ },
  "b4b434db834a39a53ce6afeb25af66a94a7208ace4361cf7d47c84c038b7d0ea": {
   "lookupOnly": true,
   "note": {
@@ -76530,6 +77397,59 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-14885.pdf": "2026-12-19"
+  }
+ },
+ "b4b45abc009729704cb64bf7887ddb9452de74c68f1b496a6e041d432da09ca4": {
+  "lines": [
+   "tretthet",
+   "muskelsvakhet",
+   "hodepine",
+   "svimmelhet",
+   "ataksi",
+   "konsentrasjonsvansker"
+  ],
+  "lookupOnly": true,
+  "note": "Valium 5 mg tabletter. Bivirkningene er doseavhengige. Eldre pasienter er mest følsomme. Prosenttallet for døsighet gjelder bare døsighet.",
+  "rows": [
+   [
+    "tretthet",
+    4,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "muskelsvakhet",
+    4,
+    "Vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "hodepine",
+    4,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "svimmelhet",
+    4,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "ataksi",
+    4,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "konsentrasjonsvansker",
+    4,
+    "Mindre vanlige",
+    "Psykiatriske lidelser"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-04697.pdf": "2026-12-13"
   }
  },
  "b4d895b24e7b291e94540b009ebfbdf18a33cae868eef5860bed860a201b9a09": {
@@ -79241,6 +80161,31 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/11-8356.pdf": "2026-12-26"
+  }
+ },
+ "ba11848b9c27a7c9956c74aa61789b7770444ed4d3b4acd1e8a0d263f7a18ba1": {
+  "lines": [
+   "konjunktivitt",
+   "blefaritt"
+  ],
+  "lookupOnly": true,
+  "note": "Xorox 30 mg/g øyesalve. Spontanrapporter etter markedsføring ligger til grunn for frekvensene. Det kan ifølge kilden være vanskelig å skille mellom virkninger av sykdommen og av legemidlet.",
+  "rows": [
+   [
+    "konjunktivitt",
+    3,
+    "Mindre vanlige",
+    "Øyesykdommer"
+   ],
+   [
+    "blefaritt",
+    3,
+    "Sjeldne",
+    "Øyesykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/18-12458.pdf": "2026-12-29"
   }
  },
  "ba11891b53c0f19f510cff94f61f60244c1e40daa4421b9ce9313345711f8588": {
@@ -84293,6 +85238,31 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/23-15250.pdf": "2026-12-18"
   }
  },
+ "c853265543c77bb9d4fa7288fbef8f8dfebff75250f95b8f5e39c48d2a380266": {
+  "lines": [
+   "synkope",
+   "hodepine"
+  ],
+  "lookupOnly": true,
+  "note": "Britaject 10 mg/ml injeksjonsvæske, oppløsning i ferdigfylt penn. I oversikten over nevrologiske bivirkninger ved bruk av apomorfin står synkope og hodepine under «Ikke kjent».",
+  "rows": [
+   [
+    "synkope",
+    6,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hodepine",
+    6,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/10-8044.pdf": "2026-12-13"
+  }
+ },
  "c886a96f6317573321cc368df465f332f4da93beaffbfda271cd3e2df664c379": {
   "lookupOnly": true,
   "note": "Melatonin AGB 1, 2, 3, 4 og 5 mg tabletter. Tabellen gjelder voksne. Punkt 4.8 oppgir ingen signifikant forskjell mellom aktiv behandling og placebo i de omtalte studiene. Barn omtales separat.",
@@ -87554,6 +88524,115 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/02-1363.pdf": "2026-12-21"
+  }
+ },
+ "d049a650109f09f0f5a80c2d6bb9d0e23f65a3de34f694799cd57f99dba4b8b0": {
+  "lines": [
+   "hodepine",
+   "trøtthet",
+   "svimmelhet",
+   "dyspepsi",
+   "kvalme",
+   "oppkast",
+   "diare",
+   "buksmerter",
+   "utslett",
+   "øresus",
+   "feber",
+   "urtikaria",
+   "håravfall",
+   "ikterus"
+  ],
+  "lookupOnly": true,
+  "note": "Proxan 250 mg tabletter. Kilden fremhever risiko for sår, perforasjoner og gastrointestinale blødninger som kan være fatale, særlig hos eldre. Den bruker >1/100 og <1/10 for vanlige, >1/1000 og <1/100 for mindre vanlige.",
+  "rows": [
+   [
+    "hodepine",
+    5,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "trøtthet",
+    5,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "svimmelhet",
+    5,
+    "Vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "dyspepsi",
+    5,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "kvalme",
+    5,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "oppkast",
+    5,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "diare",
+    5,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "buksmerter",
+    5,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "utslett",
+    5,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "øresus",
+    5,
+    "Vanlige",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "feber",
+    5,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "urtikaria",
+    5,
+    "Mindre vanlige",
+    "Hud og underhudssykdommer"
+   ],
+   [
+    "håravfall",
+    5,
+    "Mindre vanlige",
+    "Hud og underhudssykdommer"
+   ],
+   [
+    "ikterus",
+    5,
+    "Mindre vanlige",
+    "Sykdommer i lever og galleveier"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07353.pdf": "2026-12-13"
   }
  },
  "d05d8cb7a7fcbfdfed55da55d88c4523f9e5879f22fe270ccbcb64d7a4038078": {
@@ -91587,6 +92666,31 @@
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/04-2664.pdf": "2026-12-21",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/04-2665.pdf": "2026-12-25"
+  }
+ },
+ "d8350ea20b93f82f468c0da861b788ebc43cfdf0516625f7b2188bc68349bbe7": {
+  "lines": [
+   "hypertrikose",
+   "pigmentforandringer"
+  ],
+  "lookupOnly": true,
+  "note": "Apolar 0,1% krem. Gjelder kremen. Frekvensgruppen «Sjeldne» er angitt som <1/1000 i denne kilden.",
+  "rows": [
+   [
+    "hypertrikose",
+    2,
+    "Sjeldne",
+    "Hud"
+   ],
+   [
+    "pigmentforandringer",
+    2,
+    "Sjeldne",
+    "Hud"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-05400.pdf": "2026-12-13"
   }
  },
  "d862d52688340e49568a400d149d1262b4199d9e093614f310596125295c5758": {
@@ -104368,6 +105472,45 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/23-15650.pdf": "2026-12-13"
   }
  },
+ "f605406bd62d1f5f0b225f34c73ec002918c79dadca605b1cbaa0a4357d13217": {
+  "lines": [
+   "bradykardi",
+   "takykardi",
+   "hypotensjon",
+   "dyspné"
+  ],
+  "lookupOnly": true,
+  "note": "Carmyne 40 mg injeksjonsvæske, oppløsning. Kilden beskriver de vanligste bivirkningene av indigokarmin som hovedsakelig relatert til den alfa-adrenerge aktiviteten. Organklassene er gjengitt som i kilden.",
+  "rows": [
+   [
+    "bradykardi",
+    3,
+    "Svært vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "takykardi",
+    3,
+    "Svært sjeldne",
+    "Hjertesykdommer"
+   ],
+   [
+    "hypotensjon",
+    3,
+    "Svært sjeldne",
+    "Hjertesykdommer"
+   ],
+   [
+    "dyspné",
+    3,
+    "Svært sjeldne",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/23-15464.pdf": "2026-12-22"
+  }
+ },
  "f654ffecd48e4b23f1a0602227f6ad0f03c37fd9b8b80cf27b30968de46e8f0b": {
   "lines": [
    "cyanose",
@@ -105275,6 +106418,40 @@
   ],
   "urls": {
    "https://www.ema.europa.eu/no/documents/product-information/dukoral-epar-product-information_no.pdf": "2026-12-26"
+  }
+ },
+ "f8eb6cad811c092f674acf12a1f2485f89a6d64118b82824056a46bbceedada5": {
+  "lookupOnly": true,
+  "note": "Tabellen gjelder lidokain. Kilden fremhever at det er vanskelig å skille bivirkninger fra fysiologiske effekter av nerveblokaden og direkte eller indirekte følger av nålestikk.",
+  "rows": [
+   [
+    "svimmelhet",
+    8,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "parestesi",
+    8,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hypotensjon",
+    9,
+    "Vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "hypertensjon",
+    9,
+    "Vanlige",
+    "Karsykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-02162.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-03605.pdf": "2026-12-13"
   }
  },
  "f91af048da5dcfff87529275c518a37c3859d6699f53bc01692e299556f43ac8": {
@@ -107171,6 +108348,31 @@
   ],
   "urls": {
    "https://www.ema.europa.eu/no/documents/product-information/tavlesse-epar-product-information_no.pdf": "2026-12-22"
+  }
+ },
+ "ffb28e1f95daea45cc9a398e96e835a2437f4eff29e7e462e2d10f210f74c6f8": {
+  "lines": [
+   "synkope",
+   "hodepine"
+  ],
+  "lookupOnly": true,
+  "note": "Britaject 5 mg/ml infusjonsvæske, oppløsning i ferdigfylt sprøyte. I oversikten over nevrologiske bivirkninger ved bruk av apomorfin står synkope og hodepine under «Ikke kjent».",
+  "rows": [
+   [
+    "synkope",
+    6,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "hodepine",
+    6,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/10-8045.pdf": "2026-12-26"
   }
  },
  "ffc1a09d154e8f810a1bf6398078f1dba8ccc367089ad5395b54131d3c658beb": {
