@@ -687,3 +687,11 @@ Ved søk på «bruksisme» for Atomoxetine Medical Valley gjelder treffet barn o
 Ved delte tabelloverskrifter er hvert treff kontrollert mot teksten og rammene i sin egen kolonne på samme side.
 
 For Livostin gjelder treffene bare nesespray. Anafylaksi og øyelokkødem står under «Ikke kjent», og tachykardi står under «Sjeldne». For pramipeksol gjelder de nye treffene tabell 1 om Parkinsons sykdom. Ved uavklart orddeling er uttrykket utelatt. Tall fra kliniske studier er ikke omregnet til kategorier.
+
+## Kontroll av synlige tabellfelt · 02.01.2027
+
+66 nye koblinger i 9 utgaver på 14 adresser er kontrollert for «Alle SPC-er». Ingen nye pasientkoblinger.
+
+Frekvensoverskrifter og orddeling i organklasser er kontrollert mot synlige felt i originalen.
+
+For sildenafil er preparatform, populasjon og studietall beholdt for den enkelte utgaven. Treff fra felt merket «Kun rapportert etter markedsføring» er utelatt. For Anidulafungin Accord angir kilden at hendelsene er med uansett årsak. Salofalk rektalskum får bare treff fra den entydige kolonnen «Vanlige». Ingen fotnotebokstaver er fjernet fra ord for å danne treff.

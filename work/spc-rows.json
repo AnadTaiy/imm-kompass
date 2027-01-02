@@ -12929,6 +12929,120 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-05074.pdf": "2026-12-24"
   }
  },
+ "2122fa2b4169ef5bc3014bfb611378546d9b5dd38e060f872141029e90fce070": {
+  "lookupOnly": true,
+  "note": "Viagra Reseptfri 50 mg filmdrasjerte tabletter. Sikkerhetsgrunnlaget omfatter over 9 000 pasienter i over 70 dobbeltblindede, placebokontrollerte studier. Tabell 1 omfatter medisinsk viktige hendelser hyppigere enn ved placebo og rapporter etter markedsføring. Frekvensen etter markedsføring kan ikke fastslås sikkert. Ingen treff merket med * er tatt med her.",
+  "phrases": [
+   "økt hjertefrekvens"
+  ],
+  "rows": [
+   [
+    "rhinitt",
+    8,
+    "Mindre vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "hypersensitivitet",
+    8,
+    "Mindre vanlige",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "søvnighet",
+    8,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "vertigo",
+    8,
+    "Mindre vanlige",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "tinnitus",
+    8,
+    "Mindre vanlige",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "takykardi",
+    8,
+    "Mindre vanlige",
+    "Hjerte- sykdommer"
+   ],
+   [
+    "palpitasjoner",
+    8,
+    "Mindre vanlige",
+    "Hjerte- sykdommer"
+   ],
+   [
+    "hypertensjon",
+    8,
+    "Mindre vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "hypotensjon",
+    8,
+    "Mindre vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "neseblødning",
+    9,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "sinustetthet",
+    9,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "utslett",
+    9,
+    "Mindre vanlige",
+    "Hud- og underhuds- sykdommer"
+   ],
+   [
+    "hematuri",
+    9,
+    "Mindre vanlige",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "brystsmerter",
+    9,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjons- stedet"
+   ],
+   [
+    "fatigue",
+    9,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjons- stedet"
+   ],
+   [
+    "varmefølelse",
+    9,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjons- stedet"
+   ],
+   [
+    "økt hjertefrekvens",
+    9,
+    "Mindre vanlige",
+    "Undersøkelser"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/18-12416.pdf": "2026-12-29"
+  }
+ },
  "21962387cf31690e86201c149ef6d7493be804a692fd1d8bd1e5b5bb79c5e24f": {
   "note": "Kliniske studier og behandling med Ursofalk 250 mg/5 ml mikstur, suspensjon.",
   "rows": [
@@ -24735,6 +24849,139 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/09-6989.pdf": "2026-12-19"
   }
  },
+ "3d4b4e7dbbd8276662666055e4ae912b670a2b1d07d45b0689c887f93917ddcb": {
+  "lookupOnly": true,
+  "note": "Viagra Reseptfri 50 mg munnsmeltende film. Sikkerhetsgrunnlaget omfatter 9 570 pasienter i 74 dobbeltblindede, placebokontrollerte studier. Tabell 1 omfatter medisinsk viktige hendelser hyppigere enn ved placebo og rapporter etter markedsføring. Frekvensen etter markedsføring kan ikke fastslås sikkert. Ingen treff merket med * er tatt med her.",
+  "phrases": [
+   "oral hypoestesi",
+   "økt hjertefrekvens"
+  ],
+  "rows": [
+   [
+    "rhinitt",
+    8,
+    "Mindre vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "hypersensitivitet",
+    8,
+    "Mindre vanlige",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "søvnighet",
+    8,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "vertigo",
+    8,
+    "Mindre vanlige",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "tinnitus",
+    8,
+    "Mindre vanlige",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "døvhet",
+    8,
+    "Sjeldne",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "takykardi",
+    9,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "palpitasjoner",
+    9,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "hypertensjon",
+    9,
+    "Mindre vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "hypotensjon",
+    9,
+    "Mindre vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "neseblødning",
+    9,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "sinustetthet",
+    9,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "oral hypoestesi",
+    9,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "utslett",
+    9,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "hematuri",
+    9,
+    "Mindre vanlige",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "brystsmerter",
+    9,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "fatigue",
+    9,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "varmefølelse",
+    9,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "irritabilitet",
+    9,
+    "Sjeldne",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "økt hjertefrekvens",
+    9,
+    "Mindre vanlige",
+    "Undersøkelser"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/24-16321.pdf": "2026-12-27"
+  }
+ },
  "3d91dbc021f982029150e9833751daa7f09f53f5405a4567a5e115c864a02ab6": {
   "lookupOnly": true,
   "note": "Crestor. Tabell 2 bygger på kliniske studier og erfaring etter markedsføring. Bivirkningene kan være doseavhengige.",
@@ -29901,6 +30148,39 @@
    "https://www.ema.europa.eu/no/documents/product-information/betaferon-epar-product-information_no.pdf": "2026-12-24"
   }
  },
+ "4593a6755df32ab0271d587b4e3c1e067df003a2adde2682ecf9fd42ac28c349": {
+  "lookupOnly": true,
+  "note": "Fasturtec. Tabellen viser mulige bivirkninger i kliniske studier. Samtidig kjemoterapi og underliggende sykdom ved fremskreden malignitet gjør det vanskelig å vurdere årsaken.",
+  "rows": [
+   [
+    "anafylaksi",
+    5,
+    "Sjeldne",
+    "Forstyrrelser i immun- systemet"
+   ],
+   [
+    "hypotensjon",
+    5,
+    "Mindre vanlige",
+    "Kar- sykdommer"
+   ],
+   [
+    "bronkospasme",
+    5,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "rhinitt",
+    5,
+    "Sjeldne",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/fasturtec-epar-product-information_no.pdf": "2026-12-27"
+  }
+ },
  "459c3c097cd14224c0e4a03bcb032dba45a7efd161377ce43eaa90149d3f4411": {
   "lines": [
    "hodepine"
@@ -32419,6 +32699,27 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/07-4992.pdf": "2026-12-13"
+  }
+ },
+ "4c7d5a0598483f10dc316af8f4b490821801719f852583aa0cc09cdadc06375f": {
+  "lookupOnly": true,
+  "note": "Salofalk 1 g/dose rektalskum. Kun «Vanlige» i tabellen for denne formuleringen er tatt med her.",
+  "rows": [
+   [
+    "utslett",
+    4,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "kløe",
+    4,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/08-5945.pdf": "2026-12-13"
   }
  },
  "4cac9460a429228885af0ea6cdd27e3f31592005de123ab5150c8f2d12640d1d": {
@@ -40156,6 +40457,120 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13363.pdf": "2026-12-19"
+  }
+ },
+ "5dec6bdecc0316367b420cd195c28f57c56161bd3e4fac2cea969febd85d3008": {
+  "lookupOnly": true,
+  "note": "Sildenafil Krka tabletter. Sikkerhetsgrunnlaget omfatter 9 570 pasienter i 74 dobbeltblindede, placebokontrollerte studier. Tabell 1 omfatter medisinsk viktige hendelser hyppigere enn ved placebo og rapporter etter markedsføring. Frekvensen etter markedsføring kan ikke fastslås sikkert. Ingen treff merket med * er tatt med her.",
+  "phrases": [
+   "økt hjertefrekvens"
+  ],
+  "rows": [
+   [
+    "rhinitt",
+    7,
+    "Mindre vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "overfølsomhet",
+    7,
+    "Mindre vanlige",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "somnolens",
+    7,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "vertigo",
+    8,
+    "Mindre vanlige",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "tinnitus",
+    8,
+    "Mindre vanlige",
+    "Sykdommer i øre og labyrint"
+   ],
+   [
+    "takykardi",
+    8,
+    "Mindre vanlige",
+    "Hjerte- sykdommer"
+   ],
+   [
+    "palpitasjoner",
+    8,
+    "Mindre vanlige",
+    "Hjerte- sykdommer"
+   ],
+   [
+    "hypertensjon",
+    8,
+    "Mindre vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "hypotensjon",
+    8,
+    "Mindre vanlige",
+    "Karsykdommer"
+   ],
+   [
+    "neseblødning",
+    8,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "sinustetthet",
+    8,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "utslett",
+    8,
+    "Mindre vanlige",
+    "Hud- og underhuds- sykdommer"
+   ],
+   [
+    "hematuri",
+    8,
+    "Mindre vanlige",
+    "Sykdommer i nyre og urinveier"
+   ],
+   [
+    "brystsmerter",
+    9,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjons- stedet"
+   ],
+   [
+    "fatigue",
+    9,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjons- stedet"
+   ],
+   [
+    "varmefølelse",
+    9,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjons- stedet"
+   ],
+   [
+    "økt hjertefrekvens",
+    9,
+    "Mindre vanlige",
+    "Undersøkelser"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13760.pdf": "2026-12-13"
   }
  },
  "5e4c5dc1ad86d0a4ff78654920d82081fc269f2a7f2b427cab10f4b6d4793bce": {
@@ -49169,6 +49584,21 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/16-11053.pdf": "2026-12-24"
+  }
+ },
+ "740226d40af5874e81586c9ae8421dd2d1f1865d373d7fc778db05461d4c53cc": {
+  "lookupOnly": true,
+  "note": "Anidulafungin Accord. Tabell 1 omfatter hendelser uansett årsak hos 840 pasienter som fikk 100 mg anidulafungin. Spontanrapporter er omtalt med egen kategori. Årsakssammenheng er ikke fastslått.",
+  "rows": [
+   [
+    "koagulopati",
+    4,
+    "Mindre vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/17-11602.pdf": "2026-12-13"
   }
  },
  "741319873d515a9d9143980a432079880d2556fc66322a99efc4e3eded3421db": {
@@ -62145,6 +62575,35 @@
    "https://www.ema.europa.eu/no/documents/product-information/namuscla-epar-product-information_no.pdf": "2026-12-29"
   }
  },
+ "91ff03aaf4140340430590a0cd4e9f10a154c590b2f95ddab0237f0b6875bbf7": {
+  "lookupOnly": true,
+  "note": "Metformin Medical Valley. Tabellen omfatter behandling med metformin. Ingen separat frekvens per styrke i dette treffet.",
+  "rows": [
+   [
+    "erytem",
+    7,
+    "Svært sjeldne",
+    "Hud- og underhuds- sykdommer"
+   ],
+   [
+    "pruritus",
+    7,
+    "Svært sjeldne",
+    "Hud- og underhuds- sykdommer"
+   ],
+   [
+    "urtikaria",
+    7,
+    "Svært sjeldne",
+    "Hud- og underhuds- sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/18-12143.pdf": "2026-12-27",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/18-12144.pdf": "2026-12-24",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/18-12145.pdf": "2026-12-19"
+  }
+ },
  "922b1d6882f285b3023ee36ec6520196eeeed8beb9eb2fe5e4098aab6dc9efec": {
   "lookupOnly": true,
   "note": "Methylthioninium chloride Proveblue 5 mg/ml. Tabellen gjelder intravenøs bruk hos voksne og hos barn og ungdom (0–17 år). Når frekvens er angitt, bygger den på svært få personer.",
@@ -73505,6 +73964,23 @@
    "https://www.ema.europa.eu/no/documents/product-information/lumykras-epar-product-information_no.pdf": "2026-12-28"
   }
  },
+ "af2ebed16d93574edc252de3b95ff80a3336d75e92fa236a7fcd8085451e87be": {
+  "lookupOnly": true,
+  "note": "Oxycodone Actavis harde kapsler. Bivirkningstabellen gjelder oksykodon. Den angir ingen separat frekvens per kapselstyrke.",
+  "rows": [
+   [
+    "overfølsomhet",
+    8,
+    "Mindre vanlige",
+    "Forstyrrelser i immun- systemet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/11-8800.pdf": "2026-12-29",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/11-8801.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/11-8802.pdf": "2026-12-13"
+  }
+ },
  "af367bab12f32ad294b4402724dcb4e06531d0ace981042d60c31c2742fbff75": {
   "lookupOnly": true,
   "note": "Curosurf. Oversikten omfatter kliniske studier og rapporter etter markedsføring.",
@@ -79137,6 +79613,22 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/07-5470.pdf": "2026-12-13"
+  }
+ },
+ "bcdcf7125625df1ae000e0694aa7acb073ea3f851ea9a37b872bcd04e9bde092": {
+  "lookupOnly": true,
+  "note": "Ciprofloxacin Actavis. Kliniske studier og overvåking etter markedsføring omfatter oral, intravenøs og sekvensiell behandling. Frekvensanalysen omfatter både oral og intravenøs bruk. Tabellen gir ingen egen frekvens for tabletter.",
+  "rows": [
+   [
+    "pankreatitt",
+    16,
+    "Svært sjeldne",
+    "Mage-tarmkanalen"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/2001-05768.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/2001-05769.pdf": "2026-12-19"
   }
  },
  "bd414745e02f74d8c5e953af3e90e01c70230300725969fdd538476d86a728c1": {
