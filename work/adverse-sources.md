@@ -695,3 +695,9 @@ For Livostin gjelder treffene bare nesespray. Anafylaksi og øyelokkødem står 
 Frekvensoverskrifter og orddeling i organklasser er kontrollert mot synlige felt i originalen.
 
 For sildenafil er preparatform, populasjon og studietall beholdt for den enkelte utgaven. Treff fra felt merket «Kun rapportert etter markedsføring» er utelatt. For Anidulafungin Accord angir kilden at hendelsene er med uansett årsak. Salofalk rektalskum får bare treff fra den entydige kolonnen «Vanlige». Ingen fotnotebokstaver er fjernet fra ord for å danne treff.
+
+## Frekvenser i lister og tabeller · 02.01.2027
+
+97 nye koblinger i 35 utgaver på 38 adresser er kontrollert for «Alle SPC-er». Ingen nye pasientkoblinger.
+
+Kontrollen gjelder hele uttrykk med eksplisitt frekvens på samme side og med tilhørende organklasse. Avgrensninger i kilden, blant annet alder, indikasjon, formulering og studiegrunnlag, følger treffene. Tall er ikke omregnet til kategorier. Andre felt beholder tidligere status.
