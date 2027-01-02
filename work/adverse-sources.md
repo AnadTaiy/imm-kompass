@@ -555,3 +555,10 @@ Ved endret fil, utgått kontroll, tvetydig side eller manglende grunnlag beholde
 
 - Hver utgave er kontrollert mot preparatnavn, styrke, form, MT-nummer, kontrollsum, dato og side. Ordlyden er sammenholdt i tre lesere. To gjengivelser av samme side er brukt til å kontrollere de synlige cellegrensene for organklasse, kategori og uttrykk.
 - Kun entydige uttrykk på samme side som begge overskriftene er tatt med i denne utvidelsen. Fotnotemerker, bruddstykker og tvetydige forbindelser er holdt utenfor. Rapporterte tall brukes aldri til å tildele en kategori.
+
+## Tabeller med tallintervall i overskriften · 02.01.2027
+
+589 nye koblinger i 31 utgaver på 40 adresser. Det trykte frekvensordet må stå i selve overskriften. Hvis den også oppgir et intervall, må dette samsvare med ordet. Copaxone 20 mg/ml er kontrollert separat. Opplysninger derfra brukes ikke for 40 mg/ml. Alle nye koblinger vises kun i «Alle SPC-er». Kontrollene av dokument, sidetall og utgave gjelder fortsatt.
+
+- Hver utgave er kontrollert mot preparatnavn, styrke, form, MT-nummer, kontrollsum, dato og side. Ordlyden er sammenholdt i tre lesere. To gjengivelser av samme side er brukt til å kontrollere de synlige cellegrensene for organklasse, kategori og uttrykk.
+- Kun entydige uttrykk på samme side som begge overskriftene er tatt med i denne utvidelsen. Fotnotemerker, bruddstykker og tvetydige forbindelser er holdt utenfor. Rapporterte tall brukes aldri til å tildele en kategori.
