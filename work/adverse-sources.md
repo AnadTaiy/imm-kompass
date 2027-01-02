@@ -713,3 +713,9 @@ Oppslagene følger frekvensoverskriften, organklassen og det komplette reaksjons
 35 nye koblinger i 14 utgaver på 19 adresser er kontrollert for «Alle SPC-er». Ingen nye pasientkoblinger.
 
 Kontrollen omfatter delte organklasser, organklasse på samme linje som frekvens og lister som fortsetter over flere linjer. Forbehold om blant annet administrasjonsvei og spontanrapportering følger de aktuelle treffene.
+
+## Kontroll av frekvenskolonner og organklasser · 02.01.2027
+
+48 nye koblinger i 19 utgaver på 21 adresser er kontrollert for «Alle SPC-er». Ingen nye pasientkoblinger.
+
+For hvert nytt uttrykk er frekvens, organklasse og synlige cellegrenser kontrollert på den aktuelle siden. Betingelser for administrasjon, dose, studier og spontanrapportering følger oppføringen der det er relevant.

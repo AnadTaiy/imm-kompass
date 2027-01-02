@@ -5044,6 +5044,21 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/06-4599.pdf": "2026-12-24"
   }
  },
+ "0d85bf4745b54192dd5c7e916e9feb6995cd3b2b6e013aaa0d50624457c8b54d": {
+  "lookupOnly": true,
+  "note": "Soolantra 10 mg/g krem. Tabell 1 angir «Ikke kjent» for erytem. Fotnoten om rapporter etter markedsføring gjelder stjernemerkede reaksjoner.",
+  "rows": [
+   [
+    "erytem",
+    3,
+    "Ikke kjent",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/14-10067.pdf": "2026-12-13"
+  }
+ },
  "0dc6b2eb976f268b9581b1600646873acc5794d749b24c71757f477ca67f1807": {
   "lookupOnly": true,
   "note": "Conoxia 100 % medisinsk gass. Samlet tabell fra litteratur og sikkerhetsovervåkning etter markedsføring. Disse to oppføringene er ikke merket med HBO (hyperbart oksygen). Tabellen gir ingen egen forekomst for barn her.",
@@ -13573,6 +13588,21 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07646.pdf": "2026-12-13"
   }
  },
+ "21d8795d95e25c41805324a16f21ee7a4f737038de11fc108e357880d87fcb52": {
+  "lookupOnly": true,
+  "note": "Cefazolin MIP 2 g pulver til injeksjons-/infusjonsvæske, oppløsning. Kilden setter forekomsten i sammenheng med dose og behandlingsvarighet.",
+  "rows": [
+   [
+    "vaginitt",
+    5,
+    "Sjeldne",
+    "Infeksiøse og parasittære sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/11-8738.pdf": "2026-12-22"
+  }
+ },
  "224b5512b8f32e3b1dbc177f47ae393c64764d0d4daa526559dbb11762a22123": {
   "lookupOnly": true,
   "note": "Tabellen bygger på GRIPHON-studien hos voksne med symptomatisk pulmonal arteriell hypertensjon og overvåking etter markedsføring.",
@@ -21970,6 +22000,21 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/18-12234.pdf": "2026-12-19"
   }
  },
+ "3505dadb4617116bb80b8a6f15d648a328bc1fa1e09a8747f8c6ab7ca8d12ec2": {
+  "lookupOnly": true,
+  "note": "Zoviduo 50 mg/g og 10 mg/g krem. Fra tabellen for kombinasjonskremen. Opplysningene etter tabellen om aciklovir som eneste virkestoff er holdt utenfor.",
+  "rows": [
+   [
+    "tåkesyn",
+    4,
+    "Ikke kjent",
+    "Øyesykdom"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/16-11351.pdf": "2026-12-13"
+  }
+ },
  "350e4f9cf29450b9577a3175b1b671c421690cd0f73efe6043ccbebe6fe4ccc0": {
   "lookupOnly": true,
   "note": {
@@ -25089,6 +25134,69 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/15-10917.pdf": "2026-12-13"
+  }
+ },
+ "3c6111534a1e1d30188c39be494258439955bc78047fac3bf0b3002f46d4b41e": {
+  "lookupOnly": true,
+  "note": "Vepesid 50 mg kapsler, myke. Tabellen bygger på kliniske studier og erfaring etter markedsføring. Sammendraget omtaler både oral administrasjon og injeksjon. Kilden gir ingen egen frekvens for administrasjonsvei i disse feltene.",
+  "rows": [
+   [
+    "angioødem",
+    7,
+    "Ikke kjent",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "svimmelhet",
+    7,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "arytmi",
+    7,
+    "Vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "myokardinfarkt",
+    7,
+    "Vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "blødning",
+    7,
+    "Ikke kjent",
+    "Karsykdommer"
+   ],
+   [
+    "lungefibrose",
+    7,
+    "Sjeldne",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "magesmerte",
+    7,
+    "Svært vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "anoreksi",
+    7,
+    "Svært vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "forstoppelse",
+    7,
+    "Svært vanlige",
+    "Gastrointestinale sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07245.pdf": "2026-12-18"
   }
  },
  "3c8ae7a7911b8a840df74f9b3215029bfbce89cc0b294bae51593e11b07e88c7": {
@@ -29853,6 +29961,27 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/15-11024.pdf": "2026-12-22"
+  }
+ },
+ "428551c9ad5134f1df88ce7cfca19ced0e40c979abb194947501904d07fedd94": {
+  "lookupOnly": true,
+  "note": "Cortison 25 mg tabletter. Kilden omtaler rapporter etter markedsføring, særlig ved langvarig behandling. Bivirkninger avhenger av dose og behandlingstid.",
+  "rows": [
+   [
+    "magesår",
+    4,
+    "Ikke kjent",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "vektøkning",
+    4,
+    "Ikke kjent",
+    "Undersøkelser"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-02827.pdf": "2026-12-27"
   }
  },
  "428b46512f8074f8b3a8573bb119dd55e3413f93b513595ede37bce161453a11": {
@@ -37454,6 +37583,21 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1996-01423.pdf": "2026-12-13"
+  }
+ },
+ "563ced35671f1843c064337a68d373a3efbfaac0bb2808ecf889b506b36d7e36": {
+  "lookupOnly": true,
+  "note": "Rhinox. Nysing er hentet fra raden for luftveisreaksjoner i den aktuelle preparatomtalen.",
+  "rows": [
+   [
+    "nysing",
+    3,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06723.pdf": "2026-12-28"
   }
  },
  "56618ec4f5b4b981c9d3c0732ef64a120d56a89df633edaadf971ddfe6d69543": {
@@ -50240,6 +50384,21 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/09-6565.pdf": "2026-12-28"
   }
  },
+ "73305422fb3260bd888dd175617616c7d9e6b6c179627f27046b3d084aa2e1d9": {
+  "lookupOnly": true,
+  "note": "Cefixime Medochemie 400 mg filmdrasjerte tabletter. Kilden oppgir «Ikke kjent» for encefalopati. Den omtaler frekvens, type og alvorlighetsgrad hos barn som forventet tilsvarende voksne.",
+  "rows": [
+   [
+    "encefalopati",
+    4,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/24-16747.pdf": "2026-12-13"
+  }
+ },
  "736dafc32f273882a5698ce03a2896d121c9432b442e2acee3b93e2ef5b2a88d": {
   "lookupOnly": true,
   "note": "Tabell 1 gjelder rapporterte bivirkninger i kliniske studier hos pasienter med hypofosfatasi.",
@@ -54356,6 +54515,21 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/14-10395.pdf": "2026-12-23"
+  }
+ },
+ "7ba306f9734d84d7b9f4d9e0a404d059c7f4b2956778347afa0f75fadc14afbf": {
+  "lookupOnly": true,
+  "note": "Rhinox. Nysing er hentet fra raden for luftveisreaksjoner i den aktuelle preparatomtalen.",
+  "rows": [
+   [
+    "nysing",
+    2,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07723.pdf": "2026-12-24"
   }
  },
  "7baba64c7541634121e3e3c55613290eaa3d5086e92218f71f81d0106e92c75c": {
@@ -59200,6 +59374,21 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/14-10403.pdf": "2026-12-13"
+  }
+ },
+ "852bc27071657acf6e5992e20e89758456c0a08b26ae7fd7640ad4503bde138a": {
+  "lookupOnly": true,
+  "note": "Rhinox. Nysing er hentet fra raden for luftveisreaksjoner i den aktuelle preparatomtalen.",
+  "rows": [
+   [
+    "nysing",
+    2,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06903.pdf": "2026-12-13"
   }
  },
  "85301cbcac38b1bfe3d6ab729b4e295a9ea369cabcfa4606e3ffc247b7e3ff65": {
@@ -79604,6 +79793,27 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-05359.pdf": "2026-12-13"
   }
  },
+ "b7cf7833068feaa87ecf92fe5e826daa233daabd804677ffd02d280b16272c15": {
+  "lookupOnly": true,
+  "note": "Epiduo 0,1 % / 2,5 % gel. Gjelder reaksjoner på applikasjonsstedet. Tabellen bruker >1/1000 til <1/100 for mindre vanlige.",
+  "rows": [
+   [
+    "pruritus",
+    3,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "solbrenthet",
+    3,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/06-4606.pdf": "2026-12-13"
+  }
+ },
  "b7ff83fa0b655c0b8b93b24a5c82e2c93c9e8d6d77846d60d5f3110ef1a45660": {
   "note": "",
   "rows": [
@@ -80440,6 +80650,21 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/11-8356.pdf": "2026-12-26"
+  }
+ },
+ "ba10fd948d50a43931b3b3bbecac14e9920372196c5e0828e9ed28c1f0e714c1": {
+  "lookupOnly": true,
+  "note": "Dalacin 150 mg/ml injeksjonsvæske, oppløsning. Tabellen omfatter kliniske studier og spontanrapporter etter markedsføring. Fotnoten ved «vaginalinfeksjon» er knyttet til det uttrykket. Vaginitt står separat i samme celle.",
+  "rows": [
+   [
+    "vaginitt",
+    4,
+    "Ikke kjent",
+    "Infeksjoner og infestasjoner"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06111.pdf": "2026-12-25"
   }
  },
  "ba11848b9c27a7c9956c74aa61789b7770444ed4d3b4acd1e8a0d263f7a18ba1": {
@@ -84370,6 +84595,28 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/05-3852.pdf": "2026-12-28"
   }
  },
+ "c46760b570a5118d3bb284c61586f3a33c0b8a7a1b0a0382729089947b315b5c": {
+  "lookupOnly": true,
+  "note": "Cefotaxim MIP 1 g og 2 g. Gjelder den felles bivirkningstabellen. Kilden bruker ≥1/1000 til <1/100 for mindre vanlige.",
+  "rows": [
+   [
+    "trombocytopeni",
+    5,
+    "Mindre vanlige",
+    "Sykdommer i blod og lymfatiske organer"
+   ],
+   [
+    "diaré",
+    6,
+    "Mindre vanlige",
+    "Gastrointestinale sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/12-8927.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/12-8928.pdf": "2026-12-29"
+  }
+ },
  "c4899ba91060e997b563f8848bd9fc2aa27daec6d315c722495cd16289e77a34": {
   "lines": [
    "acidose",
@@ -84544,6 +84791,51 @@
   ],
   "urls": {
    "https://www.ema.europa.eu/no/documents/product-information/veyvondi-epar-product-information_no.pdf": "2026-12-23"
+  }
+ },
+ "c5dfbb8008a3ab145efada742f42860fba331e42875563f12a8673533b42fafd": {
+  "lookupOnly": true,
+  "note": "Plenvu pulver til mikstur, oppløsning. Tabellen gjelder bivirkninger som trenger behandling, registrert i kliniske studier med over tusen pasienter. Diaré beskrives som et forventet resultat av behandlingen. Her vises kun felt uten fotnoter.",
+  "rows": [
+   [
+    "hodepine",
+    6,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "migrene",
+    6,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "søvnighet",
+    6,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "palpitasjon",
+    6,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "sinustakykardi",
+    6,
+    "Mindre vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "hetetokter",
+    6,
+    "Mindre vanlige",
+    "Karsykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/16-11411.pdf": "2026-12-28"
   }
  },
  "c601c2a16edb026f17eeeca9860e6ad7b44ff23608115560b72a521a097efd5f": {
@@ -89918,6 +90210,57 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06519.pdf": "2026-12-13"
   }
  },
+ "d24e6b85faa7a16dcc83fff1f1587235d83ce5da9cbff73823526e6f33051a11": {
+  "lookupOnly": true,
+  "note": "Cosmofer 50 mg/ml injeksjons-/infusjonsvæske, oppløsning. Anslaget på ca. 5 % gjelder bivirkninger samlet. De er hovedsakelig doseavhengige. Tabellen angir >1/1000 og <1/100 for mindre vanlige, >1/10 000 og <1/1000 for sjeldne.",
+  "rows": [
+   [
+    "diaré",
+    7,
+    "Sjeldne",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "varmefølelse",
+    7,
+    "Mindre vanlige",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ],
+   [
+    "muskelkramper",
+    7,
+    "Mindre vanlige",
+    "Sykdommer i muskler, bindevev og skjelett"
+   ],
+   [
+    "nummenhet",
+    7,
+    "Mindre vanlige",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "dyspné",
+    7,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "brystsmerter",
+    7,
+    "Sjeldne",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "hypotensjon",
+    7,
+    "Sjeldne",
+    "Karsykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/2000-04650.pdf": "2026-12-29"
+  }
+ },
  "d29e53baaa1f36400586a2ea5cf85841d695559a09a615e85c8e0639f273fdef": {
   "lookup": {
    "lookupOnly": true,
@@ -90790,6 +91133,57 @@
   ],
   "urls": {
    "https://www.ema.europa.eu/no/documents/product-information/optison-epar-product-information_no.pdf": "2026-12-29"
+  }
+ },
+ "d47d089e930a98170537d425ce2ecfe3736947ca09b66383b2cfc9e54b584fb9": {
+  "lookupOnly": true,
+  "note": "Sevelamer Viatris 800 mg filmdrasjerte tabletter. Tabellen omfatter sevelamer som karbonat eller hydroklorid og spontanrapporter etter markedsføring. Studiene omfattet 969 hemodialysepasienter i 4–50 uker (724 hydroklorid, 245 karbonat), 97 pasienter i peritonealdialyse i 12 uker (hydroklorid) og 128 med kronisk nyresykdom uten dialyse i 8–12 uker (79 hydroklorid, 49 karbonat).",
+  "rows": [
+   [
+    "kvalme",
+    5,
+    "Svært vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "oppkast",
+    5,
+    "Svært vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "forstoppelse",
+    5,
+    "Svært vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "diaré",
+    5,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "dyspepsi",
+    5,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "flatulens",
+    5,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "magesmerter",
+    5,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/15-10750.pdf": "2026-12-20"
   }
  },
  "d49e6c069b2a6918bdef2c3196ad3a3f3e63fe14784c20cdcac1dc82c13f1b83": {
@@ -95700,6 +96094,21 @@
    "https://www.ema.europa.eu/no/documents/product-information/avastin-epar-product-information_no.pdf": "2026-12-24"
   }
  },
+ "dd0a6cbcdddd0b0be05c5658025ce044a4e91114feacef3f6e6610344f8d83dc": {
+  "lookupOnly": true,
+  "note": "Rhinox. Nysing er hentet fra raden for luftveisreaksjoner i den aktuelle preparatomtalen.",
+  "rows": [
+   [
+    "nysing",
+    3,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06722.pdf": "2026-12-13"
+  }
+ },
  "dd2ce96c875c8f820a1c394533ca20fea2f9f7140f6640db9ff11e1af3a0bba2": {
   "lookupOnly": true,
   "note": "Risperdal 0,5, 1, 2, 3 og 4 mg tabletter, filmdrasjerte. Rapporter fra kliniske studier og etter markedsføring. Frekvensen er anslått fra kliniske studier med Risperdal.",
@@ -98012,6 +98421,28 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/08-5835.pdf": "2026-12-13",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/08-5836.pdf": "2026-12-20",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/08-5838.pdf": "2026-12-19"
+  }
+ },
+ "e148200996cf647144db7ebeb6c7aa9cdacb17b3be445c3561fb1fd1c9f1df7e": {
+  "lookupOnly": true,
+  "note": "Moxonidin Actavis 0,2 mg og 0,4 mg. Fra placebokontrollerte studier med 886 pasienter eksponert for moksonidin. Kildens fotnote om manglende økning mot placebo gjelder stjernemerkede uttrykk.",
+  "rows": [
+   [
+    "gynekomasti",
+    3,
+    "Mindre vanlige",
+    "Endokrine sykdommer"
+   ],
+   [
+    "søvnløshet",
+    3,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/06-4231.pdf": "2026-12-19",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/06-4233.pdf": "2026-12-13"
   }
  },
  "e15e17550fb05562aacee01b4d7bde3d2af0f70316242cfa3d9ef517109c4e20": {
@@ -106114,6 +106545,21 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/09-7130.pdf": "2026-12-18"
   }
  },
+ "f74555c840a8749767f02420836955abef584b402e1f1a4c07749a31f1e057de": {
+  "lookupOnly": true,
+  "note": "Venbig 50 IE/ml pulver og væske til infusjonsvæske, oppløsning. Fra tabellen over bivirkninger rapportert etter markedsføring ved intravenøs bruk av humant immunglobulin mot hepatitt B.",
+  "rows": [
+   [
+    "dyspné",
+    7,
+    "Ikke kjent",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/16-11304.pdf": "2026-12-13"
+  }
+ },
  "f78c1e6ec0d3f301af8918d52a90b0080167f14927f32532f2c4b99a3317e50c": {
   "lines": [
    "anemi",
@@ -106662,6 +107108,21 @@
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/06-4631.pdf": "2026-12-21",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/06-4632.pdf": "2026-12-23"
+  }
+ },
+ "f846519cfc8b576b391b036c67c7925e9942a755d3596a26cdbc610735a1fdb3": {
+  "lookupOnly": true,
+  "note": "Rhinox. Nysing er hentet fra raden for luftveisreaksjoner i den aktuelle preparatomtalen.",
+  "rows": [
+   [
+    "nysing",
+    3,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06724.pdf": "2026-12-13"
   }
  },
  "f899a71621d4e8a91276994f7b50c6e3fcd4f0344634da1eab5fd89275919cc8": {
