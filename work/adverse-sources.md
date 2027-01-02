@@ -625,3 +625,10 @@ Ved endret utgave, sperre eller utløpt kontroll holdes frekvensene tilbake.
 
 - Hver organklasse og den tilhørende linjen har tre separate tekstkontroller. Det kreves ett treff i avsnittet og en entydig kildehenvisning. Gjentatte ord er utelatt.
 - «Ikke kjent» vises bare når det står i originalen. Opplysningene er avgrenset til kildesøket.
+
+## Kildeangitt hyppighet og egne frekvensutsagn · 02.01.2027
+
+16 nye koblinger i 6 utgaver på 6 adresser. Vi-Siblin har separate dokumenter for granulat og granulat i dosepose. Ved tåkesyn for Mildison Lipid følger henvisningen til punkt 4.4 med treffet. Alle nye koblinger vises kun i «Alle SPC-er». Kontrollene av dokument, sidetall og utgave gjelder fortsatt.
+
+- I tillegg har ni andre utgaver 65 uttrykk med et eksplisitt utsagn om frekvensen. Ordlyden fra samme side vises i «Alle treff». Utsagn om manglende datagrunnlag blir ikke omgjort til frekvenskategorier. Opplysningene står i spc-wording.json med egen kontrollsum.
+- Søk etter hodepine med preparatfilter Provera for å se et eksempel. Søket krever eksakt uttrykk, avgrenset tabell eller tekst og én side i riktig utgave.

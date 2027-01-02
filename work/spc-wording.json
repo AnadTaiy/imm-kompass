@@ -1,0 +1,419 @@
+{
+  "0be270dde0175a2f3b9eb5075749c25917556a88af377986bb7f1ce0d2d2302b": {
+    "lookupOnly": true,
+    "note": "Solvenix harde depotkapsler. Gjelder tilfellene som er listet i første avsnitt under bivirkninger.",
+    "rows": [
+      [
+        "kløe",
+        2,
+        "Rapporterte tilfeller"
+      ],
+      [
+        "allergiske reaksjoner",
+        2,
+        "Rapporterte tilfeller"
+      ],
+      [
+        "hodepine",
+        2,
+        "Rapporterte tilfeller"
+      ],
+      [
+        "vertigo",
+        2,
+        "Rapporterte tilfeller"
+      ],
+      [
+        "gastrointestinale plager",
+        2,
+        "Rapporterte tilfeller"
+      ]
+    ],
+    "statement": "Frekvensen er ukjent.",
+    "urls": {
+      "https://produktinformasjon.legemiddelsok.no/preparatomtaler/09-6835.pdf": "2026-12-21"
+    }
+  },
+  "0f1c0a5ca34cb22fd714e277a999662e866227f90daf768c3f1eb5dcf3b8bcea": {
+    "lookupOnly": true,
+    "note": "Noradrenalin Sintetica 1 mg/ml konsentrat til infusjonsvæske, oppløsning. Kildens opplysning om hyppighet står før tabellen. Avgrenset til de to første radene.",
+    "rows": [
+      [
+        "angst",
+        5,
+        "Psykiatriske lidelser"
+      ],
+      [
+        "insomni",
+        5,
+        "Psykiatriske lidelser"
+      ],
+      [
+        "forvirring",
+        5,
+        "Psykiatriske lidelser"
+      ],
+      [
+        "svakhet",
+        5,
+        "Psykiatriske lidelser"
+      ],
+      [
+        "psykotisk tilstand",
+        5,
+        "Psykiatriske lidelser"
+      ],
+      [
+        "hodepine",
+        5,
+        "Nevrologiske sykdommer"
+      ],
+      [
+        "tremor",
+        5,
+        "Nevrologiske sykdommer"
+      ]
+    ],
+    "statement": "Frekvensen av bivirkningene kan ikke anslås ut fra tilgjengelige data.",
+    "urls": {
+      "https://produktinformasjon.legemiddelsok.no/preparatomtaler/18-12082.pdf": "2026-12-25"
+    }
+  },
+  "241d8e255757a54bf72a256f58d9f55f62371f7cf65a8037b82807808ad809c7": {
+    "lookupOnly": true,
+    "note": "Noradrenalin Sintetica 0,1 mg/ml infusjonsvæske, oppløsning. / Noradrenalin Sintetica 0,2 mg/ml infusjonsvæske, oppløsning. Kildens opplysning om hyppighet står før tabellen. Avgrenset til de to første radene.",
+    "rows": [
+      [
+        "angst",
+        6,
+        "Psykiatriske sykdommer"
+      ],
+      [
+        "insomni",
+        6,
+        "Psykiatriske sykdommer"
+      ],
+      [
+        "forvirring",
+        6,
+        "Psykiatriske sykdommer"
+      ],
+      [
+        "svakhet",
+        6,
+        "Psykiatriske sykdommer"
+      ],
+      [
+        "psykotisk tilstand",
+        6,
+        "Psykiatriske sykdommer"
+      ],
+      [
+        "hodepine",
+        6,
+        "Nevrologiske sykdommer"
+      ],
+      [
+        "tremor",
+        6,
+        "Nevrologiske sykdommer"
+      ]
+    ],
+    "statement": "Frekvensen av bivirkningene kan ikke anslås ut fra tilgjengelige data.",
+    "urls": {
+      "https://produktinformasjon.legemiddelsok.no/preparatomtaler/18-12083.pdf": "2026-12-13",
+      "https://produktinformasjon.legemiddelsok.no/preparatomtaler/18-12084.pdf": "2026-12-19"
+    }
+  },
+  "4792b4577dee7bbd6e42359e75ba34a42b028e8f2c9fa9b1747828fc8761e0c8": {
+    "lookupOnly": true,
+    "note": "Kaliumklorid EQL Pharma 750 mg depottabletter. Bivirkningene står i rekkefølge etter avtagende alvorlighetsgrad innenfor organklassen.",
+    "rows": [
+      [
+        "gastrointestinal perforasjon",
+        3,
+        "Gastrointestinale sykdommer"
+      ],
+      [
+        "gastrointestinal blødning",
+        3,
+        "Gastrointestinale sykdommer"
+      ],
+      [
+        "magesår",
+        3,
+        "Gastrointestinale sykdommer"
+      ],
+      [
+        "duodenalsår",
+        3,
+        "Gastrointestinale sykdommer"
+      ],
+      [
+        "gastrointestinal obstruksjon",
+        3,
+        "Gastrointestinale sykdommer"
+      ],
+      [
+        "gastrointestinal striktur",
+        3,
+        "Gastrointestinale sykdommer"
+      ],
+      [
+        "diaré",
+        3,
+        "Gastrointestinale sykdommer"
+      ],
+      [
+        "oppkast",
+        3,
+        "Gastrointestinale sykdommer"
+      ],
+      [
+        "abdominale smerter",
+        3,
+        "Gastrointestinale sykdommer"
+      ],
+      [
+        "kvalme",
+        3,
+        "Gastrointestinale sykdommer"
+      ]
+    ],
+    "statement": "På grunn av begrensede data er det ikke mulig å anslå frekvensen av bivirkningene.",
+    "urls": {
+      "https://produktinformasjon.legemiddelsok.no/preparatomtaler/16-11199.pdf": "2026-12-13"
+    }
+  },
+  "5d45306b485314fde3f11f0d091ec3a8f2bba337f7f7ed4b4d85af7a5028e6c8": {
+    "lookupOnly": true,
+    "note": "Soluvit, pulver til infusjonsvæske, oppløsning. Allergiske reaksjoner omfatter her også anafylaktiske reaksjoner. Gjelder pasienter som er hypersensitive for innholdsstoffer som folsyre, tiamin eller metylparahydroksybenzoat.",
+    "rows": [
+      [
+        "allergiske reaksjoner",
+        3,
+        "Overfølsomhet for innholdsstoffer"
+      ],
+      [
+        "anafylaktiske reaksjoner",
+        3,
+        "Overfølsomhet for innholdsstoffer"
+      ]
+    ],
+    "statement": "ukjent frekvens",
+    "urls": {
+      "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06298.pdf": "2026-12-13"
+    }
+  },
+  "9da5d2c7f89bae774946e51397eb7034df1e4769d6606c603a9af7d1347aeba5": {
+    "lookupOnly": true,
+    "note": "Glitinum harde kapsler. Kilden omtaler gastrointestinale forstyrrelser samlet.",
+    "rows": [
+      [
+        "gastrointestinale forstyrrelser",
+        2,
+        "Rapporterte tilfeller"
+      ]
+    ],
+    "statement": "Frekvensen er ukjent.",
+    "urls": {
+      "https://produktinformasjon.legemiddelsok.no/preparatomtaler/17-11860.pdf": "2026-12-13"
+    }
+  },
+  "e09519d1293b496163d0049a25601f7a6b9ed3abbf3d6d59ca8695df7ef4015d": {
+    "lookupOnly": true,
+    "note": "Kaliumklorid Orifarm 750 mg depottabletter. Bivirkningene står i rekkefølge etter avtagende alvorlighetsgrad innenfor organklassen.",
+    "rows": [
+      [
+        "gastrointestinal perforering",
+        3,
+        "Gastrointestinale sykdommer"
+      ],
+      [
+        "gastrointestinal blødning",
+        3,
+        "Gastrointestinale sykdommer"
+      ],
+      [
+        "magesår",
+        3,
+        "Gastrointestinale sykdommer"
+      ],
+      [
+        "duodenalsår",
+        3,
+        "Gastrointestinale sykdommer"
+      ],
+      [
+        "gastrointestinal obstruksjon",
+        3,
+        "Gastrointestinale sykdommer"
+      ],
+      [
+        "gastrointestinal striktur",
+        3,
+        "Gastrointestinale sykdommer"
+      ],
+      [
+        "diaré",
+        3,
+        "Gastrointestinale sykdommer"
+      ],
+      [
+        "oppkast",
+        3,
+        "Gastrointestinale sykdommer"
+      ],
+      [
+        "abdominale smerter",
+        3,
+        "Gastrointestinale sykdommer"
+      ],
+      [
+        "kvalme",
+        3,
+        "Gastrointestinale sykdommer"
+      ]
+    ],
+    "statement": "På grunn av begrensede data er det ikke mulig å estimere frekvensen av bivirkningene.",
+    "urls": {
+      "https://produktinformasjon.legemiddelsok.no/preparatomtaler/13-9775.pdf": "2026-12-21"
+    }
+  },
+  "e75e21a5351caddd83b9b2edb17f1dd9ba169314ee1fa82544db99f425367752": {
+    "lookupOnly": true,
+    "note": "Provera 5 og 10 mg tabletter. Avsnittet innleder listen med opplysningen om utilstrekkelige data.",
+    "rows": [
+      [
+        "vektendring",
+        4,
+        "Stoffskifte- og ernæringsbetingede sykdommer"
+      ],
+      [
+        "insomni",
+        4,
+        "Psykiatriske lidelser"
+      ],
+      [
+        "nedsatt libido",
+        4,
+        "Psykiatriske lidelser"
+      ],
+      [
+        "nedstemthet",
+        4,
+        "Psykiatriske lidelser"
+      ],
+      [
+        "somnolens",
+        4,
+        "Psykiatriske lidelser"
+      ],
+      [
+        "uro",
+        4,
+        "Psykiatriske lidelser"
+      ],
+      [
+        "svimmelhet",
+        4,
+        "Nevrologiske sykdommer"
+      ],
+      [
+        "hodepine",
+        4,
+        "Nevrologiske sykdommer"
+      ],
+      [
+        "tremor",
+        4,
+        "Nevrologiske sykdommer"
+      ],
+      [
+        "tromboembolisk sykdom",
+        4,
+        "Karsykdommer"
+      ],
+      [
+        "kvalme",
+        4,
+        "Gastrointestinale sykdommer"
+      ],
+      [
+        "dyspepsi",
+        4,
+        "Gastrointestinale sykdommer"
+      ],
+      [
+        "gulsott",
+        4,
+        "Sykdommer i lever og galleveier"
+      ]
+    ],
+    "statement": "det foreligger ikke tilstrekkelige data for å angi frekvens av bivirkningene",
+    "urls": {
+      "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07182.pdf": "2026-12-24"
+    }
+  },
+  "eb16293ae8346668f7f56c65cd36f018ef08ebf947782563cad3da517dc886b4": {
+    "lookupOnly": true,
+    "note": "Kaleorid® 750 og 1000 mg depottabletter. Bivirkningene står i rekkefølge etter avtagende alvorlighetsgrad innenfor organklassen.",
+    "rows": [
+      [
+        "gastrointestinal perforering",
+        3,
+        "Gastrointestinale sykdommer"
+      ],
+      [
+        "gastrointestinal blødning",
+        3,
+        "Gastrointestinale sykdommer"
+      ],
+      [
+        "magesår",
+        3,
+        "Gastrointestinale sykdommer"
+      ],
+      [
+        "duodenalsår",
+        3,
+        "Gastrointestinale sykdommer"
+      ],
+      [
+        "gastrointestinal obstruksjon",
+        3,
+        "Gastrointestinale sykdommer"
+      ],
+      [
+        "gastrointestinal striktur",
+        3,
+        "Gastrointestinale sykdommer"
+      ],
+      [
+        "diaré",
+        3,
+        "Gastrointestinale sykdommer"
+      ],
+      [
+        "oppkast",
+        3,
+        "Gastrointestinale sykdommer"
+      ],
+      [
+        "abdominale smerter",
+        3,
+        "Gastrointestinale sykdommer"
+      ],
+      [
+        "kvalme",
+        3,
+        "Gastrointestinale sykdommer"
+      ]
+    ],
+    "statement": "På grunn av begrensede data er det ikke mulig å estimere frekvensen av bivirkningene.",
+    "urls": {
+      "https://produktinformasjon.legemiddelsok.no/preparatomtaler/14-10326.pdf": "2026-12-29",
+      "https://produktinformasjon.legemiddelsok.no/preparatomtaler/14-10327.pdf": "2026-12-29"
+    }
+  }
+}

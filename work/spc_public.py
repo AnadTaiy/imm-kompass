@@ -208,7 +208,7 @@ def pack(values):
     return base64.b64encode(output).decode('ascii')
 
 
-TABLE_HASH = 'f5e465ffc85fe7593d917029da13437e4d22fc00e64146b3a50ad8e8b96257b7'
+TABLE_HASH = 'c5cfe68b2587fce5c810b6d01476ef4c6c4283f158b2feb222d93e02e51cbe9f'
 CATEGORIES = {'Svært vanlige','Vanlige','Mindre vanlige','Sjeldne','Svært sjeldne','Ikke kjent'}
 
 
@@ -518,6 +518,43 @@ def attach_age_tables(docs, index, registry):
                                  date=max(date, d.get('checked', date)), rows=table['rows'])
 
 
+WORDING_HASH = '45d6ad34343e979b47e8fd9e17760935a7f24de54fd4d3bca5cf37b652350f46'
+
+
+def attach_wording(docs, index, registry):
+    """Verbatim frequency statements, separate from categories and proportions."""
+    pos = {official(d): i for i, d in enumerate(docs)}
+    for sha, source in registry.items():
+        if (source.get('lookupOnly') is not True or not source['note'].strip()
+                or not source['urls'] or not source['statement'].strip()
+                or {official(d) for d in docs if d['sha256'] == sha} != set(source['urls'])):
+            raise ValueError('Invalid frequency statement scope')
+        rows = source['rows']
+        if (len({row[1] for row in rows}) != 1 or len({row[0] for row in rows}) != len(rows)):
+            raise ValueError('Require one source page and unique expressions')
+        for url, date in source['urls'].items():
+            i = pos[url]
+            d = docs[i]
+            if (d['sha256'] != sha or not d.get('url')
+                    or dt.date.fromisoformat(date).isoformat() != date):
+                raise ValueError('Wrong edition for source statement')
+            if d.get('changed') or d.get('linkOnly') or d.get('archived'):
+                continue
+            if any(d.get(k) for k in ('manualNote','table','reported','summary','ageTable','spans','bindings','lookup')):
+                raise ValueError('Conflicting frequency sources')
+            for term, page, group in rows:
+                if (not group.strip() or type(page) is not int or not d['page'] <= page <= d['last']
+                        or not re.fullmatch(r'[^\W\d_]{2,55}(?: [^\W\d_]{2,55}){0,3}', term)):
+                    raise ValueError('Invalid statement reference')
+                hits = [{v % 512 for v in index.get(word, ()) if v // 512 == i}
+                        for word in term.split()]
+                if set.intersection(*hits) != {page}:
+                    raise ValueError('Ambiguous statement page')
+            d['wording'] = dict(edition=sha, origin=url, lookupOnly=True, rows=rows,
+                                date=max(date, d.get('checked', date)), note=source['note'],
+                                statement=source['statement'])
+
+
 def concordance(sync=False):
     parts = list(sources())
     docs = [d for part in parts for d in part['documents']]
@@ -568,6 +605,10 @@ def concordance(sync=False):
     if hashlib.sha256(raw).hexdigest() != AGE_HASH:
         raise ValueError('Confirm complete group columns and product identity')
     attach_age_tables(docs, index, json.loads(raw))
+    raw = (ROOT/'spc-wording.json').read_bytes()
+    if hashlib.sha256(raw).hexdigest() != WORDING_HASH:
+        raise ValueError('Review exact statement, context and scope')
+    attach_wording(docs, index, json.loads(raw))
     words = {k:pack(sorted(v)) for k,v in sorted(index.items())}
     return {'documents':docs,'words':words,'stride':512},locks
 

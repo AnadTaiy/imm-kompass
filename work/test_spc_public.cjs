@@ -66,6 +66,9 @@ const onDisk = readdirSync(path.join(root, 'site/assets')).filter(f => /^spc-.*\
 assert.deepEqual(new Set(onDisk.map(name => 'assets/' + name)), files, 'Stale SPC asset');
 
 const expected = new Map(), urls = new Set(), blocked = new Set();
+const wording=JSON.parse(read('work/spc-wording.json'));
+const wordingLeft=new Set(Object.values(wording).flatMap(w=>Object.keys(w.urls)));
+assert.equal(Object.values(wording).reduce((n,w)=>n+w.rows.length,0),65);
 const ageTables=JSON.parse(read('work/spc-ages.json'));
 const agesLeft=new Set(Object.values(ageTables).flatMap(s=>Object.keys(s.urls)));
 assert.equal(agesLeft.size,16);
@@ -357,6 +360,24 @@ for (const file of ['spc-pages.json', 'spc-ema.json.gz', 'spc-dmp.json.gz']) {
         edition:d.sha256,origin:url,product,lookupOnly:true,date:built.checked>date?built.checked:date,rows:age.rows
       };
     }
+    const text=wording[d.sha256];
+    if(text){
+      assert(text.lookupOnly===true&&text.note&&text.statement&&!age&&!summary&&!table&&!observed);
+      assert(!d.bindings&&!d.spans&&!d.manualNote&&wordingLeft.delete(url));
+      assert.equal(new Set(text.rows.map(r=>r[1])).size,1);
+      for(const row of text.rows){
+        assert.equal(row.length,3);
+        const [word,page,group]=row;
+        assert(group.trim());
+        const hits=word.split(' ').map(w=>source.words[w].filter(([j])=>j===i).map(([,p])=>p));
+        assert.deepEqual(hits[0].filter(p=>hits.every(list=>list.includes(p))),[page]);
+      }
+      const date=text.urls[url];
+      if(!built.linkOnly&&!built.changed&&!built.archived)target.wording={
+        edition:d.sha256,origin:url,lookupOnly:true,rows:text.rows,date:built.checked>date?built.checked:date,
+        note:text.note,statement:text.statement
+      };
+    }
     assert.deepEqual(built, target, url);
   }
   for (const [term, refs] of Object.entries(source.words)) {
@@ -377,6 +398,7 @@ for (const file of ['spc-pages.json', 'spc-ema.json.gz', 'spc-dmp.json.gz']) {
   offset += source.documents.length;
 }
 assert.equal(exclusions.size,0);
+assert.equal(wordingLeft.size,0);
 assert.equal(agesLeft.size,0);
 assert.equal(bound.size,Object.values(tables).reduce((n,t)=>n+Object.keys(t.urls).length,0));
 assert.equal(reported.size,0);

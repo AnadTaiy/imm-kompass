@@ -565,6 +565,49 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/18-12095.pdf": "2026-12-18"
   }
  },
+ "0248fe0a400f4f21d30394b24974c95d6d6da3f88f7e8dd766d913ef681ff997": {
+  "lookupOnly": true,
+  "note": "Vi-Siblin granulat i dosepose. Punkt 4.8 bruker «Vanlige» (>1/100), «Sjeldne» (<1/1 000) og «Svært sjeldne» (<1/10 000). Se også omtalen av inntak med utilstrekkelig væske.",
+  "phrases": [
+   "økt gassdannelse",
+   "anafylaktiske reaksjoner"
+  ],
+  "rows": [
+   [
+    "mageknip",
+    3,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "økt gassdannelse",
+    3,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "urticaria",
+    3,
+    "Sjeldne",
+    "Hud"
+   ],
+   [
+    "utslett",
+    3,
+    "Sjeldne",
+    "Hud"
+   ],
+   [
+    "anafylaktiske reaksjoner",
+    3,
+    "Svært sjeldne",
+    "Forstyrrelser i immunsystemet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07777.pdf": "2026-12-24"
+  }
+ },
  "0269b25129e7da84eecbc2b4fa5821dd615f67ecb8501ab6a3b2ef8c6d9180b7": {
   "lines": [
    "døsighet",
@@ -1235,6 +1278,30 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07431.pdf": "2026-12-21",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07432.pdf": "2026-12-21",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07641.pdf": "2026-12-24"
+  }
+ },
+ "03e73e9f53023cb4664ff91d17359834296feb47bfe79aa2e375a71ec8279892": {
+  "lookupOnly": true,
+  "note": "Karbamid Evolan 50 mg/g krem. Lokale, forbigående reaksjoner. Ansiktet er spesielt følsomt. Kilden angir «Vanlige» (>1/100).",
+  "phrases": [
+   "forbigående svie"
+  ],
+  "rows": [
+   [
+    "forbigående svie",
+    2,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "varmefølelse",
+    2,
+    "Vanlige",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/19-12972.pdf": "2026-12-23"
   }
  },
  "043d2a7a4b8eb3155372f11786fc60207c043115b83f826e9b0b899b85b0b3bb": {
@@ -34829,6 +34896,30 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1996-01423.pdf": "2026-12-13"
   }
  },
+ "56618ec4f5b4b981c9d3c0732ef64a120d56a89df633edaadf971ddfe6d69543": {
+  "lookupOnly": true,
+  "note": "Canoderm 5 % krem. Lokale, forbigående reaksjoner. Ansiktet er spesielt følsomt. Kilden angir «Vanlige» (>1/100).",
+  "phrases": [
+   "forbigående svie"
+  ],
+  "rows": [
+   [
+    "forbigående svie",
+    2,
+    "Vanlige",
+    "Hud"
+   ],
+   [
+    "varmefølelse",
+    2,
+    "Vanlige",
+    "Hud"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/05-3781.pdf": "2026-12-19"
+  }
+ },
  "56affeeda55c6ae61a6c0dbc62bed8adb15d14acb20711f35d72a9545f2ab548": {
   "note": "Rapportert etter markedsføring.",
   "rows": [
@@ -56366,6 +56457,21 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/16-11439.pdf": "2026-12-23"
   }
  },
+ "894c9f3b4352674cefd3dd7a3547e728ce47c63357d3ee665a1ed2c8d0d05ffc": {
+  "lookupOnly": true,
+  "note": "Mildison Lipid 1% krem. Ved «Tåkesyn» står fotnoten «*Se også pkt. 4.4». Frekvensen kan ikke anslås ut i fra tilgjengelige data.",
+  "rows": [
+   [
+    "tåkesyn",
+    2,
+    "Ikke kjent",
+    "Øyesykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-07602.pdf": "2026-12-29"
+  }
+ },
  "896cc95165fdd5f249725a2863fac28664397c658778330a99c1e9c9cb8a5863": {
   "lookupOnly": true,
   "note": "Karboplatin. Samlet grunnlag fra 1 893 pasienter som fikk monoterapi og erfaring etter markedsføring.",
@@ -65592,6 +65698,21 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1999-04148.pdf": "2026-12-13"
+  }
+ },
+ "a2b6228f3b205ad774ac225658b4a93ef61162210b34a771d293735c3735fd36": {
+  "lookupOnly": true,
+  "note": "Capsina 0,075 % krem. Forbigående varmefølelse på applikasjonsstedet, spesielt ved bruk sjeldnere enn 3–4 ganger daglig. Kilden angir «Vanlige» (> 1/100).",
+  "rows": [
+   [
+    "varmefølelse",
+    2,
+    "Vanlige",
+    "Hud"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/1995-03589.pdf": "2026-12-13"
   }
  },
  "a2ba3414af265f33133ab2648a6241b52b4045da4dbe5649dc7355a504564f33": {
@@ -83028,6 +83149,49 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/13-9593.pdf": "2026-12-18"
+  }
+ },
+ "d23ada0313ac40bbd1d77f0c3b27170486e3a5f755c3764d115ff9b9a3087494": {
+  "lookupOnly": true,
+  "note": "Vi-Siblin granulat. Punkt 4.8 bruker «Vanlige» (>1/100), «Sjeldne» (<1/1 000) og «Svært sjeldne» (<1/10 000). Se også omtalen av inntak med utilstrekkelig væske.",
+  "phrases": [
+   "økt gassdannelse",
+   "anafylaktiske reaksjoner"
+  ],
+  "rows": [
+   [
+    "mageknip",
+    3,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "økt gassdannelse",
+    3,
+    "Vanlige",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "urticaria",
+    3,
+    "Sjeldne",
+    "Hud"
+   ],
+   [
+    "utslett",
+    3,
+    "Sjeldne",
+    "Hud"
+   ],
+   [
+    "anafylaktiske reaksjoner",
+    3,
+    "Svært sjeldne",
+    "Forstyrrelser i immunsystemet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06519.pdf": "2026-12-13"
   }
  },
  "d29e53baaa1f36400586a2ea5cf85841d695559a09a615e85c8e0639f273fdef": {

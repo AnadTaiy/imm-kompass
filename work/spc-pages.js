@@ -51,7 +51,7 @@ function spcVerifiedSuggestions(key,filter,issuer){
   const prefixes=new Map();
   for(const i of directory.order){
    const d=docs[i];
-   for(const t of [d.ageTable,d.table,d.lookup]){
+   for(const t of [d.ageTable,d.table,d.lookup,d.wording]){
     if(t?.lookupOnly!==true||!Array.isArray(t.rows))continue;
     for(const [word,page] of t.rows){
      const match=norm(word),bucket=match.slice(0,3);
@@ -227,7 +227,22 @@ function spcAgeRow(d,pages,key,all){
   '<p>'+esc(organ)+' · Punkt 4.8 · Side '+page+'</p></div>';
 }
 
+// A statement about limitations of the evidence is never a calculated rate.
+function spcFrequencyStatement(d,pages,key,all){
+ const t=d.wording;
+ if(all!==true||t.lookupOnly!==true||d.ageTable||d.table||d.lookup||d.summary||d.reported||d.spans||d.bindings||
+    d.archived||d.manualNote||!t.origin||!d.url||!d.sha256||t.origin!==spcOriginal(d)||t.edition!==d.sha256||
+    !adverseFresh(t.date)||!Array.isArray(t.rows)||!t.note||!t.statement||pages.length!==1||
+    !spcPageAllowed(d,pages[0])||DATA.spcBlocked?.includes(d.sha256)||
+    (Object.hasOwn(DATA.adverseChecks||{},d.sha256)&&DATA.adverseChecks[d.sha256]!=='verified'))return '';
+ const found=t.rows.filter(r=>Array.isArray(r)&&r[0]===key);
+ if(found.length!==1||found[0].length!==3||found[0][1]!==pages[0]||!found[0][2])return '';
+ return '<div class="spc-context"><p>'+esc(t.note)+'</p><b>«'+esc(t.statement)+'»</b>'+
+  '<p>'+esc(found[0][2])+' · Punkt 4.8 · Side '+pages[0]+'</p></div>';
+}
+
 function spcExtract(d,pages,term,all=false){
+ if(d.wording)return spcFrequencyStatement(d,pages,term.trim().normalize('NFC').toLowerCase(),all);
  if(d.ageTable)return spcAgeRow(d,pages,term.trim().normalize('NFC').toLowerCase(),all);
  if(d.manualNote)return '';
  if(d.table||d.reported||d.summary)return spcTableRow(d,pages,term.trim().normalize('NFC').toLowerCase(),all);
@@ -417,10 +432,10 @@ function spcResultHtml(value,filter,all,offset,issuer='',gradedOnly=false){
  const {rows:matches,total,links,skipped}=spcPageMatches(query,all?filter:'',all,all?issuer:'');
  const graded=[];
  if(query)for(const hit of matches){
-  if(!hit.exact.length||(!hit.d.ageTable&&!hit.d.table&&!hit.d.reported&&!hit.d.summary&&!Object.hasOwn(spcTables,hit.d.sha256)))continue;
+  if(!hit.exact.length||(!hit.d.wording&&!hit.d.ageTable&&!hit.d.table&&!hit.d.reported&&!hit.d.summary&&!Object.hasOwn(spcTables,hit.d.sha256)))continue;
   hit.detail=spcExtract(hit.d,hit.exact,query,all);
   const prose=spcTables[hit.d.sha256]?.prose;
-  if(hit.detail&&!prose?.includes(query.normalize('NFC').toLowerCase()))graded.push(hit);
+  if(hit.detail&&!hit.d.wording&&!prose?.includes(query.normalize('NFC').toLowerCase()))graded.push(hit);
  }
  const only=gradedOnly&&!!query&&all;
  const rows=only?graded:matches;
@@ -442,8 +457,8 @@ function spcResultHtml(value,filter,all,offset,issuer='',gradedOnly=false){
   const url=spcOriginal(d);
   const anchors=d.unsafe?'':pages.length?pages.map(page=>external(url+'#page='+page,'Side '+page+' ↗')).join(''):external(url,d.reason?'Se kilde ↗':'Åpne original ↗');
   const label=d.ema?'EMA '+d.ema:'DMP';
-  const what=d.changed||d.linkOnly?spcUnavailableReason(d):d.checked?'Fil kontrollert '+d.checked:(d.ageTable||d.table||d.reported||d.summary)?'Fil kontrollert '+(d.ageTable||d.table||d.reported||d.summary).date:'Norsk PDF';
-  const words=terms.length?(terms.length===1&&(!terms[0].includes(' ')||(detail&&(d.table||d.ageTable)))?' · «'+esc(terms[0])+'»':' · '+terms.map(t=>esc(t.split(' ').join(' + '))).join(' / ')):'';
+  const what=d.changed||d.linkOnly?spcUnavailableReason(d):d.checked?'Fil kontrollert '+d.checked:(d.wording||d.ageTable||d.table||d.reported||d.summary)?'Fil kontrollert '+(d.wording||d.ageTable||d.table||d.reported||d.summary).date:'Norsk PDF';
+  const words=terms.length?(terms.length===1&&(!terms[0].includes(' ')||(detail&&(d.table||d.ageTable||d.wording)))?' · «'+esc(terms[0])+'»':' · '+terms.map(t=>esc(t.split(' ').join(' + '))).join(' / ')):'';
   const action=meds?.length===1&&exact.length&&spcCanDraft(query)?'<button type="button" class="small" data-spc-draft="'+i+'" data-spc-med="'+esc(meds[0].id)+'">Vurder i LRP</button>':'';
   const use=meds?.some(m=>!currentMedicineProduct(m))?' · Bruk uavklart':'';
   return '<li><div><strong>'+esc(name)+'</strong><span>'+esc(label)+' · '+esc(what)+words+use+'</span>'+(!d.linkOnly&&!d.changed&&d.manualNote?'<span>'+esc(d.manualNote)+'</span>':'')+(detail||(all&&query?'<span>Ordtreff · frekvens ikke verifisert for søket</span>':''))+'</div><div class="spc-pages">'+anchors+action+'</div></li>';

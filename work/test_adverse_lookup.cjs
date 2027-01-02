@@ -492,3 +492,36 @@ assert.equal(run("multiDoc.table.rows=multiDoc.table.rows.map(r=>r[1]===multiPag
  }
  console.log('PASS: age columns, product, page, vocabulary, exclusions, stale and patient isolation.');
 }
+
+{
+ const files=JSON.parse(read('spc-wording.json'));
+ const [sha256,row]=Object.entries(files).find(([h])=>h.startsWith('e75e21a'));
+ const url=Object.keys(row.urls)[0],date=row.urls[url];
+ const wording={edition:sha256,origin:url,date,rows:row.rows,note:row.note,lookupOnly:true,statement:row.statement};
+ const d={sha256,url,wording,title:'Provera',page:4,last:4};
+ const prior=DATA.spcPages,clock=run('Date.now'),checks=DATA.adverseChecks,blocked=DATA.spcBlocked;
+ try{
+  DATA.spcPages={documents:[d],stride:512,words:{hodepine:[4]}};
+  context.checkDate=date;
+  run("Date.now=()=>Date.parse(checkDate+'T12:00:00Z')");
+  DATA.spcBlocked=[];DATA.adverseChecks={};
+  const html=run('spcResultHtml'),get=run('spcExtract');
+  const result=html('hodepine','Provera',true,0);
+  assert(result.includes('«det foreligger ikke tilstrekkelige data for å angi frekvens av bivirkningene»'));
+  assert(!result.includes('Ikke kjent')&&!result.includes('Med frekvens')&&!result.includes('data-spc-draft'));
+  assert(!html('hodepine','Provera',true,0,'',true).includes('Provera 5 mg'));
+  assert.equal(get(d,[4],'hodepine',false),'');
+  assert.equal(get(d,[4,5],'hodepine',true),'');
+  assert.equal(get(d,[4],'hode',true),'');
+  for(const patch of [{table:{}},{changed:true},{manualNote:'x'},{linkOnly:true},{bindings:[]},{url:''},{sha256:''}])
+   assert.equal(get({...d,...patch},[4],'hodepine',true),'');
+  for(const change of [{edition:''},{date:'2001-01-01'},{statement:''},{rows:row.rows.concat(row.rows)},{lookupOnly:false}])
+   assert.equal(get({...d,wording:{...wording,...change}},[4],'hodepine',true),'');
+  DATA.spcBlocked=[sha256];
+  assert.equal(get(d,[4],'hodepine',true),'');
+ }finally{
+  context.clock=clock;run('Date.now=clock');
+  DATA.spcPages=prior;DATA.spcBlocked=blocked;DATA.adverseChecks=checks;
+ }
+ console.log('PASS: source wording, missing estimates, strict term, scope, expiry and product checks.');
+}
