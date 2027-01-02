@@ -548,3 +548,10 @@ Ved endret fil, utgått kontroll, tvetydig side eller manglende grunnlag beholde
 
 - Hver utgave er kontrollert mot preparatnavn, styrke, form, MT-nummer, kontrollsum, dato og side. Ordlyden er sammenholdt i tre lesere. To gjengivelser av samme side er brukt til å kontrollere de synlige cellegrensene for organklasse, kategori og uttrykk.
 - Kun entydige uttrykk på samme side som begge overskriftene er tatt med i denne utvidelsen. Fotnotemerker, bruddstykker og tvetydige forbindelser er holdt utenfor. Rapporterte tall brukes aldri til å tildele en kategori.
+
+## Avgrensning etter behandling og studie · 02.01.2027
+
+479 nye koblinger i 21 utgaver på 32 adresser. For Tanonalla tas bare uttrykk fra smertetabellen med. For Busulfan Fresenius Kabi avgrenses treffene til kombinasjon med cyklofosfamid eller melfalan. For Xifaxan kommer kategoriene fra tabell 2. Prosentene i tabell 1 holdes atskilt. Alle nye koblinger vises kun i «Alle SPC-er». Kontrollene av dokument, sidetall og utgave gjelder fortsatt.
+
+- Hver utgave er kontrollert mot preparatnavn, styrke, form, MT-nummer, kontrollsum, dato og side. Ordlyden er sammenholdt i tre lesere. To gjengivelser av samme side er brukt til å kontrollere de synlige cellegrensene for organklasse, kategori og uttrykk.
+- Kun entydige uttrykk på samme side som begge overskriftene er tatt med i denne utvidelsen. Fotnotemerker, bruddstykker og tvetydige forbindelser er holdt utenfor. Rapporterte tall brukes aldri til å tildele en kategori.
