@@ -4546,6 +4546,27 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/06-4599.pdf": "2026-12-24"
   }
  },
+ "0dc6b2eb976f268b9581b1600646873acc5794d749b24c71757f477ca67f1807": {
+  "lookupOnly": true,
+  "note": "Conoxia 100 % medisinsk gass. Samlet tabell fra litteratur og sikkerhetsovervåkning etter markedsføring. Disse to oppføringene er ikke merket med HBO (hyperbart oksygen). Tabellen gir ingen egen forekomst for barn her.",
+  "rows": [
+   [
+    "atelektase",
+    8,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ],
+   [
+    "pleuritt",
+    8,
+    "Mindre vanlige",
+    "Sykdommer i respirasjonsorganer, thorax og mediastinum"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/06-4046.pdf": "2026-12-22"
+  }
+ },
  "0df91458e97a19ad487e96bd4a2ef84148d6aeb6d46a32ba2349f2ceaddbfb3a": {
   "lookupOnly": true,
   "note": "Behandlingsrelaterte bivirkninger fra kliniske studier av 178 voksne med polycytemia vera.",
@@ -16423,6 +16444,27 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/09-6987.pdf": "2026-12-13"
   }
  },
+ "2b33ffddc486a0ab89ca872ac3adcdbd5cc84c53173b018643e658376327866c": {
+  "lookupOnly": true,
+  "note": "Zymelin 1 mg/ml nesespray med mentol. Kategorien «Svært sjeldne» er angitt som <1/10 000 både i definisjonen og i tabellen.",
+  "rows": [
+   [
+    "hodepine",
+    3,
+    "Svært sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "fatigue",
+    3,
+    "Svært sjeldne",
+    "Generelle lidelser og reaksjoner på administrasjonsstedet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/25-17302.pdf": "2026-12-18"
+  }
+ },
  "2b445c4b1269955e1d169c0f531b7fc8938fe1baea7f7155a6cbfb59ed199ac1": {
   "lookupOnly": true,
   "note": "Somavert, pegvisomant. Tabellen omfatter kliniske utprøvninger og spontane meldinger. I studiene med 550 pasienter var de fleste bivirkningene milde til moderate og av begrenset varighet.",
@@ -18938,6 +18980,27 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06349.pdf": "2026-12-18"
+  }
+ },
+ "30c94be9f05fceff5c666ce829dce2038aa29aac00ef9739ca5c3607c319a19b": {
+  "lookupOnly": true,
+  "note": "Akeega. Tabell 3 gjelder bivirkninger i kliniske studier. Det samlede sikkerhetsgrunnlaget omfatter 559 pasienter fra fase 3, AMPLITUDE (347) og MAGNITUDE kohort 1 (212). Det er ingen separat frekvens per styrke eller for grad 3–4 i dette treffet.",
+  "rows": [
+   [
+    "angst",
+    11,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ],
+   [
+    "forvirringstilstand",
+    11,
+    "Vanlige",
+    "Psykiatriske lidelser"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/akeega-epar-product-information_no.pdf": "2026-12-18"
   }
  },
  "30cbcd323b44ea49d51a466ec44f02d4ddbcf9886ce383827865db3c49945b80": {
@@ -40541,6 +40604,27 @@
    "https://www.ema.europa.eu/no/documents/product-information/elmiron-epar-product-information_no.pdf": "2026-12-26"
   }
  },
+ "5fefdfc43a8cc429f64aa78e71d33c791e9e8acc5718492c19e279b898cea5c4": {
+  "lookupOnly": true,
+  "note": "Movicol mikstur, oppløsning i dosepose. Listen bygger på alle tilgjengelige Movicol-preparater. Punkt 4.8 oppgir uttrykkelig at frekvensen for miksturen ikke kan anslås ut fra tilgjengelige data.",
+  "rows": [
+   [
+    "erytem",
+    5,
+    "Ikke kjent",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "hodepine",
+    5,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/16-11037.pdf": "2026-12-13"
+  }
+ },
  "5ff2154e28dc0f2fc078b85241fd2e91ed67fd0656d82594ef3901f0bc52bee2": {
   "lookupOnly": true,
   "note": {
@@ -51852,6 +51936,30 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13756.pdf": "2026-12-21"
   }
  },
+ "7b652a3caa33626c7bcfe70ef5da3dfd0688f73abc371ac536c241caac922630": {
+  "lookupOnly": true,
+  "note": "Dectova. Frekvensen bygger på rapporter fra voksne som fikk 600 mg intravenøst to ganger daglig i fase II og III. Kilden definerer «Mindre vanlige» som > 1/1000 til < 1/100. Barn omtales separat.",
+  "phrases": [
+   "økt alkalisk fosfatase"
+  ],
+  "rows": [
+   [
+    "økt alkalisk fosfatase",
+    7,
+    "Mindre vanlige",
+    "Sykdommer i lever og galleveier"
+   ],
+   [
+    "urtikaria",
+    7,
+    "Mindre vanlige",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/dectova-epar-product-information_no.pdf": "2026-12-25"
+  }
+ },
  "7b88a241789bd4e1a96ba1ab56ec8bce4c955eb77d16736f2d74bfde3b55661e": {
   "note": "",
   "rows": [
@@ -56596,6 +56704,27 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/09-7270.pdf": "2026-12-13"
+  }
+ },
+ "8468536044eebf1891ffda423065568c0116ad497e01db79208a8f02a0ed6324": {
+  "lookupOnly": true,
+  "note": "Sevelamer Sandoz 800 mg. Tabellen omfatter kliniske studier og spontanrapporter etter markedsføring. Studiene omfatter både sevelamerkarbonat og sevelamerhydroklorid. Tabellen gir ingen egen frekvens for hvert salt.",
+  "rows": [
+   [
+    "kløe",
+    6,
+    "Ikke kjent",
+    "Hud- og underhudssykdommer"
+   ],
+   [
+    "utslett",
+    6,
+    "Ikke kjent",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/14-10304.pdf": "2026-12-18"
   }
  },
  "84c68d1002c1e5644d278c173893584ab985b06196602454d061afc47f8f4228": {
@@ -67810,6 +67939,33 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13462.pdf": "2026-12-23"
   }
  },
+ "a17ec33232749531a032edd405587b0c122c16025cb08513d6e29b6a420b29cf": {
+  "lookupOnly": true,
+  "note": "Perxine 50 mg/g krem. Tabellen angir frekvens per bivirkning. Kilden omtaler også hudplager som kan skyldes selve sykdommen.",
+  "rows": [
+   [
+    "hodepine",
+    4,
+    "Sjeldne",
+    "Nevrologiske sykdommer"
+   ],
+   [
+    "kvalme",
+    4,
+    "Ikke kjent",
+    "Gastrointestinale sykdommer"
+   ],
+   [
+    "urtikaria",
+    4,
+    "Ikke kjent",
+    "Hud- og underhudssykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13720.pdf": "2026-12-13"
+  }
+ },
  "a19a6cece7d7b5bf7924511c4d81d30fd8a92a45347a0986344af9bd213629e1": {
   "lookupOnly": true,
   "note": "Dexatin 5, 10 og 20 mg tabletter. Punkt 4.8 viser til publiserte kliniske studier og metaanalyser av bivirkninger ved behandling med deksamfetamin.",
@@ -72938,6 +73094,21 @@
   ],
   "urls": {
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/05-3858.pdf": "2026-12-26"
+  }
+ },
+ "b0a8b28ba1efc56ae65bf9f4e179942a0e1209e70fb09cdc260f7387fc0d0233": {
+  "lookupOnly": true,
+  "note": "Alluzience 200 Speywood-enheter/ml. Egen tabell for erfaring etter markedsføring. Kliniske studier omtales separat.",
+  "rows": [
+   [
+    "hypoestesi",
+    5,
+    "Ikke kjent",
+    "Nevrologiske sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/19-13194.pdf": "2026-12-13"
   }
  },
  "b135a249addd613009581c24f5187446b7e72bd6c474dc0e11a2e5a8f72dcd1a": {
@@ -78145,6 +78316,45 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/07-5470.pdf": "2026-12-13"
   }
  },
+ "bd414745e02f74d8c5e953af3e90e01c70230300725969fdd538476d86a728c1": {
+  "lookupOnly": true,
+  "note": "Copneg. Tabellen i punkt 4.8 gjelder kombinasjonspreparatet. Treffet er ikke tillagt et bestemt virkestoff. Kilden omtaler også effektene av virkestoffene hver for seg.",
+  "rows": [
+   [
+    "hypersensitivitet",
+    3,
+    "Ikke kjent",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "angioødem",
+    3,
+    "Ikke kjent",
+    "Forstyrrelser i immunsystemet"
+   ],
+   [
+    "takykardi",
+    3,
+    "Vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "ventrikkelarytmi",
+    3,
+    "Vanlige",
+    "Hjertesykdommer"
+   ],
+   [
+    "miksjonsforstyrrelse",
+    4,
+    "Mindre vanlige",
+    "Sykdommer i nyre og urinveier"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-14070.pdf": "2026-12-13"
+  }
+ },
  "bd712d2f5455f42cc982a1b747348d4a200ea135389f7d24cf3967013f6d78d0": {
   "lookup": {
    "lookupOnly": true,
@@ -79191,6 +79401,21 @@
   ],
   "urls": {
    "https://www.ema.europa.eu/no/documents/product-information/evrenzo-epar-product-information_no.pdf": "2026-12-14"
+  }
+ },
+ "c204ed6ec268e4f8fc2b01ca856c4b8b7fe7cb3829f241a5461c4630174cece4": {
+  "lookupOnly": true,
+  "note": "Micardis. Tabell 1 omfatter kontrollerte hypertensjonsstudier og rapporter etter markedsføring. Oversikten omfatter også alvorlige bivirkninger og hendelser som førte til seponering i tre langtidsstudier med 21 642 pasienter behandlet for å redusere kardiovaskulær sykelighet i opptil seks år. Ingen separat frekvens per styrke.",
+  "rows": [
+   [
+    "synssvekkelse",
+    8,
+    "Sjeldne",
+    "Øye"
+   ]
+  ],
+  "urls": {
+   "https://www.ema.europa.eu/no/documents/product-information/micardis-epar-product-information_no.pdf": "2026-12-17"
   }
  },
  "c21323a04eb4d0943715be11189d4426ec193aa6659d8609e9f416e46e686bb7": {
@@ -92171,6 +92396,25 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/20-13665.pdf": "2026-12-24"
   }
  },
+ "df05222ba584b85dca56f9dcc870b592434994a3cd0486abd039bab7e25f95c3": {
+  "lookupOnly": true,
+  "note": "Confidex. Tabellen bygger på kliniske studier, erfaring etter markedsføring og litteratur. Antistoffer som hemmer koagulasjonsfaktorer kan gi dårlig klinisk respons. Kilden angir at det ikke finnes data om bruk hos barn.",
+  "phrases": [
+   "utvikling av antistoffer"
+  ],
+  "rows": [
+   [
+    "utvikling av antistoffer",
+    6,
+    "Ikke kjent",
+    "Forstyrrelser i immunsystemet"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/07-5242.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/12-9149.pdf": "2026-12-28"
+  }
+ },
  "df30c6671d445c507f66b4251a1f35b64a54e993cc0377fef2394da92e68b810": {
   "lines": [
    "asteni",
@@ -98576,6 +98820,27 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/0000-06126.pdf": "2026-12-13"
   }
  },
+ "ed6af72f3f69d4a680660140004c6d74a4ffd0790fb8b74c58fa89d899037e81": {
+  "lookupOnly": true,
+  "note": "UVADEX. Samlet bivirkningstabell fra kliniske studier og tidligere markedsføring. Tabellen gir ingen egen frekvens for CTCL eller for en bestemt behandling. Tall per pasient og per behandling står separat.",
+  "rows": [
+   [
+    "infeksjoner",
+    7,
+    "Vanlige",
+    "Infeksiøse og parasittære sykdommer"
+   ],
+   [
+    "dysgeusi",
+    7,
+    "Vanlige",
+    "Nevrologiske sykdommer"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/05-3888.pdf": "2026-12-13"
+  }
+ },
  "ed6c82308aa1ad4a473431d8d67b1c1692543911d1be0c37aa52e9588139d87b": {
   "lookup": {
    "lookupOnly": true,
@@ -103001,6 +103266,27 @@
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-14763.pdf": "2026-12-13",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-14764.pdf": "2026-12-29",
    "https://produktinformasjon.legemiddelsok.no/preparatomtaler/22-14765.pdf": "2026-12-13"
+  }
+ },
+ "fc4827549a4e00366ed66ab5d4525552fd380be35eb30eb8878830955a400831": {
+  "lookupOnly": true,
+  "note": "Atomoxetine Medical Valley. Tabellen gjelder barn og ungdom. Den bygger på rapportering og laboratorieundersøkelser i kliniske studier samt spontanrapportering etter markedsføring. Voksne omtales separat.",
+  "rows": [
+   [
+    "bruksisme",
+    9,
+    "Ikke kjent",
+    "Psykiatriske lidelser"
+   ]
+  ],
+  "urls": {
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-14450.pdf": "2026-12-19",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-14451.pdf": "2026-12-22",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-14452.pdf": "2026-12-19",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-14453.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-14454.pdf": "2026-12-21",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-14455.pdf": "2026-12-13",
+   "https://produktinformasjon.legemiddelsok.no/preparatomtaler/21-14456.pdf": "2026-12-27"
   }
  },
  "fcae8b5b8b0e46c14587c1019cc6ea9dfbd27259bc5a803e677fa7c1b55f7582": {

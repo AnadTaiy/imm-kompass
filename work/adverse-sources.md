@@ -671,3 +671,11 @@ Tre tekstlesere og en separat kontroll av synlige cellekanter avgrenser treffene
 Flere overskriftsrader og sammensatte uttrykk er kontrollert innenfor den enkelte tabellens synlige rammer. Hele uttrykket kreves for en frekvens.
 
 For TicoVac og TicoVac Junior holdes kliniske studier på side 4 adskilt fra erfaring etter markedsføring på side 5. På side 5 følger fotnoten om teoretisk maksimal frekvens med. For Nicorette gjelder kildens samlede tabell orale nikotinformuleringer. Røykeslutt omtales separat. Uavhengige oppslag på «akutt nyreskade» skal gi ulike kategorier for Alkeran 2 mg tabletter og Melphalan Macure 50 mg til injeksjon eller infusjon, med forbehold om dokumentasjonsgrunnlag i begge. Ingen overføring fra koffein til paracetamol ved søk på Paracetduo.
+
+## Avgrenset pasientgruppe og kildegrunnlag · 02.01.2027
+
+26 nye koblinger i 13 utgaver på 20 adresser er kontrollert for «Alle SPC-er». Ingen nye pasientkoblinger.
+
+Treffene skiller mellom egne tabeller for barn, studiedoser hos voksne og erfaring etter markedsføring.
+
+Ved søk på «bruksisme» for Atomoxetine Medical Valley gjelder treffet barn og ungdom. For Dectova følger dosen, administrasjonsmåten og den voksne studiepopulasjonen med treffet. For Alluzience er bare hypoestesi fra tabellen etter markedsføring tatt med. For Zymelin med mentol er bare kolonnen der både tabell og definisjon sier «Svært sjeldne» med samme grense tatt med. Akeega og Micardis viser til én felles tabell innen hver sine kontrollerte dokumenter. Ingen egen frekvens beregnes for en styrke.
